@@ -1,0 +1,8 @@
+# Africamericas
+
+> A comparison of the African and Inter-American human rights systems (Commissions and Courts), built only from their own decisions. In preparation: every figure will link to the document it comes from. Sources: the African Commission on Human and Peoples' Rights via africanstandards.org, and the Inter-American Commission and Court via CEJIL's SUMMA database.
+
+## Pages
+- [Waiting for the Court](https://africamericas.org/findings/waiting-for-the-court/): median time from petition to the Inter-American Court rose from 3.1 years (cases sent 1986 to 1999) to 17.3 years (2018 to 2021), 86 cases verified from the judgments
+- [Home](https://africamericas.org/): what the site will compare and how it is built
+- [Sources repository](https://github.com/funkyfreedom/interamerican-sources): data, checks and method
