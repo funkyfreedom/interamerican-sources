@@ -24,6 +24,12 @@ Source snapshot for a planned site comparing the African and Inter-American huma
 
 Each count matches SUMMA's own total for that type. The records list 6,113 attached files (3,844 in Spanish, 1,996 in English, 257 in Portuguese). `index.csv` has one line per record with its country, date, files and SUMMA link.
 
+## Full texts and originals
+
+`summa/texts/<type>/` holds the text of all 6,113 attached files, one file each, extracted with pdftotext from the PDFs as SUMMA serves them. Each file starts with a short header giving the source PDF, the SUMMA record, the original file name, the language and the page count. 6,102 files have a text layer. 11 are scans with no text yet; they are marked `none` in `summa/files.csv` and still need OCR.
+
+The original PDFs (1.92 GB, 125,300 pages) are kept in the project's Cloudflare R2 storage under `interamerican/summa/pdf/`, under the same file names. Every one matched the size SUMMA records for it.
+
 ## Checks
 
 `summa/checks/` holds every figure computed so far, with one row per case so each number can be followed back to its record:
