@@ -38,6 +38,22 @@ def near(s,rx,maxgap=None):
         if BAD.search(st[:ds[0][0]]): continue
         return ds[0][1], st[:400]
     return None,None
+DASH=r'\s*\.?\s*[-–—]+\s*'
+DATE_ES=r'(\d{1,2}(?:º|°|o)?\s+de\s+[a-zA-Záéíóú]+\s+(?:de|del)\s+\d{4})'
+DATE_EN=r'([A-Z][a-z]+\s+\d{1,2},?\s+\d{4})'
+SP=[re.compile(r'(?:[a-e]\)\s*)?Petici[oó]n(?:es)?(?: inicial)?'+DASH+r'(?:El|el)\s+'+DATE_ES),
+    re.compile(r'(?:[a-e]\)\s*)?Petitions?'+DASH+r'On\s+'+DATE_EN),
+    re.compile(r'(?:petici[oó]n|denuncia)(?: inicial)? (?:No\.?|número|N[°º]) ?[\d.,]+[^.;]{0,40}?(?:presentada|recibida|interpuesta)[^.;]{0,120}?el\s+'+DATE_ES,re.I),
+    re.compile(r'(?:petition|complaint) (?:No\.?|number) ?[\d.,]+[^.;]{0,40}?(?:lodged|received|filed|presented|submitted)[^.;]{0,120}?on\s+'+DATE_EN,re.I)]
+SS=[re.compile(r'(?:Sometimiento (?:del caso )?(?:a|ante) la Corte|El caso sometido a la Corte)'+DASH+r'(?:[^.]{0,60}?,\s*)?(?:[Ee]l)\s+'+DATE_ES),
+    re.compile(r'(?:Submission (?:of the case )?to the Court|The case submitted to the Court)'+DASH+r'(?:[^.]{0,60}?,\s*)?On\s+'+DATE_EN)]
+def struct(s,rxs):
+    for rx in rxs:
+        m=rx.search(s)
+        if m:
+            d=dates(m.group(1))
+            if d: return d[0][1], s[max(0,m.start()-20):m.end()+200]
+    return None,None
 def ts(x,f):
     v=(x['metadata'].get(f) or [{}])[0].get('value'); return datetime.datetime.fromtimestamp(v,datetime.UTC).date() if isinstance(v,(int,float)) else None
 NL={x['sharedId']:x for x in json.load(open(f'{S}/records/cidh_submission_letter.json'))}
@@ -52,8 +68,13 @@ for x in C:
         for f in sorted(j.get('documents') or [],key=lambda f:f.get('language')!='spa'):
             s=text(f['filename'])
             if not s: continue
-            if not fs: fs,qs=near(s,SUB); src=src or f['filename']
-            if not fp: fp,qp=near(s,PET)
+            if not fs:
+                fs,qs=struct(s,SS)
+                if not fs: fs,qs=near(s,SUB)
+                src=src or f['filename']
+            if not fp:
+                fp,qp=struct(s,SP)
+                if not fp: fp,qp=near(s,PET)
             if fp and fs: break
         if fp and fs: break
     lets=[NL[v['value']] for v in x['metadata'].get('documentos_de_la_cidh') or [] if v['value'] in NL]

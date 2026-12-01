@@ -9,6 +9,7 @@ def slug(s,used):
     k=b;i=2
     while k in used: k=f'{b}-{i}';i+=1
     used.add(k); return k
+DATE_ANY=re.compile(r'\d{1,2}(?:º|°|o)?\s+de\s+[a-záéíóú]+\s+(?:de|del)\s+\d{4}|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}',re.I)
 PAGE=re.compile(r'^\s*[-–]?\s*\d{1,3}\s*[-–]?\s*$')
 def blocks(txt):
     body=txt.split('---\n',1)[1] if txt.startswith('source:') else txt
@@ -46,9 +47,18 @@ def render(rec,f,kind,others,marks):
         m=re.match(r'^(\d{1,4})\.\s',b); pid=f' id="para-{m.group(1)}"' if m else ''
         t=e(b)
         for name,q in marks:
-            qn=e(re.sub(r'\s+',' ',q).strip()[:70])
-            k=t.find(qn[:50]) if qn else -1
-            if k>=0 and f'id="{name}"' not in ''.join(paras): t=t[:k]+f'<mark id="{name}">'+t[k:k+len(qn)]+'</mark>'+t[k+len(qn):]
+            if f'id="{name}"' in ''.join(paras) or f'id="{name}"' in t: continue
+            q=re.sub(r'\s+',' ',q).strip()
+            dm=DATE_ANY.search(q)
+            core=q[dm.start():dm.start()+55] if dm else q[:55]
+            core=e(core.rstrip())
+            k=t.find(core) if core else -1
+            if k<0 and dm: 
+                core=e(dm.group(0)); k=t.find(core) if core in t and e(q[max(0,dm.start()-25):dm.start()].strip()[-15:]) in t else -1
+            if k>=0:
+                a=t.rfind('. ',0,k); a=0 if a<0 else a+2
+                z=t.find('. ',k+len(core)); z=len(t) if z<0 else z+1
+                t=t[:a]+f'<mark id="{name}">'+t[a:z]+'</mark>'+t[z:]
         cls=' class="fn"' if re.match(r'^\d{1,3}\s+\S',b) and len(b)<600 and not m else ''
         paras.append(f'<p{pid}{cls}>{t}</p>')
     meta=rec['metadata']
