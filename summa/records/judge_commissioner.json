@@ -1,0 +1,6105 @@
+[
+{
+"documents": [],
+"title": "Javier de Belaúnde López de Romaña",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"type": "Flags",
+"label": "Peru"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243547,
+"language": "en",
+"sharedId": "01lo5wfzfobw3ik9",
+"toc": [],
+"editDate": 1586975419494,
+"attachments": [],
+"_id": "58b2f3a55d59f31e1345b948"
+},
+{
+"documents": [],
+"title": "Rose-Marie Belle Antoine",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1325376000,
+"to": 1451520000
+}
+}
+],
+"país": [
+{
+"value": "24woy5re2qz4obt9",
+"label": "Trinidad and Tobago",
+"icon": {
+"_id": "TTO",
+"type": "Flags",
+"label": "Trinidad and Tobago"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245023,
+"language": "en",
+"sharedId": "0foihdfipkokzkt9",
+"toc": [],
+"editDate": 1586975419612,
+"attachments": [],
+"_id": "58b2f3a65d59f31e1345b98e"
+},
+{
+"documents": [],
+"title": "Elsa Kelly",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 504921600,
+"to": 631065600
+}
+}
+],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"type": "Flags",
+"label": "Argentina"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247532,
+"language": "en",
+"sharedId": "0r43avttqvxcg14i",
+"toc": [],
+"editDate": 1586975419043,
+"attachments": [],
+"_id": "58b2f3a75d59f31e1345bc53"
+},
+{
+"documents": [],
+"title": "Huntley Eugene Monroe",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 504835200
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "iwb4nksj0578ehfr",
+"label": "Jamaica",
+"icon": {
+"_id": "JAM",
+"type": "Flags",
+"label": "Jamaica"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242367,
+"language": "en",
+"sharedId": "0rkw12i0vla6ecdi",
+"toc": [],
+"editDate": 1586975418625,
+"attachments": [],
+"_id": "58b2f3a75d59f31e1345bc3b"
+},
+{
+"documents": [],
+"title": "Thomas Buergenthal",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 504835200
+}
+},
+{
+"value": {
+"from": 504921600,
+"to": 694137600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"type": "Flags",
+"label": "United States"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435241982,
+"language": "en",
+"sharedId": "0sued9nvppgv6lxr",
+"toc": [],
+"editDate": 1586975417391,
+"attachments": [],
+"_id": "58b2f3a75d59f31e1345bbc6"
+},
+{
+"documents": [],
+"title": "James Cavallaro",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1388534400,
+"to": 1514678400
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"type": "Flags",
+"label": "United States"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244187,
+"language": "en",
+"sharedId": "0uzxcb0irltyb9",
+"toc": [],
+"editDate": 1586975419453,
+"attachments": [],
+"_id": "58b2f3a75d59f31e1345bba8"
+},
+{
+"documents": [],
+"title": "Alejandro Sánchez Garrido",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"type": "Flags",
+"label": "Guatemala"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244487,
+"language": "en",
+"sharedId": "1b161bcoikwhr529",
+"toc": [],
+"editDate": 1586975419077,
+"attachments": [],
+"_id": "58b2f3a95d59f31e1345be37"
+},
+{
+"documents": [],
+"title": "Gilda M. C. Russomano",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 441763200,
+"to": 567907200
+}
+},
+{
+"value": {
+"from": 567993600,
+"to": 694223999
+}
+}
+],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"type": "Flags",
+"label": "Brazil"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246148,
+"language": "en",
+"sharedId": "1em1mdao4hhhncdi",
+"toc": [],
+"editDate": 1586975419579,
+"attachments": [],
+"_id": "58b2f3ab5d59f31e1345bf99"
+},
+{
+"documents": [],
+"title": "Pedro Nikken",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 504835200
+}
+},
+{
+"value": {
+"from": 504921600,
+"to": 631065600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246063,
+"language": "en",
+"sharedId": "1ze36u4ws8t73nmi",
+"toc": [],
+"editDate": 1586975418788,
+"attachments": [],
+"_id": "58b2f3ac5d59f31e1345c113"
+},
+{
+"documents": [],
+"title": "César Ordoñez",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 410140800
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243089,
+"language": "en",
+"sharedId": "26qrq6ew1wd34n29",
+"toc": [],
+"editDate": 1586975419612,
+"attachments": [],
+"_id": "58b2f3ac5d59f31e1345c0d9"
+},
+{
+"documents": [],
+"title": "Henry Forde",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 883612800,
+"to": 946598400
+}
+}
+],
+"país": [
+{
+"value": "4xxex83924piizfr",
+"label": "Barbados",
+"icon": {
+"_id": "BRB",
+"type": "Flags",
+"label": "Barbados"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242279,
+"language": "en",
+"sharedId": "29a4qpfvkd2njyvi",
+"toc": [],
+"editDate": 1586975417560,
+"attachments": [],
+"_id": "58b2f3ad5d59f31e1345c315"
+},
+{
+"documents": [],
+"title": "Genaro R. Carrió",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 63072000,
+"to": 220838400
+}
+}
+],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246220,
+"language": "en",
+"sharedId": "3299cj6daqddkj4i",
+"toc": [],
+"editDate": 1586975418881,
+"attachments": [],
+"_id": "58b2f3af5d59f31e1345c58c"
+},
+{
+"documents": [],
+"title": "Clare K. Roberts",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1009843200,
+"to": 1135987200
+}
+},
+{
+"value": {
+"from": 1136073600,
+"to": 1262217600
+}
+}
+],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242855,
+"language": "en",
+"sharedId": "332r65s2vr8gp66r",
+"toc": [],
+"editDate": 1586975420374,
+"attachments": [],
+"_id": "58b2f3af5d59f31e1345c586"
+},
+{
+"documents": [],
+"title": "Arturo Alfredo Herrador Sandoval",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"type": "Flags",
+"label": "Guatemala"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244372,
+"language": "en",
+"sharedId": "35s5tgmcn0yq4cxr",
+"toc": [],
+"editDate": 1586975419579,
+"attachments": [],
+"_id": "58b2f3af5d59f31e1345c516"
+},
+{
+"documents": [],
+"title": "César Sepulveda",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 315532800,
+"to": 441676800
+}
+},
+{
+"value": {
+"from": 441763200,
+"to": 504835200
+}
+}
+],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242904,
+"language": "en",
+"sharedId": "3ebu8tsiq4sll3di",
+"toc": [],
+"editDate": 1586975418625,
+"attachments": [],
+"_id": "58b2f3b05d59f31e1345c6ef"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1640995200,
+"to": 1830297599
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"label": "Chile",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Patricia Pérez Goldberg",
+"creationDate": 1643132768927,
+"published": true,
+"editDate": 1643132768933,
+"language": "en",
+"sharedId": "3pi18jmfndm",
+"attachments": [],
+"_id": "61f03760f803cd68ce346f3e"
+},
+{
+"documents": [],
+"title": "Luis Siles Salinas",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 441763200,
+"to": 567907200
+}
+}
+],
+"país": [
+{
+"value": "ua28zckvgs1exw29",
+"label": "Bolivia",
+"icon": {
+"_id": "BOL",
+"type": "Flags",
+"label": "Bolivia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246651,
+"language": "en",
+"sharedId": "42fpz7jklrjgiudi",
+"toc": [],
+"editDate": 1586975418365,
+"attachments": [],
+"_id": "58b2f3b25d59f31e1345c7b3"
+},
+{
+"documents": [],
+"title": "Gil Lavedra",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246296,
+"language": "en",
+"sharedId": "49nctwklr88v9529",
+"toc": [],
+"editDate": 1586975418365,
+"attachments": [],
+"_id": "58b2f3b25d59f31e1345c86f"
+},
+{
+"documents": [],
+"title": "Tom Farer",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 189302400,
+"to": 315446400
+}
+},
+{
+"value": {
+"from": 315532800,
+"to": 441676800
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"type": "Flags",
+"label": "United States"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435241983,
+"language": "en",
+"sharedId": "4k95nmy6r9fkzkt9",
+"toc": [],
+"editDate": 1586975418365,
+"attachments": [],
+"_id": "58b2f3b35d59f31e1345c94c"
+},
+{
+"documents": [],
+"title": "Santistevan de Noriega",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242684,
+"language": "en",
+"sharedId": "4ki1kgdwao3i8uxr",
+"toc": [],
+"editDate": 1586975418364,
+"attachments": [],
+"_id": "58b2f3b35d59f31e1345c949"
+},
+{
+"documents": [],
+"title": "Esmeralda Arosemena de Troitiño",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1451606400,
+"to": 1577750400
+}
+},
+{
+"value": {
+"from": 1577836800,
+"to": 1704067199
+}
+}
+],
+"país": [
+{
+"value": "z4lufpyg2pgb9",
+"label": "Panama",
+"icon": {
+"_id": "PAN",
+"type": "Flags",
+"label": "Panama"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247345,
+"language": "en",
+"sharedId": "4p3j3aj25okr19k9",
+"toc": [],
+"editDate": 1587999265982,
+"attachments": [],
+"_id": "58b2f3b35d59f31e1345c92b"
+},
+{
+"documents": [],
+"title": "Zafra Roldan",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245512,
+"language": "en",
+"sharedId": "4xikcbj94l5wmi",
+"toc": [],
+"editDate": 1586975415269,
+"attachments": [],
+"_id": "58b2f3b45d59f31e1345c9b1"
+},
+{
+"documents": [],
+"title": "Ernesto Rey Cantor",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247449,
+"language": "en",
+"sharedId": "564v5waqf78sq0k9",
+"toc": [],
+"editDate": 1586975419889,
+"attachments": [],
+"_id": "58b2f3b55d59f31e1345c9ec"
+},
+{
+"documents": [],
+"title": "Luz Patricia Mejía",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1199145600,
+"to": 1325289600
+}
+}
+],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246558,
+"language": "en",
+"sharedId": "5cpl63ynbpnfjemi",
+"toc": [],
+"editDate": 1586975419453,
+"attachments": [],
+"_id": "58b2f3b55d59f31e1345caa4"
+},
+{
+"documents": [],
+"title": "Humberto Antonio Sierra Porto",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1356998400,
+"to": 1546214400
+}
+},
+{
+"value": {
+"from": 1546300800,
+"to": 1735689599
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242451,
+"language": "en",
+"sharedId": "5cskuzhmxyiizfr",
+"toc": [],
+"editDate": 1586975420501,
+"attachments": [],
+"_id": "58b2f3b55d59f31e1345caa1"
+},
+{
+"documents": [],
+"title": "Rosa María Ortíz",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1325376000,
+"to": 1451520000
+}
+}
+],
+"país": [
+{
+"value": "yo1oepnnwy2gwrk9",
+"label": "Paraguay",
+"icon": {
+"_id": "PRY",
+"type": "Flags",
+"label": "Paraguay"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245101,
+"language": "en",
+"sharedId": "5i00rao5ebmg3nmi",
+"toc": [],
+"editDate": 1586975419889,
+"attachments": [],
+"_id": "58b2f3b65d59f31e1345cb75"
+},
+{
+"documents": [],
+"title": "Brower",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243463,
+"language": "en",
+"sharedId": "5jhmfoci4er8uxr",
+"toc": [],
+"editDate": 1586975416764,
+"attachments": [],
+"_id": "58b2f3b65d59f31e1345cb5a"
+},
+{
+"documents": [],
+"title": "Claudio Grossman",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 757382400,
+"to": 883526400
+}
+},
+{
+"value": {
+"from": 883612800,
+"to": 1009756800
+}
+}
+],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"type": "Flags",
+"label": "Chile"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242833,
+"language": "en",
+"sharedId": "5n1zhbec8lsug14i",
+"toc": [],
+"editDate": 1586975419727,
+"attachments": [],
+"_id": "58b2f3b65d59f31e1345cb80"
+},
+{
+"documents": [],
+"title": "Rodriguez Pinzon",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245373,
+"language": "en",
+"sharedId": "5oetdvq6nypynwmi",
+"toc": [],
+"editDate": 1586975418624,
+"attachments": [],
+"_id": "58b2f3b75d59f31e1345cbed"
+},
+{
+"documents": [],
+"title": "Sergio García Ramírez",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 883612800,
+"to": 1072828800
+}
+},
+{
+"value": {
+"from": 1072915200,
+"to": 1262217600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242755,
+"language": "en",
+"sharedId": "624ew5vllp9l766r",
+"toc": [],
+"editDate": 1586975420498,
+"attachments": [],
+"_id": "58b2f3b75d59f31e1345cc8c"
+},
+{
+"documents": [],
+"title": "Cecilia Medina Quiroga",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1072915200,
+"to": 1262217600
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"type": "Flags",
+"label": "Chile"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243215,
+"language": "en",
+"sharedId": "67u258uxreezh0k9",
+"toc": [],
+"editDate": 1586975419579,
+"attachments": [],
+"_id": "58b2f3b75d59f31e1345cbf8"
+},
+{
+"documents": [],
+"title": "Juan Carlos Esguerra Portocarrero",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243697,
+"language": "en",
+"sharedId": "6ecvpdk6ksgiudi",
+"toc": [],
+"editDate": 1586975419077,
+"attachments": [],
+"_id": "58b2f3b85d59f31e1345ccbd"
+},
+{
+"documents": [],
+"title": "Robert Woodward",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 63072000,
+"to": 220838400
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245182,
+"language": "en",
+"sharedId": "6hd990vw3f03sor",
+"toc": [],
+"editDate": 1586975419579,
+"attachments": [],
+"_id": "58b2f3b95d59f31e1345ce85"
+},
+{
+"documents": [],
+"title": "Freddy Gutiérrez Trejo",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1072915200,
+"to": 1199059200
+}
+}
+],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246902,
+"language": "en",
+"sharedId": "6ixfce568o8estt9",
+"toc": [],
+"editDate": 1586975419518,
+"attachments": [],
+"_id": "58b2f3b95d59f31e1345ce76"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1546300800,
+"to": 1735689599
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "ayvwry96yzshh0k9",
+"label": "Uruguay",
+"icon": {
+"_id": "URY",
+"label": "Uruguay",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Ricardo C. Pérez Manrique",
+"creationDate": 1549991934840,
+"published": true,
+"language": "en",
+"sharedId": "6kc9t16gh69",
+"toc": [],
+"editDate": 1586975420114,
+"attachments": [],
+"_id": "5c62fffed5126a308af666fb"
+},
+{
+"documents": [],
+"title": "Leo Valladares Lanza",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 567993600,
+"to": 694137600
+}
+},
+{
+"value": {
+"from": 694224000,
+"to": 820368000
+}
+}
+],
+"país": [
+{
+"value": "9zocc708pibv5cdi",
+"label": "Honduras",
+"icon": {
+"_id": "HND",
+"type": "Flags",
+"label": "Honduras"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246785,
+"language": "en",
+"sharedId": "6ma68rkna6h6w29",
+"toc": [],
+"editDate": 1586975417560,
+"attachments": [],
+"_id": "58b2f3b95d59f31e1345ce64"
+},
+{
+"documents": [],
+"title": "Biel Morales",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243481,
+"language": "en",
+"sharedId": "6om3cjrrd77am7vi",
+"toc": [],
+"editDate": 1586975418293,
+"attachments": [],
+"_id": "58b2f3ba5d59f31e1345cf6a"
+},
+{
+"documents": [],
+"title": "José Joaquín Gori",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 189302400,
+"to": 252374400
+}
+}
+],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243974,
+"language": "en",
+"sharedId": "6rmk68snag9l766r",
+"toc": [],
+"editDate": 1586975416506,
+"attachments": [],
+"_id": "58b2f3b95d59f31e1345ceb9"
+},
+{
+"documents": [],
+"title": "John Donaldson",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 757382400,
+"to": 883526400
+}
+}
+],
+"país": [
+{
+"value": "24woy5re2qz4obt9",
+"label": "Trinidad and Tobago",
+"icon": {
+"_id": "TTO",
+"label": "Trinidad and Tobago",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244071,
+"language": "en",
+"sharedId": "81e54yt4dbmrhpvi",
+"toc": [],
+"editDate": 1586975417391,
+"attachments": [],
+"_id": "58b2f3bd5d59f31e1345d26a"
+},
+{
+"documents": [],
+"title": "Pasceri Scaramuzza",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246061,
+"language": "en",
+"sharedId": "81lejd33907tx1or",
+"toc": [],
+"editDate": 1586975415836,
+"attachments": [],
+"_id": "58b2f3bd5d59f31e1345d258"
+},
+{
+"documents": [],
+"title": "Gonzalo Escudero",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": -31622400
+}
+}
+],
+"país": [
+{
+"value": "wyhk8vur8na8m2t9",
+"label": "Ecuador",
+"icon": {
+"_id": "ECU",
+"type": "Flags",
+"label": "Ecuador"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246129,
+"language": "en",
+"sharedId": "8a8mrehxzqnz5mi",
+"toc": [],
+"editDate": 1586975416764,
+"attachments": [],
+"_id": "58b2f3be5d59f31e1345d349"
+},
+{
+"documents": [],
+"title": "Cadena Ramila",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243396,
+"language": "en",
+"sharedId": "8vtlaomxmuuqsemi",
+"toc": [],
+"editDate": 1586975415453,
+"attachments": [],
+"_id": "58b2f3c15d59f31e1345d644"
+},
+{
+"documents": [],
+"title": "Oliver Jackman",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 788918400,
+"to": 978220800
+}
+},
+{
+"value": {
+"from": 978307200,
+"to": 1167523200
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 504921600,
+"to": 631065600
+}
+},
+{
+"value": {
+"from": 631152000,
+"to": 757296000
+}
+}
+],
+"país": [
+{
+"value": "4xxex83924piizfr",
+"label": "Barbados",
+"icon": {
+"_id": "BRB",
+"label": "Barbados",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242203,
+"language": "en",
+"sharedId": "a0k9swwd40od2t9",
+"toc": [],
+"editDate": 1586975420447,
+"attachments": [],
+"_id": "58b2f3c55d59f31e1345d81f"
+},
+{
+"documents": [],
+"title": "José Jesús Orozco Henríquez",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1262304000,
+"to": 1388448000
+}
+},
+{
+"value": {
+"from": 1388534400,
+"to": 1514678400
+}
+}
+],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243975,
+"language": "en",
+"sharedId": "a9pmv78yzgx03sor",
+"toc": [],
+"editDate": 1586975419612,
+"attachments": [],
+"_id": "58b2f3c65d59f31e1345da04"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1640995200,
+"to": 1767225599
+}
+}
+],
+"país": [
+{
+"value": "24woy5re2qz4obt9",
+"label": "Trinidad and Tobago",
+"icon": {
+"_id": "TTO",
+"label": "Trinidad and Tobago",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Roberta Clarke",
+"creationDate": 1643132447205,
+"published": true,
+"editDate": 1643132447212,
+"language": "en",
+"sharedId": "ai9mmnvycej",
+"attachments": [],
+"_id": "61f0361f14ac6c076d45f4be"
+},
+{
+"documents": [],
+"title": "Héctor Gross Espiell",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 504921600,
+"to": 662601600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "ayvwry96yzshh0k9",
+"label": "Uruguay",
+"icon": {
+"_id": "URY",
+"type": "Flags",
+"label": "Uruguay"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242540,
+"language": "en",
+"sharedId": "asshbh4i2rb8d7vi",
+"toc": [],
+"editDate": 1586975419043,
+"attachments": [],
+"_id": "58b2f3c85d59f31e1345db3d"
+},
+{
+"documents": [],
+"title": "Francisco Bertrand Galindo",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 315532800,
+"to": 441676800
+}
+},
+{
+"value": {
+"from": 441763200,
+"to": 567907200
+}
+}
+],
+"país": [
+{
+"value": "z36mws2lqttvs4i",
+"label": "El Salvador",
+"icon": {
+"_id": "SLV",
+"type": "Flags",
+"label": "El Salvador"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246984,
+"language": "en",
+"sharedId": "b17drlchwj8j8aor",
+"toc": [],
+"editDate": 1586975417391,
+"attachments": [],
+"_id": "58b2f3c95d59f31e1345dbea"
+},
+{
+"documents": [],
+"title": "Hernán Salgado Pesantes",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 694224000,
+"to": 883526400
+}
+},
+{
+"value": {
+"from": 883612800,
+"to": 1072828800
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "wyhk8vur8na8m2t9",
+"label": "Ecuador",
+"icon": {
+"_id": "ECU",
+"type": "Flags",
+"label": "Ecuador"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242452,
+"language": "en",
+"sharedId": "b20vtcdwne7phkt9",
+"toc": [],
+"editDate": 1586975420455,
+"attachments": [],
+"_id": "58b2f3c95d59f31e1345dbe4"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1640995200,
+"to": 1830297599
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"_id": "CRI",
+"label": "Costa Rica",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Nancy Hernández López",
+"creationDate": 1643132672260,
+"published": true,
+"editDate": 1643132672265,
+"language": "en",
+"sharedId": "bbh7xz5hpuk",
+"attachments": [],
+"_id": "61f03700696c3606b74a0aa0"
+},
+{
+"documents": [],
+"title": "Margarette May Macaulay",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1167609600,
+"to": 1356912000
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1451606400,
+"to": 1577750400
+}
+},
+{
+"value": {
+"from": 1577836800,
+"to": 1704067199
+}
+}
+],
+"país": [
+{
+"value": "iwb4nksj0578ehfr",
+"label": "Jamaica",
+"icon": {
+"_id": "JAM",
+"type": "Flags",
+"label": "Jamaica"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248293,
+"language": "en",
+"sharedId": "bowntowd1frsh5mi",
+"toc": [],
+"editDate": 1587999376271,
+"attachments": [],
+"_id": "58b2f3cc5d59f31e1345de63"
+},
+{
+"documents": [],
+"title": "Fernando Vidal Ramirez",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"type": "Flags",
+"label": "Peru"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245589,
+"language": "en",
+"sharedId": "bvnixcseml7bvs4i",
+"toc": [],
+"editDate": 1586975419613,
+"attachments": [],
+"_id": "58b2f3cd5d59f31e1345def6"
+},
+{
+"documents": [],
+"title": "Bruce Mc Colm",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 441763200,
+"to": 599615999
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243397,
+"language": "en",
+"sharedId": "bw74le8eveptlnmi",
+"toc": [],
+"editDate": 1586975419077,
+"attachments": [],
+"_id": "58b2f3cd5d59f31e1345def3"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1577836800,
+"to": 1704067199
+}
+}
+],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"label": "Guatemala",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Edgar Stuardo Ralón Orellana",
+"creationDate": 1587049684576,
+"published": true,
+"language": "en",
+"sharedId": "c3s9vw7niaq",
+"editDate": 1587049751438,
+"attachments": [],
+"_id": "5e9874d4940e81483e0a1958"
+},
+{
+"documents": [],
+"title": "Máximo Pacheco Gómez",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 694224000,
+"to": 883526400
+}
+},
+{
+"value": {
+"from": 883612800,
+"to": 1072828800
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"label": "Chile",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248178,
+"language": "en",
+"sharedId": "cdv40kp2upbq33di",
+"toc": [],
+"editDate": 1586975420113,
+"attachments": [],
+"_id": "58b2f3cf5d59f31e1345e0ae"
+},
+{
+"documents": [],
+"title": "John Stevenson",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 567993600,
+"to": 662601600
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244071,
+"language": "en",
+"sharedId": "cerg1tqz3vhuayvi",
+"toc": [],
+"editDate": 1586975419472,
+"attachments": [],
+"_id": "58b2f3cf5d59f31e1345e09f"
+},
+{
+"documents": [],
+"title": "Jorge R. Hernández Alcerro",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 473385600,
+"to": 631065600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "9zocc708pibv5cdi",
+"label": "Honduras",
+"icon": {
+"_id": "HND",
+"label": "Honduras",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244289,
+"language": "en",
+"sharedId": "cfdgbz29aoflxr",
+"toc": [],
+"editDate": 1586975419918,
+"attachments": [],
+"_id": "58b2f3d05d59f31e1345e1ec"
+},
+{
+"documents": [],
+"title": "Edgar E. Larraondo Salguero",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"type": "Flags",
+"label": "Guatemala"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247449,
+"language": "en",
+"sharedId": "cl7yqa7z4a38fr",
+"toc": [],
+"editDate": 1586975417391,
+"attachments": [],
+"_id": "58b2f3d05d59f31e1345e155"
+},
+{
+"documents": [],
+"title": "Orlando Tovar Tamayo",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 599616000,
+"to": 694137600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242123,
+"language": "en",
+"sharedId": "dj87xjnik71iqkt9",
+"toc": [],
+"editDate": 1586975418365,
+"attachments": [],
+"_id": "58b2f3d55d59f31e1345e46a"
+},
+{
+"documents": [],
+"title": "Juan Federico D. Monroy Gálvez",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"type": "Flags",
+"label": "Peru"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243546,
+"language": "en",
+"sharedId": "dmb4tx0o3wu92j4i",
+"toc": [],
+"editDate": 1586975418880,
+"attachments": [],
+"_id": "58b2f3d55d59f31e1345e42b"
+},
+{
+"documents": [],
+"title": "John A. Connell",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "4xxex83924piizfr",
+"label": "Barbados",
+"icon": {
+"_id": "BRB",
+"label": "Barbados",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243695,
+"language": "en",
+"sharedId": "dzgyu5z0wb384cxr",
+"toc": [],
+"editDate": 1586975419494,
+"attachments": [],
+"_id": "58b2f3d85d59f31e1345e723"
+},
+{
+"documents": [],
+"title": "Enrique Gil Botero",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1451606400,
+"to": 1489103999
+}
+}
+],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247344,
+"language": "en",
+"sharedId": "e5n3sbpiqjqt1emi",
+"toc": [],
+"editDate": 1586975416681,
+"attachments": [],
+"_id": "58b2f3d95d59f31e1345e791"
+},
+{
+"documents": [],
+"title": "Carlos Roberto Reina",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 504835200
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "9zocc708pibv5cdi",
+"label": "Honduras",
+"icon": {
+"_id": "HND",
+"label": "Honduras",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243215,
+"language": "en",
+"sharedId": "ek8c7lrb26kfn7b9",
+"toc": [],
+"editDate": 1586975419529,
+"attachments": [],
+"_id": "58b2f3db5d59f31e1345e92c"
+},
+{
+"documents": [],
+"title": "Antonio A. Cançado Trindade",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 788918400,
+"to": 978220800
+}
+},
+{
+"value": {
+"from": 978307200,
+"to": 1167523200
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"type": "Flags",
+"label": "Brazil"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244837,
+"language": "en",
+"sharedId": "evxdkpi24cp7gb9",
+"toc": [],
+"editDate": 1586975420320,
+"attachments": [],
+"_id": "58b2f3dc5d59f31e1345e962"
+},
+{
+"documents": [],
+"title": "Paulo Vanucchi",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1388534400,
+"to": 1514678400
+}
+}
+],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"type": "Flags",
+"label": "Brazil"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245742,
+"language": "en",
+"sharedId": "f0gir4v1enqumcxr",
+"toc": [],
+"editDate": 1586975420160,
+"attachments": [],
+"_id": "58b2f3de5d59f31e1345eabc"
+},
+{
+"documents": [],
+"title": "Rhadys Abreu Blondet",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1167609600,
+"to": 1356912000
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "ewxt5ou3440od2t9",
+"label": "Dominican Republic",
+"icon": {
+"_id": "DOM",
+"label": "Dominican Republic",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245511,
+"language": "en",
+"sharedId": "fchc88nyn7co9a4i",
+"toc": [],
+"editDate": 1586975420447,
+"attachments": [],
+"_id": "58b2f3df5d59f31e1345ebdb"
+},
+{
+"documents": [],
+"title": "Carlos Dunshee de Abrantes",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -189388800,
+"to": -63244800
+}
+},
+{
+"value": {
+"from": -63158400,
+"to": 62985600
+}
+},
+{
+"value": {
+"from": 63072000,
+"to": 189216000
+}
+},
+{
+"value": {
+"from": 189302400,
+"to": 315446400
+}
+}
+],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"type": "Flags",
+"label": "Brazil"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242998,
+"language": "en",
+"sharedId": "fiwuiwhaoe6ogvi",
+"toc": [],
+"editDate": 1586975416764,
+"attachments": [],
+"_id": "58b2f3e05d59f31e1345ec60"
+},
+{
+"documents": [],
+"title": "Patrick Robinson",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 567993600,
+"to": 694137600
+}
+},
+{
+"value": {
+"from": 694224000,
+"to": 820368000
+}
+}
+],
+"país": [
+{
+"value": "iwb4nksj0578ehfr",
+"label": "Jamaica",
+"icon": {
+"_id": "JAM",
+"type": "Flags",
+"label": "Jamaica"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245892,
+"language": "en",
+"sharedId": "fkh6tlyfu7iafw29",
+"toc": [],
+"editDate": 1586975418788,
+"attachments": [],
+"_id": "58b2f3e05d59f31e1345ec2b"
+},
+{
+"documents": [],
+"title": "Diego García-Sayán",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1072915200,
+"to": 1262217600
+}
+},
+{
+"value": {
+"from": 1262304000,
+"to": 1451606399
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1009843200,
+"to": 1013644799
+}
+}
+],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246465,
+"language": "en",
+"sharedId": "g383xaw9re6fxbt9",
+"toc": [],
+"editDate": 1586975420510,
+"attachments": [],
+"_id": "58b2f3e25d59f31e1345ed72"
+},
+{
+"documents": [],
+"title": "Eduardo Ferrer Mac-Gregor Poisot",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1356998400,
+"to": 1546214400
+}
+},
+{
+"value": {
+"from": 1546300800,
+"to": 1735689599
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247628,
+"language": "en",
+"sharedId": "g5m6h51b8mnghkt9",
+"toc": [],
+"editDate": 1586975420455,
+"attachments": [],
+"_id": "58b2f3e25d59f31e1345ed60"
+},
+{
+"documents": [],
+"title": "Carlos Vicente de Roux-Rengifo",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 883612800,
+"to": 1072828800
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"type": "Flags",
+"label": "Colombia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243089,
+"language": "en",
+"sharedId": "g5z5aqmuye4xtj4i",
+"toc": [],
+"editDate": 1586975420160,
+"attachments": [],
+"_id": "58b2f3e25d59f31e1345ed5d"
+},
+{
+"documents": [],
+"title": "Alberto Pérez Pérez",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1262304000,
+"to": 1451520000
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "ayvwry96yzshh0k9",
+"label": "Uruguay",
+"icon": {
+"_id": "URY",
+"label": "Uruguay",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244710,
+"language": "en",
+"sharedId": "g7fjl6zh6e34bo6r",
+"toc": [],
+"editDate": 1586975420484,
+"attachments": [],
+"_id": "58b2f3e25d59f31e1345ed4b"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1577836800,
+"to": 1704067199
+}
+}
+],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Julissa Mantilla Falcón",
+"creationDate": 1587049602602,
+"published": true,
+"language": "en",
+"sharedId": "gdwz5i6al8",
+"editDate": 1587049745578,
+"attachments": [],
+"_id": "5e987482940e81483e0a1950"
+},
+{
+"documents": [],
+"title": "Rómulo Gallegos",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": -189475200
+}
+}
+],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245102,
+"language": "en",
+"sharedId": "gpv23d33zu3ul3di",
+"toc": [],
+"editDate": 1586975418788,
+"attachments": [],
+"_id": "58b2f3e45d59f31e1345ee25"
+},
+{
+"documents": [],
+"title": "José Zalaquett Daher ",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1009843200,
+"to": 1135987200
+}
+}
+],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"label": "Chile",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243881,
+"language": "en",
+"sharedId": "h89r9jidf2tbuik9",
+"toc": [],
+"editDate": 1586975419493,
+"attachments": [],
+"_id": "58b2f3e65d59f31e1345f007"
+},
+{
+"documents": [],
+"title": "Ángela Acuña Chacón",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": 94608000
+}
+}
+],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244489,
+"language": "en",
+"sharedId": "hbx7n53s68ncdi",
+"toc": [],
+"editDate": 1586975419578,
+"attachments": [],
+"_id": "58b2f3e65d59f31e1345efc3"
+},
+{
+"documents": [],
+"title": "Evelio Fernández Arévalos",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1072915200,
+"to": 1199059200
+}
+}
+],
+"país": [
+{
+"value": "yo1oepnnwy2gwrk9",
+"label": "Paraguay",
+"icon": {
+"_id": "PRY",
+"type": "Flags",
+"label": "Paraguay"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247531,
+"language": "en",
+"sharedId": "hk1j138e1qb8olxr",
+"toc": [],
+"editDate": 1586975418787,
+"attachments": [],
+"_id": "58b2f3e95d59f31e1345f26a"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1514764800,
+"to": 1640995199
+}
+},
+{
+"value": {
+"from": 1640995200,
+"to": 1767225599
+}
+}
+],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Joel Hernández García",
+"creationDate": 1515525991246,
+"published": true,
+"type": "entity",
+"language": "en",
+"sharedId": "hzpasg9f0h6atso43o4njc3di",
+"toc": [],
+"editDate": 1586975417560,
+"attachments": [],
+"_id": "5a55176779f3f44b101e2da3"
+},
+{
+"documents": [],
+"title": "Dinah Shelton",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1262304000,
+"to": 1388448000
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246394,
+"language": "en",
+"sharedId": "ids5xv0no905p14i",
+"toc": [],
+"editDate": 1586975420160,
+"attachments": [],
+"_id": "58b2f3ed5d59f31e1345f4aa"
+},
+{
+"documents": [],
+"title": "Michael Reisman",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 631152000,
+"to": 694137600
+}
+},
+{
+"value": {
+"from": 694224000,
+"to": 820368000
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247822,
+"language": "en",
+"sharedId": "ilbxqcd3901f9a4i",
+"toc": [],
+"editDate": 1586975418624,
+"attachments": [],
+"_id": "58b2f3ee5d59f31e1345f542"
+},
+{
+"documents": [],
+"title": "María Eugenia Solís García",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"type": "Flags",
+"label": "Guatemala"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247722,
+"language": "en",
+"sharedId": "iu43nr3mxbdl5wmi",
+"toc": [],
+"editDate": 1586975419473,
+"attachments": [],
+"_id": "58b2f3ef5d59f31e1345f5c1"
+},
+{
+"documents": [],
+"title": "Peter Laurie",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 915148800,
+"to": 1009756800
+}
+}
+],
+"país": [
+{
+"value": "4xxex83924piizfr",
+"label": "Barbados",
+"icon": {
+"_id": "BRB",
+"label": "Barbados",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245731,
+"language": "en",
+"sharedId": "jb4d4geauuzbyb9",
+"toc": [],
+"editDate": 1586975420159,
+"attachments": [],
+"_id": "58b2f3f35d59f31e1345f851"
+},
+{
+"documents": [],
+"title": "Jorge E. Orihuela Iberico",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242201,
+"language": "en",
+"sharedId": "jf4qza5g7sexw29",
+"toc": [],
+"editDate": 1586975419077,
+"attachments": [],
+"_id": "58b2f3f35d59f31e1345f84b"
+},
+{
+"documents": [],
+"title": "Julio Prado Vallejo",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 946684800,
+"to": 1072828800
+}
+}
+],
+"país": [
+{
+"value": "wyhk8vur8na8m2t9",
+"label": "Ecuador",
+"icon": {
+"_id": "ECU",
+"type": "Flags",
+"label": "Ecuador"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243790,
+"language": "en",
+"sharedId": "jp043e676kmrhpvi",
+"toc": [],
+"editDate": 1586975419078,
+"attachments": [],
+"_id": "58b2f3f35d59f31e1345f796"
+},
+{
+"documents": [],
+"title": "Paolo Carozza",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1136073600,
+"to": 1262217600
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245976,
+"language": "en",
+"sharedId": "jyqc9gk4ayqilik9",
+"toc": [],
+"editDate": 1586975420455,
+"attachments": [],
+"_id": "58b2f3f45d59f31e1345f87e"
+},
+{
+"documents": [],
+"title": "Victor Abramovich",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1136073600,
+"to": 1262217600
+}
+}
+],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245575,
+"language": "en",
+"sharedId": "k3faiheny0ifi529",
+"toc": [],
+"editDate": 1586975419472,
+"attachments": [],
+"_id": "58b2f3f65d59f31e1345f8e1"
+},
+{
+"documents": [],
+"title": "Camacho Paredes",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243316,
+"language": "en",
+"sharedId": "ka3c41prao979zfr",
+"toc": [],
+"editDate": 1586975416681,
+"attachments": [],
+"_id": "58b2f3f75d59f31e1345f9d6"
+},
+{
+"documents": [],
+"title": "Durwood Sandifer",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": 94608000
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246374,
+"language": "en",
+"sharedId": "kpq3rqram2pousor",
+"toc": [],
+"editDate": 1586975419612,
+"attachments": [],
+"_id": "58b2f3fc5d59f31e1345fe11"
+},
+{
+"documents": [],
+"title": "Víctor Oscar Shiyín García Toma",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246297,
+"language": "en",
+"sharedId": "la5lxny6c9mgqfr",
+"toc": [],
+"editDate": 1586975418880,
+"attachments": [],
+"_id": "58b2f3fe5d59f31e1345feee"
+},
+{
+"documents": [],
+"title": "Carlos García Bauer",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 189302400,
+"to": 315446400
+}
+}
+],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"type": "Flags",
+"label": "Guatemala"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242919,
+"language": "en",
+"sharedId": "m6451n9aioz5b3xr",
+"toc": [],
+"editDate": 1586975419042,
+"attachments": [],
+"_id": "58b2f4035d59f31e1346007c"
+},
+{
+"documents": [],
+"title": "Robert K. Goldman",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 820454400,
+"to": 946598400
+}
+},
+{
+"value": {
+"from": 946684800,
+"to": 1072828800
+}
+}
+],
+"país": [
+{
+"value": "6ihr01xeincrqkt9",
+"label": "United States",
+"icon": {
+"_id": "USA",
+"label": "United States",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245275,
+"language": "en",
+"sharedId": "mdyw6pyk6h1wnrk9",
+"toc": [],
+"editDate": 1586975419472,
+"attachments": [],
+"_id": "58b2f4055d59f31e134601ea"
+},
+{
+"documents": [],
+"title": "Alirio Abreu Burelli",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 788918400,
+"to": 978220800
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244940,
+"language": "en",
+"sharedId": "mptm6a3f37x8ncdi",
+"toc": [],
+"editDate": 1586975420450,
+"attachments": [],
+"_id": "58b2f4085d59f31e1346032b"
+},
+{
+"documents": [],
+"title": "Juan E. Méndez",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 946684800,
+"to": 1064966399
+}
+}
+],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243880,
+"language": "en",
+"sharedId": "mzl2qrhm5qyw4s4i",
+"toc": [],
+"editDate": 1586975418365,
+"attachments": [],
+"_id": "58b2f4095d59f31e134603f9"
+},
+{
+"documents": [],
+"title": "Daniel Hugo Martins",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -189388800,
+"to": -31622400
+}
+}
+],
+"país": [
+{
+"value": "ayvwry96yzshh0k9",
+"label": "Uruguay",
+"icon": {
+"_id": "URY",
+"label": "Uruguay",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246464,
+"language": "en",
+"sharedId": "n063hfu7j39v0a4i",
+"toc": [],
+"editDate": 1586975420113,
+"attachments": [],
+"_id": "58b2f4095d59f31e134603ed"
+},
+{
+"documents": [],
+"title": "Alejandro Carlos Espinosa",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244941,
+"language": "en",
+"sharedId": "ng3ajamg91fywrk9",
+"toc": [],
+"editDate": 1586975416234,
+"attachments": [],
+"_id": "58b2f40c5d59f31e1346059d"
+},
+{
+"documents": [],
+"title": "Sonia Picado Sotela",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 599616000,
+"to": 788832000
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242685,
+"language": "en",
+"sharedId": "nhjnsbc2ow78ehfr",
+"toc": [],
+"editDate": 1586975419579,
+"attachments": [],
+"_id": "58b2f40c5d59f31e13460582"
+},
+{
+"documents": [],
+"title": "Justino Jimenez de Arechega",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -63158400,
+"to": 94608000
+}
+}
+],
+"país": [
+{
+"value": "ayvwry96yzshh0k9",
+"label": "Uruguay",
+"icon": {
+"_id": "URY",
+"label": "Uruguay",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243789,
+"language": "en",
+"sharedId": "nobr2vl97yjmunmi",
+"toc": [],
+"editDate": 1586975418365,
+"attachments": [],
+"_id": "58b2f40d5d59f31e13460656"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1494374400,
+"to": 1577836799
+}
+}
+],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"label": "Colombia",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Luis Ernesto Vargas Silva",
+"creationDate": 1515526745518,
+"published": true,
+"type": "entity",
+"language": "en",
+"sharedId": "nu5vmzgstritwbdmyvnvfs9k9",
+"toc": [],
+"editDate": 1586975418294,
+"attachments": [],
+"_id": "5a551a5979f3f44b101e2dac"
+},
+{
+"documents": [],
+"title": "Manuel E. Ventura Robles",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1072915200,
+"to": 1262217600
+}
+},
+{
+"value": {
+"from": 1262304000,
+"to": 1451520000
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248177,
+"language": "en",
+"sharedId": "o08ootmfxndpwrk9",
+"toc": [],
+"editDate": 1586975420379,
+"attachments": [],
+"_id": "58b2f40f5d59f31e13460697"
+},
+{
+"documents": [],
+"title": "Reynaldo Galindo Pohl",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": -157852800
+}
+}
+],
+"país": [
+{
+"value": "z36mws2lqttvs4i",
+"label": "El Salvador",
+"icon": {
+"_id": "SLV",
+"type": "Flags",
+"label": "El Salvador"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245275,
+"language": "en",
+"sharedId": "oby7ggg6p7qzolxr",
+"toc": [],
+"editDate": 1586975418880,
+"attachments": [],
+"_id": "58b2f4125d59f31e134608eb"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1640995200,
+"to": 1830297599
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"label": "Brazil",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Rodrigo de Bittencourt Mudrovitsch",
+"creationDate": 1643132818967,
+"published": true,
+"editDate": 1643132818971,
+"language": "en",
+"sharedId": "oehrx4zcy7n",
+"attachments": [],
+"_id": "61f0379314ac6c076d461063"
+},
+{
+"documents": [],
+"title": "Julio A. Barberis",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 631152000,
+"to": 694137600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244290,
+"language": "en",
+"sharedId": "oh914puxzl5cow29",
+"toc": [],
+"editDate": 1586975418788,
+"attachments": [],
+"_id": "58b2f4125d59f31e1346085c"
+},
+{
+"documents": [],
+"title": "Charles Brower",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "ua28zckvgs1exw29",
+"label": "Bolivia",
+"icon": {
+"_id": "BOL",
+"type": "Flags",
+"label": "Bolivia"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242772,
+"language": "en",
+"sharedId": "picpxox6gms1nhfr",
+"toc": [],
+"editDate": 1586975419453,
+"attachments": [],
+"_id": "58b2f4185d59f31e13460c6c"
+},
+{
+"documents": [],
+"title": "Alejandro Montiel Argüello",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 694224000,
+"to": 883526400
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "4raiibpab07wrk9",
+"label": "Nicaragua",
+"icon": {
+"_id": "NIC",
+"label": "Nicaragua",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244711,
+"language": "en",
+"sharedId": "pj3arzriksr79zfr",
+"toc": [],
+"editDate": 1586975419917,
+"attachments": [],
+"_id": "58b2f4185d59f31e13460c63"
+},
+{
+"documents": [],
+"title": "Héctor Fix Zamudio",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 504921600,
+"to": 694137600
+}
+},
+{
+"value": {
+"from": 694224000,
+"to": 883526400
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242368,
+"language": "en",
+"sharedId": "qdhp4om02akyb9",
+"toc": [],
+"editDate": 1586975419727,
+"attachments": [],
+"_id": "58b2f41d5d59f31e13460dbb"
+},
+{
+"documents": [],
+"title": "Leonardo A. Franco",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1167609600,
+"to": 1356912000
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246883,
+"language": "en",
+"sharedId": "qojabd9xuma38fr",
+"toc": [],
+"editDate": 1586975420493,
+"attachments": [],
+"_id": "58b2f4205d59f31e13460f83"
+},
+{
+"documents": [],
+"title": "Florentín Meléndez",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1072915200,
+"to": 1199059200
+}
+},
+{
+"value": {
+"from": 1199145600,
+"to": 1262217600
+}
+}
+],
+"país": [
+{
+"value": "z36mws2lqttvs4i",
+"label": "El Salvador",
+"icon": {
+"_id": "SLV",
+"type": "Flags",
+"label": "El Salvador"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246985,
+"language": "en",
+"sharedId": "r59owtd3msll3di",
+"toc": [],
+"editDate": 1586975419494,
+"attachments": [],
+"_id": "58b2f4235d59f31e13461126"
+},
+{
+"documents": [],
+"title": "Fernando Volio Jimenéz",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 189302400,
+"to": 283996800
+}
+}
+],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247095,
+"language": "en",
+"sharedId": "rjncfwmv8jckgldi",
+"toc": [],
+"editDate": 1586975420113,
+"attachments": [],
+"_id": "58b2f4255d59f31e13461179"
+},
+{
+"documents": [],
+"title": "Carlos Ayala Corao",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 820454400,
+"to": 946598400
+}
+}
+],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243000,
+"language": "en",
+"sharedId": "rsi9palnco00y66r",
+"toc": [],
+"editDate": 1586975419918,
+"attachments": [],
+"_id": "58b2f4265d59f31e134611db"
+},
+{
+"documents": [],
+"title": "Gabino Fraga",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": 315446400
+}
+}
+],
+"país": [
+{
+"value": "1q0ijgokph7aatt9",
+"label": "Mexico",
+"icon": {
+"_id": "MEX",
+"label": "Mexico",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246221,
+"language": "en",
+"sharedId": "s5t71i1kp3oc4n29",
+"toc": [],
+"editDate": 1586975419578,
+"attachments": [],
+"_id": "58b2f4295d59f31e13461475"
+},
+{
+"documents": [],
+"title": "Rodolfo Piza Escalante",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 504835200
+}
+},
+{
+"value": {
+"from": 504921600,
+"to": 631065600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245375,
+"language": "en",
+"sharedId": "s8tt4rf6gzld6lxr",
+"toc": [],
+"editDate": 1586975420114,
+"attachments": [],
+"_id": "58b2f4295d59f31e1346144e"
+},
+{
+"documents": [],
+"title": "Paulo Sérgio Pinheiro",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1072915200,
+"to": 1199059200
+}
+},
+{
+"value": {
+"from": 1199145600,
+"to": 1325289600
+}
+}
+],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"label": "Brazil",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245892,
+"language": "en",
+"sharedId": "si71ssvh10za1yvi",
+"toc": [],
+"editDate": 1586975420470,
+"attachments": [],
+"_id": "58b2f42c5d59f31e1346154d"
+},
+{
+"documents": [],
+"title": "Hélio Bicudo",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 883612800,
+"to": 1009756800
+}
+}
+],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"label": "Brazil",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242280,
+"language": "en",
+"sharedId": "swwtinvdhrt9ms4i",
+"toc": [],
+"editDate": 1586975418880,
+"attachments": [],
+"_id": "58b2f42f5d59f31e134616be"
+},
+{
+"documents": [],
+"title": "Roberto de Figueiredo Caldas",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1356998400,
+"to": 1526342399
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "opddkxj195nlv7vi",
+"label": "Brazil",
+"icon": {
+"_id": "BRA",
+"label": "Brazil",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245452,
+"language": "en",
+"sharedId": "t2qxvim2so6crf6r",
+"toc": [],
+"editDate": 1586975420496,
+"attachments": [],
+"_id": "58b2f42f5d59f31e13461676"
+},
+{
+"documents": [],
+"title": "Marco Monroy Cabra",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 252460800,
+"to": 315446400
+}
+},
+{
+"value": {
+"from": 315532800,
+"to": 441676800
+}
+},
+{
+"value": {
+"from": 441763200,
+"to": 567907200
+}
+}
+],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"label": "Colombia",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248096,
+"language": "en",
+"sharedId": "t32c7xjdvo3zbyb9",
+"toc": [],
+"editDate": 1586975416764,
+"attachments": [],
+"_id": "58b2f42f5d59f31e1346166d"
+},
+{
+"documents": [],
+"title": "Francisco José Eguiguren Praeli",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1451606400,
+"to": 1577750400
+}
+}
+],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247180,
+"language": "en",
+"sharedId": "tesmm18bl6pta9k9",
+"toc": [],
+"editDate": 1586975419077,
+"attachments": [],
+"_id": "58b2f4325d59f31e134617ce"
+},
+{
+"documents": [],
+"title": "Luis Tinoco Castro",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 315532800,
+"to": 410140800
+}
+},
+{
+"value": {
+"from": 410227200,
+"to": 504835200
+}
+}
+],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246648,
+"language": "en",
+"sharedId": "th1ibel0rfs3v7vi",
+"toc": [],
+"editDate": 1586975419517,
+"attachments": [],
+"_id": "58b2f4325d59f31e134617b0"
+},
+{
+"documents": [],
+"title": "Manuel Banchi Gundián",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -315619200,
+"to": 220838400
+}
+}
+],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"label": "Chile",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248096,
+"language": "en",
+"sharedId": "tkvibpfzjbofajor",
+"toc": [],
+"editDate": 1586975419453,
+"attachments": [],
+"_id": "58b2f4335d59f31e13461858"
+},
+{
+"documents": [],
+"title": "Máximo Cisneros Sánchez",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 315532800,
+"to": 504835200
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248382,
+"language": "en",
+"sharedId": "tugy6pnoxsd4e7b9",
+"toc": [],
+"editDate": 1586975419472,
+"attachments": [],
+"_id": "58b2f4355d59f31e134618e2"
+},
+{
+"documents": [],
+"title": "Marta Altolaguirre",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 946684800,
+"to": 1072828800
+}
+}
+],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"label": "Guatemala",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247897,
+"language": "en",
+"sharedId": "twbiicv303oez5mi",
+"toc": [],
+"editDate": 1586975419579,
+"attachments": [],
+"_id": "58b2f4355d59f31e13461894"
+},
+{
+"documents": [],
+"title": "Asdrubal Aguiar Aranguren",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 662688000,
+"to": 788832000
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"label": "Venezuela",
+"type": "Flags",
+"_id": "VEN"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244846,
+"language": "en",
+"sharedId": "u5shdjqfj9aa714i",
+"toc": [],
+"editDate": 1586975419613,
+"attachments": [],
+"_id": "58b2f4365d59f31e134618ff"
+},
+{
+"documents": [],
+"title": "Oscar Luján Fappiano",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 631152000,
+"to": 757296000
+}
+},
+{
+"value": {
+"from": 757382400,
+"to": 883526400
+}
+}
+],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242112,
+"language": "en",
+"sharedId": "ue4f51hsw8tcsor",
+"toc": [],
+"editDate": 1586975417560,
+"attachments": [],
+"_id": "58b2f4385d59f31e13461a3e"
+},
+{
+"documents": [],
+"title": "Manuel Aguirre Roca",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247723,
+"language": "en",
+"sharedId": "ulk4ggago1sb57b9",
+"toc": [],
+"editDate": 1586975416234,
+"attachments": [],
+"_id": "58b2f43a5d59f31e13461b07"
+},
+{
+"documents": [],
+"title": "Susana Villarán",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1009843200,
+"to": 1135987200
+}
+}
+],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435242541,
+"language": "en",
+"sharedId": "v49x7lwpdo7jh5mi",
+"toc": [],
+"editDate": 1586975419070,
+"attachments": [],
+"_id": "58b2f43e5d59f31e13461c5a"
+},
+{
+"documents": [],
+"title": "Álvaro Tirado Mejía",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 694224000,
+"to": 820368000
+}
+},
+{
+"value": {
+"from": 820454400,
+"to": 946598400
+}
+}
+],
+"país": [
+{
+"value": "ayvwry96yzshh0k9",
+"label": "Uruguay",
+"icon": {
+"_id": "URY",
+"label": "Uruguay",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244593,
+"language": "en",
+"sharedId": "v4ry78ohn6bnjyvi",
+"toc": [],
+"editDate": 1586975420113,
+"attachments": [],
+"_id": "58b2f43e5d59f31e13461c51"
+},
+{
+"documents": [],
+"title": "Jean Joseph Exumé",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 820454400,
+"to": 946598400
+}
+}
+],
+"país": [
+{
+"value": "ybvwhztafe34bo6r",
+"label": "Haiti",
+"icon": {
+"_id": "HTI",
+"type": "Flags",
+"label": "Haiti"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244184,
+"language": "en",
+"sharedId": "v7cfjk61svyujtt9",
+"toc": [],
+"editDate": 1586975419528,
+"attachments": [],
+"_id": "58b2f43d5d59f31e13461b98"
+},
+{
+"documents": [],
+"title": "Castellanos Howell",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435243314,
+"language": "en",
+"sharedId": "vgfuc9tk0swtgldi",
+"toc": [],
+"editDate": 1586975416574,
+"attachments": [],
+"_id": "58b2f43f5d59f31e13461cdf"
+},
+{
+"documents": [],
+"title": "Mario Alzamora Valdéz",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": -63158400,
+"to": 94608000
+}
+}
+],
+"país": [
+{
+"value": "fadar409221emi",
+"label": "Peru",
+"icon": {
+"_id": "PER",
+"label": "Peru",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247897,
+"language": "en",
+"sharedId": "vmxs0dr2wh1if6r",
+"toc": [],
+"editDate": 1586975419042,
+"attachments": [],
+"_id": "58b2f43f5d59f31e13461c60"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 1640995200,
+"to": 1830297599
+}
+}
+],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "17xs0grvmb0ozuxr",
+"label": "Argentina",
+"icon": {
+"_id": "ARG",
+"label": "Argentina",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Verónica Gómez",
+"creationDate": 1643138389116,
+"published": true,
+"editDate": 1643138389119,
+"language": "en",
+"sharedId": "w604v2ll9gc",
+"attachments": [],
+"_id": "61f04d552dcf2907c62b376f"
+},
+{
+"documents": [],
+"title": "Felipe González",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1199145600,
+"to": 1325289600
+}
+},
+{
+"value": {
+"from": 1325376000,
+"to": 1451520000
+}
+}
+],
+"país": [
+{
+"value": "6mzglgh2jpi1wcdi",
+"label": "Chile",
+"icon": {
+"_id": "CHL",
+"label": "Chile",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247097,
+"language": "en",
+"sharedId": "wbaxp4ebvu2z9f6r",
+"toc": [],
+"editDate": 1586975419918,
+"attachments": [],
+"_id": "58b2f4445d59f31e13461e6c"
+},
+{
+"documents": [],
+"title": "Diego Eduardo Lopez Medina",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435246786,
+"language": "en",
+"sharedId": "wirjqq2zi553ik9",
+"toc": [],
+"editDate": 1586975416575,
+"attachments": [],
+"_id": "58b2f4465d59f31e13461ef5"
+},
+{
+"documents": [],
+"title": "Fogel Pedrozo",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": []
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247179,
+"language": "en",
+"sharedId": "wnsfsd4y0x0w9udi",
+"toc": [],
+"editDate": 1586975417391,
+"attachments": [],
+"_id": "58b2f4485d59f31e13462089"
+},
+{
+"documents": [],
+"title": "Andrés Aguilar",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 63072000,
+"to": 189216000
+}
+},
+{
+"value": {
+"from": 189302400,
+"to": 315446400
+}
+},
+{
+"value": {
+"from": 315532800,
+"to": 441676800
+}
+},
+{
+"value": {
+"from": 441763200,
+"to": 504835200
+}
+}
+],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"_id": "VEN",
+"label": "Venezuela",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244593,
+"language": "en",
+"sharedId": "x2ozzwghbloc4n29",
+"toc": [],
+"editDate": 1586975419042,
+"attachments": [],
+"_id": "58b2f44a5d59f31e13462094"
+},
+{
+"documents": [],
+"title": "Rodrigo Escobar Gil",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1262304000,
+"to": 1388448000
+}
+}
+],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"label": "Colombia",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245181,
+"language": "en",
+"sharedId": "x63db9w0p7c1h5mi",
+"toc": [],
+"editDate": 1586975419612,
+"attachments": [],
+"_id": "58b2f44c5d59f31e134621e3"
+},
+{
+"documents": [],
+"title": "Marco Antonio Mata-Coto",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "zv8qg8mfuz9tfbt9",
+"label": "Costa Rica",
+"icon": {
+"label": "Costa Rica",
+"type": "Flags",
+"_id": "CRI"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435247804,
+"language": "en",
+"sharedId": "xfirfjvfkyv6lxr",
+"toc": [],
+"editDate": 1586975418880,
+"attachments": [],
+"_id": "58b2f44e5d59f31e13462249"
+},
+{
+"documents": [],
+"title": "Alfonso Novales Aguirre",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"label": "Guatemala",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435244373,
+"language": "en",
+"sharedId": "xga8p4tfwbokzkt9",
+"toc": [],
+"editDate": 1586975419727,
+"attachments": [],
+"_id": "58b2f44e5d59f31e13462219"
+},
+{
+"documents": [],
+"title": "Marco Tulio Bruni Celli",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 504921600,
+"to": 631065600
+}
+},
+{
+"value": {
+"from": 631152000,
+"to": 757296000
+}
+}
+],
+"país": [
+{
+"value": "wnwn0ej0xpzoxbt9",
+"label": "Venezuela",
+"icon": {
+"_id": "VEN",
+"label": "Venezuela",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248010,
+"language": "en",
+"sharedId": "xknavadok7zoxbt9",
+"toc": [],
+"editDate": 1586975419529,
+"attachments": [],
+"_id": "58b2f4505d59f31e134623b0"
+},
+{
+"documents": [],
+"title": "Policarpo Callejas Bonilla",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 599616000,
+"to": 694137600
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "9zocc708pibv5cdi",
+"label": "Honduras",
+"icon": {
+"_id": "HND",
+"label": "Honduras",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245977,
+"language": "en",
+"sharedId": "xm1ge8wvqn3tyb9",
+"toc": [],
+"editDate": 1586975418788,
+"attachments": [],
+"_id": "58b2f4505d59f31e1346239b"
+},
+{
+"documents": [],
+"title": "Arturo Martínez Gálvez",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "q223u6ha4zsq0k9",
+"label": "Guatemala",
+"icon": {
+"_id": "GTM",
+"label": "Guatemala",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248292,
+"language": "en",
+"sharedId": "y4of3gu5h89w9udi",
+"toc": [],
+"editDate": 1586975417560,
+"attachments": [],
+"_id": "58b2f4545d59f31e134625d0"
+},
+{
+"documents": [],
+"title": "Rigoberto Espinal Irías",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "9zocc708pibv5cdi",
+"label": "Honduras",
+"icon": {
+"_id": "HND",
+"label": "Honduras",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245005,
+"language": "en",
+"sharedId": "y55bnwhxm4ih33di",
+"toc": [],
+"editDate": 1586975419727,
+"attachments": [],
+"_id": "58b2f4545d59f31e134625cd"
+},
+{
+"documents": [],
+"title": "Rafael Nieto Navia",
+"metadata": {
+"mandatos_de_la_corte": [
+{
+"value": {
+"from": 410227200,
+"to": 599529600
+}
+},
+{
+"value": {
+"from": 599616000,
+"to": 788832000
+}
+}
+],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"label": "Colombia",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435245438,
+"language": "en",
+"sharedId": "yf6pycvdkj4i",
+"toc": [],
+"editDate": 1586975419727,
+"attachments": [],
+"_id": "58b2f4565d59f31e1346269d"
+},
+{
+"documents": [],
+"title": "Tracy Robinson",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1325376000,
+"to": 1451520000
+}
+}
+],
+"país": [
+{
+"value": "iwb4nksj0578ehfr",
+"label": "Jamaica",
+"icon": {
+"_id": "JAM",
+"label": "Jamaica",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248383,
+"language": "en",
+"sharedId": "yqut5kod8gogk3xr",
+"toc": [],
+"editDate": 1586975418881,
+"attachments": [],
+"_id": "58b2f45a5d59f31e13462909"
+},
+{
+"documents": [],
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "dedcc624-0e11-4d4e-90d5-d1c0ea4c7a18",
+"label": "Male"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1640995200,
+"to": 1767225599
+}
+}
+],
+"país": [
+{
+"value": "o6z7bn0y03aw0zfr",
+"label": "Colombia",
+"icon": {
+"_id": "COL",
+"label": "Colombia",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"template": "58b2f3a35d59f31e1345b4b6",
+"title": "Carlos Bernal Pulido",
+"creationDate": 1643132501840,
+"published": true,
+"editDate": 1643132501843,
+"language": "en",
+"sharedId": "ytva63ry4p",
+"attachments": [],
+"_id": "61f03655f803cd68ce345a10"
+},
+{
+"documents": [],
+"title": "María Silvia Guillén",
+"metadata": {
+"mandatos_de_la_corte": [],
+"sexo": [
+{
+"value": "f2457229-e142-4b74-b595-2ac2f9b5f64e",
+"label": "Female"
+}
+],
+"text": [],
+"mandatos_de_la_comisión": [
+{
+"value": {
+"from": 1262304000,
+"to": 1325289600
+}
+}
+],
+"país": [
+{
+"value": "z36mws2lqttvs4i",
+"label": "El Salvador",
+"icon": {
+"_id": "SLV",
+"label": "El Salvador",
+"type": "Flags"
+},
+"type": "entity"
+}
+]
+},
+"published": true,
+"template": "58b2f3a35d59f31e1345b4b6",
+"type": "entity",
+"creationDate": 1477435248010,
+"language": "en",
+"sharedId": "zd4jjhzg7lh257b9",
+"toc": [],
+"editDate": 1586975417559,
+"attachments": [],
+"_id": "58b2f45e5d59f31e13462a91"
+}
+]

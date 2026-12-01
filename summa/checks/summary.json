@@ -1,0 +1,49 @@
+{
+ "records": {
+  "case": 423,
+  "cidh_adm_merits": 32,
+  "cidh_admissibility": 315,
+  "cidh_merits": 195,
+  "cidh_resolution": 29,
+  "cidh_submission_letter": 263,
+  "court_judgment": 506,
+  "court_order": 1329,
+  "court_president_order": 585,
+  "hearing": 354,
+  "judge_commissioner": 143,
+  "provisional_measure": 175,
+  "separate_opinion": 588
+ },
+ "attached_files": 6113,
+ "rights_check": {
+  "cases_with_both_stages_coded": 152,
+  "commission_findings": 1116,
+  "confirmed_by_court": 907,
+  "not_confirmed": 209,
+  "added_by_court": 121
+ },
+ "petition_to_court_years": {
+  "n": 367,
+  "median": 9.8,
+  "by_period": {
+   "1986-1999": {
+    "n": 33,
+    "median": 2.9
+   },
+   "2000-2009": {
+    "n": 97,
+    "median": 5.7
+   },
+   "2010-2017": {
+    "n": 130,
+    "median": 11.0
+   },
+   "2018-2026": {
+    "n": 107,
+    "median": 17.5
+   }
+  }
+ },
+ "status": "Computed from SUMMA coding only. Not yet verified against the documents.",
+ "pulled": "2026-12-01"
+}
