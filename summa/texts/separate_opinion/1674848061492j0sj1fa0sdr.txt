@@ -1,0 +1,1138 @@
+source: https://summa.cejil.org/api/files/1674848061492j0sj1fa0sdr.pdf
+record: https://summa.cejil.org/en/entity/gkdl7j6q7bf
+original_name: Moya Chacón y otro. Sentencia de 23 de mayo de 2022. Voto Mudrovitsch.pdf
+language: spa
+pages: 19
+---
+VOTO CONCURRENTE DEL JUEZ RODRIGO MUDROVITSCH
+CORTE INTERAMERICANA DE DERECHOS HUMANOS
+
+CASO MOYA CHACÓN Y OTRO VS. COSTA RICA
+
+SENTENCIA DE 23 DE MAYO DE 2022
+
+(Excepciones preliminares, Fondo, Reparaciones y Costas)
+
+I. Del caso en análisis
+
+1. El presente caso se refiere a la responsabilidad internacional del Estado de Costa
+Rica por el proceso judicial iniciado contra los periodistas Ronald Moya Chacón y Freddy
+Parrales Chaves a raíz de la publicación de un artículo en el diario La Nación el 17 de
+diciembre de 2005, en el que denunciaban supuestas irregularidades en el control del
+trasiego de licores en territorio costarricense.
+
+2. Los periodistas fueron procesados civil y penalmente, junto con el entonces Ministro
+de Seguridad Pública, R.R.M., por medio de una querella presentada por una de las
+personas nombradas en el artículo, J.C.T.R. Las pretensiones del querellante fueron (i)
+encuadrar los peticionarios en los tipos penales de injuria, previsto en el Artículo 145 del
+Código Penal de Costa Rica, y difamación, previsto en el artículo 146 del Código Penal,
+combinados con el artículo 7º de la Ley de Imprenta; así como (ii) obtener indemnización
+pecuniaria civil de los periodistas y del Ministro, bajo el argumento de que ellos tenían el
+deber de verificar con mayor diligencia la información divulgada. Tanto en primera
+instancia, como en instancia de recurso, todos fueron absueltos de las imputaciones
+penales y condenados civilmente a indemnizar al presunto ofendido 1.
+
+3. En la sentencia del presente caso, esta Corte Interamericana de Derechos Humanos
+("Corte") destacó su preocupación por la existencia de normas penales dirigidas
+exclusivamente al ejercicio de la actividad periodística, como la mencionada Ley de
+Imprenta. También destacó dos características específicas del artículo 7 de la Ley que
+"merecen especial atención por sus efectos perjudiciales para el ejercicio de la libertad de
+expresión" (§84): el aumento de las penas para los delitos contra el honor cuando son
+cometidos por periodistas a través de medios de comunicación y el establecimiento de una
+responsabilidad penal objetiva para los editores, directores y propietarios del medio de
+comunicación en el que se ha publicado una expresión ofensiva contra el honor.
+
+4. Creo que es imprescindible abordar los aspectos incidentales en los que se refirió a
+la cuestión de la protección penal, sin perjuicio de la sentencia absolutoria que disminuyó
+sensiblemente las consecuencias del proceso penal iniciado. Al fin y al cabo, como señala
+la Corte, la validez de este tipo de legislación puede, en determinadas circunstancias –
+sobre todo si no se tiene especial cuidado con el requisito de cierta materialidad para el
+inicio del procedimiento –, generar un efecto amedrentador en la sociedad (§84). Este
+llamado chilling effect genera preocupaciones sobre la garantía del libre ejercicio del
+derecho a la libertad de expresión, que es instrumental para la formación de un libre
+mercado de ideas en cualquier democracia, ya que es necesario no sólo respetar las
+opiniones y versiones alternativas de la historia y los hechos sociales complejos en una
+sociedad plural, sino también crear un auténtico espacio institucional de comodidad para
+su ejercicio, libre de presiones y represalias orquestadas por el ejercicio del monopolio de
+la fuerza por parte del Estado-nación.
+
+1
+La sentencia fue dictada el 10 de enero de 2007 por el Tribunal de Juicio de Segundo Circuito de San José,
+Goicochea, y confirmada en segunda instancia por la Sala Tercera de la Corte Suprema de Justicia el 20 de
+diciembre de 2007.
+
+1
+5. A la luz de los principios de fragmentariedad y mínima intervención penal, creo que
+es necesario aclarar la absoluta excepcionalidad del uso de medidas penales, para no
+limitar excesivamente la libertad de expresión, en atención a los parámetros de idoneidad
+(adecuación), necesidad y proporcionalidad, tal y como se recoge en los apartados 70 y
+71 de la sentencia dictada en el presente caso. En este particular, considero relevante
+destacar que esto no implica que bienes jurídicos como el honor queden sin ninguna
+protección legal. Tampoco puede deducirse de tal inferencia que los periodistas gozarían
+de una protección ilimitada, como se señala en el párrafo 67 de la citada sentencia, dada
+la necesidad de una armonización concreta en situaciones de colisión entre los derechos
+humanos y los valores colectivos superlativos. En ese sentido, la salvaguarda del honor y
+las posibles limitaciones a la libertad de expresión, en situaciones que implican la
+divulgación de información de interés público, deben priorizar ámbitos distintos al penal.
+
+6. Por lo tanto, en este voto concurrente, haré consideraciones en forma de obiter dicta
+sobre el uso de medidas penales para limitar el derecho a la libertad de expresión. En
+particular, abordaré la confrontación de aspectos materiales del art. 7 de la Ley de
+Imprenta – de discutida vigencia en la jurisdicción interna de Costa Rica – con la
+Convención y con la jurisprudencia de esta Corte.
+
+7. En primer lugar, expondré mis consideraciones sobre el artículo 7 de la Ley de
+Imprenta de Costa Rica, partiendo de consideraciones generales sobre la existencia y uso
+de medidas penales para restringir la libertad de expresión y pensamiento en los
+ordenamientos jurídicos nacionales. A continuación, me adentraré en los dos aspectos
+especialmente problemáticos ya destacados en la sentencia, que son la existencia de una
+forma agravada del tipo penal de injurias y la posibilidad de imponer una responsabilidad
+objetiva en los términos del artículo 7 de la Ley de Imprenta.
+
+II. De la previsión y de la aplicación de medidas de naturaleza penal como
+instrumentos de restricción del derecho a la libertad de expresión
+
+8. La interacción entre el derecho penal y el derecho a la libertad de expresión es un
+tema recurrente en la agenda del Sistema Interamericano de Derechos Humanos
+("Sistema Interamericano").
+
+9. La Corte tuvo su primera oportunidad de abordar aspectos del derecho a la libertad
+de expresión en su Opinión Consultiva N. 05 (1985), que trataba de la convencionalidad
+de la inscripción profesional obligatoria de los periodistas en Costa Rica. Al discutir el
+contenido del artículo 13 de la Convención, la Corte destacó importantes estándares que
+vendrían a detallar la dimensión individual y colectiva del derecho a la libertad de expresión
+y la importancia de los requisitos de legalidad, legitimidad de los fines y necesidad de su
+restricción. En el tema específico de la consulta, la Corte también expresó que la
+posibilidad de responsabilización individual por la difusión de información e ideas por parte
+de personas no registradas como periodistas, incluso en el ámbito penal, era una
+restricción a la libertad de expresión que suscita preocupaciones sobre su compatibilidad
+con la Convención. En este sentido, aunque de forma embrionaria, el dictamen consultivo
+constituyó un paso importante para establecer algunas de las primeras advertencias al
+uso expansivo del derecho penal en el ámbito de la comunicación pública.
+
+10. No obstante, el carácter paradigmático de la OC nº5 fue en el ejercicio de su función
+contenciosa, donde esta Corte encontró un terreno fértil para avanzar en la construcción
+de jurisprudencia sobre la correcta interpretación del ámbito de protección de la libertad
+de prensa, en particular, y de las libertades discursivas, en general, para delimitar la
+técnica de restricción de tales derechos comunicativos por parte de los Estados miembros.
+
+11. Después de hacer valiosas consideraciones sobre el derecho a la libertad de
+expresión en sus primeros casos contenciosos relacionados con el artículo 13 de la
+Convención, especialmente Olmedo Bustos ("La Última Tentación de Cristo") vs. Chile
+
+2
+(2001) e Ivcher Bronstein vs. Perú (2001), la Corte pudo entrar en el debate sobre la
+incidencia del derecho penal en las conductas protegidas a priori por el derecho a la
+libertad de expresión en Herrera Ulloa vs. Costa Rica (2004). En esa ocasión, la Corte
+evaluó, entre otras cosas, la supuesta violación del derecho a la libertad de expresión
+mediante la sanción penal impuesta a un periodista que había reproducido, en varios
+artículos, informaciones relacionadas con supuestos actos ilícitos atribuidos a un agente
+diplomático y publicados previamente en la prensa belga.
+
+12. En aquella ocasión, la Corte entendió que la exigencia de prueba de las informaciones
+publicadas por la prensa extranjera constituía una limitación excesiva de la libertad de
+expresión, teniendo como consecuencia un efecto disuasorio, amedrentador e inhibidor
+para quienes ejercen la profesión de periodista. En esta línea de razonamiento, tal requisito
+sería contrario a la facilitación del debate público sobre cuestiones de interés para la
+sociedad 2. Además, la Corte reforzó el entendimiento – ya establecido en el caso Ivcher
+Bronstein vs. Perú 3 - de que las figuras públicas están expuestas a un mayor escrutinio
+público sobre su conducta, lo que no significa que el honor de los funcionarios y personas
+públicas no deba ser protegido de otra manera. Se limitó a decir que las medidas debían
+ajustarse a los principios estructurantes del pluralismo democrático, cuyo contenido exige
+que el Estado y sus agentes sean permeables a las críticas formuladas por la ciudadanía y
+al accountability en el ejercicio de funciones públicas.
+
+13. El juez García Ramírez, en su voto concurrente, hizo una útil reflexión sobre la vía
+penal como supuesto medio de sanción de conductas en el ejercicio de la actividad
+periodística. El entonces Presidente de la Corte señaló que, antes de discutir la mejor
+manera de tipificar penalmente los excesos en el ejercicio de la libertad de expresión, hay
+que decidir si es necesario y conveniente recurrir a una respuesta penal en vez de medidas
+civiles o de otro tipo. De acuerdo con las premisas expuestas, es importante adoptar, como
+pauta interpretativa preferente, el enfoque minimalista del derecho penal, que debe
+utilizarse sólo en los casos en que las soluciones menos severas están fuera de lugar o
+son evidentemente inadecuadas. 4
+
+14. En el mismo año, se pidió a la Corte que evaluara la condena penal de un candidato
+a la Presidencia de la República por declaraciones sobre otro candidato durante el proceso
+electoral en Ricardo Canese vs. Paraguay(2004). 5 Al analizar la legitimidad de la
+restricción a la luz de las exigencias del requisito de necesidad (o exigibilidad) en una
+sociedad democrática – a saber, que la compresión del derecho sea proporcional al interés
+al que sirve e interfiera, en la menor medida posible, con el derecho afectado –, la Corte
+utilizó el entendimiento de que "el Derecho Penal es el medio más restrictivo y severo para
+establecer responsabilidades respecto de una conducta ilícita" 6, para concluir que el Estado
+actuó de forma incompatible con la Convención. Cabe señalar que la Corte identificó que
+el sometimiento a un proceso penal en sí mismo (y no sólo la condena del peticionario)
+era un medio indirecto de restringir la libertad de expresión. 7
+
+15. En 2008, la Corte reiteró y profundizó su entendimiento sobre el uso de medidas
+penales contra la libertad de expresión en el caso Kimel vs. Argentina (2008). En su
+reconocimiento de responsabilidad, el Estado admitió que los tipos eran imprecisos y, por
+tanto, incompatibles con la Convención, que exige una legalidad cierta y determinada. La
+Corte se mostró de acuerdo con el reconocimiento del Estado y afirmó que la "amplia
+
+2
+Corte IDH. Caso Herrera Ulloa vs. Costa Rica. Sentencia de 2 de julio de 2004, §§132-133.
+3
+Corte IDH. Caso Ivcher Bronstein vs. Chile. Sentencia de 6 de febrero de 2001, §155.
+4
+Corte IDH. Caso Herrera Ulloa vs. Costa Rica. Sentencia de 2 de julio de 2004. Voto del juez Sergio García
+Ramírez. §15.
+5
+Corte IDH. Caso Ricardo Canese vs. Paraguay. Sentencia de 31 de agosto de 2004. §§106-107.
+6
+Subsequentemente reiterado, i.a., en Palamara Iribarne vs. Chile, §79 al discutir el delito de desacato.
+7
+Corte IDH. Caso Ricardo Canese vs. Paraguay. Sentencia de 31 de agosto de 2004, §107. Reiterado en Kimel
+vs. Argentina (§85) y Uzcategui vs. Venezuela (§189).
+
+3
+tipificación de los delitos de injurias y calumnias puede ser contraria al principio de
+intervención mínima y ultima ratio del derecho penal". En este sentido, aunque la Corte
+no estableció que toda tipificación de delitos contra el honor sea necesariamente no
+convencional 8, la Corte señaló que:
+
+esta posibilidad se debe analizar con especial cautela, ponderando al
+respecto la extrema gravedad de la conducta desplegada por el emisor de
+aquéllas, el dolo con que actuó, las características del daño injustamente
+causado y otros datos que pongan de manifiesto la absoluta necesidad de
+utilizar, en forma verdaderamente excepcional, medidas penales. En todo
+momento la carga de la prueba debe recaer en quien formula la acusación. 9
+
+16. Sobre este tema, considero imprescindible recordar las reflexiones propuestas por el
+Juez García Ramírez en su voto concurrente en Kimel. El magistrado reiteró la propuesta
+realizada en su voto en el caso Herrera Ulloa de que se discuta la (in)adecuación del propio
+derecho penal como mecanismo para combatir los posibles excesos en el ejercicio del
+derecho a la libertad de expresión y destacó que la existencia de alternativas adecuadas
+y menos lesivas para el control de los excesos discursivos hace innecesaria la vía penal e
+incompatible con la Convención. 10
+
+17. Además, cabe destacar la decisión de la Corte, al discutir las reparaciones aplicables
+en el caso Kimel, no sólo de exigir la revocación de la condena en el derecho interno
+(medida ya adoptada anteriormente), sino también de establecer, en casos extremos, la
+obligación del Estado de modificar su legislación interna para adaptar la tipificación de la
+calumnia y la injuria a los estándares interamericanos. Así, Argentina reformó su Código
+Penal para evitar la criminalización de las expresiones y opiniones sobre asuntos de interés
+público, para eliminar la pena de privación de libertad por calumnias, entre otras medidas
+a favor del derecho a la libertad de expresión, como reconoció la Corte en cumplimiento
+de la sentencia 11 y posteriormente en el caso Mémoli vs. Argentina en 2013. 12
+
+18. En 2012, en el caso Uzcátegui y otros vs. Venezuela, la Corte reforzó lo que ya había
+indicado en el caso Ricardo Canese vs. Paraguay, en particular que la existencia de un
+proceso penal genera por sí misma un efecto intimidatorio e inhibitorio del ejercicio de la
+libertad de expresión contrario a la obligación de los Estados de garantizar el libre y pleno
+ejercicio de la libertad de expresión en una sociedad democrática. 13
+
+19. La Corte ha retomado recientemente la cuestión del uso de medidas penales para
+regular los excesos en el ejercicio de la libertad de expresión en el caso Álvarez Ramos vs.
+Venezuela (2019), en el que el peticionario había sido condenado por el delito de
+difamación agravada debido a la publicación de un artículo que hacía referencia a un
+supuesto desfalco de un exdiputado. La Corte dividió su aplicación del artículo 13 al caso
+en dos partes: primero, calificó las declaraciones del Sr. Álvarez como expresiones de
+interés público 14, y luego, analizó la posterior responsabilidad penal que se le atribuye.
+Sobre dicha responsabilidad, la Corte ha consolidado el siguiente entendimiento:
+
+8
+También en Fontevecchia y D’Amico vs. Argentina (§55) y Mémoli vs. Argentina (§126).
+9
+Corte IDH. Caso Kimel vs. Argentina. Sentencia de 2 de mayo de 2008, §78. Entendimiento reiterado, inter
+alia, en Mémoli vs. Argentina (§139).
+10
+Idem. Voto del Juez García Ramírez, §§ 18-20.
+11
+Cfr. Corte IDH. Caso Kimel vs. Argentina. Supervisión del Cumplimiento de Sentencia. Resolución de la Corte
+de 18 de mayo de 2010, Considerando 35.
+12
+La Corte también tomó nota del cambio en Fontevecchia y D’Amico vs. Argentina (§95).
+13
+Corte IDH. Caso Uzcátegui y otros vs. Venezuela. Sentencia de 3 de septiembre de 2012. §189.
+14
+La Corte adoptó los elementos, definiendo elementos basados en un criterio subjetivo (la persona es un
+servidor público), un criterio funcional (la persona realiza los hechos denunciados como servidor público) y un
+criterio material (el tema es de relevancia pública).
+
+4
+ (...) en el caso de un discurso protegido por su interés público, como son
+los referidos a conductas de funcionarios públicos en el ejercicio de sus
+funciones, la respuesta punitiva del Estado mediante el derecho penal
+no es convencionalmente procedente para proteger el honor del
+funcionario.
+
+En efecto, el uso de la ley penal por difundir noticias de esta naturaleza,
+produciría directa o indirectamente, un amedrentamiento que, en
+definitiva, limitaría la libertad de expresión e impediría someter al escrutinio
+público conductas que infrinjan el ordenamiento jurídico, como, por ejemplo,
+hechos de corrupción, abusos de autoridad, etc. En definitiva, lo anterior
+debilitaría el control público sobre los poderes del Estado, con notorios
+perjuicios al pluralismo democrático. En otros términos, la protección de
+la honra por medio de la ley penal que puede resultar legítima en otros
+casos, no resulta conforme a la Convención en la hipótesis
+previamente descrita.
+
+20. Así, observo que la Corte ha ido más allá de analizar la posible falta de
+convencionalidad en la configuración de tipos penales concretos, habiendo analizado la
+propia adecuación de la vía penal per se para regular las libertades discursivas en asuntos
+de interés público. Este resultado es la culminación de su entendimiento, desarrollado
+desde el caso Herrera Ulloa, de que el efecto intimidatorio del derecho penal es una
+limitación significativa del ejercicio de la libertad de expresión, y que la importancia de
+preservar el debate abierto sobre asuntos de interés público puede, en ciertas
+circunstancias, hacer que estas sanciones sean incompatibles con el ambiente propicio
+para el debate plural que debe cultivarse en las sociedades democráticas.
+
+21. Sin embargo, tras señalar la inadecuación de criminalizar expresiones de esta
+categoría, la Corte subrayó que "[e]sto no significa que eventualmente la conducta
+periodística no pueda generar responsabilidad en otro ámbito jurídico, como el civil, o la
+rectificación o disculpas públicas, por ejemplo, en casos de eventuales abusos o excesos
+de mala fe" 15. La consideración de estas medidas alternativas es especialmente valiosa si
+tenemos en cuenta que la propia Convención contempla el derecho de réplica en su artículo
+14.
+
+22. En el caso posterior de Palacio Urrutia y otros vs. Ecuador (2021), la Corte reiteró el
+avance jurisprudencial consolidado en Álvarez Ramos. Además de retomar los criterios
+para identificar el discurso como parte del debate público, expresó que el uso de leyes
+penales para sancionar la difusión de expresiones de esta naturaleza no es compatible con
+la Convención y destacó la existencia de alternativas menos onerosas y, por lo tanto,
+preferibles. 16 Cabe destacar la constatación de la Corte sobre el efecto amedrentador
+("chilling effect") causado por la imposición de las sanciones al Sr. Palacio Urrutia y al
+periódico El Universo, que se extendió a todos sus periodistas y empleados. 17
+Considerando que, en el momento de la sentencia, Ecuador ya había modificado su
+definición de los delitos contra el honor, la Corte reconoció los avances realizados, pero
+señaló que la interpretación de las nuevas disposiciones debía ajustarse a los cánones
+interpretativos que había propugnado. 18
+
+23. Además, la Corte ha integrado en su concepción de las medidas penales algunas
+preocupaciones sobre la recurrencia de funcionarios públicos que utilizan los tribunales
+para presentar demandas por delitos de calumnia o difamación con el fin de silenciar o
+inhibir las críticas a sus acciones en la esfera pública, en el contexto de los llamados
+"procesos SLAPP" (Strategic Lawsuit Against Public Participation). En este sentido, la Corte
+
+15
+Corte IDH. Caso Álvarez Ramos vs. Venezuela. Sentencia de 30 de agosto de 2019, §124
+16
+Corte IDH. Caso Palacio Urrutia vs. Ecuador. Sentencia de 24 de noviembre de 2021, §118-119.
+17
+Ibid., §§123-124
+18
+Ibid., §§177-179
+
+5
+concedió especial importancia al establecimiento de medidas alternativas al proceso penal
+para proteger el honor de los funcionarios públicos, como la rectificación y la respuesta.
+En voto concurrente, los jueces Mac-Gregor Poisot y Pérez Manrique destacaron que, a
+pesar de ser una medida de reparación en el caso concreto, la solución debe servir como
+base para las acciones que los Estados pueden tomar para evitar incurrir en
+responsabilidad internacional en el futuro. 19
+
+24. La consideración de los precedentes expuestos permite identificar el camino
+evolutivo que ha seguido el fructífero entendimiento de esta Corte para culminar en la
+sentencia adoptada en el caso que nos ocupa.
+
+25. Existe una clara tendencia a restringir cada vez más el uso de soluciones penales
+para proteger conductas relacionadas con el ejercicio de la libertad de expresión, que ya
+se ha consolidado en Álvarez Ramos y Palacio Urrutia en relación con asuntos de interés
+público.
+
+26. Esta reducción del alcance de la protección penal es compatible con la tendencia
+observada en otros mecanismos de supervisión de los tratados internacionales de derechos
+humanos dentro de la ONU y la OEA. Entre otras aproximaciones significativas al tema,
+cabe destacar que, desde hace más de una década, la Relatoría Especial para la Libertad
+de Expresión de la CIDH viene advirtiendo a los Estados miembros sobre la inadecuación
+de utilizar leyes penales para restringir la libertad de expresión – incluyendo
+recomendaciones específicas al Estado de Costa Rica.
+
+27. En realidad, las reservas y las críticas al uso de medidas penales como instrumentos
+para limitar la libertad de expresión no se limitan a la Corte Interamericana.
+
+28. En su informe anual de 2009, en referencia a las recomendaciones formuladas por
+la Corte Interamericana en la sentencia del caso Herrera Ulloa, la Relatoría Especial de la
+Comisión Interamericana de Derechos Humanos para la Libertad de Expresión reiteró la
+importancia de que el Estado costarricense reforme sus normas vigentes para evitar la
+aplicación desproporcionada del derecho penal a quienes, en ejercicio de su libertad de
+expresión, denuncian a funcionarios públicos 20. En su informe de 2018, recordó que la
+protección de la reputación y el honor debe garantizarse únicamente mediante sanciones
+civiles 21, de modo que se limite la punibilidad penal de las conductas que atenten contra
+esos derechos única y exclusivamente a circunstancias excepcionales, cuando exista una
+amenaza evidente y directa de violencia anárquica. También en esta línea, en su informe
+anual de 2019, el mismo relator instó a todos los Estados miembros a "eliminar el uso de
+los procesos penales para inhibir el libre debate democrático sobre todos los asuntos de
+interés público”. 22
+
+29. Este entendimiento fue formalizado en la Declaración de Principios sobre Libertad de
+Expresión de la CIDH, de octubre de 2000 23, cuyo punto 11 establece que:
+
+Los funcionarios públicos están sometidos a un mayor escrutinio por parte de
+la sociedad. Las leyes que castigan la expresión ofensiva contra los
+funcionarios públicos, comúnmente conocidas como "leyes de desacato",
+socavan la libertad de expresión y el derecho a la información.
+
+19
+Ibid. Voto concurrente de los jueces Eduardo Ferrer Mac-Gregor Poisot y Ricardo Pérez Manrique, §11.
+20
+CIDH, Relatoría Especial para la Libertad de Expresión. Informe anual 2009, §160.
+21
+CIDH. Relatoría Especial para la Libertad de Expresión. Informe anual 2018, §371.
+22
+CIDH, Relatoría Especial para la Libertad de Expresión. Informe anual 2019, p. 272.
+23
+CIDH. Declaración de Principios sobre la Libertad de Expresión. Aprobado por la Comisión Interamericana de
+Derechos Humanos en su 108º período ordinario de sesiones, celebrado del 16 al 27 de octubre de 2000.
+Disponible en: https://www.cidh.oas.org/basicos/portugues/s.convencao.libertade.de.expressao.htm
+
+6
+30. Además, al reiterar su condena a la criminalización del delito de desacato, la CIDH
+tuvo la oportunidad de expresar su preocupación por el uso de las disposiciones legales
+sobre delitos contra el honor de la misma manera que las leyes sobre desacato:
+
+Además, muchos de éstos siguen utilizando leyes sobre delito de difamación,
+injuria y calumnia, que con frecuencia se utilizan, en la misma forma que las
+leyes sobre desacato, para silenciar a quienes critican a las autoridades 24
+
+31. A su vez, en 2017, el Relator Especial de la ONU para la Libertad de Opinión y
+Expresión, el Representante de la Organización para la Seguridad y la Cooperación en
+Europa (OSCE) para la Libertad de los Medios de Comunicación, el Relator Especial de la
+OEA para la Libertad de Expresión y el Relator Especial de la Comisión Africana de
+Derechos Humanos y de los Pueblos para la Libertad de Expresión y el Acceso a la
+Información emitieron una Declaración Conjunta sobre la Libertad de Expresión, la
+Desinformación y la Propaganda en la que afirmaron que "las leyes penales sobre la
+difamación constituyen restricciones desproporcionadas al derecho a la libertad de
+expresión y, como tales, deben ser derogadas”. 25
+
+32. La Corte Europea de Derechos Humanos ("Corte EDH"), por su parte, adopta, a su
+manera, una posición que también refuerza la excepcionalidad de la respuesta penal. Es
+decir, admite la posibilidad de perseguir penalmente a los periodistas sólo en
+circunstancias extremas, cuando otros derechos fundamentales se ven gravemente
+afectados 26. Por otro lado, reconoce que la represión penal de la difamación en un contexto
+de debates sobre asuntos de interés público produce inevitablemente un efecto inhibidor
+"por su propia naturaleza" (véase Cumpana y Mazare vs. Rumanía) 27. No obstante, cabe
+señalar que, aunque la Corte Europea se abstiene de adoptar una postura más incisiva
+sobre la incompatibilidad de la respuesta penal para frenar el discurso de interés público,
+dicho Tribunal ha llamado la atención en sus sentencias en repetidas ocasiones sobre la
+Resolución nº1577/2007 de la Asamblea del Consejo de Europa, que insta a los Estados a
+abolir el tipo penal de la difamación. 28
+
+33. Volviendo al contexto interamericano, como he podido recapitular más arriba, la
+Corte ha sostenido desde hace mucho tiempo que las manifestaciones de la libertad de
+expresión sobre asuntos de interés público, y por lo tanto esenciales para la democracia y
+accountability de los funcionarios públicos, gozan de un nivel de protección más alto que
+otras manifestaciones. 29 En consecuencia, cuando se trata de asuntos de interés público,
+debemos cuestionar cada vez más si hay un interés social imperativo que justifique
+efectivamente la existencia de tipos penales específicos para castigar los delitos contra el
+honor cometidos por periodistas o a través de la prensa, así como las interpretaciones
+jurisprudenciales que sirven para conferir represalias más severas en estos casos. Las
+disposiciones legales específicas y las interpretaciones en este sentido a menudo resultan
+no sólo en un uso excesivo del derecho penal, sino también en una afrenta directa a los
+preceptos básicos de una sociedad bien ordenada y libre, como el principio de intervención
+penal mínima.
+
+34. Llegados a este punto, es importante destacar que no pocas veces, y de forma
+especialmente preocupante, la protección jurisdiccional relativa a los delitos contra el
+
+24
+CIDH, Informe Anual de la Comisión Interamericana de Derechos Humanos 2002. Vol. III. Informe de la
+Relatoría para la Libertad de Expresión, capítulo V. §16.
+25
+Disponible en: https://www.oas.org/es/cidh/expresion/showarticle.asp?artID=1056&lID=2
+26
+Corte EDH. Caso Cumpana y Mazare vs. Rumania. Sentencia de 17 de diciembre de 2004, §115. En mismo
+sentido: Corte EDH. Fatulalyev vs. Azerbaijan. Sentencia de 22 de abril de 2010, §103
+27
+Ibid. §116
+28
+Por ejemplo, Otegi Mondragon vs. España (§31), Ruokanen vs. Finlandia, (§50); Mariapori vs. Finlandia (§27).
+29
+Corte IDH. Caso Ivcher Bronstein vs. Perú. Sentencia de 7 de febrero de 2001, §§ 153-56.
+
+7
+honor se ejerce mediante acciones penales de iniciativa privada, de interposición
+ampliamente discrecional por parte de la presunta víctima. En otras palabras, el inicio de
+un proceso penal contra un individuo por delitos de esta naturaleza no depende de la
+iniciativa de una entidad estatal con prerrogativas especiales de autonomía, como el
+Ministerio Público, sino de una simple denuncia penal presentada por la presunta víctima.
+Con ello, se hace mucho más fácil utilizar medidas penales para amedrentar, intimidar o
+inhibir las manifestaciones de la libertad de expresión, aunque no den lugar a una condena,
+más aún en el contexto de reportajes periodísticos de investigación de interés público.
+
+35. En el presente caso, aunque las víctimas no han sido condenadas criminalmente, y
+a pesar de la grave controversia interpretativa sobre la validez del artículo 7 de la Ley de
+Imprenta de Costa Rica, se abrió un proceso penal contra ambos. Es importante considerar
+que el entendimiento de la comunidad internacional converge en el sentido de que no es
+necesaria una condena efectiva para esta delicada violación del espacio libre de expresión;
+la apertura de un proceso penal y la perspectiva razonable de un resultado condenatorio,
+per se infamante, es suficiente para constituir una afrenta al derecho a la libertad de
+expresión. Y, es que el llamado chilling effect 30– o efecto escalofriante – constituye, en sí
+mismo, una forma velada de obstáculo al ejercicio de la libertad de expresión periodística;
+además, desincentiva la investigación y divulgación de información de interés público. Si
+la jurisdicción interna no es todavía juiciosa en cuanto a la valoración de la materialidad
+del delito o de los elementos subjetivos de la conducta incriminada, mayor es el poder de
+intimidación que resulta de la instigación del proceso, ya que mayor es el riesgo de
+condena.
+
+36. La Corte EDH también ha afirmado que el efecto amedrentador, además de actuar
+contra la libre circulación de la información en el conjunto de la sociedad, es también un
+factor de obstrucción que debe ser considerado a la hora de analizar la proporcionalidad
+de las medidas restrictivas del derecho a la libertad de expresión y, por tanto, la
+aplicabilidad de las sanciones eventualmente impuestas a los profesionales de los medios
+de comunicación 31. Al fin y al cabo, tal y como afirma el Tribunal Europeo, por ejemplo,
+en Bozhkov vs. Bulgaria, si las cortes nacionales adoptan un enfoque demasiado estricto
+a la hora de evaluar la conducta de los periodistas, éstos acabarán por verse disuadidos
+de cumplir su función de mantener informado al público 32. En el caso Morice vs. Francia,
+por ejemplo, la Corte EDH sostuvo que, por muy leve que sea la sanción penal, el mero
+hecho de su condición de delito es suficiente para tener un efecto amedrentador sobre la
+libertad de expresión 33.
+
+37. No por menos, en el párrafo 52 del Escrito de Solicitudes, Argumentos y Pruebas,
+los Peticionarios afirman que "el efecto disuasorio y perverso de someter a las víctimas a
+un proceso penal no desaparecerá, porque el mensaje amenazante contra la libertad de
+expresión ya ha sido enviado a la sociedad costarricense". La preocupación expresada está
+dotada de especial relevancia, como puede apreciarse en el testimonio del Sr. Moya
+Chacón sobre algunas de las consecuencias inhibitorias del chilling effect en su propia
+experiencia vital, cuando describió cómo la mera posibilidad de abrir causas penales
+similares era utilizada como instrumento de presión y coacción por parte de otros policías
+de la región, con el fin de impedir, no sólo a él, sino a otros periodistas, la publicación de
+
+30
+“The threat of criminal sanctions, in particular imprisonment, exerts a chilling effect on freedom of expression.
+Prison sentences, suspended prison sentences, suspension of the right to express oneself through any particular
+form of media or to practise journalism or any other profession, excessive fines and other harsh criminal penalties
+should never be available as a sanction for breach of defamation laws”. Informe "Derechos civiles y políticos,
+incluida la cuestión de la libertad de expresión" del Relator Especial de la ONU para la Libertad de Opinión y
+Expresión, Ambeyi Ligabo (2006). E/CN.4/2006/55. Disponible en:
+https://ap.ohchr.org/documents/alldocs.aspx?doc_id=11580
+31
+Corte EDH. Caso Kaperzynski vs. Polonia, de 3 de abril de 2012. También en este sentido: Caso Lewandowska-
+Malec vs. Polonia. Sentencia de 18 de septiembre de 2012.
+32
+Corte EDH. Caso Bozhkov vs. Bulgaria. Sentencia de 19 de abril de 2011, §51
+33
+Corte EDH. Caso Morice vs. Francia. Sentencia de 23 de abril de 2015, §127
+
+8
+noticias que les relacionaran con presuntas irregularidades.
+
+38. También es necesario resaltar que, como ya ha añadido la jurisprudencia de esta
+Corte, el derecho penal no puede ser utilizado para sancionar cualquier tipo de lesión de
+derechos, ya que es el tipo de sanción más grave que puede imponer el Estado a un
+individuo. En otras palabras, la disposición de los tipos penales no puede ignorar el
+carácter de última ratio del derecho penal. Además, cuando se trata de la protección de
+conductas relacionadas con el ejercicio de la libertad de expresión, como la actividad
+periodística y la difusión de información de interés público, esta excepcionalidad adquiere
+mayor importancia.
+
+39. En este sentido, creo que hay que destacar la enseñanza de Claus Roxin:
+
+El Derecho penal sólo es incluso la última de entre todas las medidas
+protectoras que hay que considerar, es decir que sólo se le puede hacer
+intervenir cuando fallen otros medios de solución social del problema —como
+la acción civil, las regulaciones de policía o jurídico-técnicas, las sanciones no
+penales, etc.—. Por ello se denomina a la pena como la “última ratio de la
+política social” y se define su misión como protección subsidiaria de bienes
+jurídicos.
+(...)
+Esta limitación del Derecho penal se desprende del principio de
+proporcionalidad del Estado de Derecho de nuestra Constitución: Como el
+Derecho penal posibilita las más duras de todas las intromisiones estatales a
+la libertad del ciudadano, sólo se le puede hacer intervenir cuando otros
+medios menos duros no prometan tener un éxito suficiente 34.
+
+40. Más que una reflexión sobre la subsidiariedad de la vía criminal, el autor alemán nos
+recuerda que el sistema penal moderno debe guiarse teleológicamente; debe, por tanto,
+imponer la adecuación de los supuestos de punibilidad a los fines establecidos por la
+política criminal en el contexto del Estado de Derecho 35. Esta orientación evaluativa, a su
+vez, no puede ignorar los compromisos internacionales asumidos por el Estado,
+especialmente en el ámbito de los derechos humanos.
+
+41. Una política criminal informada por los principios de la Convención Americana en el
+ámbito del derecho a la libertad de expresión es aquella que restringe, en la medida de lo
+posible, el alcance del derecho penal sobre el ejercicio de la actividad periodística.
+
+42. Un repaso a la evolución jurisprudencial de esta Corte en materia de libertad de
+expresión, así como a las posiciones de otros organismos internacionales, revela que la
+preocupación expresada en la sentencia del caso Moya Chacón vs. Costa Rica se ajusta a
+los preceptos establecidos en el derecho internacional sobre la excepcionalidad del
+tratamiento criminal de los delitos contra el honor, especialmente cuando se trata de
+periodistas, asuntos de interés público o son practicadas en contra funcionarios públicos.
+
+43. Habiendo revisado la jurisprudencia de la Corte sobre el tema, me dedicaré, en
+profundidad, a los elementos propios del artículo 7 de la Ley de Imprenta de Costa Rica
+que llamaron la atención del colegiado y le llevaron a expresar su legítimo y fundado temor
+de que este tipo de normas sean vehículos eficaces para fomentar el silencio de los
+periodistas y comprometer la dimensión colectiva e informativa de la libertad de prensa.
+
+34
+ROXIN, Claus. Derecho penal: parte general - tomo I. Fundamentos: las estructuras de la teoría del delito.
+Trad. Diego-Manuel Luzón Peña et all. Madrid: Civitas, 1997, p. 65.
+35
+ROXIN, Claus. Derecho penal: parte general - tomo I. Fundamentos: las estructuras de la teoría del delito.
+Trad. Diego-Manuel Luzón Peña et all. Madrid: Civitas, 1997, p. 217-218.
+
+9
+ III. Del artículo 7° de la Ley de Imprenta frente a la Convención y la
+jurisprudencia de la Corte Interamericana
+
+44. El ordenamiento jurídico costarricense cuenta, en su Código Penal, con disposiciones
+específicas que tipifican la injuria y la difamación, en los términos de los artículos 145 y
+146, respectivamente. Hay que tener en cuenta que ambos tipos de infracciones penales
+sólo están sujetos a multas. Sin embargo, la Ley de Imprenta de Costa Rica también
+tipifica las conductas calificadas como injurias y calumnias en su artículo 7°, estableciendo
+una sanción más severa, con expresa previsión de privación de libertad, aplicable
+exclusivamente a los profesionales de los medios de comunicación. Véase abajo:
+
+Los responsables de calumnia o injuria cometidos por medio de la prensa,
+serán castigados con la pena de arresto de uno a ciento veinte días. Esta pena
+la sufrirán conjuntamente los autores de la publicación y los editores
+responsables del periódico, folleto o libro en que hubiere aparecido. Si en el
+periódico, folleto o libro, no estuviere estampado el nombre de los editores
+responsables, se tendrán como tales para los efectos de este artículo, los
+directores de la imprenta, y si no los hubiere, la responsabilidad de éstos
+recaerá sobre el dueño de la imprenta. Pero si ésta estuviere arrendada o en
+poder de otra persona por un título cualquiera, el arrendatario o tenedor de
+ella asumirá la responsabilidad dicha del dueño, siempre que de esa tenencia
+se hubiere dado aviso al Gobernador de la provincia.
+
+Si la publicación calumniosa o injuriosa no se hubiere hecho en periódico,
+folleto o libro, serán responsables de ella conjuntamente los autores y el
+director o dueño o arrendatario o tenedor de la imprenta, conforme a la regla
+establecida con respecto a éstos en el párrafo anterior.
+
+45. Analizando el citado artículo 7°, se puede dividir en 3 subtipos: el primero se refiere
+a las conductas practicadas específicamente a través de la prensa, que no se castigan con
+multa, sino con prisión de uno a ciento veinte días. La segunda se refiere a la
+responsabilidad penal de los autores y editores responsables de la publicación. El tercer
+subtipo establece la responsabilidad de los directores, propietarios y/o arrendatarios del
+medio de prensa, si el nombre de los editores no figura en la publicación.
+
+46. En los apartados siguientes, me ocuparé inicialmente del primer subtipo ("a") y
+después del segundo y del tercero ("b"), para contrastarlos con las disposiciones de la
+Convención y la jurisprudencia de la Corte. Antes de hacerlo, será necesario hacer una
+breve digresión sobre la situación actual del estatuto costarricense.
+
+47. La Ley de Imprenta se promulgó hace más de un siglo, en 1904. Durante la audiencia
+pública del presente caso, celebrada el 14 de febrero de 2022, tuve la oportunidad de
+interrogar a los representantes del Estado sobre la validez de su artículo 7. Por lo que se
+ha podido desprender de la respuesta, existe una discusión presente y actual sobre la
+vigencia o no del precepto, como se reconoce en el apartado 31 de la sentencia, hecho
+que considero de especial relevancia para justificar mi adhesión a la sentencia unánime
+dictada por la Corte.
+
+48. Al respecto, según la declaración pericial redactada por Francisco J. Dall'Anese, se
+informa que, en el año 2009, la Sala III de la Corte Suprema de Justicia de Costa Rica, a
+través de la sentencia nº1798/2009, reconoció la derogación tácita del citado artículo 7º,
+aunque la norma sigue siendo, con cierta frecuencia, aplicada por los tribunales penales
+inferiores 36.
+
+36
+Expediente de prueba, fl. 1479: “Puede agregarse a los razonamientos ampliamente desarrollados por la Sala
+III, que el artículo 7 de la Ley de imprenta no tiene cabida en el ordenamiento jurídico costarricense por cuanto
+choca frontalmente con la Constitución Política Obsérvese que el cuestionado artículo 7 es anterior al año 1906,
+fecha esta última en que nace la moderna teoría del delito que introdujo el concepto de tipicidad y de tipo penal
+
+10
+49. En cualquier caso, no se puede negar que, en un análisis objetivo, la norma penal
+fue, al parecer, aplicada en el caso, demostrando una cierta desobediencia hacia el
+entendimiento de la Corte superior sobre la no validez de la norma. En efecto, para el
+Tribunal de Juicio de Segundo Circuito de San José, Goicochea, señaló, en la sentencia
+dictada el 10 de enero de 2007, que la conducta de los acusados no podía encuadrarse en
+un delito de injurias desde la perspectiva penal por la ausencia de dolo en su conducta,
+evidentemente la norma penal no sólo fue considerada vigente por ese órgano
+jurisdiccional, sino que también fue aplicada por el tribunal, aunque dio lugar a su
+absolución por la no constitución de uno de los elementos del tipo.
+
+50. Y es que la incertidumbre sobre la validez e inaplicación del referido precepto in casu,
+si bien exige una postura prudencial en cuanto a las reparaciones a elegir por la Corte, no
+elimina la necesidad de reflexionar sobre la posible responsabilidad del Estado por las
+violaciones de derechos humanos cometidas en el contexto de la aplicación jurisdiccional
+de la Ley de Imprenta. Aunque no haya declaración de inconvencionalidad en la
+disposición, las técnicas de reparación más suaves, como el recurso al poder legislativo,
+permiten a veces un debate fructífero iniciado por las Cortes de derechos humanos y
+también por las cortes constitucionales internas, por lo que se debe realizar un ejercicio
+de argumentación sobrio cuando se esté a punto de proclamar la invalidez de un acto
+practicado por un Estado-Parte.
+
+51. En los primeros casos en los que la Corte Interamericana tuvo la oportunidad de
+pronunciarse sobre la inconvencionalidad de disposiciones legales que no se aplicaban en
+el caso concreto, determinó que dicho análisis no sería posible. 37 Cuando la Corte, al
+interpretar la sentencia del caso El Amparo vs. Venezuela, optó una vez más por no
+pronunciarse sobre la cuestión -en concreto, sobre la no convencionalidad per se de un
+artículo del Código de Justicia Militar venezolano- el brillante Juez Cançado Trindade 38 se
+apartó de lo que entendía como una "autolimitación de la Corte". En su voto, el magistrado
+afirmó que la mera existencia de una norma inconvencional potencialmente aplicable a las
+víctimas permitiría el análisis de la Corte y una posible responsabilidad objetiva 39 del
+Estado, habiendo para ello defendido y detallado la tesis de la responsabilidad objetiva de
+los Estados Parte de la Convención:
+
+Un Estado puede (...) tener su responsabilidad internacional
+comprometida (...) por la simple aprobación y promulgación de una
+
+en la estructura del delito. Por eso es que el citado numeral 7 no describe acciones y se conforma con el nomen
+iuris. Los tribunales penales insisten en aplicar el artículo 7 de la Ley de Imprenta — ya derogado—
+ignorando lo dicho por la Corte Suprema de Justicia a través de la Sala III. Podrían argumentar que la
+jurisprudencia en nuestro sistema romanista no tiene carácter vinculante (salvedad hecha de las resoluciones de
+la sala constitucional de la Corte Suprema de Justicia), de modo que las interpretaciones de la sala de casación
+penal no tienen valor normativo de aplicación inmediata por otros tribunales de la República.”
+37
+Vide Casos El Amparo vs. Venezuela. Sentencia de 14 de septiembre de 1996; Caballero Delgado y Santana
+vs. Colombia. Reparaciones y costes; y Genie Lacayo vs. Nicaragua. Sentencia de 29 de enero de 1997.
+38
+Durante la elaboración de este voto, recibí con profundo pesar la noticia del fallecimiento del Juez y Profesor
+Antônio Augusto Cançado. Considero fundamental destacar siempre el peso de su contribución a la configuración
+institucional de esta Corte. Su conciencia de la misión de la Corte fue precisamente ilustrada en conferencia
+pronunciada en Bogotá en 2006:
+“Mientras en otras latitudes se hablaba del uso de la fuerza, en la sede de la Corte Interamericana (...) nuestros
+países latino-americanos, fieles a nuestra mejor tradición jurídica, renovábamos de ese modo nuestra fe en el
+primado del Derecho. Trátase de una renovada profesión de fe en el Derecho como instrumental de realización
+de la justicia (...). Tenemos, como latinoamericanos, que enorgullecernos de nuestra tradición
+jusinternacionalista." (Discurso pronunciado por el Prof. Cançado Trindade con motivo de la ceremonia de
+recepción del título de Profesor Honoris Causa Colegio Mayor de Nuestra Señora del Rosario, Bogotá, Colombia,
+el 26 de enero de 2006. In: CANÇADO TRINDADE, Antônio Augusto. El Ejercicio de la Función Judicial
+Internacional: Memorias de la Corte Interamericana de Derechos Humanos. 5ª Edição. Belo Horizonte: Del Rey
+Editora, 2018. p. 326.)
+39
+Corte IDH. Caso El Amparo vs. Venezuela. Resolución de 16 de abril de 1997 (Interpretación de la sentencia
+de reparaciones y costes). Voto del Juez Cançado Trindade.
+
+11
+ ley en desarmonía con sus obligaciones internacionales convencionales
+de protección, o por la no-adecuación de su derecho interno para asegurar el
+fiel cumplimiento de tales obligaciones, o por la no-adopción de la legislación
+necesaria para dar cumplimiento a éstas últimas. (...) El tempus commisi
+delicti es, en mi entendimiento, el de la aprobación y promulgación de una ley
+que, per se, por su propia existencia, y su aplicabilidad, afecta los derechos
+humanos protegidos (...), sin que sea necesario esperar por la aplicación
+subsiguiente de esta ley, generando un daño adicional.
+(...)
+La tesis de la responsabilidad objetiva enfatiza correctamente el elemento de
+la diligencia debida por parte del Estado, del control que debe éste ejercer
+sobre todos sus órganos y agentes para evitar que, por acción u omisión, se
+violen los derechos humanos consagrados. Así siendo, es ésta la tesis que, a
+mi modo de ver, más contribuye a asegurar la efectividad (effet utile)
+de un tratado de derechos humanos. (...) 40
+
+52. Posteriormente, con la sentencia en el caso Suárez Rosero vs. Ecuador 41, el
+entendimiento de la Corte al respecto sufrió un proceso que el Juez calificó de "gran salto
+cualitativo" y de "verdadero punto de inflexión" 42, en el que la Corte declaró que una
+disposición del Código Penal ecuatoriano violaba per se el artículo 2° de la Convención,
+combinado con los artículos 7.5 y 1.1 del mismo instrumento, independientemente de su
+aplicación en el caso concreto. 43 Así, en 1997, la Corte adoptó la tesis de la responsabilidad
+internacional objetiva del Estado.
+
+53. Comentando esta evolución en un voto particular en el caso Olmedo Bustos y otros
+vs. Chile, el profesor reflexionó sobre la feliz evolución de la jurisprudencia de la Corte y
+consideró que la decisión eliminó cualquier duda sobre la posibilidad de que el
+mantenimiento de normas contrarias a la Convención en el ordenamiento jurídico interno
+pueda dar lugar a la responsabilidad internacional del Estado, afirmando que "el intento
+de distinguir entre la existencia y la aplicación efectiva de una norma de derecho interno,
+para el fin de determinar la configuración o no de la responsabilidad internacional del
+Estado, resulta irrelevante” 44.
+
+54. El entendimiento de que la validez interna de una ley per se puede constituir una
+violación de los derechos humanos también encuentra apoyo en la jurisprudencia de la
+Corte Europea de Derechos Humanos desde 1981, cuando se juzgó el caso Dudgeon vs.
+el Reino Unido. 45 En esa ocasión, el peticionario alegó que la existencia de leyes en Irlanda
+del Norte que penalizaban explícitamente, incluso previendo la privación de libertad,
+algunos actos sexuales entre hombres – incluso cuando se producen en un entorno
+privado, entre adultos y con el debido consentimiento – violaba su derecho al respeto de
+su vida privada, dada su identificación como homosexual. 46
+
+55. En dicho caso, a pesar de ser interrogado en sede policial sobre su orientación sexual,
+el Sr. Dudgeon nunca fue procesado ni condenado por los delitos en cuestión. Su
+reclamación era que la mera existencia de la ley en vigor le causaba y seguía causando
+miedo, sufrimiento y angustia psicológica debido al riesgo constante de ser perseguido
+penalmente a causa de su orientación sexual. Dicha Corte consideró que la mera existencia
+de la ley constituía una injerencia injustificada en el derecho a la vida privada, previsto en
+
+40
+Ibidem. §22-27 (subrayados adicionales).
+41
+Corte IDH. Caso Suárez Rosero vs. Ecuador. Sentencia de 12 de noviembre de 1997.
+42
+Corte IDH. Caso Olmedo Bustos y otros vs. Chile. Sentencia de 5 de febrero de 2001. Voto del Juez Cançado
+Trindade §13.
+43
+Corte IDH. Caso Suárez Rosero vs. Ecuador. Sentencia de 12 de noviembre de 1997, §98.
+44
+Corte IDH. Caso Olmedo Bustos y otros vs. Chile. Sentencia de 5 de febrero de 2001. Voto del Juez Cançado
+Trindade §14.
+45
+Corte EDH. Caso Dudgeon vs. Reino Unido. Sentencia de 22 de octubre de 1981.
+46
+Ibidem. §13.
+
+12
+el art. 8º de la Convención Europea de Derechos Humanos. Además, para dicho Tribunal,
+el hecho de que el Sr. Dudgeon haya sido interrogado refuerza el temor a la persecución
+penal, pero no es esencial para la constatación de la violación. 47
+
+56. En un caso posterior sobre las mismas leyes en el Reino Unido, la Corte EDH reforzó
+su entendimiento y añadió:
+
+Una ley que permanece en vigor, aunque no se aplique en una categoría de
+casos concreta durante un tiempo considerable, puede volver a aplicarse a
+esos casos en cualquier momento si, por ejemplo, hay un cambio de política.
+Por lo tanto, puede decirse que el demandante "corre el riesgo de verse
+directamente afectado" por la legislación en cuestión. 48
+
+57. Así, es evidente que la existencia de una ley puede violar, per se, los instrumentos
+internacionales de protección de derechos humanos.
+
+58. En el caso que nos ocupa, la situación destaca como digna de mayor atención. En
+los párrafos anteriores, tuve la oportunidad de centrarme en el llamado chilling effect
+resultante del uso de sanciones penales dirigidas a la actividad periodística. En otras
+palabras, cuando se trata del ejercicio de la libertad de expresión, la simple disposición de
+normas penales potencialmente represivas puede ser más perjudicial para los derechos
+humanos de los periodistas.
+
+59. Hechas estas observaciones y salvedades sobre la incertidumbre acerca de la
+aplicabilidad o no del art. 7º de la Ley de Imprenta, cuestión que se planteó en algunos
+momentos de la tramitación del expediente, es necesario pasar a un análisis más detallado
+de los subtipos que componen el dispositivo y que motivaron la alerta realizada por esta
+Corte.
+
+a. De la inaplicabilidad de la modalidad agravada para los delitos de
+injurias y difamación
+
+60. Destinado a reprimir los delitos contra el honor cometidos a través de la prensa, el
+primer subtipo previsto en el art. 7º establece un precepto punitivo más específico y severo
+que el tipo penal general de los artículos 145 y 146 del Código Penal. Así, la Ley de
+Imprenta estipula una forma más severa de responsabilidad penal impuesta a los
+periodistas y a otros profesionales de los medios de comunicación; de hecho, les impone
+una pena más severa que la que se impone a cualquier otro ciudadano que pueda estar
+incluido en los tipos penales de injurias o difamación, según lo previsto en el Código Penal.
+
+61. Parece que la intención del legislador era conferir una protección penal más incisiva
+debido al mayor alcance de los daños al honor de una persona cuando son perpetrados
+por los medios de comunicación.
+
+62. Sin embargo, en la práctica, la ley establece una sanción más restrictiva, única y
+exclusivamente en función del ejercicio de un derecho humano fundamental y de la calidad
+profesional de quien lo ejerce.
+
+63. En este sentido, es necesario tener en cuenta que la protección legal que se otorga
+a los periodistas no sólo no puede ser menor, sino que, por el contrario, debe
+incrementarse debido a la importancia colectiva (e instrumental) que tiene su oficio en
+una sociedad democrática. Y es que la actividad profesional de la prensa contrarresta,
+mediante la inserción de un discurso crítico al ejercicio de funciones públicas
+
+47
+En efecto, dicha Corte reiteró su decisión en el caso Norris vs. Irlanda, en el que la víctima no había sido objeto
+de ninguna medida policial (Cf. Corte EDH. Caso Norris vs. Irlanda. Sentencia de 26 de octubre de 1988. §38).
+48
+Corte EDH. Caso Norris vs. Irlanda. Sentencia de 26 de octubre de 1988. § 33.
+
+13
+potencialmente desviadas, la supresión selectiva de la circulación de informaciones
+consideradas vergonzosas por el Estado.
+
+64. Cabe señalar que las limitaciones a la libertad de prensa tienen un carácter peculiar
+incluso si se comparan con las limitaciones a la libertad de expresión en su perspectiva
+individual: cualquier medida que pretenda restringir el libre funcionamiento de los medios
+de comunicación tiene un efecto institucional, además de afectar a órganos y actores
+esenciales para el buen funcionamiento del Estado de Derecho democrático, los periódicos
+y los periodistas. La propia accountability electoral en las sociedades modernas y la
+pretensión de que existan condiciones institucionales para la alternancia efectiva en el
+ejercicio del poder dependen de una buena dosis de información al electorado. Sin esto,
+el votante puede ser llamado a decidir en la oscuridad.
+
+65. Este sensible elemento institucional nos remite a la necesidad de garantizar la plena
+efectividad de lo que esta Corte denomina la dimensión social del derecho previsto en el
+artículo 13 de la Convención Americana: "el derecho de toda persona a conocer las
+opiniones, informes y noticias transmitidos por terceros" 49. Sin ese conocimiento, la
+verdad oficial puede cristalizarse sin dificultad, y la tendencia es que la propia
+imprevisibilidad del proceso electoral – marca central del régimen democrático moderno –
+se vea comprometida por una especie de postura cancilleresca e incluso por el culto
+cesarista a las autoridades, por procesos deliberativos poco ilustrados.
+
+66. Volviendo al análisis dogmático, basta con recurrir al test de restricción empleado
+por esta Corte en casos anteriores para concluirlo. En el caso Herrera Ulloa vs. Costa Rica,
+mencionado anteriormente, esta Corte concluyó que la responsabilidad ulterior por el
+ejercicio de la libertad de expresión es conforme a la Convención cuando (i) está
+expresamente prevista por la ley, (ii) tiene por objeto proteger los derechos o la reputación
+de los demás y (iii) es necesaria para el funcionamiento de la sociedad democrática. 50
+
+67. Pues bien, analizando el mecanismo de responsabilidad del artículo 7 de la Ley de
+Imprenta de Costa Rica, observo que parecen estar satisfechos los criterios de legalidad y
+finalidad adecuada, ya que se propone salvaguardar el derecho al honor. Sin embargo,
+cabe preguntarse si la disposición legal cumple el requisito de necesidad.
+
+68. En otras palabras, ¿existe una necesidad social imperiosa – término utilizado por la
+Corte – que justifique la imposición de una pena más grave para los delitos contra el honor
+cuando se cometen a través de la prensa? La instrucción del caso no reveló la existencia
+de tal justificación, en mi opinión. Teniendo en cuenta la existencia de un tipo penal
+general para reprimir estos delitos (artículos 145 y 146 del Código Penal), así como de un
+ilícito civil (artículo 1045 del Código Civil), el establecimiento de una sanción penal
+vinculada al ejercicio de un derecho fundamental me parecería que, en tal contexto, elude
+el precepto de estricta necesidad establecido por la jurisprudencia de esta Corte. También
+asumiría un carácter de no isonomía inaceptable, ya que el hecho de que el emisor del
+mensaje ejerza profesionalmente la libertad de prensa y posibilite así, a nivel colectivo, la
+dimensión informativa de la libertad de expresión, sería una razón para aumentar sus
+niveles de protección y no para someterlo a controles más estrictos de tutela penal, el
+brazo fuerte e infame del poder de castigar del Estado-Parte.
+
+69. En cualquier caso, creo que es relevante establecer, en una perspectiva comparativa,
+que, en el pasado, el sistema jurídico brasileño contenía disposiciones similares a las aquí
+
+49
+Corte IDH. Opinión Consultiva nº05/1985, §32. También en este sentido: Olmedo Bustos vs. Chile. Sentencia
+de 5 de febrero de 2001, §66; Granier y otros vs. Venezuela. Sentencia de 22 de junio de 2015, §136.
+50
+Corte IDH. Caso Herrera Ulloa vs. Costa Rica. Sentencia de 2 de julio de 2004, §120.
+
+14
+contempladas. 51 Sin embargo, desde 2009, esta ley ya no está en vigor en el país debido
+a la célebre sentencia de la Acción de Incumplimiento de Precepto Fundamental n º 130
+del Supremo Tribunal Federal 52. En aquella ocasión, la Corte brasileña entendió que la
+regularización de la actividad periodística y las penas por abusos previstas en ella imponían
+limitaciones inaceptables a la libertad de prensa, una posición jurídica fundamental
+destinada no sólo a promover la plena visibilidad del ejercicio del poder, sino también a
+construir la opinión pública en un entorno plural y como alternativa a la verdad oficial, y,
+por lo tanto, concluido por la inconstitucional de la integralidad del título legal. 53
+
+70. Creo que en este punto es necesaria una aclaración adicional, en línea con lo que
+entendió esta Corte en el caso Palacio Urrutia vs. Ecuador. Al analizar la responsabilidad
+penal agravada de los periodistas a la luz de la Convención Americana, no me refiero única
+y exclusivamente al potencial carácter no adherente de la redacción expresa del art. 7º de
+la Ley de Imprenta costarricense, es necesario considerar, con respecto al control de
+convencionalidad, cualquier interpretación promovida por los tribunales que resulte en
+efectos del mismo contenido o que adopte la misma racionalidad de la mencionada
+disposición. Véanse las consideraciones de la Corte al tratar las medidas de reparación en
+aquella ocasión:
+
+179. Ahora bien, para este Tribunal, no solo la supresión o expedición de las
+normas en el derecho interno garantizan los derechos contenidos en la
+Convención Americana, de conformidad a la obligación comprendida en el
+artículo 2 de dicho instrumento. También se requiere el desarrollo de prácticas
+estatales conducentes a la observancia efectiva de los derechos y libertades
+consagrados en la misma. En consecuencia, la existencia de una norma no
+garantiza por sí misma que su aplicación sea adecuada. Es necesario que la
+aplicación de las normas o su interpretación, en tanto prácticas
+jurisdiccionales y manifestación del orden público estatal, se encuentren
+ajustadas al mismo fin que persigue el artículo 2 de la Convención. (...) 54
+
+71. Cabe mencionar también que la declaración de inconstitucionalidad o no
+convencionalidad de una determinada norma penal agravante no excluiría, por sí misma,
+la posibilidad de que el Poder Judicial decidiera la imposición de una pena más severa
+debido a determinadas características del agente o de su conducta típicamente
+considerada, respetando, por supuesto, el principio de legalidad.
+
+72. En el presente caso, por ejemplo, aunque el artículo 7º de la Ley de Imprenta
+costarricense fuera modificado, derogado o interpretado como no vigente por las cortes
+domésticas, ello no equivaldría per se a eliminar la posibilidad de una pena agravada
+concretamente motivada, en el caso de que la especial virulencia del dolo y el impacto
+reputacional negativo derivado de la circulación de informaciones evidentemente falsas o
+cuya no veracidad pudiera ser comprobada y descartada mediante simples procedimientos
+de consulta de fuentes periodísticas ordinarias (es decir, en atención a las circunstancias
+de reckless disregard of the truth, o bien, de actual malice).
+
+73. Así, es necesario reforzar que los tribunales nacionales también tienen el deber de
+ajustar su poder interpretativo para dejar de adoptar cualquier decisión que imponga una
+pena más dura para los delitos contra el honor por el mero hecho de que se cometan
+
+51
+La Ley de Prensa brasileña estipula que los periodistas y los medios de comunicación pueden ser detenidos o
+multados si publican algo que ofenda "la moral y las buenas costumbres", e incluso prevé penas mayores si la
+información publicada difama o calumnia a una autoridad pública.
+52
+Supremo Tribunal Federal de Brasil, ADPF 130, juzgado el 30 de abril de 2009.
+53
+La sentencia fue celebrada por la prensa y por la sociedad brasileña como un símbolo de las garantías de la
+libertad de expresión y de información inculcadas en la Carta Magna, promulgada en 1988 - unos veinte años
+antes de la sentencia. Cabe destacar que el Supremo Tribunal Federal decidió no aceptar los delitos establecidos
+por la Ley de Prensa, precisamente porque el Código Penal brasileño ya tipifica los mismos delitos, sin condicionar
+su práctica exclusivamente a los miembros de la prensa, y estableciendo penas menos severas para ellos.
+54
+Corte IDH. Caso Palacio Urrutia vs. Ecuador. Sentencia de 24 de noviembre de 2021, §179
+
+15
+mediante el ejercicio de la libertad de prensa, independientemente de que la legislación
+de ese Estado prevea o no expresamente esa agravación.
+
+74. De este modo, señalar los aspectos potencialmente ofensivos para los derechos
+humanos en la redacción del artículo 7º es, en mi opinión, sólo uno de los pasos necesarios
+para abordar la cuestión de las medidas penales que conducen a la limitación del ejercicio
+de la libertad de expresión. A ello se suma, necesariamente, la modulación de las posibles
+interpretaciones que deben fijar los tribunales nacionales 55.
+
+b. De la no procedencia de la responsabilidad objetiva por los delitos
+de injuria y difamación
+
+75. A la luz de los subtipos segundo y tercero del artículo 7º de la Ley de Imprenta, se
+tiene que la responsabilidad penal recae, no sólo en los autores del contenido
+eventualmente considerado ofensivo o difamatorio, sino también en los editores del
+vehículo de comunicación en el que se publicó, incluso puede extenderse a los directores
+del medio y, en última instancia, a sus propietarios. Así, el precepto utiliza criterios de
+imputación ajenos a los parámetros establecidos en el derecho penal para establecer la
+responsabilidad penal objetiva de distintas personas, con independencia de la contribución
+causal concreta a la conducta presuntamente delictiva.
+
+76. Desde esta perspectiva, cabe preguntarse por la vulneración del principio básico del
+derecho penal nullum crimen sine culpa, dada la prevista responsabilidad de los agentes
+no por una conducta culposa que pudiera serles efectivamente atribuida, sino simplemente
+por la posición que ocupan en el medio de comunicación en cuestión.
+
+77. En el mismo sentido, el segmento final del artículo pretende, brevemente,
+responsabilizar a los directores del vehículo de comunicación del hecho delictivo en
+ausencia del nombre de los editores responsables de la publicación. En otras palabras,
+también se basa en una responsabilidad desligada del principio de culpabilidad. No cabe
+la presunción de dolo por ficción legal ni la responsabilidad penal meramente objetiva en
+el Sistema Interamericano.
+
+78. Subrayo que, en otras ocasiones, aunque no directamente relacionadas con los
+delitos contra el honor, la Corte Interamericana ya ha rechazado incisivamente la
+responsabilidad penal objetiva de los individuos:
+
+298. Esta Corte no propugna ninguna forma de responsabilidad penal objetiva
+contraria a los principios generales de responsabilidad penal contemporáneos
+y, por ende, en consonancia con esos principios universalmente reconocidos,
+reafirma que sólo incurre en delito quien opera con dolo o con imprudencia o
+negligencia. 56
+
+79. Más aún, siempre en relación con el análisis dogmático del tipo, percibo una
+construcción que se alejaría, a priori, del principio de estricta legalidad penal. Tal y como
+establece el artículo 9 de la Convención, la conducta típica debe estar descrita de forma
+expresa, precisa, exhaustiva y previa para garantizar la seguridad jurídica del ciudadano.
+
+80. Ahora bien, el artículo 7º de la Ley de Imprenta no establece parámetros claros para
+
+55
+Es cierto que la legislación costarricense no prevé expresamente un aumento de la pena para los delitos contra
+el honor cuando se cometen contra un funcionario público. En cualquier caso, es importante señalar que las
+interpretaciones jurisprudenciales que valoran negativamente, en sentido punitivo, el hecho de que la víctima de
+un delito contra el honor sea un funcionario público y, como tal, dan lugar a un incremento de la pena a establecer
+en ese caso, también entrarían en conflicto con los principios y precedentes establecidos en el ámbito del Sistema
+Interamericano.
+56
+Corte IDH. Caso Mujeres Víctimas de Tortura Sexual en Atenco vs. México. Sentencia de 28 de noviembre de
+2018, §298.
+
+16
+definir el hecho tipificado, así como los elementos del tipo penal. Como consecuencia de
+su carácter vago, indeterminado e impreciso, no es posible prever, con certeza, en qué
+casos sería lícito o delictivo denunciar e informar públicamente hechos de interés público,
+como lo hizo la publicación del periódico La Nación. Así, en términos de lo sostenido por
+la CIDH, "la indeterminación de la norma abre camino al uso del derecho penal para
+generar un ambiente intimidatorio que inhibe el discurso y el debate sobre episodios de
+interés publico". 57
+
+81. Desde la perspectiva del derecho a la libertad de expresión y de prensa, se observa
+que estos subtipos del artículo 7º de la Ley de Imprenta proponen abarcar penalmente
+toda la organización funcional de un órgano de prensa, desde el periodista que editó el
+artículo hasta el propietario del periódico.
+
+82. Con ello, la legislación costarricense presenta una redacción difícil de conciliar con la
+mencionada dimensión social de la libertad de expresión. Además, esta Corte ha
+reconocido, en varias ocasiones, el papel fundamental que los medios de comunicación
+juegan en las sociedades democráticas, como en el Caso Ivcher Bronstein vs. Perú:
+
+149. La Corte considera que ambas dimensiones [individual y social] poseen
+igual importancia y deben ser garantizadas en forma simultánea para dar
+efectividad total al derecho a la libertad de expresión en los términos previstos
+por el artículo 13 de la Convención. La importancia de este derecho destaca
+aún más al analizar el papel que juegan los medios de comunicación en una
+sociedad democrática, cuando son verdaderos instrumentos de la libertad de
+expresión y no vehículos para restringirla, razón por la cual es indispensable
+que recojan las más diversas informaciones y opiniones.
+
+83. En definitiva, instituir tipos penales sin el principio de culpabilidad para afectar a la
+organización interna de un periódico constituye una disposición que parece apartarse de
+los estándares establecidos por la Corte. Normas de esta naturaleza pueden revelar
+también un velado y evitable animus negativo contra el propio ejercicio de la libertad de
+prensa, objetivamente considerada. La legislación penal, en este contexto, no puede servir
+como mecanismo disuasorio dirigido a los medios de comunicación por lo que constituye
+el ejercicio legítimo de sus funciones: la divulgación de información de interés público.
+
+c. De la conclusión parcial
+
+84. En el presente caso, hago estas consideraciones, como se aclara en el cuerpo de este
+voto, en obiter dicta. Me sumo atentamente a los demás miembros de la Corte para hablar
+con voz unísona al sostener la responsabilidad internacional del Estado costarricense por
+la injusta condena civil de los señores F.P.C. y R.M.C. por artículos periodísticos que
+publicaron en el ejercicio regular y legítimo del derecho a la libertad de prensa.
+
+85. Sin embargo, atendiendo a un criterio de prudencia judicial, no encontré
+concretamente necesario proclamar, por el momento, la no convencionalidad del art. 7º
+de la Ley de Imprenta costarricense, debido a la peculiar circunstancia – que considero
+relevante – de la existencia de un razonable disenso interpretativo, en el ámbito
+jurisdiccional del propio Estado Parte, sobre la efectiva vigencia de la citada norma penal.
+
+86. También hay que señalar que, en defensa de la suficiencia de los recursos articulados
+por la unanimidad de la Corte, en el ámbito penal, la situación tuvo sus consecuencias
+aminoradas accidentalmente por la elevación, en el ámbito de la jurisdicción doméstica,
+de los estándares probatorios para el reconocimiento del dolo. De ahí que, concretamente,
+el repudio a la pretensión punitiva del Estado por parte del Poder Judicial también terminó
+
+57
+CIDH. Caso Moya Chacón vs. Costa Rica. Informe de Fondo n. 148/19, §77.
+
+17
+provocando una sensible disminución del efecto atemorizante del proceso penal en
+cuestión, ya que la formación de precedentes por parte de los órganos superiores en el
+sentido de rechazar la condena de los periodistas contribuye, en cierta medida, a la
+sensación de seguridad en el ejercicio de las libertades discursivas.
+
+87. Reafirmo, sin embargo, en este voto, mi convencida y estricta adhesión a la
+jurisprudencia de la Corte en el sentido de que los actos legislativos o judiciales
+domésticos, en la medida en que afecten o restrinjan la libertad de expresión y de prensa,
+sólo merecen deferencia hasta el delicado punto en que permiten con indulgencia la
+difusión de un escenario generalizado que intimida la libre circulación de la información de
+interés público, lo cual es totalmente refractario a los fines y al espíritu de la protección
+de las libertades discursivas ostensiblemente proclamadas por la Convención. En el límite,
+con la excepción de algunos tipos de contenidos especialmente ofensivos para los derechos
+fundamentales lo que el tratado busca, para las libertades discursivas en general, es una
+especie de versión interamericana de un free marketplace of ideas, en el que la verdad se
+produce por el libre debate de opiniones, y no por razones de Estado, en la feliz e
+inmortalizada expresión atribuida al jurista Oliver Wendell Holmes Jr.
+
+IV. De las Consideraciones finales
+
+88. La sentencia propuesta por esta Corte en el presente caso abordó, a profundidad, la
+responsabilidad internacional del Estado derivada de la persecución judicial civil de las
+víctimas por actividades realizadas en el ejercicio regular de la profesión periodística, por
+lo que coincidí plenamente con el prudente juicio en su fundamentación y en el dispositivo.
+
+89. En cuanto a las cuestiones de derecho penal tocadas incidentalmente en el caso,
+creo que la sentencia dictada, en sus ricos obiter dicta, a los que añado las presentes
+consideraciones, se suma a una rica evolución histórica de los precedentes de esta Corte
+en el sentido de estrechar cada vez más las posibilidades de que los Estados utilizaren el
+derecho penal para reprimir los delitos contra el honor, especialmente cuando estamos
+ante la difusión de asuntos de interés público.
+
+90. Naturalmente, dejo para otro momento, por tratarse de una cuestión ajena al caso
+que nos ocupa, la delicada cuestión de si existe un papel residual legítimo para la
+protección penal contra excesos en el ejercicio de la libertad de expresión.
+
+91. Por ahora, me basta con registrar que, incluso para situaciones excepcionales, el
+control de proporcionalidad para el uso de la protección penal debe, en este delicado
+camino de las libertades comunicativas, ser lo más severo posible. Sólo si la tutela civil
+reparadora es patentemente insuficiente para proteger el bien jurídico del honor puede,
+en teoría, plantearse una respuesta estatal más severa, siendo, naturalmente, el Estado
+Parte la pesada carga argumentativa en el sentido de demostrar la necesidad superlativa
+de la medida sospechosa de inconvencionalidad a la luz de imperiosos e inaplazables
+intereses colectivos.
+
+92. Aunque el presente caso constituye una importante adición a la jurisprudencia de la
+Corte, creo que algunas de las cuestiones fundamentales en materia penal tratadas en el
+caso sub judice me inspiran una especial cautela antes de decantarme por una posición
+más incisiva de declarar la no convencionalidad del art. 7º de la Ley de Imprenta de Costa
+Rica.
+
+93. A pesar de ello, creo que los enriquecedores dicta contenidos en la decisión exigirán
+coherencia en un futuro próximo, y la Corte tendrá inevitablemente una cita con la revisión
+del papel de la responsabilidad penal como medio ordinario de protección de las
+manifestaciones en el ejercicio de las libertades discursivas, especialmente la libertad de
+prensa, expresión y opinión. En tal ocasión, debería establecerse, en su momento,
+estándares claros que guíen la conducta de los Estados Parte, para definir los delicados
+
+18
+límites de esta responsabilidad penal en las raras hipótesis en que una colisión de derechos
+motivada concretamente pueda justificar una respuesta estatal más contundente. A los
+efectos del presente caso, sin embargo, el mandato de la sentencia y los votos
+concurrentes no sólo aportarán una solución adecuada, sino que abrirán una valiosa vía
+de diálogo institucional con el Estado Parte para la mejora de sus prácticas de respeto a
+la Convención, a la que se adhirió, soberanamente, en un ostensible compromiso
+internacional con la preservación de los derechos humanos.
+
+Rodrigo Mudrovitsch
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
+
+19

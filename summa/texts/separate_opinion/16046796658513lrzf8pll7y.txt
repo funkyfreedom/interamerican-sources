@@ -1,0 +1,692 @@
+source: https://summa.cejil.org/api/files/16046796658513lrzf8pll7y.pdf
+record: https://summa.cejil.org/en/entity/i0bwwhkynir
+original_name: Empleados de la Fabrica de Fuegos de Santo Antonio de Jesus. Sentença de 15 de julho de 2020. Voto Perez Manrique.pdf
+language: por
+pages: 13
+---
+VOTO CONCORDANTE DO
+JUIZ RICARDO C. PÉREZ MANRIQUE
+
+CASO EMPREGADOS DA FÁBRICA DE FOGOS DE SANTO ANTÔNIO DE JESUS
+E SEUS FAMILIARES VS. BRASIL
+
+SENTENÇA DE 15 DE JULHO DE 2020
+(Exceções Preliminares, Mérito, Reparações e Custas)
+
+I. Introdução
+
+1. Na Sentença se declara, entre outras, a violação dos artigos 19, 24 e 26 da
+Convenção Americana sobre Direitos Humanos (doravante denominada
+“Convenção”), por se haver comprovado uma situação de discriminação intersecional
+e estrutural que violou direitos humanos de mulheres, adolescentes e crianças de
+uma região do nordeste do Brasil com significativa presença histórica de pessoas
+afrodescendentes em condições de pobreza e vulnerabilidade social.
+
+2. A Corte Interamericana de Direitos Humanos (doravante denominada “Corte
+IDH” ou “Corte”), por meio da sentença, julgou improcedentes as exceções
+preliminares relativas à inadmissibilidade da apresentação do caso, em virtude da
+publicação do Relatório de Admissibilidade e Mérito pela Comissão, à incompetência
+ratione materiae a respeito das supostas violações do direito ao trabalho e à falta de
+esgotamento dos recursos internos, e concluiu que o Estado do Brasil é responsável
+pela violação dos direitos à vida, à integridade pessoal, à igual proteção da lei, à
+proibição de discriminação, ao trabalho, às garantias judiciais e proteção judicial e
+aos direitos da criança.
+
+3. Por meio do presente, coincido com o disposto na Sentença e formulo este
+Voto com o objetivo de: (i) aprofundar a forma pela qual considero que a Corte IDH
+deveria abordar os casos que envolvem violações dos direitos econômicos, sociais,
+culturais e ambientais, com base na universalidade, indivisibilidade, interdependência
+e inter-relação de todos os direitos humanos como fundamento de sua
+justiciabilidade; (ii) expor que a discriminação intersecional e estrutural contra
+mulheres e crianças afrodescendentes e pobres implica um padrão que requer
+especial proteção; e (iii) ressaltar as razões em virtude das quais a obrigação de
+elaborar e executar um programa de desenvolvimento socioeconômico destinado à
+população de Santo Antônio de Jesus, em coordenação com as vítimas e seus
+representantes, como medida de não repetição, deve-se ajustar aos Objetivos de
+Desenvolvimento Sustentável da Agenda 2030 e às recomendações do Fundo das
+Nações Unidas para a Infância (doravante denominado UNICEF) e da Organização
+Internacional do Trabalho (doravante denominada OIT).
+
+II. A questão da justiciabilidade dos direitos econômicos, sociais,
+culturais e ambientais. Competência da Corte IDH
+
+a) A exceção prévia de incompetência ratione materiae
+
+4. O Estado destacou que a Corte IDH não é competente para se pronunciar
+
+1
+sobre a violação do direito ao trabalho, conforme o artigo 26 da Convenção, porque
+os direitos econômicos, sociais, culturais e ambientais não podem ser submetidos ao
+regime de petições individuais (parágrafo 21 da sentença). Por sua vez, a Comissão
+Interamericana de Direitos Humanos (doravante denominada “Comissão”) e os
+representantes solicitaram que a exceção fosse julgada improcedente, uma vez que
+não constitui uma exceção preliminar, tratando-se, antes, de uma questão de mérito
+(parágrafo 22 da sentença).
+
+5. A Corte, ao final, rejeitou a exceção preliminar, na medida em que se trata de
+uma questão que deveria ser abordada no mérito deste assunto, e reafirmou sua
+competência para “conhecer e resolver controvérsias relativas ao artigo 26 da
+Convenção Americana como parte integrante dos direitos enumerados em seu texto,
+a respeito dos quais o artigo 1.1 confere obrigações de respeito e garantia”
+(parágrafo 23 da sentença).
+
+6. Nesse sentido, votei por rejeitar a exceção apresentada, por considerar que
+os argumentos expostos pela Corte IDH no Caso Acevedo Buendía e outros
+(“Demitidos e aposentados da Controladoria”) Vs. Peru1 eram transladáveis à posição
+que se sustenta neste caso. Em especial, compartilho os pressupostos ali expostos
+quanto a que: (1) a Corte “tem o poder inerente a suas atribuições de determinar o
+alcance de sua própria competência (compétence de la compétence)”; (2) quando
+um Estado reconhece a cláusula facultativa da jurisdição obrigatória, estabelecida no
+artigo 62.1 da Convenção, isso implica a admissão estatal do poder da Corte de
+resolver qualquer controvérsia relativa a sua jurisdição; (3) a Corte exerce uma
+jurisdição plena sobre todos os artigos e disposições da Convenção, abrangendo,
+portanto, o artigo 26; (4) caso um Estado seja Parte na Convenção Americana e
+tenha reconhecido a competência contenciosa da Corte, esta é competente para
+decidir se o referido Estado incorreu em uma violação ou descumprimento de algum
+dos direitos reconhecidos na Convenção, inclusive no que concerne ao artigo 26.
+Portanto, coincido com o decidido, no entendimento de que a análise dessa
+controvérsia, ou seja, a determinação sobre a responsabilidade do Estado pelo
+descumprimento do artigo 26 da Convenção, deve ser abordada no capítulo de mérito
+da presente Sentença.
+
+b) A justiciabilidade dos direitos econômicos, sociais, culturais e ambientais:
+antecedentes, o debate na Corte e as diferentes posições. Minha posição
+
+7. A justiciabilidade dos direitos econômicos, sociais, culturais e ambientais foi
+objeto de discussão tanto pela doutrina como na Corte, e existem três posturas a
+esse respeito, tal como mencionei, entre outros, em meu voto concordante à
+sentença de 21 de novembro de 2019 do Caso da Associação Nacional de Demitidos
+e Aposentados da Superintendência Nacional de Administração Tributária (Ancejub-
+Sunat) Vs. Peru.2 A primeira corrente entende que a análise de violações individuais
+dos direitos econômicos, sociais, culturais e ambientais deve ser realizada
+exclusivamente em sua relação com os direitos reconhecidos expressamente pelos
+
+1
+Cf. Caso Acevedo Buendía e outros (“Demitidos e aposentados da Controladoria”) Vs. Peru.
+Exceção Preliminar, Mérito, Reparações e Custas. Sentença de 1o de julho de 2009. Série C No. 198, par.
+16 e 17.
+2
+Cf. Caso Associação Nacional de Demitidos e Aposentados da Superintendência Nacional de
+Administração Tributária (ANCEJUB-SUNAT) Vs. Peru. Exceções Preliminares, Mérito, Reparações e Custas.
+Sentença de 21 de novembro de 2019. Série C No. 394.
+
+2
+artigos 3 a 25 da Convenção, e com base no expressamente permitido pelo Protocolo
+Adicional à Convenção Americana sobre Direitos Humanos em Matéria de Direitos
+Econômicos, Sociais e Culturais (doravante denominado “Protocolo de San
+Salvador”), no artigo 19.6.3 Ao passo que a segunda corrente sustenta que a Corte
+tem competência para conhecer das violações autônomas aos direitos econômicos,
+sociais, culturais e ambientais, com fundamento no artigo 26 da Convenção,
+entendendo-se que seriam justiciáveis de forma individual.4
+
+8. Conforme mencionei em votos concordantes anteriores, e reiterando os
+fundamentos ali expostos,5 me filio a uma postura diversa que denominei “a tese da
+indivisibilidade-simultaneidade”, e que se baseia na universalidade, indivisibilidade,
+interdependência e inter-relação dos direitos humanos, para afirmar a competência
+da Corte para conhecer sobre violações individuais dos direitos econômicos, sociais,
+culturais e ambientais, na convicção de que os Direitos Humanos são
+interdependentes e indivisíveis, de maneira tal que os direitos civis e políticos se
+encontram entrelaçados com os direitos econômicos, sociais, culturais e ambientais.
+Essa interdependência e indivisibilidade permitem que se veja o ser humano de
+maneira integral, como titular pleno de direitos. Deixar de vê-lo assim significa
+fragmentar artificialmente os direitos e a dignidade humana.
+
+9. Similar visão se afirma no Preâmbulo do Protocolo de San Salvador:
+“Considerando a estreita relação que existe entre a vigência dos direitos econômicos,
+sociais e culturais e a dos direitos civis e políticos, porquanto as diferentes categorias
+de direito constituem um todo indissolúvel que encontra sua base no reconhecimento
+da dignidade da pessoa humana, pelo qual exigem uma tutela e promoção
+permanente, com o objetivo de conseguir sua vigência plena, sem que jamais possa
+justificar-se a violação de uns a pretexto da realização de outros”.
+
+10. Dentro dessa visão, o artigo 26 da Convenção funciona como um artigo-
+quadro, entendendo-se que faz alusão de forma geral aos direitos econômicos,
+sociais, culturais e ambientais, cuja leitura e determinação nos remete à Carta da
+
+3
+Cf. Caso "Instituto de Reeducação do Menor" Vs. Paraguai. Exceções Preliminares, Mérito,
+Reparações e Custas. Sentença de 2 de setembro de 2004. Série C No. 112. Ou o Caso Comunidade
+Indígena Yakye Axa Vs. Paraguai. Mérito, Reparações e Custas. Sentença de 17 de junho de 2005. Série
+C No. 125. Para mencionar dois exemplos, assim como no Caso Gonzales Lluy e outros Vs. Equador.
+Exceções Preliminares, Mérito, Reparações e Custas. Sentença de 1o de setembro de 2015. Série C No.
+298.
+4
+Cf. Caso Lagos del Campo Vs. Peru. Exceções Preliminares, Mérito, Reparações e Custas.
+Sentença de 31 de agosto de 2017. Série C No. 340, par. 142 e 154; Caso dos Trabalhadores Demitidos
+da Petroperu e outros Vs. Peru. Exceções Preliminares, Mérito, Reparações e Custas. Sentença de 23 de
+novembro de 2017. Série C No. 344, par. 192; Caso San Miguel Sosa e outras Vs. Venezuela. Mérito,
+Reparações e Custas. Sentença de 8 de fevereiro de 2018. Série C No. 348, par. 220; Caso Poblete Vilches
+e outros Vs. Chile. Mérito, Reparações e Custas. Sentença de 8 de março de 2018. Série C No. 349, par.
+100; Caso Cuscul Pivaral e outros Vs. Guatemala. Exceção Preliminar, Mérito, Reparações e Custas.
+Sentença de 23 de agosto de 2018. Série C No. 359, par. 75 a 97; Caso Muelle Flores Vs. Peru. Exceções
+Preliminares, Mérito, Reparações e Custas. Sentença de 6 de março de 2019. Série C No. 375, par. 34 a
+37; Caso Associação Nacional de Demitidos e Aposentados da Superintendência Nacional de Administração
+Tributária (ANCEJUB-SUNAT) Vs. Peru. Exceções Preliminares, Mérito, Reparações e Custas. Sentença de
+21 de novembro de 2019. Série C No. 394, par. 33 a 34; Caso Hernández Vs. Argentina. Exceção Preliminar,
+Mérito, Reparações e Custas. Sentença de 22 de novembro de 2019. Série C No. 395, par. 62; e Caso
+Comunidades Indígenas Membros da Associação Lhaka Honhat (Nossa Terra) Vs. Argentina. Mérito,
+Reparações e Custas. Sentença de 6 de fevereiro de 2020. Série C No. 400, par. 195.
+5
+Cf. Voto favorável à sentença de 21 de novembro de 2019 do Caso Associação Nacional de
+Demitidos e Aposentados da Superintendência Nacional de Administração Tributária (Ancejub-Sunat) Vs.
+Peru e à sentença de 22 de novembro de 2019 do Caso Hernández Vs. Argentina, Caso Comunidades
+Indígenas Membros da Associação Lhaka Honhat (Nossa Terra) Vs. Argentina.
+
+3
+OEA. Em segundo lugar, o Protocolo de San Salvador individualiza e dá conteúdo aos
+direitos econômicos, sociais, culturais e ambientais, explicitando que são justiciáveis
+por meio de petições individuais perante a Corte os casos relacionados a direitos
+sindicais e educação (art. 19.6). Menciona-se no Protocolo que é de grande
+importância que esses (direitos) sejam reafirmados, desenvolvidos, aperfeiçoados e
+protegidos (ver Preâmbulo). Finalmente, há um conjunto de instrumentos do corpus
+juris interamericano que também faz referência aos DESCA.
+
+11. Por outro lado, já sublinhei a importância do artigo 4 do Protocolo de San
+Salvador quanto à não admissão de restrições dos DESCA. O artigo 4 do Protocolo
+de San Salvador dispõe que: “não se poderá restringir ou limitar qualquer dos direitos
+reconhecidos ou vigentes num Estado em virtude de sua legislação interna ou de
+convenções internacionais, sob pretexto de que este Protocolo não os reconhece ou
+os reconhece em menor grau”. Em aplicação das disposições do Protocolo, foi criado
+o Mecanismo de Monitoramento do Grupo de Trabalho do Protocolo de San Salvador,
+que se encarrega de definir os indicadores que devem ser incluídos nos relatórios dos
+Estados Partes e monitorar o cumprimento das obrigações do Protocolo.
+
+12. No meu modo de ver, pelo exposto e seus antecedentes, é mister concluir que
+não é admissível restringir o acesso à justiça interamericana a respeito das alegadas
+violações de direitos econômicos, sociais, culturais e ambientais. Seria, inclusive,
+contrário ao princípio da interpretação pro persona dos Direitos Humanos, previsto
+no artigo 29 da Convenção, a ele servindo como ferramenta hermenêutica em
+perspectiva sistêmica do Sistema Interamericano de Proteção dos Direitos Humanos.
+
+13. Observei também que o Protocolo de San Salvador, ao mesmo tempo que
+avançou no conteúdo dos direitos econômicos, sociais e culturais, prescreve
+expressamente a utilização do sistema de petições individuais por meio do artigo 19,
+parágrafo 6, a respeito dos direitos ao trabalho e à educação. Nesses casos, portanto,
+nenhum esforço argumentativo é necessário, uma vez que sua competência tem
+origem no texto do tratado.
+
+14. Do mesmo modo, cumpre levar em conta que a parte II da Convenção
+salienta, no artigo 44, que: “Qualquer pessoa ou grupo de pessoas (…) pode
+apresentar à Comissão petições que contenham denúncias ou queixas de violação
+desta Convenção por um Estado Parte”. Por sua vez, o artigo 48 destaca que: “A
+Comissão, ao receber uma petição ou comunicação na qual se alegue a violação de
+qualquer dos direitos consagrados nesta Convenção, procederá da seguinte maneira
+…”. Igualmente, o artigo 62, 3, da Convenção estabelece que: “A Corte tem
+competência para conhecer de qualquer caso relativo à interpretação e aplicação das
+disposições desta Convenção que lhe seja submetido…” (grifo do autor).
+
+15. Da análise dos artigos acima, surge que: (1) os direitos civis, políticos,
+econômicos, sociais, culturais e ambientais podem ser levados ao conhecimento de
+ambos os órgãos de proteção; (2) a Comissão e a Corte IDH podem ter competência
+sobre os casos apresentados a esse respeito; (3) não se fazem distinções entre
+direitos civis, políticos, sociais, culturais e ambientais, no que diz respeito a sua
+proteção; e (4) pretender que os órgãos de proteção interamericanos só possam
+conhecer dos direitos civis e políticos seria contrário às notas de universalidade,
+indivisibilidade, interdependência e inter-relação dos direitos humanos, o que
+
+4
+implicaria uma fragmentação da proteção internacional da pessoa, que iria em direto
+detrimento da dignidade humana, fundamento e fim dos direitos humanos.
+
+16. Por ocasião da explosão na Fábrica de Fogos de Artifício que se resolve nesta
+sentença, a Corte foi chamada a intervir, pela violação tanto de direitos civis e
+políticos, como do direito ao trabalho. Na posição que sustento, as violações a cada
+um desses direitos são justiciáveis em função dos princípios de universalidade,
+interdependência, indivisibilidade e inter-relação de todos os Direitos Humanos.
+
+17. É assim que, mediante uma interpretação harmônica dos instrumentos
+americanos, a Corte, considerando a interdependência e indivisibilidade dos direitos
+civis e políticos, por um lado, e dos econômicos, sociais, culturais e ambientais pelo
+outro, pode se pronunciar a respeito das violações de uns e outros. De modo que um
+mesmo fato, por ação ou omissão, pode, simultaneamente, significar a violação de
+um direito civil e político e de um direito econômico, social, cultural e ambiental, o
+que ocorreu no presente caso, pela existência de um padrão de discriminação
+intersecional e estrutural característico da região.
+
+18. Como consequência do Resolutivo 6 da sentença: “O Estado é responsável
+pela violação dos direitos da criança, à igual proteção da lei, à proibição de
+discriminação e ao trabalho, constantes dos artigos 19, 24 e 26, em relação ao artigo
+1.1 da Convenção Americana sobre Direitos Humanos, em prejuízo das sessenta
+pessoas falecidas e das seis sobreviventes da explosão da fábrica de fogos de Santo
+Antônio de Jesus […]”.
+
+19. Compartilho o disposto, na medida em que dele decorre que existe uma
+violação conjunta e simultânea dos direitos: à proteção especial da infância, no caso
+das crianças, inclusive uma não nascida no momento da explosão, estabelecido no
+artigo 19 da Convenção; à igualdade (art. 24 da Convenção), em virtude de um
+padrão estrutural discriminatório com forte incidência da situação de pobreza, do
+gênero, da idade e da origem étnica das vítimas; e do direito ao trabalho, porquanto
+não se respeitou ou garantiu o direito a condições equitativas e satisfatórias que
+garantam a segurança, a saúde e a higiene no trabalho, conforme o art. 26 da
+Convenção.
+
+20. Essa violação conjunta e indivisível de direitos é, a meu critério, no caso, o
+fundamento da competência da Corte Interamericana de Direitos Humanos.
+
+21. Isso porque, quanto a minha posição, os direitos civis e políticos violados são
+indivisíveis com relação ao direito ao trabalho, pois as violações dos direitos
+reconhecidos nos artigos 19 e 24 da Convenção Americana estão relacionadas
+diretamente à violação do direito ao trabalho e são inseparáveis da violação desse
+direito. As condições deploráveis e inconvencionais de trabalho foram possíveis, no
+caso das crianças, por não haver se tornado efetiva a obrigação de proteção especial
+e respeito de todas as vítimas diretas da violação do direito de igualdade, na medida
+em que estavam submetidas a situações especialmente discriminatórias, num
+contexto de pobreza generalizada.
+
+5
+ III. Existência de um padrão de discriminação intersecional
+
+a) O conceito de intersecionalidade no Sistema Interamericano de Direitos
+Humanos
+
+22. Entendo a intersecionalidade como a confluência numa mesma pessoa ou
+grupo de pessoas, como vítimas de discriminação, da violação de diferentes tipos de
+direitos. A confluência de múltiplas discriminações, no meu entender, potencializa o
+efeito devastador na dignidade humana das pessoas que as sofrem, e provoca
+violação de direitos mais intensa e diversa do que quando se configuram a respeito
+de um só direito.
+
+23. A primeira a abordar o conceito de intersecionalidade foi Kimberle Crenshaw,
+ao sugerir que as mulheres afrodescendentes sofrem uma dupla discriminação,
+devido ao racismo e ao gênero. Razão pela qual, em comparação com uma mulher
+branca ou com um homem afrodescendente, sua situação pode ser similar ou
+diferente e de maior vulnerabilidade.6 Também desenvolveu a importância de seu
+significado no momento de criar e avaliar políticas para evitar um tratamento
+centrado na aceitação do fator de discriminação predominante que invisibiliza a
+interseção de fatores de discriminação.7
+
+24. O conceito de intersecionalidade permite à Corte, como elemento
+hermenêutico, a determinação de pessoas ou grupos que sofrem discriminação e a
+análise das causas dessa situação. Esta sentença procede à apreciação do fenômeno,
+e a adequada intelecção de sua gravidade e a análise das causas e efeitos a respeito
+das pessoas ajudam a Corte a resolver o mérito dos casos submetidos a sua
+consideração e, ao mesmo tempo, oferece a perspectiva necessária para determinar
+reparações que consistem, entre outras, na preceituação de medidas de não
+repetição adequadas, mediante a imposição aos Estados de condutas voltadas para
+superar a discriminação e a violação de direitos.
+
+25. A Corte IDH utilizou pela primeira vez o conceito de “intersecionalidade” na
+análise da discriminação sofrida por uma menina, no acesso à educação, no Caso
+Gonzales Lluy e outros Vs. Equador.8 Afirma-se que, no caso, “incidiram de forma
+intersecional diversos fatores de vulnerabilidade e risco de discriminação, associados
+a sua condição de menina, mulher, pessoa em situação de pobreza e pessoa com
+HIV. A discriminação que viveu Talía não somente foi ocasionada por diversos fatores,
+senão derivou em uma forma específica de discriminação que resultou da interseção
+desses fatores, quer dizer, se algum dos ditos fatores não houvessem existido, a
+discriminação teria tido uma natureza diferente. De fato, a pobreza impactou no
+acesso inicial a um atendimento em saúde, que não foi de qualidade e que, pelo
+contrário, gerou o contágio por HIV. A situação de pobreza impactou também nas
+dificuldades para encontrar um melhor acesso ao sistema educativo e ter uma
+moradia digna”.9
+
+6
+Cf. Kimberle Crenshaw, «Demarginalizing the Intersection of Race and Sex: A Black Feminist
+Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics», University of Chicago Legal
+Forum 1, n.o 8, 1989, p. 149. Disponível em:
+https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=1052&context=uclf.
+7
+Cf. Kimberle Crenshaw, supra, p 152.
+8
+Cf. Caso Gonzales Lluy e outros Vs. Equador. Exceções Preliminares, Mérito, Reparações e Custas.
+Sentença de 1o de setembro de 2015. Série C No. 298.
+9
+Cf. Caso Gonzales Lluy e outros Vs. Equador, supra, par. 290.
+
+6
+26. Por sua vez, a Comissão, em uma análise sobre a pobreza,10 define o impacto
+diferenciado da pobreza como fator de vulnerabilidade que se agrava e aumenta
+quando se soma às vulnerabilidades de determinados grupos populacionais, como as
+mulheres, as crianças e os adolescentes.
+
+27. No âmbito do sistema universal de proteção de direitos humanos, além do
+mencionado pela sentença, o Alto Comissariado das Nações Unidas para os Direitos
+Humanos, em seu Relatório de 2017 ao Conselho de Direitos Humanos, expôs os
+efeitos das formas múltiplas e intersecionais de discriminação e violência no contexto
+do racismo, da discriminação racial, da xenofobia e das formas conexas de
+intolerância, enfatizando as mulheres e as meninas.11 Expõe também a necessidade
+de oferecer uma proteção específica e adaptada às mulheres e às meninas,
+enfatizando especialmente o dano a direitos pela exclusão socioeconômica e pela
+pobreza.
+
+28. Especificamente em relação ao direito ao trabalho, o Alto Comissariado das
+Nações Unidas para os Direitos Humanos dispõe que “A discriminação intersecional
+afeta profundamente as mulheres em sua busca de emprego ou no local de trabalho.
+Durante o processo de contratação ou no entorno de trabalho, podem aflorar as
+crenças estereotipadas, sutis ou explícitas, que professam seus empregadores,
+companheiros de trabalho ou sócios comerciais”.12
+
+29. No mesmo sentido, a Relatora Especial sobre a Pobreza Extrema e os Direitos
+Humanos sugere que “a quantidade, a intensidade e o peso do trabalho assistencial
+não remunerado aumentam com a pobreza e a exclusão social, ao passo que a
+situação costuma ser pior para as mulheres que sofrem discriminação e exclusão
+social por outros motivos, como a origem étnica, a raça, a cor, a saúde ou o estado
+civil”.13
+
+30. Por sua vez, o Tribunal Europeu de Direitos Humanos relaciona características
+assumidas como definidoras de um grupo em situação de vulnerabilidade à violação
+de direitos sofrida, por exemplo, a determinação do conteúdo essencial de um direito
+difere quando se trata de ciganos,14 ou pessoas privadas de liberdade,15 ou menores
+não acompanhados.16 Nesse sentido, também este tribunal utilizou o conceito de
+
+10
+Cf. CIDH, Relatório sobre pobreza e direitos humanos nas Américas, OEA/Ser.L/V/II.164, 7 de
+setembro de 2017.
+11
+Cf. Conselho de Direitos Humanos, Efeitos das formas múltiplas e intersecionais de discriminação
+e violência no contexto do racismo, da discriminação racial, da xenofobia e das formas conexas de
+intolerância sobre o pleno desfrute pelas mulheres e pelas meninas de todos os direitos humanos, Relatório
+do Alto Comissariado das Nações Unidas para os Direitos Humanos, 21 de abril de 2017, UN Doc.
+A/HRC/35/10.
+12
+Conselho de Direitos Humanos, Efeitos das formas múltiplas e intersecionais de discriminação e
+violência no contexto do racismo, da discriminação racial, da xenofobia e das formas conexas de
+intolerância sobre o pleno desfrute pelas mulheres e pelas meninas de todos os direitos humanos, supra,
+par. 16.
+13
+Assembleia Geral das Nações Unidas, A extrema pobreza e os direitos humanos, Relatório
+apresentado pela Relatora Especial sobre a Pobreza Extrema e os Direitos Humanos, 9 de agosto de 2013,
+UN Doc. A/68/293, par. 14 e 18. Citado em: Conselho de Direitos Humanos, Efeitos das formas múltiplas
+e intersecionais de discriminação e violência no contexto do racismo, da discriminação racial, da xenofobia
+e das formas conexas de intolerância sobre o pleno desfrute pelas mulheres e pelas meninas de todos os
+direitos humanos, supra, par. 17.
+14
+Cf. TEDH, Caso Buckley Vs. Reino Unido, No. 20348/92, sentença de 29 de setembro de 1996.
+15
+Cf. TEDH, Caso Salman Vs. Turquia, No. 21986/93, sentença de 27 de junho de 2000; e Caso
+Algür Vs. Turquia, No. 32574/96, sentença de 22 de outubro de 2002.
+16
+Cf. TEDH, Caso Mubilanzila Mayeka e Kaniki Mitunga Vs. Bélgica, No. 13178/03, sentença de 12
+de outubro de 2006.
+
+7
+“vulnerabilidade específica” ao considerar que “os Órgãos Jurisdicionais internos não
+levaram em conta a vulnerabilidade específica da demandante, inerente a sua
+condição de mulher africana exercendo a prostituição”.17 Com base no conceito de
+“vulnerabilidade específica” da demandante, que era uma mulher africana que
+oferecia serviços sexuais na rua, é possível analisar a interseção de fatores como
+raça, gênero e situação sóciolaboral.
+
+31. A intersecionalidade como ferramenta útil para a interpretação dos direitos
+humanos como interdependentes, inter-relacionados e indivisíveis foi proposta
+porque permite o estudo de diferentes fatores de opressão e violação. 18 No caso, é
+viável a análise dos diferentes fatores de vulnerabilidade que apresentam um perfil
+próprio, mas ao mesmo tempo interagem de maneira intersecional com os demais.
+
+b) A discriminação intersecional como padrão na região que deve ser levado
+especialmente em conta no caso
+
+32. A Comissão expôs em diferentes oportunidades que a intersecionalidade afeta
+especialmente as mulheres na região, no que diz respeito a seus direitos econômicos,
+sociais e culturais.19 Nesse sentido, no “Relatório sobre pobreza e direitos humanos
+nas Américas”, alegou que “As mulheres se veem afetadas em maior medida pela
+pobreza e se encontram em particular desvantagem no exercício tanto de seus
+direitos civis e políticos como econômicos, sociais e culturais”. 20 No estudo temático
+sobre “Diretrizes para a elaboração de indicadores de progresso em matéria de
+direitos econômicos, sociais e culturais”, a Comissão reconheceu o caráter imediato
+da obrigação de não discriminar e de garantir a igualdade no exercício dos direitos
+econômicos, sociais e culturais, e identificou as mulheres como uma população
+historicamente discriminada e excluída no exercício desses direitos. Em meados de
+2014, viviam na América Latina 612 milhões de pessoas, e as mulheres
+representavam mais da metade dessa população: 310 milhões eram mulheres e 302
+milhões, homens. Nesse ano se projetava que “28% da população regional vivia em
+situação de pobreza por renda e 12% em situação de indigência. Na população nessa
+condição, encontram-se em maior medida crianças em idade produtiva, indígenas e
+afrodescendentes”.21
+
+33. A respeito do trabalho infantil e sua proibição, a sentença afirma: “179. A CDC
+dispõe, no artigo 32, o direito da criança de ser protegida da exploração econômica
+e de trabalhos perigosos que possam interferir em sua educação ou afetar sua saúde
+ou desenvolvimento.22 Essa obrigação coincide com o estabelecido no texto da
+
+17
+TEDH, Caso B.S. Vs. Espanha, No. 47159/08, sentença de 24 de julho de 2012, par. 71.
+18
+Cf. Andrea Catalina Zota-Bernal, «Incorporação da análise intersecional nas sentenças da Corte
+IDH sobre grupos vulneráveis, sua articulação com a interdependência e a indivisibilidade dos direitos
+humanos», Eunomia. Revista em Cultura da Legalidade, 2015. Disponível em: https://e-
+revistas.uc3m.es/index.php/EUNOM/article/view/2803/1534.
+19
+Cf. CIDH, Diretrizes para a elaboração de indicadores de progresso em matéria de direitos
+econômicos, sociais e culturais, OEA/Ser.L/V/II.132, 19 de julho de 2008, par. 56 e ss.
+20
+Cf. CIDH, Relatório sobre pobreza e direitos humanos nas Américas, supra, par. 304.
+21
+Cf. CIDH, Relatório sobre pobreza e direitos humanos nas Américas, supra, par. 305.
+22
+Com relação a esse assunto, o Comitê dos Direitos da Criança reconheceu que o trabalho de
+menores de idade em setores informais da economia é especialmente perigoso para o gozo de seus
+direitos, e que as crianças que trabalham em espaços ocultos de trabalho informal enfrentam a
+“precariedade laboral; uma remuneração escassa, irregular ou, inclusive, nula; riscos à saúde; falta de
+seguridade social; restrições à liberdade de associação; e uma proteção inadequada contra a discriminação
+e a violência ou a exploração”. Comitê dos Direitos da Criança, Observação Geral No. 16: As obrigações
+do Estado em relação ao impacto do setor empresarial nos direitos da criança, UN Doc. CRC/C/GC/16, 17
+
+8
+Constituição do Brasil que proíbe, no artigo 7 o, o trabalho noturno, perigoso ou
+insalubre dos menores de dezoito anos e o trabalho de menores de 16 anos, salvo
+na condição de aprendiz (supra par. 102). No mesmo sentido, a CLT proíbe o trabalho
+noturno, perigoso ou insalubre aos menores de 18 anos e qualquer trabalho aos
+menores de dezesseis, salvo na condição de aprendiz, entre quatorze e dezesseis
+anos.23 Finalmente, além das disposições mencionadas, o Estatuto da Criança e do
+Adolescente proíbe qualquer trabalho para crianças menores de 14 anos 24 e veda o
+trabalho perigoso, insalubre ou penoso a adolescentes. 25”
+
+34. O perito Doutor Miguel Cillero Bruñol cita as observações formuladas pelo
+Comitê dos Direitos da Criança sobre o Brasil, e também se refere à informação
+prestada pelo UNICEF a respeito do trabalho infantil, que é um fenômeno de alta
+incidência no Brasil, e que “a maioria das vítimas são crianças negras que vivem em
+zonas urbanas e que geralmente realizam trabalho remunerado”, sendo também
+significativa a “proporção de meninas que trabalham no serviço doméstico”. Nesse
+sentido, o perito conclui que “o trabalho infantil constitui no Brasil uma situação
+estrutural de violação de direitos das crianças e adolescentes”.26 Como se viu, essas
+crianças executavam um trabalho proibido como uma das piores formas de trabalho
+infantil pela Convenção 182 da OIT e pela própria legislação interna do Brasil.
+
+35. A Corte IDH, no Caso Trabalhadores da Fazenda Brasil Verde Vs. Brasil, se
+aproximou da identificação de elementos que possam constituir um padrão coletivo
+frente a uma discriminação estrutural, alegando que se deveria levar em
+consideração se se trata de: “(i) um grupo ou grupos de pessoas com características
+imutáveis ou imodificáveis pela própria vontade da pessoa ou que estão relacionados
+a fatores históricos de práticas discriminatórias, podendo ser este grupo de pessoas
+uma minoria ou maioria; (ii) que estes grupos se encontravam em uma situação
+sistemática e histórica de exclusão, marginalização ou subordinação que os impedia
+de ter acesso a condições básicas de desenvolvimento humano; (iii) que a situação
+de exclusão, marginalização ou subordinação se concentra em uma região geográfica
+determinada ou pode também ser generalizada em todo o território de um Estado e,
+em alguns casos, pode ser intergeracional; e (iv) que as pessoas pertencentes a
+estes grupos, sem importar a intenção da norma, a neutralidade ou a menção
+expressa de alguma distinção ou restrição explícita baseada nos enunciados e
+interpretações do artigo 1.1 da Convenção Americana, são vítimas de discriminação
+indireta ou de discriminação de facto, em virtude da conduta do Estado ou da
+aplicação de medidas ou ações por ele implementadas.”27
+
+36. Levando em conta o exposto, é que afirmo que a discriminação intersecional
+que sofreram as mulheres e as crianças do caso, em razão da pobreza, da raça e do
+gênero, constituiu uma violação de direitos em cascata, quanto às condições em que
+trabalhavam no local da explosão. Um padrão que aumentou as desvantagens e as
+violações no evento da Fábrica de Fogos. Esse padrão de discriminação intersecional
+
+de abril de 2013, par. 35.
+23
+Cf. Consolidação das Leis do Trabalho, supra, artigo 611-B, XXIII.
+24
+Cf. Estatuto da Criança e do Adolescente, supra, artigo 60.
+25
+Cf. Estatuto da Criança e do Adolescente, supra, artigo 67, II.
+26
+Cf. Laudo pericial apresentado à Corte IDH por Miguel Cillero Bruñol (expediente de mérito, folhas
+911 a 943).
+27
+Caso Trabalhadores da Fazenda Brasil Verde Vs. Brasil. Exceções Preliminares, Mérito, Reparações
+e Custas. Sentença de 20 de outubro de 2016. Série C No. 318, par. 80.
+
+9
+exige especial atenção para prevenir e evitar no futuro a desproteção e a violação de
+direitos das quais já eram vítimas as mulheres e as crianças da Fábrica de Fogos
+antes da explosão.
+
+37. No caso, as mulheres, por sua própria condição e por pertencer a
+determinadas áreas, somente obtinham trabalho fabricando fogos de artifício, e eram
+o único sustento da família. Deviam levar com elas os filhos, para melhorar a renda,
+de modo a poder manter o núcleo familiar. As crianças se viam privadas de seus
+direitos, em virtude da situação das mães. Todas essas vulnerabilidades agiam
+conjuntamente, potencializando, por sua intersecionalidade, a especial situação de
+desamparo ante a renúncia do Estado a cumprir sua função de respeito e,
+basicamente, de garantia dos direitos humanos dessas pessoas. Nesse sentido, no
+parágrafo 197 da Sentença, são descritos os padrões de discriminação estrutural e
+intersecional.
+
+38. Estamos frente a uma situação de pobreza estrutural de mulheres e meninas
+afrodescendentes, em alguns casos, inclusive, grávidas, e que não dispunham de
+alternativa econômica senão aceitar um trabalho perigoso, em condições de
+exploração. O salário por esse trabalho era miserável, a ponto de as mulheres
+levarem os filhos para aumentar o número de estalos de salão fabricados, como
+forma de aumentar a retribuição. A confluência desses fatores e a existência desse
+padrão de discriminação intersecional levaram a que as mulheres e crianças vítimas
+não tivessem alternativa senão trabalhar ali.
+
+39. As vítimas sofreram uma discriminação estrutural, em virtude de pertencer a
+setores historicamente marginalizados – cuja origem está vinculada ao fenômeno da
+escravidão –, que se manteve no tempo, à margem dos avanços normativos que
+nunca tiveram efetividade real. Além disso, sofreram a discriminação intersecional
+produzida por pertencer a categorias de discriminação elencadas pela Convenção
+Americana: etnia, gênero, idade, pertencimento social e outras que confluíram em
+um feixe de violações a seus direitos.
+
+40. A existência de padrões de conduta em relação a determinadas situações de
+vulnerabilidade já foi mencionada no Caso González e outras (“Campo Algodonero”)
+vs. México,28 onde se comprovou a existência de um padrão sistemático de violência
+e discriminação contra mulheres da Cidade de Juárez. No mesmo sentido se
+pronunciou a Comissão Interamericana de Direitos Humanos no relatório do Caso
+Maria da Penha.29
+
+41. A experiência das mulheres, em geral, não se funde em um só eixo de
+subordinação, mas defronta uma interação de diversos fatores e sistemas de
+subordinação que fazem com que a experiência particular não seja equivalente à que
+se experimentaria com base em um só dos fatores.
+
+42. A existência de padrões de discriminação intersecional contra mulheres e
+meninas pobres em diferentes zonas da região30 é um problema que exige especial
+
+28
+Cf. Caso Gonzales e outras (“Campo Algodonero”) Vs. México. Exceção Preliminar, Mérito,
+Reparações e Custas. Sentença de 16 de novembro de 2009. Série C No. 205, par. 132.
+29
+Cf. CIDH, Relatório N° 54/01. Caso 12.051. Maria da Penha Maia Fernandes. Brasil. 16 de abril
+de 2001.
+30
+Cf. Comitê da América Latina e do Caribe para a Defesa dos Direitos das Mulheres – CLADEM,
+
+10
+proteção estatal. No presente caso, as vítimas pertenciam a um grupo em especial
+situação de vulnerabilidade; a privação de direitos e a intersecionalidade acentuavam
+os deveres de respeito e garantia a cargo do Estado (art. 1.1 da Convenção). No
+entanto, o Estado não adotou medidas destinadas a garantir o exercício do direito a
+condições de trabalho equitativas e satisfatórias sem discriminação, ou a existência
+de uma alternativa de trabalho diferente da fabricação de fogos de artifício (tal como
+se deduz dos parágrafos 198 e 289 da sentença).
+
+IV. Medida de não repetição vinculada à intersecionalidade da
+violação de direitos verificada
+
+43. A obrigação positiva do Estado, ante a verificação de um padrão de
+discriminação intersecional e estrutural como o descrito, consiste no
+desenvolvimento de linhas de ação, mediante a elaboração de políticas sistemáticas
+que atuem sobre as origens e causas de sua existência.
+
+44. Nesse sentido, em 2015, o Comitê dos Direitos da Criança, das Nações Unidas,
+constatou a necessidade da abordagem das causas fundamentais da evasão escolar
+das crianças que vivem em zonas urbanas marginalizadas, em especial, as crianças
+afrobrasileiras, incluindo-se a pobreza, a violência familiar, o trabalho infantil e a
+gravidez na adolescência, e da elaboração de uma estratégia integral para abordar o
+problema. Observa-se que as medidas adotadas devem incluir o apoio às
+adolescentes grávidas e às mães adolescentes para que continuem sua educação.31
+
+45. Desse modo, considero fundamental que nos aprofundemos na medida de não
+repetição vinculada à intersecionalidade de violações constatada para a consideração
+do padrão estrutural de discriminação comprovado em relação a mulheres, crianças
+e adolescentes.
+
+46. Neste voto, enfatizo especialmente a Agenda 2030 e os Objetivos de
+Desenvolvimento Sustentável, cuja principal finalidade é “não deixar ninguém para
+trás”. A Agenda 2030 responde ao “enfoque de direitos nas políticas e estratégias de
+desenvolvimento”, cujo conteúdo é reconhecer que o desenvolvimento é um direito
+das pessoas, exigível frente a seus governos, e que as políticas de desenvolvimento
+devem ser fundamentadas nos direitos humanos. Os Direitos Humanos constituem
+um elemento essencial na formulação das políticas e estratégias de desenvolvimento.
+
+47. Afirma-se no item 35 da Declaração que precede os objetivos: “O
+desenvolvimento sustentável não pode ser realizado sem paz e segurança; e paz e
+segurança estarão em risco sem o desenvolvimento sustentável. A nova Agenda
+reconhece a necessidade de construir sociedades pacíficas, justas e inclusivas que
+ofereçam igualdade de acesso à justiça e que são baseadas no respeito aos direitos
+humanos (incluindo o direito ao desenvolvimento), em um efetivo Estado de
+Direito e uma boa governança em todos os níveis e em instituições transparentes,
+eficazes e responsáveis […]” (destaques do autor).
+
+48. Essa relação entre direitos humanos e desenvolvimento sustentável se torna
+
+Padrões de Violência contra as Mulheres na América Latina e no Caribe. Relatório apresentado à Relatora
+da ONU sobre Violência contra a Mulher, suas Causas e Consequências, Rashida Manjoo, 2014.
+31
+Cf. Comitê dos Direitos da Criança, Observações Finais ao Brasil, CRC/C/BRA/CO/2-4, 30 de
+outubro de 2015.
+
+11
+efetiva nos ODS 2030 como o roteiro resultante do consenso internacional para que
+as pessoas superem situações de violação de seus direitos como as provadas na
+sentença. O Objetivo 16 é a expressão que recolhe essa relação, promovendo o
+Estado de Direito em âmbito nacional e global (1.3), criando instituições eficazes,
+responsáveis e transparentes (16.6), assegurando o acesso público à informação e
+protegendo as liberdades fundamentais (16.10), promovendo e fazendo cumprir leis
+e políticas não discriminatórias para o desenvolvimento sustentável (16.b).
+
+49. A situação do presente caso se vincula especialmente aos objetivos número 1
+“acabar com a pobreza em todas as suas formas”, 5 “igualdade de gênero”, 8
+“crescimento econômico [...] e trabalho decente”, 10 “redução das desigualdades” e
+16 “paz, justiça e instituições sólidas”.
+
+50. Recomenda-se ao Estado que recorra a organizações especializadas do
+Sistema Universal de Proteção dos Direitos Humanos, como a OIT e o UNICEF, para
+a realização de inspeções sistemáticas, assessoramento e assistência técnica que
+seja de utilidade (parágrafo 287 da Sentença).
+
+51. As violações de direitos comprovadas neste caso exigem que o Estado atue
+com máxima diligência em seus deveres de garantir e respeitar os direitos humanos
+violados (art. 1.1. da Convenção) e que adote as medidas oriundas desta sentença,
+solicitando a cooperação internacional adequada para seu cumprimento.
+
+V. Conclusão
+
+52. O Tribunal não deve perder de vista que sua função primária é conhecer sobre
+casos que exijam a interpretação e aplicação dos dispositivos da Convenção quando
+lhe sejam submetidos, com o objetivo de decidir se existiu uma violação a um direito
+ou liberdade protegido, e dispor que se garanta ao lesado o gozo de sua liberdade ou
+direito infringido. Nesse sentido, a Corte tem uma vocação de fazer justiça em casos
+concretos dentro dos limites previstos pelo direito dos tratados. Mas também tem
+uma função de contribuir para que se realizem os objetivos da Convenção, e isso
+implica atender aos problemas que afligem nossas sociedades. É importante
+considerar que a legitimidade do Tribunal se fundamenta na solidez de seus
+argumentos, e em seu apego ao Direito e na prudência de suas sentenças.
+
+53. A jurisprudência da Corte, por conseguinte, busca a reparação estrutural; com
+este voto, busca-se contribuir para essa linha. Conforme os três pontos expressados,
+o que ressalto de minha posição é que a situação da explosão da Fábrica de Fogos e
+suas consequências têm um nexo direto com o fenômeno estrutural e intersecional
+de discriminação que sofrem as mulheres, as crianças e os adolescentes pobres e
+afrodescendentes de Santo Antônio de Jesus, que responde a um padrão histórico do
+ponto de vista social, econômico e cultural. Isso implica que ser criança ou mulher,
+afrodescendente e pobre conflui em uma discriminação estrutural e intersecional que
+tem como consequência e efeito que devam recorrer a trabalhos em condições
+ilegítimas do ponto de vista do direito internacional dos direitos humanos, com as
+terríveis consequências de perda de vidas e graves danos à integridade física e
+psíquica das vítimas, como no presente caso.
+
+12
+ Ricardo C. Pérez Manrique
+Juiz
+
+Pablo Saavedra Alessandri
+Secretário
+
+13

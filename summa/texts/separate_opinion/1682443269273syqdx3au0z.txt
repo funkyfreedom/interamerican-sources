@@ -1,0 +1,727 @@
+source: https://summa.cejil.org/api/files/1682443269273syqdx3au0z.pdf
+record: https://summa.cejil.org/en/entity/u59kg48bpw
+original_name: Aguinaga Aillón. Sentencia de 30 de enero de 2023. Voto Ferrer Mac Gregor y Mudrovitsch.pdf
+language: spa
+pages: 13
+---
+VOTO CONCURRENTE Y PARCIALMENTE DISIDENTE DE LOS JUECES
+EDUARDO FERRER MAC-GREGOR POISOT
+Y RODRIGO MUDROVITSCH
+
+CASO AGUINAGA AILLÓN VS. ECUADOR
+
+SENTENCIA DE 30 DE ENERO DE 2023
+(Fondo, Reparaciones y Costas)
+
+I. INTRODUCCIÓN
+
+1. El presente caso se enmarca en un contexto de “cese masivo de jueces” de
+las tres Altas Cortes de Ecuador ocurrido en noviembre y diciembre de 2004. En
+efecto, en 14 días fueron destituidos los juzgadores de la Corte Suprema de Justicia,
+del Tribunal Constitucional y del Tribunal Supremo Electoral (en adelante “TSE”), sin
+posibilidad de acceder a un recurso efectivo, lo cual tuvo una afectación relevante
+para la faceta institucional de la independencia judicial y su relación con la
+democracia, así como con el Estado de Derecho.
+
+2. La Sentencia en el caso Aguinaga Aillón Vs. Ecuador (en adelante “la
+Sentencia”) 1, —cuyos hechos y contexto se relacionan con dos sentencias emitidas
+hace una década 2—, constituye un importante aporte a la línea jurisprudencial en
+materia de independencia judicial. La Sentencia se suma a la aproximación seguida
+por la Corte Interamericana de Derechos Humanos (en adelante “la Corte IDH” o “el
+Tribunal Interamericano”) en la amplia jurisprudencia en materia de independencia
+judicial desarrollada en casos emblemáticos como el caso del Tribunal Constitucional
+Vs. Perú (2001) y que ha sido reiterada y fortalecida durante más de 20 años 3.
+
+1
+Cfr. Aguinaga Aillón Vs. Ecuador. Fondo, Reparaciones y Costas. Sentencia de 30 de enero de 2023.
+2
+Caso de la Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 23 de agosto de 2013. Serie C No. 266; y Caso del Tribunal
+Constitucional (Camba Campos y otros) Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 28 de agosto de 2013. Serie C No. 268.
+3
+Cfr. Caso del Tribunal Constitucional Vs. Perú. Fondo, Reparaciones y Costas. Sentencia de 31 de
+enero de 2001. Serie C No., párrs. 73 a 75; Caso Palamara Iribarne Vs. Chile. Fondo, Reparaciones y
+Costas. Sentencia de 22 de noviembre de 2005. Serie C No. 135, párrs. 145 y 156; Caso Apitz Barbera y
+otros (“Corte Primera de lo Contencioso Administrativo”) Vs. Venezuela. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 5 de agosto de 2008. Serie C No. 182, párrs. 43 a 45, 84 y 138;
+Caso Reverón Trujillo Vs. Venezuela. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de
+30 de junio de 2009. Serie C No. 197, párrs. 67, 68, 70 a 81; Caso Chocrón Chocrón Vs. Venezuela.
+Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 1 de julio de 2011. Serie C No. 227,
+párrs. 97 a 100; Caso Atala Riffo y niñas Vs. Chile. Fondo, Reparaciones y Costas. Sentencia de 24 de
+febrero de 2012. Serie C No. 239, párr. 186; Caso de la Corte Suprema de Justicia (Quintana Coello y
+otros) Vs. Ecuador. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 23 de agosto de
+2013. Serie C No. 266, párrs. 144 a 154; Caso del Tribunal Constitucional (Camba Campos y otros) Vs.
+Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 28 de agosto de 2013.
+Serie C No. 268, párrs. 188 a 198; Caso Argüelles y otros Vs. Argentina. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 20 de noviembre de 2014. Serie C No. 288, párr. 147; Caso López
+Lone y otros Vs. Honduras. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 5 de octubre
+de 2015. Serie C No. 302, párrs. 190 a 199; Caso Valencia Hinojosa
+3. Este caso aborda, por primera vez, la destitución de un juez desde la
+perspectiva del derecho al trabajo, en su dimensión a la estabilidad laboral, protegido
+por el artículo 26 de la Convención Americana sobre Derechos Humanos (en adelante
+“la Convención”). La Corte IDH reitera que para los operadores de justicia también
+es necesario que se les dote de “estabilidad laboral” como garantía diferenciada y
+reforzada de la independencia judicial, cuyo contenido es distinto de la garantía de
+“estabilidad/permanencia en el cargo” (art. 23.1.c de la Convención 4). Como lo
+hemos expresado en otra ocasión, cada derecho tiene su propio ámbito de protección,
+lo que permite su incidencia simultánea y no excluyente, bajo una concepción global
+e integral de la protección de la persona humana 5.
+
+4. Concurrimos con lo decidido en la Sentencia, en la que se declara al Estado
+responsable por la violación a los derechos a las garantías judiciales y protección
+judicial, derechos políticos y derecho al trabajo, contenidos en los artículos 8, 23, 25
+y 26 de la Convención, en relación con la obligación estatal de respeto a los derechos
+prevista en el artículo 1 del mismo instrumento. La Sentencia, sin embargo, omite
+abordar las consecuencias jurídicas que un acto de destitución —groseramente
+arbitrario a la luz del contexto específico del cese masivo de los jueces de las Tres
+Altas Cortes—, tiene desde el artículo 9 de la Convención, lo cual estimamos debilita
+el análisis del caso concreto.
+
+5. La mayoría sostuvo que “debido al tipo de afectación a la separación de
+poderes y la arbitrariedad de la actuación del Congreso Nacional, no es necesario
+entrar en un análisis detallado de los alegatos de las partes respecto a si la decisión
+de cese constituyó un acto de naturaleza sancionatorio”; por lo que no examinó “el
+eventual alcance que hubiera tenido el principio de legalidad previsto en el artículo 9
+de la Convención” 6. Contrariamente a lo anterior, a nuestro juicio, la Corte IDH debió
+haber entrado al análisis de lo argumentado y pedido tanto por la Comisión
+Interamericana como por los representantes de la víctima, y declarar la violación al
+principio de legalidad, en tanto el acto por el cual el Congreso cesó de su cargo a la
+víctima como integrante del TSE, se realizó fuera del marco constitucional y legal,
+imponiendo una “sanción de facto”. En efecto, el Congreso actuó a través de un
+
+y otra Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 29 de
+noviembre de 2016. Serie C No. 327, párr. 105; Caso Acosta y otros Vs. Nicaragua. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de marzo de 2017. Serie C No. 334, párr.
+171; Caso San Miguel Sosa y otras Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 8 de
+febrero de 2018. Serie C No. 348, párr. 207; Caso Colindres Schonenberg Vs. El Salvador. Fondo,
+Reparaciones y Costas. Sentencia de 4 de febrero de 2019. Serie C No. 373, párrs. 68 y 69; Caso Villaseñor
+Velarde y otros Vs. Guatemala. Fondo, Reparaciones y Costas. Sentencia de 5 de febrero de 2019. Serie
+C No. 374, párrs. 75, 83 y 84; Caso Rico Vs. Argentina. Excepción Preliminar y Fondo. Sentencia de 2 de
+septiembre de 2019. Serie C No. 383, párrs. 54, 55 y 56; Caso Urrutia Laubreaux Vs. Chile. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de agosto de 2020. Serie C No. 409, párrs.
+104 a 110; Caso Cordero Bernal Vs. Perú. Excepción Preliminar y Fondo. Sentencia de 16 de febrero de
+2021. Serie C No. 421, párrs. 71 y 72; Caso Ríos Avalos y otro Vs. Paraguay. Fondo, Reparaciones y
+Costas. Sentencia de 19 de agosto de 2021. Serie C No. 429, párr. 85; Caso Cuya Lavy y otros Vs. Perú.
+Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 28 de septiembre de 2021. Serie
+C No. 438, párr. 123, y Caso Nissen Pessolani Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de
+21 de noviembre de 2022. Serie C No. 477, párr. 57.
+4
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 89.
+5
+Cfr. Nuestro Voto razonado conjunto en el caso Benites Cabrera y Otros Vs. Perú. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 4 de octubre de 2022. Serie C No. 465, párrs.
+33-43.
+6
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 89.
+
+2
+procedimiento ad hoc, no previsto en la Constitución y legislación ecuatoriana para
+destituir a la víctima.
+
+6. El carácter sancionatorio de la destitución se advierte claramente de los
+hechos y el contexto del caso, en tanto que en realidad lo que motivó el cese masivo
+de los jueces de las tres Altas Cortes fueron los “acuerdos políticos” entre el entonces
+presidente de la República, Lucio Gutiérrez (debido a que los partidos de oposición
+preparaban un enjuiciamiento político por el delito de peculado) y la mayoría
+parlamentaria controlada por el Partido Roldosista Ecuatoriano, cuyo líder era el ex
+Presidente de la República, Abdalá Bucaram Ortíz. Lo anterior claramente refleja,
+como lo expresa la Sentencia, “la existencia de un interés en anular los juicios penales
+que llevaba a cabo la Corte Suprema en contra del expresidente Bucaram” 7. Y ello
+explica palmariamente lo que realmente motivó la destitución de los jueces de las
+tres Altas Cortes y el nombramiento de otros juzgadores (prácticamente de manera
+inmediata), con la finalidad de cooptar institucionalmente a la cúpula de la judicatura.
+
+7. Por las anteriores consideraciones estimamos oportuno, en términos del
+artículo 66.2 de la Convención Americana 8, acompañar a la Sentencia el presente
+voto concurrente, con la finalidad de destacar varios aspectos relacionados con la
+dimensión esencialmente democrática de la independencia judicial, particularmente
+relevante cuando se trata de un tribunal electoral, así como expresar nuestro
+respetuoso disenso con la mayoría por no haber entrado al análisis de los argumentos
+de la Comisión Interamericana y de los representantes de la víctima respecto de la
+violación al principio de legalidad, contenido en el artículo 9 de la Convención.
+
+8. En ese sentido y para una mayor claridad, el presente voto (II) explica el
+contexto en que se desarrollan los hechos del presente caso, cuyo abordaje resulta
+relevante para entender las consecuencias jurídicas de los actos y omisiones del
+Estado que afectaron los derechos del señor Carlos Julio Aguinaga Aillón, como
+integrante del Tribunal Supremo Electoral (párrs. 9-13); (III) destaca los aspectos
+centrales de los criterios sostenidos por la Corte IDH en materia de independencia
+judicial, los cuales cobran especial relevancia cuando se trata de un tribunal electoral,
+por su vinculación intrínseca con el sistema democrático y el ejercicio de los derechos
+políticos (párrs. 14-20); (IV) aborda la importancia y novedad que el caso representa
+respecto a la vulneración del derecho al trabajo en casos de destitución arbitraria de
+jueces (párrs. 21-25); (V) expresa nuestro respetuoso disenso sobre la ausencia de
+análisis respecto de la violación al principio de legalidad, explícitamente invocado y
+solicitado por la Comisión Interamericana y los Representantes de la víctima (párrs.
+26-41); y finalmente, (VI) presenta una breve conclusión a la luz de lo expuesto
+(párr. 42-46).
+
+II. CONTEXTO
+
+9. Para entender adecuadamente los alcances de las violaciones a los derechos
+humanos en el presente caso es necesario referirnos a las circunstancias en que
+ocurrieron.
+
+7
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párrs. 37 y 84.
+8
+El artículo 66.2 de la Convención Americana establece: “[s]i el fallo no expresare en todo o en
+parte la opinión unánime de los jueces, cualquiera de éstos tendrá derecho a que se agregue al fallo su
+opinión disidente o individual”. Asimismo, véanse los artículos 24.3 del Estatuto y 32.1 a), 65.2 y 67.4
+del Reglamento, ambos de la Corte IDH.
+
+3
+10. Los hechos del caso concreto, específicamente el cese del señor Aguinaga
+Aillón como vocal del Tribunal Supremo Electoral (en adelante, “TSE”), se encuadran
+dentro del contexto de cese de los integrantes de las altas cortes en Ecuador, ocurrido
+en el 2004, en un ambiente de clara inestabilidad política. Este contexto, que ya
+había sido abordado por el Tribunal Interamericano en los casos de la Corte Suprema
+de Justicia (Quintana Coello y otros) Vs. Ecuador, y del Tribunal Constitucional
+(Camba Campos y otros) Vs. Ecuador, fue reiterado en el presente caso 9. En efecto,
+en los casos antes señalados, la Corte IDH advirtió cómo entre los años de 1996 y
+2007 se desempeñaron siete Presidentes de la República, de los cuales ninguno pudo
+terminar su mandato de cuatro años. Esta inestabilidad también alcanzó al Poder
+Judicial, el cual “en algunos momentos [fue] intervenid[o] desde el poder político, de
+forma que ‘[e]n Ecuador, la independencia de la Corte Suprema de Justicia ha sido
+comprometida, y la institución instrumentalizada a lo largo de la historia” 10.
+
+11. Además —y de manera fundamental— el cese del señor Aguinaga Aillón se
+encuentra precedido por el enjuiciamiento político por el delito de peculado que
+preparaban los partidos de oposición en el Congreso Nacional. Para contrarrestar este
+enjuiciamiento, el gobierno logró construir una mayoría parlamentaria con otros
+partidos. Uno de los líderes de estos partidos buscaba la anulación de varios juicios
+penales que se tramitaban en la Corte Suprema de Justicia en contra de un
+expresidente que, con motivo de estos juicios, se encontraba prófugo en Panamá 11.
+Este acuerdo parlamentario, dirigido por actores dentro del Poder Ejecutivo y
+Legislativo en Ecuador, es el antecedente a la reorganización del Poder Judicial
+impulsada por el gobierno del entonces Presidente Lucio Gutiérrez, el cual derivó en
+la adopción de las Resoluciones del Congreso Nacional que cesaron en sus cargos a
+los juzgadores del TSE, de la Corte Suprema de Justicia y del Tribunal Constitucional,
+y nombraron sustitutos casi de forma inmediata. En ese sentido, la Corte IDH señaló
+en la Sentencia lo siguiente:
+
+84. De los hechos que fueron reseñados en el capítulo VI de la presente
+Sentencia, el Tribunal resalta que estos denotan que en el momento en que
+ocurrió la cesación de los vocales, Ecuador se encontraba en una situación
+política de inestabilidad, que había implicado la remoción de varios Presidentes
+y la modificación en sucesivas oportunidades de la Constitución con el fin de
+afrontar la crisis política. Asimismo, la unión del gobierno de turno con el
+partido político que lideraba el expresidente Bucaram muestra indicios sobre
+cuáles habrían podido ser los motivos o propósitos para querer separar a los
+magistrados de la Corte Suprema y los vocales del Tribunal Constitucional,
+particularmente, la existencia de un interés en anular los juicios penales que
+llevaba a cabo la Corte Suprema en contra del expresidente Bucaram.
+
+85. La Corte recuerda que en el término de 14 días se destituyó no solo a los
+vocales del TSE, sino también a los integrantes de la Corte Suprema y del
+Tribunal Constitucional, lo cual constituyó un actuar intempestivo totalmente
+inaceptable. Todos estos hechos constituyeron una afectación a la
+
+9
+Cfr. Caso Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 42 a 62;
+Caso del Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador, supra, párrs. 43-48, y Caso
+Aguinaga Aillón Vs. Ecuador, supra, párrs. 32 a 34 y 38.
+10
+Cfr. Caso Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 40; Caso
+del Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador, supra, párr. 41; y Caso Aguinaga Aillón
+Vs. Ecuador, supra, párr. 33.
+11
+Cfr. Caso Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 64, y Caso
+del Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador, supra, párr. 55, y Caso Aguinaga Aillón
+Vs. Ecuador, supra, párr. 38.
+
+4
+ independencia judicial. Ello permite, por lo menos, concluir que en ese
+momento en Ecuador había un clima de inestabilidad institucional que afectaba
+a importantes instituciones del Estado. Asimismo, que los vocales se
+encontraban impedidos para hacer uso del recurso de amparo frente a las
+decisiones que el Congreso pudiera tomar en contra de ellos. La Corte resalta
+que estos elementos permiten afirmar que es inaceptable un cese masivo y
+arbitrario de jueces por el impacto negativo que ello tiene en la independencia
+judicial en su faceta institucional 12.
+
+12. De lo antes descrito resulta claro que la destitución del señor Aguinaga Aillón,
+mediante la Resolución No. 25-160 del Congreso, ocurrió en el marco de una evidente
+actuación del Congreso en un clima políticamente contaminado por los juicios penales
+que eran llevados a cabo en contra de distintos personajes de la vida política en
+Ecuador. Estos juicios, por supuesto, serían resueltos por el Poder Judicial.
+
+13. Es por esta razón que, como mencionamos en párrafos anteriores, la
+destitución del señor Aguinaga Aillón, y, en general, el proceso de reforma llevado a
+cabo en el año 2004, se debe contextualizar para tener una mejor explicación de las
+motivaciones que derivaron en la destitución de los vocales y magistrados de las altas
+cortes. Entender las motivaciones detrás de los actos de las instancias que cesan o
+destituyen jueces resulta un factor que no puede ser dejado de lado para tener una
+comprensión adecuada del problema que se aborda. En general, la Sentencia realiza
+este análisis para calificar la afectación a la independencia judicial; sin embargo,
+como veremos más adelante, omite un aspecto del análisis que requería una
+apreciación diferenciada, debido a la naturaleza sancionatoria de la Resolución del
+Congreso por la cual cesó a la víctima de su cargo como vocal del TSE.
+
+III. LA INDEPENDENCIA JUDICIAL
+
+14. La Sentencia reafirma la jurisprudencia de la Corte IDH respecto a la
+importancia de la independencia judicial como “uno de los pilares básicos de las
+garantías del debido proceso”, que se encuentra protegida por el artículo 8.1 de la
+Convención en su doble faceta: la institucional, que implica una protección al Poder
+Judicial, como sistema, contra interferencias indebidas; y la individual, esto es la
+protección de los juezas y jueces en lo particular.
+
+15. La Sentencia reitera que la afectación arbitraria de la permanencia de juezas
+y jueces en sus cargos constituye una vulneración al artículo 8.1 de la Convención, y
+que de la independencia judicial se derivan garantías específicas para su protección,
+que incluyen las siguientes: (i) el derecho a un proceso adecuado de nombramiento;
+(ii) la estabilidad e inamovilidad en el cargo, y (iii) el derecho a ser protegidos contra
+presiones externas 13. Es sobre esta base que cabe destacar el estándar normativo
+que la Corte ha desarrollado para proteger la estabilidad e inamovilidad en el cargo,
+y que es reiterado en el caso:
+
+En cuanto a la garantía de estabilidad e inamovilidad en el cargo de dichas
+autoridades, el Tribunal ha considerado que implica, a su vez, lo siguiente: (i)
+que la separación del cargo debe obedecer exclusivamente a causales
+permitidas, ya sea por medio de un proceso que cumpla con las garantías
+
+12
+Cfr. Caso Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 174; y
+Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador, supra, párr. 211, y Caso Aguinaga Aillón
+Vs. Ecuador, supra, párrs. 84 y 85.
+13
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 63.
+
+5
+ judiciales o porque se ha cumplido el término o período del mandato; (ii) que
+las juezas y los jueces solo pueden ser destituidos por faltas de disciplina
+graves o incompetencia, y (iii) que todo proceso seguido contra juezas y
+jueces debe resolverse de acuerdo con las normas de comportamiento judicial
+establecidas y mediante procedimientos justos, objetivos e imparciales, según
+la Constitución o la ley. Ello deviene imperativo, en tanto la libre remoción de
+las autoridades judiciales fomenta la duda objetiva sobre la posibilidad efectiva
+que tienen de ejercer sus funciones sin temor a represalias 14.
+
+16. En este marco conceptual es importante resaltar que la Sentencia reitera la
+relación entre la protección de la independencia judicial y la preservación de otros
+valores fundamentales en el cuerpo político, como lo es la democracia. En efecto, la
+Sentencia señala que la protección de los jueces se constituye como un elemento
+fundamental de la democracia, en la medida que es el Poder Judicial quien se erige
+como garante de los derechos humanos frente a los abusos del poder. De ahí que
+salvaguardar la independencia del Poder Judicial es también una forma de garantizar
+la protección de los derechos humanos de las personas. De esta forma, la protección
+de la independencia del poder judicial frente a interferencias de otros poderes, y la
+protección de los jueces en lo particular ante destituciones arbitrarias o presiones,
+resultan prerrequisitos para la eficacia de los demás derechos que reconoce y protege
+la Convención 15.
+
+17. Asimismo, la Sentencia señala que la protección de la independencia judicial
+es fundamental para la eficacia de todos los derechos, pero adquiere un matiz
+especial en materia electoral. Es decir, la garantía de la independencia judicial de
+juezas y jueces que resuelven cuestiones electorales tiene una intrínseca relación con
+la vigencia de la democracia. La Sentencia establece que la protección de los
+tribunales electorales —y por lo tanto de sus jueces— resulta relevante para la
+democracia, pues estos tribunales son parte integral de la columna vertebral del
+sistema electoral, y además es en esta vía judicial que se dirimen las controversias
+a las leyes electorales. Por esta razón, la posibilidad de que los jueces electorales
+actúen libres de interferencias para dirimir conflictos electorales resulta un
+componente para la plena vigencia de los derechos políticos, los cuales incluyen el
+derecho a la efectiva participación en la dirección de los asuntos públicos, votar y ser
+elegido, y tener acceso en condiciones generales de igualdad a las funciones
+públicas 16.
+
+18. Este último punto es importante resaltarlo, pues la Corte IDH estableció en la
+Sentencia que precisamente por la importancia que tiene para la democracia, el
+mecanismo de selección y remoción de jueces electorales debe ser coherente con los
+principios de un sistema democrático y en ese sentido la protección de sus derechos
+debe ser reforzada. La anterior afirmación se sustenta en los criterios de
+independencia judicial que fueron mencionados con anterioridad, pero también parte
+de una observación sobre los retos actuales que enfrentan las democracias en nuestra
+región. En efecto, hemos observado cómo en distintos países ha habido intentos por
+debilitar o cooptar a las instituciones encargadas de la organización de las elecciones,
+o bien de afectar la independencia de los órganos judiciales especializados para
+resolver controversias en materia electoral. Por esta razón, en definitiva, proteger la
+integridad de los tribunales electorales como sistema, y de los jueces electorales
+
+14
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 64.
+15
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párrs. 65-66.
+16
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 70.
+
+6
+como individuos, constituye un aspecto fundamental para la defensa de la vigencia
+de la democracia y de la eficacia de los derechos políticos 17.
+
+19. En ese sentido, y sobre la base de las anteriores consideraciones, la Sentencia
+concluye adecuadamente que el cese del señor Aguinaga Aillón, mediante la
+Resolución No. 25-160, la cual fue realizada por el Congreso Nacional al margen de
+sus facultades constitucionales, constituyó una afectación a la independencia judicial
+en tanto no respetó las garantías establecidas en el artículo 8.1 de la Convención.
+
+20. En este aspecto, como se señaló en la Sentencia, el Congreso Nacional tenía
+la atribución constitucional de proceder mediante juicio político en contra de los
+vocales del TSE en determinadas causales que también estaban establecidas en la
+Constitución. Sin embargo, el cese de los vocales del TSE fue realizado por una
+supuesta ilegalidad en su proceso de nombramiento, el cual ocurrió alrededor de dos
+años antes de la Resolución No. 25-160. De ahí que la Corte concluyera que el cese
+del señor Aguinaga Aillón violó el artículo 8.1 de la Convención, y en consecuencia
+también la garantía de estabilidad e inamovilidad de la cual goza en virtud del
+principio de independencia judicial 18.
+
+IV. LA VIOLACIÓN AL DERECHO AL TRABAJO
+
+21. La Sentencia también aborda, por primera ocasión, la vulneración al derecho
+al trabajo que ocurre cuando un juez es destituido de manera arbitraria de su cargo,
+como ocurrió en el caso del señor Aguinaga Aillón. De esta forma, este caso se suma
+a la línea jurisprudencial en materia de protección a los derechos laborales que fue
+iniciada por la Corte IDH en el caso Lagos del Campo Vs. Perú 19. En efecto, la
+Sentencia reitera que el derecho al trabajo se encuentra protegido por el artículo 26
+de la Convención, y que tal derecho protege la estabilidad laboral 20. En relación con
+la estabilidad laboral, la Corte IDH recordó que es un derecho que otorga protección
+al trabajador a fin de que la separación del empleo se realice bajo causas justificadas,
+“lo que implica que el empleador acredite las razones suficientes para ello con las
+debidas garantías, y frente a lo cual el trabajador pueda recurrir tal decisión ante las
+autoridades internas, quienes deberán verificar que las causales imputadas no sean
+arbitrarias o contrarias a derecho” 21.
+
+22. Los juzgadores, al desempeñar funciones de operadores de justicia, requieren
+gozar de estabilidad laboral como condición elemental y reforzada de su
+independencia para el cumplimiento de sus funciones. Este criterio resulta relevante
+por dos razones: por un lado, reafirma el estándar desarrollado en el caso Nissen
+Pessolani Vs. Paraguay 22, en el cual se vincula la independencia para un fiscal en el
+ejercicio de sus funciones con la protección de la estabilidad laboral; y, en segundo
+lugar, y en línea con lo anterior, se establece que el cese de un juez a través de un
+procedimiento arbitrario también vulnera el derecho al trabajo.
+
+17
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 71.
+18
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 88.
+19
+Cfr. Caso Lagos del Campo Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2017. Serie C No. 340, párr. 143.
+20
+Cfr. Aguinaga Aillón Vs. Ecuador, supra, párr. 97.
+21
+Cfr. Aguinaga Aillón Vs. Ecuador, supra, párr. 99.
+22
+Cfr. Caso Nissen Pessolani Vs. Paraguay supra, párr. 103.
+
+7
+23. Esta apreciación constituye un reconocimiento respecto de la especificidad que
+gozan los derechos laborales para los funcionarios públicos, incluidos aquellos que
+ocupen altos cargos. Por esta razón, la declaración de violación del derecho a la
+estabilidad laboral del señor Aguinaga Aillón ante la evidente arbitrariedad de su cese
+constituye un aporte en la jurisprudencia interamericana y demuestra la interrelación
+que existe entre los distintos derechos humanos que protege la Convención
+Americana.
+
+24. Tal y como lo hemos expresado en otro caso reciente 23, la dimensión global e
+integral de los derechos desde la Convención Americana, supone analizar los hechos
+a través de la incidencia simultánea de los artículos respectivos, bajo el presupuesto
+de que la hermenéutica más adecuada de la Convención Americana es la que la toma
+en su integridad, sin invocar nunca un derecho humano en detrimento de los demás.
+Así, en aquella oportunidad, al distinguir los ámbitos de protección de estos derechos,
+señalamos que la estabilidad en el cargo desde la perspectiva del artículo 23.1.c del
+Pacto de San José, deviene del hecho per se de ser funcionario público; mientras que
+la estabilidad laboral, desde la perspectiva del artículo 26 del mismo tratado, se funda
+en la esencia de “ser trabajador”, con independencia de si pertenece a la rama pública
+o privada. Claramente un funcionario público es un trabajador, pero no todo
+trabajador es un funcionario público; por ello, entendemos que existe una doble
+protección, desde los artículos 23.1.c (derechos políticos) y 26 (derecho al trabajo),
+en el caso de trabajadores en el ejercicio de la función pública víctimas de ceses
+arbitrarios.
+
+25. De ahí que, en este caso, no solo se declara la violación de los derechos
+relativos al acceso a las funciones públicas en condiciones generales de igualdad,
+previstos en el artículo 23.1.c de la Convención (debido a que esta tiene su relación
+con la garantía de “estabilidad e inamovilidad del cargo”), sino también de la
+“estabilidad laboral” como parte del derecho al trabajo de los juzgadores, protegido
+por el 26 de la Convención.
+
+V. NUESTRO DISENSO: AUSENCIA DE VIOLACIÓN AL PRINCIPIO DE
+LEGALIDAD
+
+26. Por otro lado, a pesar de sus virtudes, consideramos que la Sentencia es omisa
+respecto de un punto central: la violación al principio de legalidad. Tanto la Comisión,
+como los representantes de la víctima, alegaron que el Estado violó el artículo 9 de
+la Convención al imponer una sanción al señor Aguinaga Aillón al momento de cesarlo
+del cargo y ello sin una causal previamente establecida sin que la normatividad
+ecuatoriana lo previera. En ese sentido, la Comisión Interamericana argumentó que
+“el carácter sancionatorio de este acto del Estado, y la consecuente determinación
+de las garantías aplicables no se deriva, como en otros casos, del carácter formal del
+proceso” 24.
+
+27. La posición de la Comisión Interamericana no resulta extraña, toda vez que
+el propio Estado reconoció en el caso Corte Suprema de Justicia (Quintana Coello y
+otros), que la destitución de los magistrados de la Corte Suprema de Justicia había
+
+23
+Cfr. Voto razonado conjunto de los jueces Eduardo Ferrer Mac-Gregor Poisot y Rodrigo Mudrovitsch,
+en el caso Benites Cabrera y Otros Vs. Perú, supra, párrs. 7 y 33.
+24
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 47.
+
+8
+sido realizada sin haber contado con una causal de destitución y en un procedimiento
+ad hoc. En aquella oportunidad, el Estado ecuatoriano señaló lo siguiente:
+
+Respecto al reconocimiento sobre la violación del artículo 9 de la Convención
+en razón de que la ley ecuatoriana no establecía una causal determinada
+para la separación de los cargos de los magistrados “lo que mediante la
+resolución del Congreso Nacional pudo entenderse como procedimiento ad-
+hoc de carácter sancionatorio”, el Tribunal considera que dicho allanamiento
+no da respuesta a varios de los argumentos presentados por la Comisión y
+los representantes al respecto (infra párrs. 127 y 128). Por ejemplo, los
+representantes aludieron a la existencia de un procedimiento para sancionar
+a los magistrados de la Corte Suprema y señalaron que las causales de
+sanción eran muy amplias e indeterminadas […] 25 (subrayado nuestro).
+
+28. En los referidos casos Quintana Coello y Camba Campos, el Estado reconoció
+su responsabilidad internacional respecto a la violación del artículo 9 de la Convención
+Americana relacionada con el cese de los juzgadores. En el segundo de los casos
+mencionados (Camba Campos), el Estado aceptó su responsabilidad internacional por
+la violación de dicho dispositivo “en virtud de que no se contó con una causal
+determinada en la ley para la separación de los cargos de las presuntas víctimas”. El
+Estado precisó que “si bien es cierto el Congreso Nacional podía efectuar un análisis
+constitucional y legal, éste debía contener mecanismos claros para someter a revisión
+la duración y estabilidad de los cargos de los ex vocales del Tribunal Constitucional,
+la falta de certeza legal respecto de las causales de separación de los ex magistrados
+le impone al Estado reconocer su responsabilidad internacional al respecto” 26
+(subrayado nuestro).
+
+29. En el presente caso relativo a la destitución de la víctima como vocal del TSE,
+la mayoría consideró que, dada la falta de competencia del Congreso Nacional para
+cesar en el cargo al señor Aguinaga Aillón, no era necesario analizar si la decisión del
+cese del señor Aguinaga Aillón constituyó un acto sancionatorio a la luz del artículo
+9 de la Convención 27. Es en este punto que consideramos que la mayoría omitió un
+aspecto central del caso al no analizar si se trató de una sanción —como de hecho
+fue— y realizar un análisis de sus consecuencias. En ese sentido, la omisión de la
+mayoría debilitó el análisis jurídico de las violaciones ocurridas en perjuicio del señor
+Aguinaga Aillón, la cual fue resultado, a nuestro juicio, de una decisión sancionatoria
+y abiertamente contraria por parte del Congreso Nacional a las garantías reforzadas
+que brinda la Convención a favor de los operadores de justicia.
+
+30. En efecto, contrario al análisis de la Sentencia, consideramos que era preciso
+tener en cuenta que, si bien la decisión del Congreso Nacional no constituyó una
+sanción penal, ni una sanción administrativa per se, el cese de los vocales del TSE se
+produjo dentro de un contexto político convulso que tenía el objetivo de alterar la
+integración de los órganos decisores de mayor jerarquía dentro del Tribunal
+Constitucional, la Corte Suprema de Justicia y el Tribunal Supremo Electoral, con la
+finalidad de favorecer los intereses de grupos políticos y evitar el enjuiciamiento del
+entonces Presidente de la República y teniendo en cuenta que existían procesos
+penales pendientes en la Suprema Corte respecto de un expresidente, y en los cuales
+eventualmente las Altas Cortes adoptarían una decisión.
+
+25
+Cfr. Caso Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 21.
+26
+Cfr. Caso del Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador, supra, párr. 14.
+27
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 89.
+
+9
+31. En ese sentido, nos parece claro que el cese del señor Aguinaga Aillón, así
+como del resto de magistrados y vocales cesados de las Altas Cortes constituyó, en
+el plano material, una sanción encubierta que impactó la esfera laboral, económica y
+personal de los cesados. En consecuencia, consideramos, tal como lo hicieron la
+Comisión y los representantes, y como lo reconoció el Estado en los dos casos
+anteriores (casos Quintana Coello y Camba Campos), que el acto legislativo por
+medio del cual fue cesado el señor Aguinaga Aillón tuvo naturaleza sancionatoria, y
+en esa medida constituyó una expresión del poder punitivo del Estado que debió
+analizarse de conformidad con lo establecido en el artículo 9 de la Convención;
+teniendo en cuenta que a la luz de la jurisprudencia de este Tribunal, dicho precepto
+no solo aplica en materia penal, sino también en procesos y procedimientos
+sancionatorios 28.
+
+32. Cabe recordar que, para fundamentar la aplicabilidad del artículo 9 a los
+procedimientos de naturaleza administrativa o disciplinaria, desde el caso Baena
+Ricardo vs. Panamá, la Corte IDH se ha referido a la similitud de sus efectos sobre
+los derechos de los acusados, en la medida en que ambos "implican menoscabo,
+privación o alteración de los derechos de las personas". En este caso, no cabe duda
+de que el proceso ad hoc llevado a cabo contra la víctima no sólo tenía como finalidad
+restringir sus derechos, sino que efectivamente logró ese propósito al promover la
+destitución del señor Aguinaga Aillón, por lo que los estándares de legalidad
+derivados del citado dispositivo convencional son plenamente aplicables al caso
+objeto de análisis.
+
+33. En la propia Sentencia, siguiendo los dos casos anteriores de hace una década,
+se reconoce que “la unión del gobierno de turno con el partido político que lideraba
+el expresidente Bucaram muestra indicios sobre cuáles habrían podido ser los
+motivos o propósitos para querer separar a los magistrados de la Corte Suprema y
+los vocales del Tribunal Constitucional, particularmente, la existencia de un interés
+en anular los juicios penales que llevaba a cabo la Corte Suprema en contra del
+expresidente Bucaram 29.
+
+34. Como se expresó en la sentencia en el caso Quinta Coello y otros, cuyo
+contexto es el mismo del presente caso, “la resolución en virtud de la cual se acordó
+el cese de los magistrados fue el resultado de una alianza política, la cual tenía como
+fin crear una Corte afín a la mayoría política existente en dicho momento e impedir
+procesos penales contra el Presidente en funciones y un ex presidente” 30. Lo anterior
+fue determinante en aquel caso para que el Tribunal Interamericano concluyera que
+existió un “abuso de poder” como una característica más del tipo de violación a la
+faceta institucional de la independencia judicial.
+
+35. Además, en el referido caso Quintana Coello y Otros, el propio Estado
+reconoce la violación del artículo 9 de la Convención Americana, al considerar que la
+actuación del Congreso Nacional “pudo entenderse como procedimiento ad-hoc de
+
+28
+Cfr. Caso Baena Ricardo y otros (“270 trabajadores vs. Panamá”). Fondo, Reparaciones y Costas.
+Sentencia de 2 de febrero de 2001. Serie C No. 72, párr. 106.
+29
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 84; Caso Corte Suprema de Justicia (Quintana
+Coello y otros) Vs. Ecuador, párr. 174, y Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador,
+párr. 211.
+30
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 177.
+
+10
+carácter sancionatorio” 31.
+
+36. De esta manera, estimamos que la Corte IDH debió pronunciarse sobre lo
+alegado y expresamente pedido por la Comisión Interamericana y los representantes
+de la víctima respecto de la violación al artículo 9 de la Convención, dada la gravedad
+de los hechos y atendiendo a las motivaciones reales que originaron el cese de los
+integrantes de las Altas Cortes en Ecuador al momento de los hechos. No debe pasar
+inadvertido que en la propia Sentencia se reconoce “un actuar intempestivo
+totalmente inaceptable” por parte del Congreso Nacional y que dados los hechos “es
+inaceptable un cese masivo y arbitrario de jueces por el impacto negativo que ello
+tiene en la independencia judicial en su faceta institucional” 32.
+
+37. Así, teniendo como punto de partida que el acto de cese fue materialmente
+sancionatorio, la Sentencia debió señalar que la Resolución No. 25-160 no estableció
+la existencia de causales por las cuales fueron cesados los vocales del TSE, sino que
+fueron cesados por la supuesta ilegalidad de su nombramiento realizado casi dos
+años antes. La Constitución Política de 1998 otorgaba competencia al Congreso
+Nacional para remover de su cargo a los vocales del TSE por medio de un juicio
+político, o por fiscalización, pero no por la ilegalidad del proceso de nombramiento.
+Lo anterior implicó que los vocales fueron cesados en aplicación de causales y
+procedimientos distintos a aquellos establecidos en la ley, lo que debió ser analizado
+a la luz del principio de legalidad.
+
+38. En efecto, el artículo 9 de la Convención Americana establece que “[n]adie
+puede ser condenado por acciones u omisiones que en el momento de cometerse no
+fueran delictivos según el derecho aplicable” y que no es posible “imponer pena más
+grave que la aplicable en el momento de la comisión del delito”. La Corte IDH ha
+interpretado que estos mandatos son aplicables no sólo al ámbito penal, sino que su
+alcance se extiende en materia sancionatoria administrativa 33. Por analogía también
+se puede extender el criterio antes señalado a procedimientos sancionatorios de
+facto, como al que fue sometido el señor Aguinaga Aillón.
+
+39. Así, era necesario abordar y analizar la verdadera motivación que originó la
+destitución de la víctima 34, y si al tener una motivación sancionatoria este
+procedimiento podría considerarse como “un procedimiento sancionatorio de facto”,
+
+31
+Cfr. Caso de la Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 13.
+32
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 85.
+33
+Cfr. Caso Baena Ricardo y otros Vs. Panamá, supra, párr. 106, y Caso Urrutia Laubreaux Vs. Chile.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de agosto de 2020. Serie C No.
+409, párr. 129.
+34
+Al respecto, la Corte IDH ya ha analizado, con base al contexto y “la desviación de poder”, las
+intenciones reales de ciertos actos de autoridad y cómo estas intenciones lesionan derechos protegidos
+por la Convención Americana. Mutatis mutandis, Caso Granier y otros (Radio Caracas Televisión) Vs.
+Venezuela. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 22 de junio de 2015.
+Serie C No. 293, párr. 189 y Caso San Miguel Sosa y otras Vs. Venezuela. Fondo, Reparaciones y Costas.
+Sentencia de 8 de febrero de 2018. Serie C No. 348, párr. 122. En el voto concurrente del juez Eduardo
+Ferrer Mac-Gregor, emitido en el caso Quintana Coello y otros se indicó que: “[l]a desviación de poder
+implica una extralimitación en una función asignada a un agente estatal. Se trata de una figura que exige
+que la autoridad tenga la facultad o competencia para tomar la decisión respectiva […]”. En igual sentido,
+pueden verse las consideraciones emitidas sobre la desviación de poder y los motivos reales que originaron
+las violaciones, en aquel caso, en el voto emitido del juez Eduardo Ferrer Mac-Gregor, en el caso Caso del
+Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 28 de agosto de 2013. Serie C No. 268, párrs. 120 a 140.
+
+11
+debido a su naturaleza y la finalidad que perseguía, lo cual, a nuestro juicio, ocurrió
+en el caso del señor Aguinaga Aillón.
+
+40. En definitiva, sanciones legislativas como la aplicada en el presente caso
+pueden tener efectos similares a las sanciones administrativas y penales, en la
+medida en que implican el menoscabo, privación o alteración de los derechos de las
+personas. Por lo tanto, en un sistema democrático es necesario extremar las
+precauciones para que la interposición de ese tipo de sanciones se haga con estricto
+respeto a los derechos de las personas y luego de una cuidadosa verificación de la
+existencia de una conducta contraria a derecho.
+
+41. En ese sentido, es indispensable que la norma sancionatoria exista y resulte
+conocida o pueda serlo, antes de que ocurra la acción o la omisión que la contraviene
+y que se pretende sancionar 35. En este caso consideramos que el señor Aguinaga
+Aillón, al no ser removido del cargo por el Congreso mediante juicio político o
+fiscalización, fue cesado sin una causal previamente establecida y en un
+procedimiento no previsto por la ley, lo que constituyó un claro incumplimiento del
+principio de legalidad en términos del artículo 9 de la Convención Americana.
+
+VI. CONCLUSIÓN
+
+42. El presente caso abona a la línea jurisprudencial de la Corte IDH sobre
+independencia judicial, que constituye un pilar fundamental del debido proceso. Tal
+y como fue expresado en la Sentencia, el cese masivo y arbitrario de todos los
+juzgadores que formaban parte de las tres Altas Cortes de Ecuador en dos semanas
+y sin que tuvieran un recurso efectivo para impugnarlo, “constituyó un actuar
+intempestivo totalmente inaceptable”, lo que provoca un impacto negativo a la
+independencia judicial en su faceta institucional 36.
+
+43. Si bien el cese del señor Aguinaga Aillón como vocal del TSE está
+estrechamente relacionado con los casos de la Corte Suprema de Justicia (Quintana
+Coello y otros), y del Tribunal Constitucional (Camba Campos y otros), resueltos por
+este Tribunal Interamericano hace una década, goza también de especificidad, al
+tratarse de la afectación de la independencia judicial de un tribunal electoral.
+
+44. En efecto, el cese de todos los integrantes del Tribunal Supremo Electoral
+además de constituir una “desestabilización del orden democrático” al producirse una
+ruptura en la separación e independencia de los poderes públicos, también repercute
+sustancialmente en el régimen democrático, a la luz de Carta Democrática
+Interamericana. De ahí que resulta fundamental la garantía de la independencia
+judicial de los tribunales electorales, en tanto “forman parte de la columna vertebral
+del sistema electoral y son el mecanismo de revisión judicial que garantiza la
+realización de unas elecciones justas, libres y creíbles” 37, a la vez que son órganos
+independientes que garantizan el ejercicio de los derechos políticos de los
+ciudadanos.
+
+35
+Cfr. Caso Baena Ricardo y otros Vs. Panamá, supra, párr. 106, y Caso Maldonado Ordóñez Vs.
+Guatemala, supra, párr. 89
+36
+Cfr. Caso Corte Suprema de Justicia (Quintana Coello y otros) Vs. Ecuador, supra, párr. 174;
+Tribunal Constitucional (Camba Campos y otros) Vs. Ecuador, supra, párr. 211, y Caso Aguinaga Aillón
+Vs. Ecuador, supra, párr. 93;
+37
+Cfr. Caso Aguinaga Aillón Vs. Ecuador, supra, párr. 70.
+
+12
+45. Esta especificidad también comprende la reiteración sobre la importancia de
+la estabilidad laboral, como una manifestación del derecho al trabajo de las juezas y
+jueces, y las consecuencias que de ello derivan. Sobre el particular, este es el primer
+caso donde se protege de manera directa el derecho al trabajo por el cese arbitrario
+de un juzgador, a la luz del artículo 26 del Pacto de San José, lo que abona a la
+jurisprudencia interamericana sobre la materia 38.
+
+46. La Sentencia, sin embargo, omitió entrar al análisis de los argumentos de la
+Comisión Interamericana y de los representantes de las víctimas relativas a la
+violación del artículo 9 de la Convención, a pesar de que el cese del señor Aguinaga
+Aillón se trató claramente de una sanción de facto —como se desprende de los hechos
+y contexto del caso—. En efecto, tal y como lo hemos sostenido en este voto, el acto
+legislativo por medio del cual fue cesada la víctima tuvo naturaleza sancionatoria, y
+en esa medida constituyó una expresión del poder punitivo del Estado que debió
+analizarse de conformidad con lo establecido en el artículo 9 de la Convención. En el
+caso, el Congreso Nacional cesó de su cargo a la víctima a través de una causal y
+procedimiento ad hoc no previsto en la Constitución y legislación ecuatoriana, lo cual
+consideramos una oportunidad perdida de esta Corte IDH para entrar a su análisis y
+declarar la violación al principio de legalidad.
+
+Eduardo Ferrer Mac-Gregor Poisot Rodrigo Mudrovitsch
+Juez Juez
+
+Pablo Saavedra Alessandri
+Secretario
+
+38
+Con anterioridad, este Tribunal Interamericano se había pronunciado sobre la violación a la
+estabilidad laboral de fiscales declarando la violación al derecho al trabajo protegido por el artículo 26 de
+la Convención. Cfr. Caso Nissen Pessolani Vs. Paraguay, supra, párrs. 99 a 104.
+
+13

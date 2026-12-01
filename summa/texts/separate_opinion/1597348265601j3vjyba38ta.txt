@@ -1,0 +1,819 @@
+source: https://summa.cejil.org/api/files/1597348265601j3vjyba38ta.pdf
+record: https://summa.cejil.org/en/entity/4u7hq5uuudu
+original_name: Velez Loor. MP. Resolución de la CorteIDH de 29 de julio de 2020. Voto Vio Grossi.pdf
+language: spa
+pages: 15
+---
+VOTO DISIDENTE DEL JUEZ EDUARDO VIO GROSSI,
+RESOLUCIÓN DE LA CORTE INTERAMERICANA DE DERECHOS HUMANOS,
+DE 29 DE JULIO DE 2020,
+ADOPCIÓN DE MEDIDAS PROVISIONALES,
+CASO VÉLEZ LOOR VS. PANAMÁ
+
+I. INTRODUCCIÓN.
+
+1. Se expide el presente voto disidente 1 respecto de la Resolución del título 2, que ha ratificado 3 la
+Resolución de Medidas Urgentes de la Presidenta de la Corte Interamericana de Derechos
+Humanos 4, del 26 de mayo del año en curso 5.
+
+2. Con el propósito de facilitar la exposición de esta divergencia, las razones que la sustentan se
+ordenan seguidamente bajo los acápites: Hechos, (II) Consideraciones previas, (III) Facultad
+de la Corte de dictar medidas provisionales, (IV) Facultad de la Comisión Interamericana de
+Derechos Humanos 6 en la materia, (V) Vulneración de las normas en autos y Conclusiones (VI),
+fundamentos también desarrollados en otros votos individuales 7.
+
+1
+Art. 24.3 del Estatuto de la Corte: “Las decisiones, juicios y opiniones de la Corte se comunicarán en sesiones públicas y
+se notificarán por escrito a las partes. Además, se publicarán conjuntamente con los votos y opiniones separados de los
+jueces y con cualesquiera otros datos o antecedentes que la Corte considere conveniente”.
+Art.32.1.a del Reglamento de la Corte: “La Corte hará público: sus sentencias, resoluciones, opiniones y otras decisiones,
+incluyendo los votos concurrentes o disidentes, cuando cumplan los requisitos señalados en el artículo 65.2 del presente
+Reglamento; …”
+En lo sucesivo, cada vez que se emplee “párr.” o “párrs.”, se entenderá que se refiere al párrafo o a los párrafos de la
+Resolución de la que se discrepa.
+
+2
+En adelante, la Resolución.
+
+3
+Resolutivo N°1: “Ratificar la Resolución de la Presidenta de medidas urgentes de 26 de mayo de 2020”.
+
+4
+En adelante, la Corte.
+
+5
+En adelante, la Resolución de la Presidenta.
+
+6
+En adelante, la Comisión.
+
+7
+Votos individuales del Juez Eduardo Vio Grossi respecto de Resoluciones sobre medidas provisionales: Disidente, Caso Mack
+Chang y otros Vs. Guatemala, 24 de junio de 2020; Concurrente, Caso Fernández Ortega y otros Vs. México, de 10 de junio
+de 2020; Disidente, Caso 19 Comerciantes Vs. Colombia, de 1 de junio de 2020; Disidente, Caso Masacres de El Mozote y
+Lugares Aledaños Vs. El Salvador, 3 de septiembre de 2019; Disidente, Caso Mack Chang y Otros Vs. Guatemala, 5 de marzo
+de 2019; Parcialmente Disidente, Caso de los Miembros de la Aldea Chichupac y Comunidades del Municipio de Rabinal, Caso
+Molina Thiesen y Otros 12 Casos contra Guatemala, 12 de marzo, de 2019; Concurrente, Caso Bácama Velásquez Vs.
+Guatemala, 22 de noviembre de 2018; Disidente, Caso Durand y Ugarte Vs. Perú, 8 de febrero de 2018; Disidente, Caso
+Torres Millacura y Otros Vs. Argentina, 14 de noviembre de 2017; Concurrente, Asunto Mery Naranjo y Otros respecto de
+Colombia, 22 de agosto de 2017; Concurrente, Caso Fernández Ortega y Otros, 7 de febrero de 2017; Concurrente, Caso
+Bácama Velázquez Vs. Guatemala, 31 de agosto de 2016; Concurrente, Caso García Prieto y Otros Vs. El Salvador, 20 de
+noviembre de 2015; Disidente, Caso Torres Millacura y Otros Vs. Argentina, 23 de junio de 2015; Disidente, Caso Kawas
+Fernández Vs. Honduras, 23 de junio de 2015; Disidente, Caso Rosendo Cantú y Otra Vs. México, 23 de junio de 2015;
+Disidente, Caso García Prieto y Otros Vs. El Salvador, 26 de enero de 2015; Disidente, Caso Mack Chang y Otros Vs.
+Guatemala, 26 de enero de 2015; Concurrente, Caso Artavia Murillo y Otros (”Fecundación in Vitro”) Vs. Costa Rica, 31 de
+marzo de 2014; Concurrente, Caso Familia Barrios Vs. Venezuela, 30 de mayo de 2013; Concurrente, Asunto Millacura
+Llaipén y Otros respecto de Argentina, 13 de febrero de 2013; Concurrente, Caso Familia Barrios Vs. Venezuela, 13 de
+febrero de 2013;Concurrente, Caso Pacheco Teruel y Otro Vs, Honduras, 13 de febrero de 2013; Concurrente, Caso 19
+Comerciantes Vs. Colombia, 26 de junio de 2012; Concurrente, Caso Fernández Ortega y Otros Vs. México, 20 de febrero
+
+1
+II. CONSIDERACIONES PREVIAS.
+
+3. Ciertamente, el presente escrito se emite con pleno respeto y consideración hacia la Corte y con
+la convicción que ayudará a mejor comprender el alcance de la Resolución.
+
+4. Asimismo, se fundamenta en el principio de Derecho Público, ámbito al que pertenece el Derecho
+Internacional Público y, por ende y como integrante de esta último, también el Derecho
+Internacional de los Derechos Humanos, en virtud del cual solo se puede hacer lo que la norma
+permite, por lo que lo no regulado se inserta en la jurisdicción interna, doméstica o exclusiva de
+los Estados 8. Dicho principio difiere, entonces, del imperante en Derecho Privado, a saber, que
+se puede hacer todo lo que la norma no prohíbe.
+
+5. Por cierto, desconocer ese principio de Derecho Público, conlleva prescindir también de la
+realidad internacional, cual es, que, no obstante, los importantes cambios acaecidos a partir de
+la segunda mitad del siglo pasado, la sociedad internacional continúa siendo, más allá de lo que
+se desee, una sociedad fundamentalmente de Estados soberanos. La prescindencia de tal dato
+en la comprensión de la Convención Americana sobre Derechos Humanos 9, puede tener
+indeseables consecuencias en su efectiva y oportuna aplicación, afectando, por ende, la vigencia
+de los derechos humanos, toda vez que en varias disposiciones de aquella la indicada realidad
+
+de 2012; Disidente, Asunto Millacura Llaipén respecto de Argentina, 25 de noviembre de 2011; Disidente, Caso Kawas
+Fernández Vs. Honduras, 5 de julio de 2011; Disidente, Caso Rosendo Cantú y Otra Vs. México, 1 de julio de 2011; Disidente,
+Caso Gutiérrez Soler Vs. Colombia, 30 de junio de 2011; y Concurrente, Asunto Wong Ho Wing respecto de Perú, 28 de
+mayo de 2010; y Constancia de Queja presentada ante la Corte el 17 de agosto de 2011.
+
+8
+“La cuestión de si un asunto determinado corresponde o no a la jurisdicción exclusiva del Estado, es una cuestión
+esencialmente relativa, la que depende del desarrollo de las relaciones internacionales. En el estado actual del desarrollo del
+derecho internacional, la Corte es de opinión que los asuntos relativos a la nacionalidad pertenecen, en principio, a ese
+dominio reservado”. Corte Permanente de Justicia Internacional, Opinión Consultiva sobre ciertos decretos de nacionalidad
+dictados en la zona francesa de Túnez y Marruecos, Serie B Nº 4, pág. 24.
+Protocole n° 15 portant amendement à la Convention (Européenne) de Sauvegarde des Droits de l’Homme et des Libertés
+fondamentales, art.1: “A la fin du préambule de la Convention, un nouveau considérant est ajouté et se lit comme suit:
+Affirmant qu’il incombe au premier chef aux Hautes Parties contractantes, conformément au principe de subsidiarité, de
+garantir le respect des droits et libertés définis dans la présente Convention et ses protocoles, et que, ce faisant, elles
+jouissent d’une marge d’appréciation, sous le contrôle de la Cour européenne des Droits de l’Homme instituée par la présente
+Convention.”
+
+9
+En adelante, la Convención.
+
+2
+ se hace presente, como acontece, por ejemplo, en el segundo párrafo de su preámbulo 10 y en
+sus artículos 74.1 11,1.1 12, 2 13, 35 14, 46.1.a) 15, 62.3 16, 68 17, 31 18, 76 19 y 77 20.
+
+6. También este texto se basa en el valor del Derecho, incluyendo en él a sus normas procesales,
+que, especialmente en el área de los derechos humanos, son tan esenciales como las
+sustantivas, puesto que su respeto permite que estas últimas realmente puedan ser efectivas.
+Así, la forma está indisolublemente ligada al fondo. Y es que, en gran medida, las normas
+procesales, estimadas a veces como meras formalidades y, por ende, susceptibles de no
+considerarse a fin de privilegiar a las sustantivas, condicionan la aplicabilidad de éstas. Por ende,
+en el evento de subestimarse, por parte de una instancia judicial internacional, a las normas
+procesales, se podría estar alentando al conjunto de la sociedad internacional y aún, a las
+sociedades nacionales, a actuar del mismo modo, lo que también podría provocar un efecto
+devastador en lo que respecta a la efectiva vigencia del Derecho Internacional de los Derechos
+Humanos.
+
+10
+“Reconociendo que los derechos esenciales del hombre no nacen del hecho de ser nacional de determinado Estado, sino
+que tienen como fundamento los atributos de la persona humana, razón por la cual justifican una protección internacional,
+de naturaleza convencional coadyuvante o complementaria de la que ofrece el derecho interno de los Estados americanos.”
+
+11
+”Esta Convención queda abierta a la firma y a la ratificación o adhesión de todo Estado miembro de la Organización de los
+Estados Americanos.”
+
+12
+“Obligación de Respetar los Derechos. Los Estados Partes en esta Convención se comprometen a respetar los derechos y
+libertades reconocidos en ella y a garantizar su libre y pleno ejercicio a toda persona que esté sujeta a su jurisdicción, sin
+discriminación alguna por motivos de raza, color, sexo, idioma, religión, opiniones políticas o de cualquier otra índole, origen
+nacional o social, posición económica, nacimiento o cualquier otra condición social.”
+
+13
+“Deber de Adoptar Disposiciones de Derecho Interno. Si el ejercicio de los derechos y libertades mencionados en el artículo
+1 no estuviere ya garantizado por disposiciones legislativas o de otro carácter, los Estados Partes se comprometen a adoptar,
+con arreglo a sus procedimientos constitucionales y a las disposiciones de esta Convención, las medidas legislativas o de
+otro carácter que fueren necesarias para hacer efectivos tales derechos y libertades.”
+
+14
+“La Comisión representa a todos los miembros que integran la Organización de los Estados Americanos.”
+
+15
+“Para que una petición o comunicación presentada conforme a los artículos 44 ó 45 sea admitida por la Comisión, se
+requerirá: a) que se hayan interpuesto y agotado los recursos de jurisdicción interna, conforme a los principios del Derecho
+Internacional generalmente reconocidos.”
+
+16
+“La Corte tiene competencia para conocer de cualquier caso relativo a la interpretación y aplicación de las disposiciones
+de esta Convención que le sea sometido, siempre que los Estados Partes en el caso hayan reconocido o reconozcan dicha
+competencia, ora por declaración especial, como se indica en los incisos anteriores, ora por convención especial.”
+
+17
+“Los Estados Partes en la Convención se comprometen a cumplir la decisión de la Corte en todo caso en que sean partes.”
+
+18
+“Reconocimiento de Otros Derechos. Podrán ser incluidos en el régimen de protección de esta Convención otros derechos
+y libertades que sean reconocidos de acuerdo con los procedimientos establecidos en los artículos 76 y 77.”
+
+19
+“1. Cualquier Estado parte directamente y la Comisión o la Corte por conducto del Secretario General, pueden someter a
+la Asamblea General, para lo que estime conveniente, una propuesta de enmienda a esta Convención.
+2. Las enmiendas entrarán en vigor para los Estados ratificantes de las mismas en la fecha en que se haya depositado el
+respectivo instrumento de ratificación que corresponda al número de los dos tercios de los Estados Partes en esta
+Convención. En cuanto al resto de los Estados Partes, entrarán en vigor en la fecha en que depositen sus respectivos
+instrumentos de ratificación.”
+
+20
+“1. De acuerdo con la facultad establecida en el artículo 31, cualquier Estado parte y la Comisión podrán someter a la
+consideración de los Estados Partes reunidos con ocasión de la Asamblea General, proyectos de protocolos adicionales a esta
+Convención, con la finalidad de incluir progresivamente en el régimen de protección de la misma otros derechos y libertades.
+2. Cada protocolo debe fijar las modalidades de su entrada en vigor, y se aplicará sólo entre los Estados Partes en el mismo.”
+
+3
+7. En tal orden de ideas, se considera que indudablemente las normas jurídicas son el resultado
+de acuerdos entre sus autores, los legisladores en la escena nacional y los Estados en la
+internacional, los que arriban a consensos conciliando posiciones adoptadas por aquellos en vista
+de llevar a la práctica sus principios, doctrinas e ideologías o de resguardar intereses propios o
+de consolidar o acrecentar posiciones de poder u obtener beneficios económicos, etc. Pero,
+igualmente se tiene en cuenta que, por lo general, el referido consenso no lo es tanto sobre los
+fundamentos de la correspondiente norma como en lo que ella expresa. En lo que respecta a la
+materia en cuestión, tal consenso constituye más bien, siguiendo lo que se expresó a propósito
+de la Declaración Universal de los Derechos Humanos, un acuerdo práctico de lo que se convenía,
+mas no sobre los fundamentos de ello. Dada las estructuras societarias, pero especialmente la
+internacional, este método ha sido quizás el único que ha permitido avances en materia de
+derechos humanos, aunque, sin duda, dispares según el continente y países de que se trate,
+patrimonio que no se debería arriesgar.
+
+8. Por otra parte, asimismo se tiene presente en este escrito que el Derecho es el único instrumento
+del que puede disponer la persona humana ante el inmenso y avasallador poder que detenta el
+Estado, particularmente en la escena internacional. La relación entre ambos es abismantemente
+desequilibrada. En la situación que nos ocupa, sin el apoyo del Derecho Interamericano de los
+Derechos Humanos y de las instituciones que contempla, es decir, la Corte y la Comisión, el ser
+humano estaría, en el ámbito internacional, prácticamente en la indefensión o, al menos, en una
+situación francamente de desigualdad o de precariedad. Desde esta óptica, el Derecho
+Internacional de los Derechos Humanos se sustenta en similar premisa que la del Derecho del
+Trabajo, la del Derecho de la Infancia o la del Derecho de las Personas Mayores, cual es, proteger
+a los trabajadores, niños y niñas y personas de edad avanzada, respectivamente.
+
+9. Igualmente, cabe añadir que este voto se apoya en la función que le cabe a la Corte en tanto
+entidad judicial, cual es, aplicar e interpretar la Convención 21, acorde a las reglas de
+interpretación previstas en la Convención de Viena sobre el Derecho de los Tratados 22, que están
+dirigidas a desentrañar la voluntad de los Estados Partes de aquella, es decir, a precisar el
+sentido y alcance de lo que la Convención dispone y no en buscar en ella lo que el intérprete
+quiera que exprese 23.
+
+21
+Supra, Nota N° 16.
+
+22
+En adelante, Convención de Viena.
+
+23
+Art. 31 de la Convención de Viena: “Regla general de interpretación. I. Un tratado deberá interpretarse de buena fe
+conforme al sentido corriente que haya de atribuirse a los términos del tratado en el contexto de estos y teniendo en cuenta
+su objeto y fin.
+2. Para los efectos de la interpretación de un tratado. el contexto comprenderá, además del texto, incluidos su preámbulo y
+anexos:
+a) todo acuerdo que se refiera al tratado y haya sido concertado entre todas las partes con motivo de la celebración del
+tratado:
+b) todo instrumento formulado por una o más partes con motivo de la celebración del tratado y aceptado por las demás
+como instrumento referente al tratado;
+3. Juntamente con el contexto, habrá de tenerse en cuenta:
+a) todo acuerdo ulterior entre las partes acerca de la interpretación del tratado o de la aplicación de sus disposiciones:
+b) toda práctica ulteriormente seguida en la aplicación del tratado por la cual conste el acuerdo de las partes acerca de la
+interpretación del tratado:
+c) toda forma pertinente de derecho internacional aplicable en las relaciones entre las partes.
+
+4
+10. La aplicación e interpretación de la Convención importa, consecuentemente, que lo que compete
+a la Corte es impartir Justicia en materia de Derechos Humanos a través del Derecho y más
+específicamente aún, según lo que aquella dispone, función diferente a la asignada a la
+Comisión, consistente en promover la observancia y la defensa de los derechos humanos, incluso
+ante ella 24. El cumplimiento de la misión que le ha sido asignada, le impone a la Corte,
+consecuentemente, proceder exclusivamente en el ámbito del Derecho, procurando no
+incursionar en áreas que son más propias de los órganos que ejercen las funciones ejecutivas y
+normativas 25 y ello aunque, al proceder así, afecte su influencia o incidencia social o política. No
+es éste su propósito sino, como indica la doctrina, el de transformar los mandatos abstractos y
+generales de la Convención en mandatos concretos y particulares.
+
+11. La función jurisdiccional de la Corte le impone, por lo tanto, proceder acorde a la dignidad que
+emana de la circunstancia de ser un tribunal y, adicionalmente, autónomo, sin que, en el
+ejercicio de sus prerrogativas, pueda ser fiscalizado o controlado por entidad alguna, pero, al
+mismo tiempo, sin ninguna capacidad de hacer cumplir sus fallos por el empleo de medidas
+coercitivas. La majestad propia de la magistratura que le ha sido confiada a la Corte, conlleva,
+consecuentemente, proceder con pleno apego a los límites que se le han establecido a sus
+facultades privativas, de suerte que sus decisiones sean acatadas principalmente por
+considerarse justas en razón, entre otras, de su autoridad moral y su estricto apego a lo
+efectivamente pactado por los Estados en la Convención.
+
+III. FACULTAD DE LA CORTE DE DICTAR MEDIDAS PROVISIONALES.
+
+12. Tal como se ha manifestado en otros votos individuales 26, la razón por la que se disiente de la
+Resolución, es que estima que no procede ordenar medidas provisionales una vez que se ha
+
+4. Se dará a un término un sentido especial si consta que tal fue la intención de las partes.”
+Art.32 de la Convención de Viena: “Medios de interpretación complementarios. Se podrán acudir a medios de interpretación
+complementarios, en particular a los trabajos preparatorios del tratado y a las circunstancias de su celebración, para
+confirmar el sentido resultante de la aplicación del artículo 31, o para determinar el sentido cuando la interpretación dada
+de conformidad con el artículo 31:
+a) deje ambiguo u oscuro el sentido; o
+b) conduzca a un resultado manifiestamente absurdo o irrazonable.”
+
+24
+Art. 41: “La Comisión tiene la función principal de promover la observancia y la defensa de los derechos humanos, y en
+el ejercicio de su mandato tiene las siguientes funciones y atribuciones:
+a) estimular la conciencia de los derechos humanos en los pueblos de América;
+b) formular recomendaciones, cuando lo estime conveniente, a los gobiernos de los Estados miembros para que adopten
+medidas progresivas en favor de los derechos humanos dentro del marco de sus leyes internas y sus preceptos
+constitucionales, al igual que disposiciones apropiadas para fomentar el debido respeto a esos derechos;
+c) preparar los estudios e informes que considere convenientes para el desempeño de sus funciones;
+d) solicitar de los gobiernos de los Estados miembros que le proporcionen informes sobre las medidas que adopten en
+materia de derechos humanos;
+e) atender las consultas que, por medio de la Secretaría General de la Organización de los Estados Americanos, le formulen
+los Estados miembros en cuestiones relacionadas con los derechos humanos y, dentro de sus posibilidades, les prestará
+el asesoramiento que éstos le soliciten;
+f) actuar respecto de las peticiones y otras comunicaciones en ejercicio de su autoridad de conformidad con lo dispuesto
+en los artículos 44 al 51 de esta Convención, y
+g) rendir un informe anual a la Asamblea General de la Organización de los Estados Americanos.”
+
+25
+Supra, Notas N°s 18, 19 y 20.
+
+26
+Supra, Nota N° 7.
+
+5
+ dictado sentencia en el caso de que se trate, ya que, en esa eventualidad, la facultad de la Corte
+al respecto ha precluido, por haber ya juzgado el caso y, por ende, no lo estaría conociendo,
+vale decir, ya no estaría aplicando e interpretando la Convención a su respecto 27 y ya habría
+ordenado, si procediere, el restablecimiento del goce del derecho humano violado y dispuesto
+las reparaciones y la justa indemnización correspondientes 28.
+
+13. Y se sostiene lo anterior en base a lo que establecen las normas correspondientes y a la
+consecuencia que se deriva si no se les respetan.
+
+A. Las normas.
+
+14. La facultad de la Corte de dictar medidas provisionales está prevista en el artículo 63.2 de la
+Convención, el que dispone:
+
+“En casos de extrema gravedad y urgencia, y cuando se haga necesario evitar daños irreparables
+a las personas, la Corte, en los asuntos que esté conociendo, podrá tomar las medidas
+provisionales que considere pertinentes. Si se tratare de asuntos que aún no estén sometidos a
+su conocimiento, podrá actuar a solicitud de la Comisión.”
+
+15. Tal artículo convencional distingue, entonces, entre las medidas provisionales que la Corte puede
+decretar “en los asuntos que esté conociendo” y las que puede ordenar en los “asuntos que aún
+no estén sometidos a su conocimiento”.
+
+16. De allí, entonces, es que es menester precisar, antes que nada, lo que se entiende por el verbo
+“conocer” que emplea la disposición en comento. No habiéndole dado la Convención un sentido
+especial a dicho término, es preciso recurrir a su sentido corriente 29, cual es, “(a)ctuar en un
+asunto con facultad legítima para ello” 30. Pues bien, la facultad de la Corte 31 es lo que en doctrina
+se conoce como competencia contenciosa, pues con ella se resuelve una controversia, una
+contienda entre partes, controversia que puede consistir igualmente acerca de la petición de
+medidas provisionales por parte de la Comisión.
+
+17. En consecuencia, no cabe duda de que, respecto de los casos ejerce su competencia contenciosa
+y mientras lo hace, la Corte dispone de la facultad de ordenar medidas provisionales, de oficio
+o a petición de parte 32. Lo indicado implica, igualmente, que, como es en ejercicio de su
+
+27
+Supra, Nota N° 16.
+
+28
+Art. 63.1: “Cuando decida que hubo violación de un derecho o libertad protegidos en esta Convención, la Corte dispondrá
+que se garantice al lesionado en el goce de su derecho o libertad conculcados. Dispondrá asimismo, si ello fuera procedente,
+que se reparen las consecuencias de la medida o situación que ha configurado la vulneración de esos derechos y el pago de
+una justa indemnización a la parte lesionada.”
+
+29
+Supra, Nota N° 23, art.31.4 de la Convención de Viena.
+
+30
+Diccionario de la Lengua Española, Real Academia Española, 2019.
+
+31
+Supra, Notas N°s 16 y 28.
+
+32
+Infra, Nota N° 33, Art.27.3 del Reglamento de la Corte. En adelante, este se denominará “el Reglamento”.
+
+6
+ competencia contenciosa que la Corte puede decretarlas, lógicamente ellas son concebidas, no
+solo como excepcionales, sino también como esencialmente transitorias, hasta que aquella
+resuelva el correspondiente caso.
+
+18. Ahora bien, el asunto es diferente en cuanto a la dictación de medidas provisionales en aquellos
+asuntos que aún no estén sometidos a conocimiento de la Corte, por lo que la controversia versa
+únicamente acerca de la petición de aquellas. En tal eventualidad, la Corte solo puede actuar,
+según lo prescribe la última frase del mencionado art. 63.2, a solicitud de la Comisión.
+
+19. Todo lo indicado precedentemente obviamente también se expresa en el Reglamento de la
+Corte 33, cuando reproduce, en términos similares a los utilizados por la Convención, la distinción
+entre asuntos sometidos a conocimiento de la Corte y asuntos aún no sometidos a su
+conocimiento. Es por ese motivo que la referencia que el numeral 1 del artículo 27 del
+Reglamento de la Corte hace a “cualquier estado del procedimiento”, únicamente puede
+entenderse en el sentido de que este último se lleva a cabo respecto de asuntos sometidos a
+conocimiento de la Corte, pues en cuanto a los asuntos no sometidos a su decisión, no hay aún
+procedimiento alguno, el que recién podría iniciarse con la pertinente solicitud de la Comisión.
+
+B. Consecuencia.
+
+20. Determinado, entonces, que la Corte puede decretar medidas provisionales mientras esté
+ejerciendo su competencia contenciosa en relación al respectivo caso que le ha sido sometido,
+
+33
+Art.27 del Reglamento: “1. En cualquier estado del procedimiento, siempre que se trate de casos de extrema gravedad y
+urgencia y cuando sea necesario para evitar daños irreparables a las personas, la Corte, de oficio, podrá ordenar las medidas
+provisionales que considere pertinentes, en los términos del artículo 63.2 de la Convención.
+2. Si se tratare de asuntos aún no sometidos a su conocimiento, la Corte podrá actuar a solicitud de la Comisión.
+3. En los casos contenciosos que se encuentren en conocimiento de la Corte, las víctimas o las presuntas víctimas, o sus
+representantes, podrán presentar directamente a ésta una solicitud de medidas provisionales, las que deberán tener relación
+con el objeto del caso.
+4. La solicitud puede ser presentada a la Presidencia, a cualquiera de los Jueces o a la Secretaría, por cualquier medio de
+comunicación. En todo caso, quien reciba la solicitud la pondrá de inmediato en conocimiento de la Presidencia.
+5. La Corte o, si ésta no estuviere reunida, la Presidencia, podrá requerir al Estado, a la Comisión o a los representantes de
+los beneficiarios, cuando lo considere posible e indispensable, la presentación de información sobre una solicitud de medidas
+provisionales, antes de resolver sobre la medida solicitada.
+6. Si la Corte no estuviere reunida, la Presidencia, en consulta con la Comisión Permanente y, de ser posible, con los demás
+Jueces, requerirá del Estado respectivo que dicte las providencias urgentes necesarias a fin de asegurar la eficacia de las
+medidas provisionales que después pueda tomar la Corte en su próximo período de sesiones.
+7. La supervisión de las medidas urgentes o provisionales ordenadas se realizará mediante la presentación de informes
+estatales y de las correspondientes observaciones a dichos informes por parte de los beneficiarios de dichas medidas o sus
+representantes. La Comisión deberá presentar observaciones al informe del Estado y a las observaciones de los beneficiarios
+de las medidas o sus representantes.
+8. En las circunstancias que estime pertinente, la Corte podrá requerir de otras fuentes de información datos relevantes
+sobre el asunto, que permitan apreciar la gravedad y urgencia de la situación y la eficacia de las medidas. Para los mismos
+efectos, podrá también requerir los peritajes e informes que considere oportunos.
+9. La Corte, o su Presidencia si ésta no estuviere reunida, podrá convocar a la Comisión, a los beneficiarios de las medidas,
+o sus representantes, y al Estado a una audiencia pública o privada sobre las medidas provisionales.
+10. La Corte incluirá en su informe anual a la Asamblea General una relación de las medidas provisionales que haya ordenado
+en el período del informe y, cuando dichas medidas no hayan sido debidamente ejecutadas, formulará las recomendaciones
+que estime pertinentes.”
+
+7
+ procede recordar que éste finaliza con la sentencia correspondiente 34, la que, por lo tanto,
+genera el efecto de cosa juzgada, no pudiendo ser modificada ni aún por la propia Corte.
+
+21. La mencionada frase del referido artículo es clara, precisa y categórica:
+
+“El fallo de la Corte será definitivo e inapelable.”
+
+22. Efectivamente, en mérito de la necesidad de certeza o de seguridad jurídica y en consideración
+al ya citado principio de Derecho Público de que únicamente se puede hacer lo que la norma
+dispone, la Corte solo puede decretar, respecto de su sentencia, alguna de las resoluciones que
+inequívocamente se desprenden de las facultades que taxativamente le han sido conferidas, sea
+por la Convención, sea por su Reglamento.
+
+23. Y así, dictada la sentencia de fondo en un caso, la Corte solo puede, de conformidad a lo indicado
+en la Convención:
+
+a) interpretarla 35, e
+b) incluir en el Informe Anual que debe remitir a la Asamblea General de los Estados Americanos,
+el caso correspondiente si la sentencia dictada a su respecto no ha sido cumplida 36.
+
+24. Además, de acuerdo a las normas reglamentarias, la Corte puede:
+
+a) emitir, si no lo ha hecho, la sentencia de reparaciones y costas 37;
+b) enmendarla por errores notorios de edición o de cálculo 38; y
+c) supervisar su cumplimiento 39.
+
+34
+Segunda frase del art.67:” En caso de desacuerdo sobre el sentido o alcance del fallo, la Corte lo interpretará a solicitud
+de cualquiera de las partes, siempre que dicha solicitud se presente dentro de los noventa días a partir de la fecha de la
+notificación del fallo.”
+
+35
+Art.67, Supra, Nota N° 18.
+
+36
+Art. 65: “La Corte someterá a la consideración de la Asamblea General de la Organización en cada período ordinario de
+sesiones un informe sobre su labor en el año anterior. De manera especial y con las recomendaciones pertinentes, señalará
+los casos en que un Estado no haya dado cumplimiento a sus fallos.”
+
+37
+Art. 66.1 del Reglamento: “Cuando en la sentencia de fondo no se hubiere decidido específicamente sobre reparaciones y
+costas, la Corte fijará la oportunidad para su posterior decisión y determinará el procedimiento.”
+En adelante, éste se denominará el Reglamento.
+
+38
+Art. 76 del Reglamento: “La Corte podrá, a iniciativa propia o a solicitud de parte, presentada dentro del mes siguiente a
+la notificación de la sentencia o resolución de que se trate, rectificar errores notorios, de edición o de cálculo. De efectuarse
+alguna rectificación la Corte la notificará a la Comisión, a las víctimas o sus representantes, al Estado demandado y, en su
+caso, al Estado demandante.”
+
+39
+Art. 69 del Reglamento: “La supervisión de las sentencias y demás decisiones de la Corte se realizará mediante la
+presentación de informes estatales y de las correspondientes observaciones a dichos informes por parte de las víctimas o
+sus representantes. La Comisión deberá presentar observaciones al informe del Estado y a las observaciones de las víctimas
+o sus representantes.
+2. La Corte podrá requerir a otras fuentes de información datos relevantes sobre el caso, que permitan apreciar el
+cumplimiento. Para los mismos efectos podrá también requerir los peritajes e informes que considere oportunos.
+3. Cuando lo considere pertinente, el Tribunal podrá convocar al Estado y a los representantes de las víctimas a una audiencia
+para supervisar el cumplimiento de sus decisiones, y en ésta escuchará el parecer de la Comisión.
+4. Una vez que el Tribunal cuente con la información pertinente, determinará el estado del cumplimiento de lo resuelto y
+emitirá las resoluciones que estime pertinentes.
+
+8
+25. Se reitera, entonces, que, como se desprende de lo expuesto, las providencias que la Corte
+puede llevar a cabo o disponer con posterioridad al pronunciamiento de su respectiva sentencia
+definitiva e inapelable, son expresamente previstas en la normativa aplicable, la que, como es
+fácil de constatar, no comprende la posibilidad de decretar medidas provisionales en tal
+eventualidad. En otras palabras, visto que la posibilidad de dictar éstas últimas con relación a
+un caso en donde ya se ha dictado sentencia definitiva e inapelable no se encuentra contemplada
+en norma alguna, se debe concluir en que la Corte carece de facultad para proceder en tal
+sentido.
+
+26. En tal perspectiva, la circunstancia de que en las sentencias de la Corte se incluya un punto
+resolutivo señalando que “(l)a Corte supervisará el cumplimiento íntegro de esta Sentencia, en
+ejercicio de sus atribuciones y en cumplimiento de sus deberes conforme a la Convención
+Americana sobre Derechos Humanos, y dará por concluido el presente caso una vez que el
+Estado haya dado cabal cumplimiento a lo dispuesto en la misma”, no puede ser entendido
+como que la Corte sigue conociendo del caso de que se trate, esto es, aplicando e interpretando
+la Convención a su respecto o, en otros términos, resolviéndolo y dictando otras sentencias al
+efecto. Lo que dicha frase significa es, en cambio, sencillamente que la Corte inspeccionará 40 el
+cumplimiento total del respectivo fallo y que, una vez que él se haya ejecutado plenamente,
+cesará dicha observación. Nada más.
+
+27. A mayor abundamiento y en términos generales, se podría sostener que, de aceptarse que la
+Corte tendría la facultad de disponer medidas provisionales una vez ya dictada la sentencia
+definitiva e inapelable, ellas no serían tales, es decir, no estarían limitadas en el tiempo, no
+serían transitorias, pasajeras, temporales o circunstanciales, que es lo que, en su esencia, las
+caracteriza. Efectivamente, en tal hipótesis, no habría parámetro que permita determinar la
+temporalidad de aquellas, lo que podría conllevar el riesgo de que se transformen, en realidad,
+en permanentes.
+
+28. Por otra parte, habiendo el juicio ya finalizado por sentencia definitiva e inapelable, de aceptarse
+que, pese a ello, se pudieren decretar medidas provisionales, significaría que, en la práctica,
+aquél se prolongaría, despojando a aquella de su principal efecto, cual es, precisamente el de
+finalizar el correspondiente caso, otorgándole a la respectiva sentencia el efecto de cosa juzgada.
+Es decir, la adopción de medidas provisionales con posterioridad a la emisión de la sentencia
+definitiva e inapelable, sería una demostración indiscutible de que esta última sería insuficiente
+para lograr que “se garantice al lesionado en el goce de su derecho o libertad conculcado(s)” 41,
+finalidad de toda sentencia condenatoria pronunciada por la Corte en contra del Estado
+concernido en el juicio seguido en su contra, lo que iría contra toda lógica.
+
+5. Estas disposiciones se aplican también para casos no sometidos por la Comisión.”
+
+40
+Diccionario de la Lengua Española, Diccionario de la Real Academia Española, 2019.
+
+41
+Supra, Nota N° 28.
+
+9
+29. Obviamente, una situación diferente es la que se origina cuando, en la respectiva sentencia, se
+dispone que el Estado concernido debe adoptar medidas de protección respecto de las personas
+que señale. En tal eventualidad, el cumplimiento de esas medidas se debe verificar mediante el
+procedimiento de supervisión de cumplimiento de sentencia y, por ende, no a través del relativo
+a las medidas provisionales.
+
+30. Con relación a lo anterior, es oportuno subrayar que, del total de 290 de sentencias que, al año
+2019 ha dictado la Corte 42, 223 se encuentran actualmente bajo el mecanismo de supervisión
+de cumplimiento de sentencia, por lo que, de acuerdo al criterio expuesto en la Sentencia, del
+que se discrepa, en todos los casos que ellas se refieren podrían dictarse medidas provisionales,
+lo que podría conducir a que la principal función de la Corte se transforme en seguir preocupada
+de casos en que ya ha fallado.
+
+31. Sobre este particular, es necesario igualmente tener en cuenta que ambas instituciones, la de
+medidas provisionales y la de supervisión de cumplimiento de sentencia, tienen distintos
+objetivos, el de evitar daños irreparables a las personas, la primera, y la de verificar el
+cumplimiento de la sentencia, la segunda. Del mismo modo, se debe considerar que dichas
+figuras jurídicas tampoco tienen el mismo procedimiento, consistente, tratándose de medidas
+provisionales, en solicitar, si se estima posible e indispensable, informes al Estado demandado,
+a los beneficiarios y a la Comisión y, en el evento de la supervisión de cumplimiento de sentencia,
+en siempre requerir informes al Estado condenado, a las víctimas y a la Comisión. Por último,
+tampoco se debe omitir que las decisiones que pueden adoptar tales instituciones son asimismo
+diferentes, ordenar las medidas provisionales, en una y determinar el estado de cumplimiento
+de la sentencia, en la otra.
+
+32. Teniendo en cuenta, entonces, lo recién reseñado, se puede concluir que, no obstante que tanto
+el cumplimiento de las medias provisionales como la supervisión de cumplimiento de sentencia
+puedan ser abordadas en una misma audiencia y aún en una misma resolución, no cabe
+confundirlas.
+
+IV. FACULTAD DE LA COMISIÓN EN LA MATERIA.
+
+33. Habiendo ya manifestado la relevancia de respetar, por parte de la Corte, las normas procesales
+en materia de derechos humanos y del riesgo si ello no acontece 43, procede subrayar que ello
+es especialmente atingente respecto de lo dispuesto en el artículo 63.2 de la Convención. No
+acatar lo expresa y directamente señalado por dicha norma, dejaría sin sentido su última frase,
+a saber, “(s)i se tratare de asuntos que aún no estén sometidos a su conocimiento, (la Corte)
+podrá actuar a solicitud de la Comisión”, puesto que implicaría que en todos los casos en que se
+haya dictado sentencia, se podría recurrir directamente a aquella, sin intervención de esta
+última. En tal eventualidad, bastaría con señalar alguna vinculación más o menos directa con el
+
+42
+Anuario de la Corte, 2019.
+
+43
+Supra II.6.
+
+10
+ caso de que se invoque, aunque se haya dictado sentencia a su respecto, para eludir la
+intervención de la Comisión.
+
+34. Y resulta que la participación de esta última se inserta como parte del Sistema Interamericano
+de Derechos Humanos 44, el que fue concebido para que actuara como un todo. No de otra
+manera se explica que la Comisión y la Corte fueran señaladas como los órganos encargados de
+velar por el cumplimiento de los compromisos asumidos por los Estados Partes de la
+Convención 45; que la Comisión reciba las peticiones o denuncias por violaciones de la
+Convención 46, las que pueden devenir en casos si los presenta ante la Corte 47; que deba, si ello
+acontece, comparecer ante esta última 48; y que la Asamblea General de la Organización de los
+Estados Americanos sea el órgano encargado de hacer ejecutar la sentencias de la Corte, 49 si
+no lo han hecho los propios Estados partes de las causas en que ellas han sido dictadas 50.
+
+35. En esa dirección, se puede sostener que el citado artículo 63.2 de la Convención prevé la
+intervención de la Comisión por el rol que convencionalmente se le asignó. Efectivamente, en
+cumplimiento de su función principal de promover y defender los derechos humanos, la Comisión
+puede, entre otras acciones, formular recomendaciones, preparar estudios e informes, solicitar
+informes y atender consultas, es decir, dispone de un amplio margen de acción para investigar
+un asunto presumiblemente violatorio de los derechos humanos y para procurar su pronta
+cesación y, por tanto, facultades de las que, por su propia naturaleza, carece la Corte 51.
+
+36. Pero, la Comisión también dicta medidas cautelares, institución que obedece a similares
+condiciones y que tiene semejante objetivo 52 que las medidas provisionales que puede decretar
+
+44
+En adelante, SIDH.
+
+45
+Art. 33: “Son competentes para conocer de los asuntos relacionados con el cumplimiento de los compromisos contraídos
+por los Estados Partes en esta Convención:
+a) la Comisión Interamericana de Derechos Humanos, llamada en adelante la Comisión, y
+b) la Corte Interamericana de Derechos Humanos, llamada en adelante la Corte.”
+
+46
+Art.44: “Cualquier persona o grupo de personas, o entidad no gubernamental legalmente reconocida en uno o más Estados
+miembros de la Organización, puede presentar a la Comisión peticiones que contengan denuncias o quejas de violación de
+esta Convención por un Estado parte.”
+
+47
+Art.61.1: “Sólo los Estados Partes y la Comisión tienen derecho a someter un caso a la decisión de la Corte.”
+
+48
+Art. 57: “La Comisión comparecerá en todos los casos ante la Corte.”
+
+49
+Supra Nota N° 36.
+
+50
+Art.68: “Los Estados Partes en la Convención se comprometen a cumplir la decisión de la Corte en todo caso en que sean
+partes.
+2. La parte del fallo que disponga indemnización compensatoria se podrá ejecutar en el respectivo país por el procedimiento
+interno vigente para la ejecución de sentencias contra el Estado.
+
+51
+Supra, Nota N° 16.
+
+52
+Art. 25.1 del Reglamento de la Comisión: “Con fundamento en los artículos 106 de la Carta de la Organización de los
+Estados Americanos, 41.b de la Convención Americana sobre Derechos Humanos, 18.b del Estatuto de la Comisión y XIII de
+la Convención Interamericana sobre Desaparición Forzada de Personas, la Comisión podrá, a iniciativa propia o a solicitud
+de parte, solicitar que un Estado adopte medidas cautelares. Tales medidas, ya sea que guarden o no conexidad con una
+petición o caso, se relacionarán con situaciones de gravedad y urgencia que presenten un riesgo de daño irreparable a las
+personas o al objeto de una petición o caso pendiente ante los órganos del Sistema Interamericano.”
+
+11
+ la Corte, respecto de las que, a diferencia de aquellas, no hay discusión, por estar previstas en
+la propia Convención, en cuanto a su obligatorio cumplimiento por parte de los Estados
+americanos que hayan aceptado su competencia 53.
+
+37. Mas y tal como ya se expresó, la Comisión puede requerir a la Corte la adopción de medidas
+provisionales. Efectivamente, el artículo 76 del Reglamento de la Comisión, evidentemente, en
+atención a la última frase del artículo 63.2 de la Convención, establece:
+
+“1. La Comisión podrá solicitar medidas provisionales a la Corte en situaciones de extrema gravedad y urgencia
+cuando se haga necesario para evitar daños irreparables a las personas. Al tomar esta decisión, la Comisión
+considerara la posición de los beneficiarios o sus representantes.
+2. La Comisión considerará los siguientes criterios para presentar la solicitud de medidas provisionales:
+a. cuando el Estado concernido no haya implementado las medidas cautelares otorgadas por la Comisión;
+b. cuando las medidas cautelares no hayan sido eficaces;
+c. cuando exista una medida cautelar conectada a un caso sometido a la jurisdicción de la Corte;
+d. cuando la Comisión lo estime pertinente al mejor efecto de las medidas solicitadas, para lo cual
+fundamentará sus motivos.”
+
+38. Como se puede colegir del numeral 2 del recién transcrito texto, el requerimiento por parte de
+la Comisión de medidas provisionales procede, en especial, aunque no exclusivamente, cuando
+las medidas cautelares no hayan sido acatadas o no fuesen eficaces o tengan relación con un
+caso en conocimiento de la Corte. Así, pues, las medidas provisionales, serían, en tales
+eventualidades, una clara expresión de la naturaleza convencional coadyuvante o
+complementaria que tiene la protección internacional de los derechos humanos respecto de la
+que ofrece el derecho interno de los Estados americanos 54.
+
+39. Efectivamente, la Comisión, al solicitarlas en razón de las señaladas eventualidades, demanda,
+en definitiva, la protección internacional de la Corte en razón de la carencia demostrada por el
+derecho interno del respectivo Estado en cuanto a la aplicación y eficacia de las dispuestas
+medidas cautelares. Y ello es más evidente aún en lo concerniente al criterio indicado en la
+transcrita norma reglamentaria, referido a la existencia de una medida cautelar conectada a un
+caso sometido a la jurisdicción de la Corte, pues allí se estaría aceptando que ya está actuando
+la jurisdicción internacional con alcance obligatorio.
+
+40. A lo señalado, habría que adicionar que la respuesta que pueda dar la Comisión a la consulta
+que le formule la Corte respecto de una petición de medidas provisionales directamente
+efectuada por una persona, no representa ni sustituye al ejercicio de la facultad privativa de la
+primera, contemplada en la última frase del artículo 63.1 de la Convención, es decir, de solicitar,
+cuando lo estime necesario, dichas medidas en los asuntos que aún no estén sometidos a
+conocimiento de la Corte.
+
+41. En este orden de ideas, procede llamar la atención acerca de que la petición de medidas
+previsionales ante la Corte en el marco de un asunto aún no sometido a su conocimiento, no le
+impide a la Comisión someter posteriormente a conocimiento de aquella, el caso
+
+53
+Supra Nota N° 16.
+54
+Párr. 2° del Preámbulo de la Convención.
+
+12
+ correspondiente. Tampoco está obligada a hacerlo e, incluso, puede solicitarle a la Corte el
+término de dichas medidas. Todo lo cual demuestra que la solicitud de medidas provisionales en
+los asuntos que no estén en conocimiento de la Corte, es una facultad exclusiva de la Comisión
+y, por ende, no susceptible de ser ejercida por nadie más.
+
+42. Asimismo, habría que considerar que, de aceptarse que la Corte puede disponer medidas
+provisionales en un asunto no sometido a su conocimiento y que no hayan sido solicitadas por
+la Comisión, importaría que aquella procedería, por lo general, sobre la base de menos o más
+débiles antecedentes que los que consideraría para disponerlas en un caso que se encuentre
+bajo su conocimiento, puesto que no dispondría de la comprobación directa de los hechos, sea
+por ella misma o por la Comisión, en que se funda la respectiva petición.
+
+43. De manera, en consecuencia, que la intervención de la Comisión en lo referente a las medidas
+provisionales forma parte del engranaje o mecanismo previsto por la Convención como
+integrante del SIDH, el que, por tanto, requiere, para su correcto y eficiente funcionamiento,
+que haya adecuada articulación o coordinación entre sus partes, vale decir, entre la Corte y la
+Comisión, procediendo cada cual conforme a sus atribuciones y deberes y no una competición
+ni desconocimiento entre ellas. Por lo mismo, decretar medidas provisionales que, en último
+término, avalen que soslaye la convencionalmente prevista intervención de la Comisión, se
+afecta negativamente al SIDH en su conjunto y, por lo tanto, a los derechos humanos que se
+deben proteger. Y eso ocurre cuando precisamente se le resta relevancia a la última frase del
+artículo 63.2 de la Convención y se soslaya su aplicación.
+
+V. VULNERACIÓN DE LAS NORMAS EN AUTOS.
+
+44. Como se demuestra a continuación, en el caso de la Resolución no se aplicaron, en rigor, las
+normas antes mencionadas.
+
+45. Por de pronto, ya que la sentencia definitiva e inapelable del caso a que se vincula la Resolución,
+fue dictada el 23 de noviembre de 2010, esto es, a esa fecha, puso término o dio por finalizado
+a aquél, con valor de cosa juzgada, incluso para la propia Corte, por lo que, consecuentemente,
+a la fecha en que se ordenaron las medidas urgentes por parte de la Presidenta de la Corte, es
+decir, el 26 de mayo de 2020 del año en curso, y con mayor razón todavía a esta fecha, esto
+es, la de la Resolución que ratifica a aquella 55, la facultad de dictar medidas provisionales al
+respecto había precluido.
+
+46. Por lo mismo, no es procedente el fundamento invocado en la Resolución, en el sentido de que
+la petición tiene relación con el objeto del caso 56, puesto que en circunstancias de que, por
+haberse dictado Sentencia definitiva e inapelable, la Corte no estaba ya conociendo de aquél,
+esto es, él ya no existía.
+
+55
+Resolutivo N° 1 de la Resolución.
+
+56
+Párr. 2 de los Considerandos de la Resolución.
+
+13
+47. Es por ello, que en este asunto tampoco precede, a contrario de lo que señala la Resolución 57,
+la aplicación de los previsto en el Reglamento en orden a la capacidad de las víctimas o las
+presuntas víctimas o sus representantes, de solicitar a la Corte la adopción de medidas
+provisionales, ya que, a la fecha, ya no existe el caso contencioso al que se relaciona.
+
+48. Finalmente, es del todo indispensable llamar profundamente la atención acerca de que la
+Resolución no haya realizado razonamiento alguno acerca de la posibilidad de que, en la
+situación de autos, podría haber tenido aplicación lo dispuesto en la frase final del artículo 63.2
+de la Convención, es decir, no se analizó, ni aún para descartarla, la alternativa de que la Corte
+podría haber procedido únicamente a solicitud de la Comisión.
+
+49. Y también resulta inquietante que en parte alguna de la Resolución se aborde la naturaleza
+convencional coadyuvante o complementaria de la protección internacional de la que ofrece el
+derecho interno de los Estados americanos 58. Es decir, en la resolución no se da razón por la
+que los peticionarios de las medidas provisionales no concurrieron ante las autoridades
+nacionales competentes requiriendo las medidas de protección correspondientes.
+
+50. Así las cosas, entonces, la Resolución hace caso omiso de lo dispuesto en el artículo 63.2 de la
+Convención, despojando sin más a su frase final de toda posibilidad, aunque fuese mínima, de
+aplicación, sin considerar, por otra parte, que la facultad de intervención de la Comisión prevista
+en ella, debía ser interpretada como parte del SIDH.
+
+VI. CONCLUSIONES.
+
+51. De todo lo expuesto precedentemente, se concluye en que la Corte, carece de competencia para
+decretar o ratificar la ampliación de medidas provisionales en relación o vinculación a un caso
+que ya ha sido fallado, como es el de autos. En tal eventualidad, su facultad al respecto ha
+precluido, en razón de que el caso ya no se encuentra bajo su conocimiento y,
+consecuentemente, resolución. La Corte, por ende, se excedió en su competencia.
+
+52. Asimismo, se colige que los fundamentos esgrimidos en la Resolución para ordenar las medidas
+provisionales, dicen relación más con la institución reglamentaria de supervisión de
+cumplimiento de sentencias que con la de aquellas.
+
+53. De ello se puede igualmente presumir, quizás porque las resoluciones que se adoptan al amparo
+de la institución de supervisión de cumplimiento de sentencia no son tan eficaces como las que
+se decretan en el ámbito de la figura de las medidas provisionales, que los peticionarios optaron
+por requerir estas últimas para así obtener una decisión cuya obligatoriedad está consagrada en
+la Convención.
+
+57
+Párr. N° 3 de los Considerandos de la Resolución.
+
+58
+Segundo Párr. del Preámbulo de la Convención.
+
+14
+54. Empero, de lo sostenido aquí se puede afirmar que el proceder de la Corte en autos dejó sin
+sentido y utilidad lo previsto en la última frase del artículo 63.2 y, por tanto, se le privó a la
+Comisión de la posibilidad de oportuna y también urgentemente ejercer sus atribuciones en este
+asunto, afectándose así al funcionamiento del conjunto del SIDH.
+
+55. En esta perspectiva, es de advertir que, al sostener en este escrito que la petición de medidas
+provisionales debería haberse dirigido a la Comisión, requiriéndolas como medidas cautelares y
+que, consecuentemente, la Corte debería haberse abstenido de pronunciarse, por ahora, sobre
+ellas, no se procede en contra del oportuno respeto y restablecimiento de la vigencia de los
+derechos humanos. Muy por el contrario y aunque a más de alguien le pueda parecer paradójico,
+esta postura pretende salvaguardar el mecanismo establecido precisamente para ello.
+
+56. Efectivamente, ya que, en tal sentido, se tiene en cuenta, por una parte, la realidad estructural
+de la sociedad internacional, cual es, que sigue siendo, pese a algunos cambios, básicamente
+una sociedad entre Estados, los cuales, además, crean el Derecho que la regula, y, por otra
+parte, que, en el ámbito de los derechos humanos, esos Estados han aceptado voluntariamente
+limitar su soberanía. De manera, entonces, que, al impartir Justicia en materia de derechos
+humanos, ciertamente se debe tener conciencia, por una parte, de que no siempre el Derecho
+refleja lo que podría considerarse justo, en especial por el transcurso del tiempo, y por la otra
+parte, que, pese a ello, no es conveniente arriesgar lo avanzado.
+
+57. Es en tal perspectiva, pues, que se tiene el convencimiento de que no utilizar ni respetar el
+Derecho Internacional de los Derechos Humanos tal como fue consentido libremente por los
+Estados, puede conducir, a la larga, a la privación del valor intrínseco que esencialmente lo
+caracteriza, además de afectar la naturaleza de la propia Corte, al hacerla incursionar en el
+ámbito más político y propio de quienes ejercen la función normativa 59 y también de la ejecutiva,
+afectando así el ejercicio de la democracia.
+
+58. Al emitir el presente voto, no se puede dejar de expresar que se lamenta muy sinceramente
+discrepar de lo resuelto en una situación que, probablemente, podría haber reunido las
+condiciones de extrema gravedad, urgencia y daño irreparable, necesarias para poder dictar
+medidas provisionales. Sin embargo, como Tribunal, se debe procurar administrar y otorgar
+Justicia a través del Derecho, única forma de poder dar suficientes garantías a las personas y a
+los Estados de que, pese a las evidentes limitaciones e imperfecciones que conlleva el ser
+humano, se intenta actuar con independencia, imparcialidad, objetividad e integridad, propias
+de una instancia judicial.
+
+Eduardo Vio Grossi
+Juez
+
+59
+Supra, Notas N°s 18,19 y 20.
+
+15

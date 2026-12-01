@@ -1,0 +1,1512 @@
+source: https://summa.cejil.org/api/files/1586345130699223tpgnks52.pdf
+record: https://summa.cejil.org/en/entity/te5qz5gcu9c
+original_name: Comunidades Indigenas miembros Asociación Lhaka Honhat. Sentencia de 6 de febrero de 2020. Voto Ferrer Mac Gregor.pdf
+language: spa
+pages: 26
+---
+VOTO RAZONADO DEL
+JUEZ EDUARDO FERRER MAC-GREGOR POISOT
+
+CASO COMUNIDADES INDÍGENAS MIEMBROS DE LA ASOCIACIÓN LHAKA
+HONHAT (NUESTRA TIERRA) VS. ARGENTINA
+
+SENTENCIA DE 6 DE FEBRERO DE 2020
+(Fondo, Reparaciones y Costas)
+
+INTRODUCCIÓN
+
+1. Han pasado casi veinte años desde que la Corte Interamericana de Derechos
+Humanos (en adelante “Corte IDH” o “Tribunal Interamericano”) decidió el primer caso
+en donde abordó la propiedad colectiva indígena e hizo alusión a la relación especial
+que los pueblos y comunidades indígenas tienen con sus tierras, territorios y recursos
+naturales1.
+
+2. A partir de entonces, y en casos subsecuentes2, la Corte IDH ha tenido una
+visión comprensiva de lo que la “tierra” y el “territorio” significa para las comunidades
+originarias que habitan en los Estados que conforman el Sistema Interamericano. Si
+bien la Corte IDH no fue el primer órgano internacional en abordar la territorialidad
+como parte de la vida de los pueblos indígenas y tribales3, lo cierto es que en cada
+uno de los casos en los que ha tenido la oportunidad de pronunciarse sobre la
+
+1
+Caso de la Comunidad Mayagna (Sumo) Awas Tigni Vs Nicaragua. Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2001. Serie C No. 71. Previamente se decidieron las Excepciones
+Preliminares, Sentencia de 1 de febrero de 2000.
+2
+La Corte IDH tiene una amplia jurisprudencia sobre los derechos de los pueblos y comunidades
+indígenas y tribales, con respecto a sus territorios. El Tribunal Interamericano ha abordado esta cuestión
+con posterioridad al leading case, el referido Caso de la Comunidad Mayagna (Sumo) Awas Tigni: Caso
+Comunidad Indígena Yakye Axa Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 17 de junio de
+2005. Serie C No. 125; Caso Comunidad Indígena Sawhoyamaxa Vs. Paraguay. Fondo, Reparaciones y
+Costas. Sentencia de 29 de marzo de 2006. Serie C No. 146; Caso del Pueblo Saramaka Vs. Surinam.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre de 2007. Serie C
+No. 172; Caso Comunidad Indígena Xákmok Kásek Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia
+de 24 de agosto de 2010. Serie C No. 214; Caso Pueblo Indígena Kichwa de Sarayaku Vs. Ecuador. Fondo y
+Reparaciones. Sentencia de 27 de junio de 2012. Serie C No. 245; Caso de las Comunidades
+Afrodescendientes desplazadas de la Cuenca del Río Cacarica (Operación Génesis) Vs. Colombia.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20 de noviembre de 2013. Serie C
+No. 270; Caso de los Pueblos Indígenas Kuna de Madungandí y Emberá de Bayano y sus miembros Vs.
+Panamá. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 14 de octubre de 2014.
+Serie C No. 284; Caso Comunidad Garífuna de Punta Piedra y sus miembros Vs. Honduras. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 8 de octubre de 2015. Serie C No. 304; Caso
+Comunidad Garífuna Triunfo de la Cruz y sus miembros Vs. Honduras. Fondo, Reparaciones y Costas.
+Sentencia de 8 de octubre de 2015. Serie C No. 305; Caso Pueblos Kaliña y Lokono Vs. Surinam. Fondo,
+Reparaciones y Costas. Sentencia de 25 de noviembre de 2015. Serie C No. 309, y Caso Pueblo Indígena
+Xucuru y sus miembros Vs. Brasil. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 5
+de febrero de 2018. Serie C No. 346.
+Es importante puntualizar que la jurisprudencia indigena o tribal no se agota en estos casos que han
+versado sobre el territorio, por lo que el listado solo es ilustrativo en la materia. Por ejemplo, no se hace
+referencia a aquellos casos referidos a violencia sexual, participación política, desplazamiento forzado,
+privados de la libertad, ejecuciones extrajudiciales o masacres.
+3
+Por ejemplo, el Comité de Naciones Unidas, al menos desde el caso Lubicon Lake Band Vs. Canadá
+de 1990, ya se había pronunciado de alguna manera sobre los derechos de los pueblos indígenas respecto
+de los recursos naturales.
+temática, ha realizado un esfuerzo constante y considerable por conceptualizar de
+manera exhaustiva las obligaciones que los Estados tienen que observar para respetar
+y garantizar los derechos de estos pueblos y comunidades.
+
+3. El caso de las Comunidades indígenas miembros de la asociación Lhaka Honhat
+(Nuestra Tierra) Vs. Argentina (en adelante “la Sentencia” o “el caso Lhaka Honhat”)4
+se suma a los precedentes que han abordado la justiciabilidad directa de los derechos
+económicos, sociales, culturales y ambientales (en adelante “DESCA” o “los derechos
+sociales”)5; y reafirma que, frente a los derechos civiles y políticos, los primeros tienen
+un contenido y alcances propios que pueden ser protegidos de manera autónoma pero
+interdependiente e indivisible, postulado que sostuve desde el caso Suarez Peralta y
+otros6.
+
+4. El caso Lhaka Honhat representa un hito en la jurisprudencia interamericana
+fundamentalmente por tres razones. En primer lugar, constituye la primera ocasión en
+que el Tribunal Interamericano se pronuncia de manera autónoma sobre DESCA que
+atañen a pueblos y comunidades indígenas. En segundo término, a diferencia de los
+precedentes que había tenido la oportunidad de conocer, la Sentencia declara la
+vulneración de cuatro DESCA que pueden ser derivados y protegidos por el artículo 26
+del Pacto de San José —derecho a la identidad cultural, en lo atinente a participar en
+la vida cultural, derecho al medio ambiente sano, derecho a la alimentación, y derecho
+al agua—7. En tercer lugar, las reparaciones ordenadas están centradas de manera
+diferenciada, tratando de restituir la violación de cada uno de los derechos sociales,
+culturales y ambientales declarados violados en la Sentencia.
+
+5. No debe pasar inadvertido que los representantes de las víctimas solicitaron de
+manera destacada en el “escrito de solicitudes, argumentos y pruebas”, que se
+
+4
+Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400.
+5
+Cfr. Caso Lagos del Campo Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2017. Serie C No. 340; Opinión Consultiva OC-23/17 de 15 de noviembre de
+2017. Medio ambiente y derechos humanos (obligaciones estatales en relación con el medio ambiente en el
+marco de la protección y garantía de los derechos a la vida y a la integridad personal - interpretación y
+alcance de los artículos 4.1 y 5.1, en relación con los artículos 1.1 y 2 de la Convención Americana sobre
+Derechos Humanos). Serie A No. 23; Caso Trabajadores Cesados de Petroperú y otros Vs. Perú.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 23 de noviembre de 2017. Serie C
+No. 344; Caso San Miguel Sosa y otras Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 8 de
+febrero de 2018. Serie C No. 348; Caso Poblete Vilches y otros Vs. Chile. Fondo, Reparaciones y Costas.
+Sentencia de 8 de marzo de 2018. Serie C No. 349; Caso Cuscul Pivaral y otros Vs. Guatemala. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 23 de agosto de 2018. Serie C No. 359; Caso
+Muelle Flores Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 6 de marzo
+de 2019. Serie C No. 375; Caso de la Asociación Nacional de Cesantes y Jubilados de la Superintendencia
+Nacional de Administración Tributaria (ANCEJUB-SUNAT) Vs. Perú. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2019. Serie C No. 394, y Caso Hernández Vs.
+Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2019.
+Serie C No. 395.
+6
+En aquella oportunidad, en el Voto Concurrente al caso Suárez Peralta, sostuve que: “15. La
+posibilidad de que este Tribunal Interamericano se pronuncie sobre [la justiciabilidad de los DESCA] deriva,
+en primer término, de la “interdependencia e indivisibilidad” existente entre los derechos civiles y políticos
+con respecto de los económicos, sociales y culturales. En efecto [en el caso Suárez Peralta] expresamente
+se reconoce ese carácter, ya que deben ser entendidos integralmente como derechos humanos, sin
+jerarquía entre sí y exigibles en todos los casos ante aquellas autoridades que resulten competentes para
+ello”.
+7
+En este sentido, esta cuestión resulta de especial relevancia debido a que la Sentencia demuestra
+que varios derechos pueden ser derivados de la Carta de al OEA de manera simultanea en un caso concreto.
+
+2
+“declare la violación del artículo 26 de la Convención Americana por la vulneración de
+los derechos al medio ambiente, a la identidad cultura y a alimentación, como
+derechos autónomos, todos ellos derechos que —afirman— se derivan de las normas
+económicas, sociales y sobre educación, ciencia y cultura, contenidos en la Carta de la
+Organización de los Estados Americanos” (en adelante “la Carta de la OEA”) 8.
+
+6. Ante esta pretensión, en su escrito de contestación, el Estado no opone como
+excepción preliminar la falta de competencia de la Corte IDH para conocer sobre las
+alegadas violaciones a los DESCA contenidos en el artículo 26 del Pacto de San José.
+Por el contrario, expresa las razones por las cuales los mismos no fueron violados en
+el caso particular, lo que demuestra que no existía controversia sobre la justiciabilidad
+de los mismos desde dicho precepto de la Convención Americana. Asimismo, cabe
+destacar que la Comisión Interamericana, en su escrito de “observaciones finales”
+escritas señaló que9:
+
+“Si bien la Comisión no determinó violación del artículo 26 de la Convención en su Informe de Fondo
+2/12, considera importante que, dado el reciente desarrollo de la jurisprudencia de esa Honorable
+Corte, pueda desarrollar, por primera vez, la violación al artículo 26, respecto a los derechos
+territoriales de los pueblos indígenas, en particular en lo relativo al derecho a la alimentación y otros
+que resulten pertinentes”.
+
+7. Debe destacarse que no ha sido la primera ocasión en que se le ha solicitado a
+la Corte IDH —ya sea por parte de la Comisión Interamericana o por los
+representantes de las víctimas—que se pronuncie sobre el contenido del artículo 26
+frente a los derechos de las comunidades indígenas más allá de la protección que se
+pueda otorgar sobre las tierras mediante el artículo 21 de la Convención Americana.
+En este sentido, ya el Tribunal Interamericano en los casos Yakye Axa (2005)10 y
+Sarayaku (2012)11 había conocido el alegato respecto de la violación al artículo 26 del
+Pacto de San José, sin que la Corte IDH hubiese considerado vulnerada dicha
+disposición. Y de ahí la relevancia de este caso en la jurisprudencia interamericana e
+internacional, al abonar a una deuda pendiente para los pueblos y comunidades
+indígenas y tribales de nuestra región.
+
+8. Asimismo, resulta importante resaltar el especial interés que despertó en la
+sociedad civil el caso Lhaka Honhat, como se aprecia por los numerosos y valiosos
+escritos presentados por asociaciones, instituciones y personas en calidad de amicus
+
+8
+Tal y como se expresa en la nota 173 de la Sentencia: “Además del artículo 26 [de la Convención
+Americana], los representantes adujeron, en relación con esa norma y dada la remisión que la misma hace
+a disposiciones de la Carta de la Organización de Estados Americanos: a) como base normativa del derecho
+a un medio ambiente sano los artículos 30, 31, 33 y 34 de dicha Carta; b) como base normativa del derecho
+a la “identidad cultural”, los artículos 2, 3, 17, 19, 30, 45, 48 y 52 de la misma Carta y el artículo XIII de la
+Declaración Americana sobre Derechos y Deberes del Hombre, y c) como base normativa del derecho a la
+alimentación, también la Carta y la Declaración mencionadas, en sus artículos 34.j y XI, respectivamente”.
+9
+Escrito de “Observaciones Finales” presentado por la Comisión Interamericana de Derechos
+Humanos en el presente caso, pág. 10, párr. 41. Es explicable que la Comisión no determinara la violación
+del artículo 26 del Pacto de San José en el Informe de Fondo, ya que dicho Informe se produjo en 2012,
+años antes del cambio jurisprudencial en 2017, en el Caso Lagos del Campo, sobre la justiciabilidad directa
+de los DESCA.
+10
+Caso Comunidad Indígena Yakye Axa Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 17
+de junio de 2005. Serie C No. 125.
+11
+Caso Pueblo Indígena Kichwa de Sarayaku Vs. Ecuador. Fondo y Reparaciones. Sentencia de 27 de
+junio de 2012. Serie C No. 245.
+
+3
+curiae12, los cuales resultaron de mucha utilidad y fueron particularmente citados a lo
+largo de la Sentencia como se destaca más adelante13; varios de ellos referidos a la
+competencia para conocer de la violación autónoma de los DESCA protegidos por el
+artículo 26 de la Convención Americana, a la luz de la metodología adoptada por la
+Corte IDH en sus precedentes sobre la materia, desde el cambio jurisprudencial del
+año 2017.
+
+9. Teniendo en cuenta lo anterior, así como lo ya razonado en otras ocasiones
+sobre el particular14, emito el presente voto razonado con el objetivo de reflexionar en
+torno a algunos aspectos relevantes para el orden público interamericano que surgen
+de esta Sentencia. Para ello, he dividido el presente Voto de la siguiente manera: I. La
+tierra y el territorio: su protección diferenciada desde la Convención Americana sobre
+Derechos Humanos y los DESCA (párrs. 10-41); II. Autonomía e interdependencia de
+los derechos humanos (párrs. 42-59); III. Las reparaciones con enfoque de derechos
+económicos, sociales, culturales y ambientales (párrs. 60-69), IV. Los amici curiae
+como medio de diálogo de la sociedad civil con la Corte Interamericana (párrs. 70 a
+82), y V. Conclusiones (párrs. 83 a 87).
+
+I. LA TIERRA Y EL TERRITORIO: SU PROTECCIÓN DIFERENCIADA DESDE LA
+CONVENCIÓN AMERICANA SOBRE DERECHOS HUMANOS Y LOS DESCA
+
+10. La Corte IDH, en su evolución jurisprudencial, ha sustentado derechos de los
+pueblos y comunidades indígenas y tribales relacionados con su tierra y territorio a
+
+12
+Los escritos de amicus curiae presentados fueron: 1) Asociación de Abogados y Abogadas de
+Derecho Indígena (AADDI) y el Servicio Paz y Justicia (SERPAJ); 2)Centro de Derechos Humanos de la
+Facultad de Jurisprudencia de la Pontificia Universidad Católica del Ecuador; 3) Fundación Ambiente y
+Recursos Naturales (FARN); 4) Fundación para el Debido Proceso Legal (DPLF), Clínica de Derechos
+Humanos de la Universidad de Ottawa, Instituto de Democracia y Derechos Humanos de la Pontificia
+Universidad Católica del Perú, Núcleo de Estudios en Sistemas Internacionales de Derechos Humanos de la
+Universidad Federal de Paraná, Clínica Internacional de Derechos Humanos de la Universidad de
+Guadalajara y O’Neill Institute for National and Global Health Law de Georgetown University Law Center; 5)
+Organizaciones coordinadas por la Secretaría de la Red Internacional de Derechos Económicos, Sociales y
+Culturales (Res-DESC); 6) Tierraviva a los Pueblos Indígenas del Chaco; 7) Clínica Jurídica del Centro de
+Derechos Humanos de la Facultad de la Universidad de Buenos Aires (CDH-UBA), y 8) Oliver de Schutter,
+Profesor de la Universidad Católica de Lovaina y ex Relator Especial de las Naciones Unidas sobre el Derecho
+a la Alimentación (2008-2014).
+13
+Véase infra, apartado IV del presente Voto razonado: “Los amici curiae como medio de diálogo de
+la sociedad civil con la Corte Interamericana”.
+14
+Véanse los votos que sobre la materia he formulado en las siguientes sentencias: Caso Suárez
+Peralta Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 21 de mayo de
+2013. Serie C No. 261; Caso Canales Huapaya y otros Vs. Perú. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 24 de junio de 2015. Serie C No. 296; Caso Gonzales Lluy y otros Vs.
+Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 1 de septiembre de 2015.
+Serie C No. 298; Caso Chinchilla Sandoval y otros Vs. Guatemala. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 29 de febrero de 2016. Serie C No. 312; Caso I.V. Vs. Bolivia.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 30 de noviembre de 2016. Serie C
+No. 329; Caso Yarce y otras Vs. Colombia. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia
+de 22 de noviembre de 2016. Serie C No. 325; Caso Lagos del Campo Vs. Perú. Excepciones Preliminares,
+Fondo, Reparaciones y Costas. Sentencia de 31 de agosto de 2017. Serie C No. 340; Caso Vereda La
+Esperanza Vs. Colombia. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 31 de
+agosto de 2017. Serie C No. 341; Caso San Miguel Sosa y otras Vs. Venezuela. Fondo, Reparaciones y
+Costas. Sentencia de 8 de febrero de 2018. Serie C No. 348; Caso Cuscul Pivaral y otros Vs. Guatemala.
+Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 23 de agosto de 2018. Serie C No. 359;
+Caso Muelle Flores Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 6 de
+marzo de 2019. Serie C No. 375 y Caso Hernández Vs. Argentina. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 22 de noviembre de 2019. Serie C No. 395.
+
+4
+través del derecho de propiedad privada contenido en el artículo 21 de la Convención
+Americana. Esto no debe hacer pensar que los derechos territoriales de los pueblos
+indígenas se ciñen o asimilan a un aspecto meramente económico o patrimonial.
+
+11. El Tribunal Interamericano lo señaló desde su primera sentencia en la que
+abordó la cuestión de un modo central. Así, en 2001, al resover el caso Comunidad
+Mayagna (Sumo) Awas Tingni Vs. Nicaragua, expresó que “entre los indígenas existe
+una tradición comunitaria sobre una forma comunal de la propiedad colectiva de la
+tierra, en el sentido de que la pertenencia de ésta no se centra en un individuo sino en
+el grupo y su comunidad”. Asimismo, se precisó que “[p]ara las comunidades
+indígenas la relación con la tierra no es meramente una cuestión de posesión y
+producción, sino un elemento material y espiritual del que deben gozar plenamente,
+15
+inclusive para preservar su legado cultural y transmitirlo a las generaciones futuras” .
+En la misma oportunidad la Corte IDH indicó el derecho de los pueblos indígenas a
+“vivir libremente en sus propios territorios”16; más adelante destacó los “lazos únicos y
+duraderos que unen a las comunidades indígenas con su territorio ancestral”17.
+
+12. Desde mi perspectiva, este importante —y trascendental— precedente tiene
+diversos componentes que pueden ser protegidos de forma diferenciada dependiendo
+del contenido del derecho que se encuentre vulnerado. En este entendido, “la tierra”
+puede comprender algunos aspectos que se encontrarían protegidos por el artículo 21
+desde la concepción de propiedad colectiva. Por otro lado, se encuentra un concepto
+más general como lo es “el territorio” (que si bien comprende a la tierra como uno de
+los elementos, el mismo no se agota en aquella). Así, el territorio comprendería otros
+elementos más específicos que pueden ser tutelados —como ocurrió en el caso Lhaka
+Honhat— mediante los derechos protegidos por el artículo 26 de la Convención
+Americana en lo atinente a los derechos sociales, culturales y ambientales. Estos
+elementos incluyen el agua, la protección al ambiente, los recursos que forman base
+de la alimentación de los pueblos indígenas, así como el vínculo que tienen con el
+territorio como manifestación de su identidad cultural.
+
+13. En este sentido, resulta particularmente importante el contenido del artículo 13
+del Convenio No. 169 de la Organización Internacional del Trabajo 18, suscrito y
+ratificado por Argentina19:
+
+15
+Caso de la Comunidad Mayagna (Sumo) Awas Tingni Vs. Nicaragua. Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2001. Serie C No. 79, párr. 149. En ese sentido, el Tribunal Interamericano,
+en esa decisión y con posterioridad “ha resaltado que la estrecha relación que los indígenas mantienen con
+la tierra debe de ser reconocida y comprendida como la base fundamental de su cultura, vida espiritual,
+integridad, supervivencia económica y su preservación y transmisión a las generaciones futuras” (Caso
+Masacre Plan de Sánchez. Reparaciones (art. 63.1 Convención Americana sobre Derechos Humanos).
+Sentencia de 19 de noviembre 2004. Serie C No. 116, párr. 85, y Caso Comunidad Indígena Yakye Axa Vs.
+Paraguay. Fondo, Reparaciones y Costas. Sentencia de 17 de junio de 2005. Serie C No. 125, párr. 131.
+16
+Caso de la Comunidad Mayagna (Sumo) Awas Tingni Vs. Nicaragua. Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2001. Serie C No. 79, párr. 149.
+17
+Caso de la Comunidad Moiwana Vs. Surinam. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 15 de junio de 2005. Serie C No. 124, párr. 131.
+18
+Este importante tratado internacional fue adoptado hace más de tres décadas, el 27 de junio de
+1989, en Ginebra, Suiza, entrando en vigor el 5 de septiembre de 1991. Hasta la fecha, de acuerdo a
+información publicada por la Organización Internacional del Trabajo, ha sido suscrito y ratificado por 23
+países, 14 Latinoamericanos: Argentina, Estado Plurinacional de Bolivia, Brasil, Chile, Colombia, Costa Rica,
+Dinamarca, Dominica, Ecuador, España, Fiji, Guatemala, Honduras, Luxemburgo, México, Nepal, Nicaragua,
+Noruega, Países Bajos, Paraguay, Perú, República Centroafricana y República Bolivariana de Venezuela.
+19
+Argentina aprobó el Convenio No. 169 por medio de la ley nacional 24.071, sancionada el 4 de
+marzo de 1992 y promulgada el 7 de abril del mismo año. El Estado ratificó el tratado el 3 de julio de 2000.
+
+5
+ Parte II. Tierras
+
+Artículo 13
+
+1. Al aplicar las disposiciones de esta parte del Convenio, los gobiernos deberán respetar la
+importancia especial que para las culturas y valores espirituales de los pueblos interesados reviste su
+relación con las tierras o territorios, o con ambos, según los casos, que ocupan o utilizan de
+alguna otra manera, y en particular los aspectos colectivos de esa relación.
+
+2. La utilización del término tierras en los artículos 15 y 16 deberá incluir el concepto de
+territorios, lo que cubre la totalidad del hábitat de las regiones que los pueblos interesados ocupan o
+utilizan de alguna otra manera. (Énfasis añadido).
+
+14. Como se advierte del artículo transcrito del Convenio No. 169 de la OIT, en su
+primer apartado, alude a “tierras o territorios” y luego agrega “o a ambos”, mientras
+que el segundo apartado del mismo precepto aclara que el término “tierras”, en los
+artículos 15 y 16 de ese instrumento —referidos a derechos sobre recursos naturales y
+pautas relativas al traslado de pueblos indígenas de las tierras que ocupan—, “deberá
+incluir el concepto de territorios, lo que cubre la totalidad del hábitat de las regiones
+que los pueblos interesados ocupan o utilizan de alguna otra manera”. La OIT ha
+señalado al explicar el artículo 13 citado, que “[e]l territorio es la base de la economía
+y las estrategias de sustento, las instituciones tradicionales, el bienestar espiritual y la
+identidad cultural particular de la mayoría de los pueblos indígenas” 20.
+
+15. De manera muy clara, la Declaración de Naciones Unidas sobre los Derechos de
+los Pueblos Indígenas adoptada en 2007, prevé la protección brindada tanto para la
+tierra como para el territorio, de manera diferenciada y sin subsumir “el territorio” en
+el concepto de “tierra”. El artículo 25 señala:
+
+Artículo 25
+
+Los pueblos indígenas tienen derecho a mantener y fortalecer su propia relación espiritual con las
+tierras, territorios, aguas, mares costeros y otros recursos que tradicionalmente han poseído
+u ocupado y utilizado y a asumir las responsabilidades que a ese respecto les incumben para con
+las generaciones venideras. (Énfasis añadido).
+
+16. Asimismo, el artículo 26 de la misma Declaración precisa:
+
+Artículo 26
+
+1. Los pueblos indígenas tienen derecho a las tierras, territorios y recursos que
+tradicionalmente han poseído, ocupado o utilizado o adquirido.
+
+2. Los pueblos indígenas tienen derecho a poseer, utilizar, desarrollar y controlar las tierras,
+territorios y recursos que poseen en razón de la propiedad tradicional u otro tipo tradicional de
+ocupación o utilización, así como aquellos que hayan adquirido de otra forma.
+
+3. Los Estados asegurarán el reconocimiento y protección jurídicos de esas tierras, territorios y
+recursos. Dicho reconocimiento respetará debidamente las costumbres, las tradiciones y los
+sistemas de tenencia de la tierra de los pueblos indígenas de que se trate. (Énfasis añadido).
+
+De conformidad con el artículo 38.3 del instrumento, el mismo entró en vigor para Argentina el 3 de julio de
+2001.
+
+20
+Organización Internacioal del Trabajo, “Los derechos de los pueblos indígenas y tribales en la
+páctica. Una guia sobre el Convenio Núm. 169 de la OIT”. Programa para promover el Convenio Núm. 169
+de la OIT (PRO 169). Departamento de Normas Internacionales del Trabajo. 2009, pág. 19.
+
+6
+17. Lo indicado y expresado por la Declaración de Naciones Unidas, fue reafirmado
+—con ciertos matices— por la Declaración Americana sobre los Derechos de los
+Pueblos Indígenas de 2016. Particularmente la Declaración agrega como un aspecto
+diferenciado de la tierra y el territorio, al medio ambiente. Así el artículo XIX
+prescribe:
+
+Artículo XIX. Derecho a la protección del medio ambiente sano
+
+1. Los pueblos indígenas tienen derecho a vivir en armonía con la naturaleza y a un ambiente sano,
+seguro y sustentable, condiciones esenciales para el pleno goce del derecho a la vida, a su
+espiritualidad, cosmovisión y al bienestar colectivo.
+
+2. Los pueblos indígenas tienen derecho a conservar, restaurar y proteger el medio ambiente y al
+manejo sustentable de sus tierras, territorios y recursos.
+
+3. Los pueblos indígenas tienen el derecho de ser protegidos contra la introducción, abandono,
+dispersión, tránsito, uso indiscriminado o depósito de cualquier material peligroso que pueda
+afectar negativamente a las comunidades, tierras, territorios y recursos indígenas.
+
+4. Los pueblos indígenas tienen derecho a la conservación y protección del medio ambiente y
+de la capacidad productiva de sus tierras o territorios y recursos. Los Estados deberán
+establecer y ejecutar programas de asistencia a los pueblos indígenas para asegurar esa
+conservación y protección, sin discriminación. (Énfasis añadido).
+
+18. Adicionalmente, y mostrando como aspectos de contenido diferente a la tierra,
+el territorio y los recursos, así como su relación con los DESCA, la misma Declaración
+Americana estipula en su sección quinta a “los derechos sociales, económicos y de
+propiedad”, en donde el artículo XXV indica que:
+
+Artículo XXV. Formas tradicionales de propiedad y supervivencia cultural. Derecho a tierras,
+territorios y recursos
+
+1. Los pueblos indígenas tienen derecho a mantener y fortalecer su propia relación espiritual,
+cultural y material con sus tierras, territorios y recursos, y a asumir sus responsabilidades
+para conservarlos para ellos mismos y para las generaciones venideras.
+
+2. Los pueblos indígenas tienen derecho a las tierras, territorios y recursos que
+tradicionalmente han poseído, ocupado o utilizado o adquirido.
+
+3. Los pueblos indígenas tienen derecho a poseer, utilizar, desarrollar y controlar las tierras,
+territorios y recursos que poseen en razón de la propiedad tradicional u otro tipo tradicional de
+ocupación o utilización, así como aquellos que hayan adquirido de otra forma.
+
+4. Los Estados asegurarán el reconocimiento y protección jurídicos de esas tierras,
+territorios y recursos. Dicho reconocimiento respetará debidamente las costumbres, las
+tradiciones y los sistemas de tenencia de la tierra de los pueblos indígenas de que se trate.
+
+5. Los pueblos indígenas tienen el derecho al reconocimiento legal de las modalidades y
+formas diversas y particulares de propiedad, posesión o dominio de sus tierras,
+territorios y recursos de acuerdo con el ordenamiento jurídico de cada Estado y los
+instrumentos internacionales pertinentes. Los Estados establecerán los regímenes especiales
+apropiados para este reconocimiento y su efectiva demarcación o titulación. (Énfasis añadido)
+
+19. Como podemos observar del desarrollo normativo internacional, se pone de
+manifiesto que la tierra y el territorio son dos aspectos que atañen a los pueblos
+indígenas que pueden ser protegidos de manera diferenciada, aunque en muchos
+casos de manera interrelacionada. Lo anterior se advierte con especial claridad en la
+reciente Declaración Americana sobre los Derechos de los Pueblos Indígenas, pues
+distingue en diferentes preceptos “la tierra” y “el territorio”, pero además agrega la
+protección al “medio ambiente” (art. XIX).
+
+7
+20. De lo todo lo expresado surge que ambos conceptos (“tierra” y “territorio”), se
+encuentras fuertemente interrelacionados, pero que no son estrictamente
+equivalentes.
+En efecto, los instrumentos internacionales citados, cuando se refieren en forma
+conjunta a “tierra” y “territorio” (como también a “recursos”), adoptan una técnica que
+permite una protección que abarque de la forma más completa el vínculo de los
+pueblos indígenas con su hábitat. Al mismo tiempo, de la misma normativa se infiere
+que los términos presentan matices, siendo más abarcador el concepto de “territorio”,
+que denota el ejercicio de autonomía o jurisdicción, mientras que el de “tierra” queda
+más vinculado a la noción de un bien material, susceptible de ocupación, tenencia o
+propiedad. El territorio abarca una dimensión cultural y una vinculación espiritual. El
+derecho de los pueblos indígenas y tribales a determinar libremente su propio
+desarrollo social, cultural y económico incluye el derecho a “gozar de la particular
+relación espiritual con el territorio que han usado y ocupado tradicionalmente” 21.
+
+21. Parecen insertarse en este entendimiento precisiones efectuadas por la Corte
+IDH en 2007, al pronunciarse sobre el caso del Pueblo Saramaka Vs. Surinam. El
+Tribunal Interamericano notó que los integrantes de dicho pueblo “mantienen una
+fuerte relación espiritual con el territorio”, y aclaró que “[a]l hacer referencia al
+término ‘territorio’ la Corte se refiere a la totalidad de tierra y recursos que los
+Saramaka han utilizado tradicionalmente. En este sentido, el territorio Saramaka
+pertenece de manera colectiva a los miembros del pueblo Saramaka, mientras que las
+22
+tierras dentro de ese territorio están divididas entre los doce clanes Saramaka” .
+
+22. Se ha referido el Tribunal Interamericano en otra sentencia, de 2012, a
+“elementos incorporales” ligados al territorio, entendiendo “pertinente destacar el
+profundo lazo cultural, inmaterial y espiritual que la comunidad mantiene con su
+territorio, para comprender más integralmente las afectaciones ocasionadas en el
+23
+[…]caso” .
+
+23. De igual modo, en 2014, respecto al caso Pueblos Indígenas Kuna de
+Madungandí y Emberá de Bayano y sus miembros Vs. Panamá, la Corte IDH advirtió
+cómo la “conexión” entre “territorio” y “recursos naturales” de uso tradicional, tiene
+implicancias para la “supervivencia física y cultural, así como [para] el desarrollo y
+continuidad de su cosmovisión, […] su modo de vida tradicional[,] su identidad
+24
+cultural, estructura social, sistema económico, costumbres, creencias y tradiciones” .
+
+21
+Caso Pueblos Kaliña y Lokono Vs. Surinam. Fondo, Reparaciones y Costas. Sentencia de 25 de
+noviembre de 2015. Serie C No. 309, párr. 124.
+22
+Caso del Pueblo Saramaka Vs. Surinam. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 28 de noviembre de 2007. Serie C No. 172, párr. 82 y nota 63. El sentido expuesto parece
+observarse en la sentencia de la Corte emitida en 2010 sobre el caso Comunidad Indígena Xákmok Kásek
+Vs. Paraguay. La misma alude a “tierras” en sus párrafos 108 a 111, para hacer consideraciones sobre
+“posesión” o “propiedad”, o aspectos conexos, pero luego indica que “la Corte observ[ó]” (en el párrafo
+114) “que la relación de los miembros de la Comunidad con su territorio tradicional se manifiesta, inter alia,
+en el desarrollo de sus actividades tradicionales dentro de [las] tierras” (Caso Comunidad Indígena Xákmok
+Kásek Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2010. Serie C No. 214,
+párrs. 108 a 111 y 114).
+23
+Cfr. Caso Pueblo Indígena Kichwa de Sarayaku Vs. Ecuador. Fondo y Reparaciones. Sentencia de 27
+de junio de 2012. Serie C No. 245, párrs. 145 y 149.
+24
+Caso de los Pueblos Indígenas Kuna de Madungandí y Emberá de Bayano y sus miembros Vs.
+Panamá. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 14 de octubre de 2014.
+Serie C No. 284, párr. 112.
+
+8
+ 25
+En la misma línea, recordando sus propios precedentes , en 2018 la Corte IDH
+expresó que “[a]l desconocerse el derecho ancestral de los miembros de las
+comunidades indígenas sobre sus territorios, se podría estar afectando otros derechos
+básicos, como el derecho a la identidad cultural y la supervivencia misma de las
+26
+comunidades indígenas y sus miembros” .
+
+24. Es posible, entonces, con base en las pautas referidas, sustentadas en el
+derecho internacional, diferenciar las nociones de “territorio” y “tierra”. Este último
+concepto implicaría un espacio físico, mientras que por “territorio” debería entenderse
+la vida cultural, en un amplio sentido, relacionada con ese espacio físico. Hay un
+enlace, entonces, entre “territorio” e “identidad cultural” indígena. En palabras de la
+Corte IDH:
+
+“La cultura de los miembros de las comunidades indígenas corresponde a una forma de vida
+particular de ser, ver y actuar en el mundo, constituido a partir de su estrecha relación con sus
+territorios tradicionales y los recursos que allí se encuentran, no sólo por ser estos su principal medio
+de subsistencia, sino además porque constituyen un elemento integrante de su cosmovisión,
+religiosidad y, por ende, de su identidad cultural”27.
+
+25. Ahora bien, la Corte IDH ha señalado en 2005, al decidir el caso Yakye Axa Vs.
+Paraguay, que “la estrecha vinculación de los pueblos indígenas sobre sus territorios
+tradicionales y los recursos naturales ligados a su cultura que ahí se encuentren, así
+como los elementos incorporales que se desprendan de ellos, deben ser
+salvaguardados por el artículo 21 de la Convención Americana”, referido al derecho de
+28 29
+propiedad . Eso fue reiterado, con matices, con posterioridad .
+
+26. La salvaguarda de aspectos territoriales a partir del derecho de propiedad
+privada tiene por base la vinculación, ya expuesta, entre “territorio” y “tierra”, de
+modo tal que el derecho de propiedad sobre la tierra permitió, en un entendimiento
+
+25
+Caso Comunidad Indígena Yakye Axa Vs. Paraguay. Fondo Reparaciones y Costas. Sentencia 17 de
+junio de 2005. Serie C No. 125, párr. 147, y Caso de los Pueblos Indígenas Kuna de Madungandí y Emberá
+de Bayano y sus miembros Vs. Panamá. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+de 14 de octubre de 2014. Serie C No. 284, párr. 18.
+26
+Caso Pueblo Indígena Xucuru y sus miembros Vs. Brasil. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 5 de febrero de 2018. Serie C No. 346, párr. 115.
+27
+Caso Comunidad Indígena Yakye Axa Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 17
+de junio de 2005. Serie C No. 125, párr. 135.
+28
+Caso Comunidad Indígena Yakye Axa Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 17
+de junio de 2005. Serie C No. 125, párr. 137.
+29
+Por ejemplo, respecto al caso Comunidad Indígena Sawhoyamaxa Vs. Paraguay, en el que la Corte
+IDH reiteró lo indicado, aunque aludiendo a “tierras”, en lugar de “territorio” (Cfr. Caso Comunidad Indígena
+Sawhoyamaxa Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 29 de marzo de 2006. Serie C No.
+146, párr. 118). Debe tenerse en cuenta lo señalado antes sobre el artículo 13 del Convenio 169 de la OIT,
+que alude a ambos conceptos. Más adelante, la Corte IDH ha indicado la protección que el “territorio”
+indígena (o tribal) recibe a partir del artículo 21 de la Convención Americana. Pueden verse, respecto a la
+protección del territorio a partir del derecho de propiedad, entre otras, las siguientes decisiones: Caso de los
+Pueblos Indígenas Kuna de Madungandí y Emberá de Bayano y sus miembros Vs. Panamá. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 14 de octubre de 2014. Serie C No. 284, párr.
+112; Caso Comunidad Garífuna de Punta Piedra y sus miembros Vs. Honduras. Excepciones Preliminares,
+Fondo, Reparaciones y Costas. Sentencia de 8 de octubre de 2015. Serie C No. 304, párr. 167; Caso
+Comunidad Garífuna Triunfo de la Cruz y sus miembros Vs. Honduras. Fondo, Reparaciones y Costas.
+Sentencia de 8 de octubre de 2015. Serie C No. 305 (párr. 101); Caso Pueblos Kaliña y Lokono Vs. Surinam.
+Fondo, Reparaciones y Costas. Sentencia de 25 de noviembre de 2015. Serie C No. 309, párr. 124; y Caso
+Pueblo Indígena Xucuru y sus miembros Vs. Brasil. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 5 de febrero de 2018. Serie C No. 346, párr. 116.
+
+9
+amplio de la propiedad colectiva, la protección del territorio. Ello se encuentra
+justificado y ha sido efectivo, en el marco de los pronunciamientos de la Corte
+Interamericana, para tutelar derechos de pueblos indígenas y tribunales,
+especialmente en la etapa jurisprudencial de la protección indirecta o por conexidad de
+los DESCA.
+
+27. Sin embargo, lo anterior no obsta a advertir que hay diversos aspectos que
+pueden tener relación con el “territorio”, y que son múltiples los derechos que, según
+los diversos casos, pueden verse afectados. Si bien la Corte IDH había, en general,
+examinado afectaciones ligadas al “territorio” con base en el artículo 21 de la
+Convención Americana, no hay motivo para excluir a priori la posibilidad de analizar
+otros derechos. Esto puede ser incluso, según el caso, más adecuado, considerando la
+amplitud de la noción de “territorio” y los distintos bienes que abarca. Lo anterior tiene
+30
+especial relevancia a partir del caso Lagos del Campo Vs. Perú , en el que la Corte
+IDH ha venido analizando en forma autónoma los DESCA a través del artículo 26 de la
+Convención Americana, y los mismos pueden dar cuenta de problemáticas
+territoriales, como ha sucedido en el caso Lhaka Honhat.
+
+28. Desde mi entender, lo que clarifica la Corte IDH en el caso Lhaka Honhat es
+que, por un lado, “la tierra” como propiedad colectiva ancestral indígena tiene un
+contenido que puede ser protegido por el artículo 21 del Pacto de San José. Por otro
+lado, al analizar en un capitulo por separado los DESCA, se distingue recursos como el
+agua, los productos que forman parte de la dieta tradicional y el entorno natural,
+como forma de expresión cultural y de su identidad, como elementos que si bien están
+conectados con la “tierra” son, en realidad, parte del concepto de “territorio”,
+elemento que es mucho más amplio y comprensivo desde el punto de vista de la
+cosmovisión de las comunidades indígenas dada la estrecha relación que mantienen
+con su territorio.
+
+29. Por ello estimo apropiada la manera en que la Sentencia aborda en un capítulo
+diferente, las violaciones relativas al derecho al medio ambiente, al agua y a la
+alimentación y su particular impacto en el derecho a la identidad cultural como
+proyección especifica del derecho a participar en la vida cultural 31. Particularmente,
+este ejercicio realizado en el Capitulo VII.2 de la Sentencia32, enmarca un análisis
+autónomo de cada uno de los derechos que resultan de vital importancia en este caso
+pues los pueblos indígenas tienen un especial vínculo con sus territorios, pero en
+específico con los elementos que se encuentren inmersos en el mismo.
+
+30. En este abordaje realizado en la Sentencia, debe destacarse la decisión del
+Tribunal Interamericano en determinar una violación al derecho al agua, que no fue
+directamente alegado por las partes o la Comisión Interamericana. Es cierto que este
+derecho, como resalta la Sentencia, tiene una estrecha vinculación con otros, tales
+como el derecho a un medio ambiente sano y a la alimentación. No obstante, tiene
+una especificidad propia y presenta una importancia particular para los pueblos y
+
+30
+Caso Lagos del Campo Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2017. Serie C No. 340.
+31
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 202 a
+242.
+32
+Cfr. Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 186 a
+289 de la Sentencia.
+
+10
+comunidades indígenas, en tanto el acceso y la utlización del agua, y el modo en que
+se desarrolla, resulta central, no solo por las obvias implicaciones para la
+supervivencia física de los individuos, sino también por la relevancia para el desarrollo
+de la vida cutural, de los propios modos de vida indígenas33.
+
+31. La Sentencia destaca, en ese sentido, cómo la presencia en el territorio de
+población no indígena y de actividades ajenas a las prácticas tradicionales de las
+comunidades, como la ganadería, afectaron el acceso al agua, generando
+desertificación y contaminación, así como las posibilidades de “superviviencia de las
+culturas aborígenes que […] dependen del río [Pilcomayo]”, como indicó un peritaje.
+Lo anterior, pese a que la zona había sido considerada de preservación y recuperación
+ambiental por el propio Estado. En este marco, prueba presentada en el caso indicó
+que la mayoría de comunidades indígenas no obtiene agua apta para el consumo, ni
+alimentación suficiente, alterándose por ello, además, el modo de vida indígena. De
+ahí que en un caso con las características del caso Lhaka Honhat, resuta apropiado un
+examen, como el que se hizo, que considere la interrelación del agua, el ambiente y la
+alimentación con la vida cultural. Este análisis, al relacionar los diversos derechos
+entre sí y considerar las características particulares de los pueblos indígenas, evitó una
+visión restrictiva o sesgada, que podría haber llevado a no comprender en su cabal
+dimensión la problemática del caso y las violaciónes a derechos humanos que se
+cometieron34.
+
+32. Adicionalmente, considero que la forma en la que fue decidido este caso (es
+decir, analizar en un capítulo los temas relativos a la propiedad comunal indígena de
+manera separada del capítulo relativo al análisis de las cuestiones relativas a los
+DESCA), fue acertada, ya que de lo contrario se hubiera corrido el riesgo de considerar
+que solo en la medida en que la propiedad comunal indígena protegida por el artículo
+21 sea declarada violada, se podría analizar posibles violaciones a DESCA relacionadas
+con el territorio indígena.
+
+33. Debo destacar que el análisis separado entre el artículo 21 y 26 de la
+
+33
+En ese sentido, la Sentencia menciona, en sus párrafos 227, 228 y 230, señalamientos del Comité
+DESC respecto a la importancia de considerar al agua un “bien cultural”, y sus implicancias respecto a
+pueblos indígenas, que conllevan el deber estatal de proteger los recursos de agua que existan en tierras
+ancestrales. También en el ámbito de las Naciones Unidas, la Oficina del Alto Comisionado de las Naciones
+Unidas para los Derechos Humanos ha señalado que “El agua desempeña un papel importante en la
+existencia cotidiana de los pueblos indígenas, ya que es un componente central de sus tradiciones, su
+cultura y sus instituciones. También es un elemento clave de sus estrategias de sustento”. Asimismo, ha
+expresado que “[L]as fuentes naturales de agua utilizadas tradicionalmente por los pueblos indígenas, como
+los lagos o ríos, pueden no ser ya accesibles debido a la expropiación o la apropiación gradual de las tierras
+por otros. El acceso puede verse amenazado también por la contaminación ilegal o la sobreexplotación”
+(Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos, Folleto Informativo No.
+35, “El derecho al agua”, pág. 30). En particular respecto de Argentina, en 2012 el Relator Especial sobre
+los derechos de los pueblos indígenas dio cuenta de múltiples situaciones existentes en el país, inclusive en
+Salta, de dificultades de comunidades indígenas para un acceso adecuado al agua, y recomendó al
+“Gobierno nacional y los gobiernos provinciales […] realizar mayores esfuerzos para responder a las
+solicitudes de los pueblos indígenas en relación con el acceso a servicios básicos en las áreas rurales,
+especialmente los servicios del agua”. Señaló que “[e]n este sentido, el Estado debe adoptar una visión a
+largo plazo para el desarrollo social de estas áreas, tomando en cuenta la importancia que revisten las
+tierras tradicionales para las vidas y culturas de los pueblos indígenas” (Consejo de Derechos Humanos, 21º
+período de sesiones. Informe del Relator Especial sobre los derechos de los pueblos indígenas, James
+Anaya. La situación de los pueblos indígenas en Argentina. 4 de julio de 2012. Doc. A/HRC/21/47/Add.2,
+párr. 111).
+
+34
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 261,
+269, 277, 278 y 280 a 284.
+
+11
+Convención Americana, no desconoce la jurisprudencia previa de la Corte IDH
+relacionada con en el territorio, mismo que abarca la tierra y los recursos naturales;
+por el contrario, se refuerza la tesis que en el caso de los pueblos indígenas, al tener
+una relación especial con sus territorios ancestrales es necesario hacer un análisis
+pormenorizado entre todos y cada uno de los elementos que forman parte de sus
+derechos, es decir, tanto “su derecho a la propiedad colectiva indígena” como su
+“derecho al territorio”.
+
+34. En este entendido, lo que hace el Tribunal Interamericano al momento de
+decidir sobre algunos elementos que se encuentran dentro del concepto de “territorio”
+mediante el artículo 26 de la Convención Americana, es decir, sobre los derechos al
+medio ambiente sano, al agua, a la alimentación y a participar en la vida cultural, no
+lo hace en el entendido de desconocer la amplia jurisprudencia en la materia. Por el
+contrario, la Corte IDH perfecciona la forma en la que debe ser entendida este
+concepto que va más allá del entendimiento tradicional sobre la propiedad privada
+protegido por el artículo 21 de la Convención Americana.
+
+35. En consonancia con lo anterior, la Corte Africana de Derechos Humanos, al
+resolver el caso del pueblo Ogiek Vs. Kenia en el año 2017, analizó por separado lo
+relativo a la tierra (propiedad) del contenido de otros derechos, como lo fueron el
+derecho a la cultura y el derecho a disponer los recursos naturales. Sobre el primer
+derecho indicó que “en su concepción clásica, el derecho a la propiedad generalmente
+se refiere a tres elementos, a saber: el derecho a usar lo que es el sujeto del
+35
+derecho (usus), el derecho a disfrutar el fruto del mismo (fructus) y el derecho a
+deshacerse de la cosa, es decir, el derecho a transferirla (abuso)”; por lo tanto “se
+desprende del [a]rtículo 26 (2) de la Declaración [de Naciones Unidas sobre los
+Derechos de los Pueblos Indígenas] que los derechos que pueden reconocerse para los
+pueblos/comunidades indígenas en sus tierras ancestrales son variables y no implican
+necesariamente el derecho de propiedad en su significado clásico, incluido el derecho
+a disponer del mismo (abuso). Sin excluir el derecho a la propiedad en el sentido
+tradicional, esta disposición pone mayor énfasis en los derechos de posesión,
+ocupación, uso/utilización de la tierra” 36.
+
+36. Por otro lado, en cuanto al derecho de los pueblos a disfrutar de sus riquezas y
+recursos naturales, que tiene un reconocimiento autónomo en el artículo 21 de la
+Carta Africana de Derechos Humanos y de los Pueblos, la Corte Africana indicó que
+“[e]n la medida en que [el Estado] haya violado [la propiedad], el Tribunal sostiene
+que este último también ha violado el [a]rtículo 21 de la Carta, ya que los Ogiek han
+sido privados del derecho a disfrutar y disponer libremente de la abundancia de
+alimentos producidos por sus tierras ancestrales”. En este entendido, la Corte Africana
+en lugar subsumir el contenido del derecho a “disfrutar de los recursos naturales”
+dentro del contenido del derecho a la propiedad, en su Sentencia analiza, entendiendo
+que tienen un contenido propio, cada uno de los derechos. Ello no niega, tal como
+enmarca la Sentencia, el vínculo existente entre las violaciones.
+
+37. En la misma Sentencia del caso Ogiek, siguiendo esta postura sobre entender
+de manera autónoma el contenido de cada uno de los derechos, el Tribunal Africano
+hizo una distinción entre “el derecho a la religión” y el “derecho a la cultura”. Al
+
+35
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 124
+36
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 127.
+
+12
+respecto, dicha Corte Africana indicó que “[e]l derecho a la libertad de culto [o en
+otras palabras, el derecho a la religión] ofrece protección a todas las formas de
+creencias, independientemente de las denominaciones: creencias teístas, no teístas y
+ateas, así como el derecho a no profesar ninguna religión o creencia”; sin embargo,
+precisó que “[l]a Corte nota que, en el contexto de las sociedades tradicionales, donde
+a menudo no existen instituciones religiosas formales, la práctica y la profesión de la
+religión generalmente están inextricablemente vinculadas con la tierra y el medio
+ambiente”. Indicó, además que “[e]n las sociedades indígenas en particular, la libertad
+de adorar y participar en ceremonias religiosas depende del acceso a la tierra y al
+medio ambiente natural. Cualquier impedimento o interferencia para acceder al medio
+ambiente natural, incluida la tierra, restringe severamente su capacidad para realizar
+o participar en rituales religiosos con una considerable repercusión en el disfrute de su
+libertad de culto”. De lo anterior la Corte Africana concluyó que en el caso se violaba
+el artículo 8 de la Carta Africana, sobre el derecho a la libertad de culto37.
+
+38. Por otro lado, la Corte Africana hizo la distinción de la violación del artículo 8
+con el contenido de la violación del derecho a la cultura, contemplado en los artículos
+17.2 y 17.3 de la Carta de Banjul38. Al respecto, dicha Corte indicó que “[e]l derecho a
+la cultura consagrado en [la] Carta [Africana] debe considerarse en una doble
+dimensión, tanto en su naturaleza individual como colectiva. [P]or un lado [asegura]
+la participación de los individuos en la vida cultural de su comunidad y, por otro,
+obliga al Estado a promover y proteger los valores tradicionales de la comunidad” 39.
+Además, en su Sentencia agregó que:
+
+“La protección del derecho a la cultura va más allá del deber, no de destruir o debilitar
+deliberadamente a los grupos minoritarios, sino que requiere el respeto y la protección de su
+patrimonio cultural esencial para la identidad del grupo. A este respecto, la cultura debe
+interpretarse en su sentido más amplio que abarque la forma de vida total de un grupo en
+particular, incluidos los idiomas del grupo, símbolos como los códigos de vestimenta y la forma en
+que el grupo construye refugios; participa en ciertas actividades económicas, produce artículos
+para la supervivencia; rituales como la forma particular del grupo de tratar problemas y
+practicando ceremonias espirituales; identificación y veneración de sus propios héroes o modelos y
+valores compartidos de sus miembros que reflejan su carácter y personalidad distintivos” 40.
+
+“En el presente caso, el Tribunal observa de los registros disponibles ante ella que la población
+Ogiek tiene una forma de vida distinta centrada y dependiente del Complejo Forestal de Mau. Como
+comunidad de cazadores-recolectores, obtienen sus medios de supervivencia a través de la caza de
+animales y la recolección de miel y frutas, tienen su propia ropa tradicional, su propio idioma, una
+forma distinta de sepultar a los muertos, practicar rituales y medicina tradicional, y su propia
+espiritualidad y valores tradicionales, que los distinguen de otras comunidades que viven alrededor
+y fuera del Complejo Forestal de Mau, lo que demuestra que los Ogieks tienen su propia cultura” 41.
+
+37
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 165.
+38
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 170.
+39
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 177.
+40
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 179.
+41
+ACoHPR, African Commission on Human and People´s Rights (Ogiek) Vs. Kenya, Application No.
+006/2012, Sentencia de 26 de mayo de 2017, párr. 182.
+
+13
+39. Como lo muestra el precedente de la Corte Africana en el caso Ogiek, y ahora
+la Corte Interamericana con el caso Lakha Honhat, se posicionan como dos
+precedentes que demuestran que cada uno de los derechos que pueden ser analizados
+en un caso (en estos fallos sobre temática indígena y tribal), tienen connotaciones
+específicas que deben de ser observadas y valoradas de manera autónoma para poder
+entender y comprender la forma integral la manera en que los pueblos indígenas se
+relacionan con su entorno. Justamente la posibilidad de la justiciabilidad autónoma de
+los DESCA mediante el artículo 26 del Pacto de San José, permite a la Corte IDH hacer
+este ejercicio sin negar la jurisprudencia existente previamente.
+
+40. La diferencia entre “tierra” y “territorio”, evidentemente, no puede entenderse
+en forma tajante respecto a pueblos indígenas o tribales, como la jurisprudencia de la
+Corte IDH da cuenta de ello. No obstante, el uso de ambos conceptos permite, entre
+otras cosas, distinguir y comprender distintas caracteristicas que pueden presentar
+lesiones a los derechos de pueblos indígenas. Asi, muchas vulneraciones a esa vida
+cultural y bienes asociados podrán presentar vínculos con el libre disfrute del
+territorio, pero no en todos los casos necesariamente presentará relación con el
+derecho de propiedad. Puede haber lesiones a derechos de pueblos indígenas o
+tribales que, estando vinculadas al territorio, puedan ser analizadas de mejor modo
+con base en derechos distintos del de propiedad.
+
+41. La evolución de la jurisprudencia interamericana, que ha derivado en un
+entendimiento autónomo de los DESCA, ayuda a resaltar las diferencias y matices
+mencionados, y a efectuar un examen más preciso: no siempre será necesario o
+pertinente reconducir al derecho de propiedad lesiones a derechos asociadas al
+territorio. La Sentencia sobre el caso Lhaka Honhat es muestra de esto. El examen de
+derechos a través del artículo 26 no ha pretendido negar la relación entre los derechos
+al medio ambiente sano, la alimentación adecuada, el agua y la identidad cultural con
+el territorio. Por el contrario, es innegable esa relación en el caso, existiendo una
+interdependencia entre ellos. Pero la misma ha generado impactos propios y
+diferenciados en los derechos referidos, que permitieron su examen autónomo, con
+respecto a la vulneración del derecho a la propiedad.
+
+II. AUTONOMÍA E INTERDEPENDENCIA DE LOS DERECHOS HUMANOS
+
+42. La autonomía de los derechos (tanto DESCA como civiles y políticos) en modo
+alguno se opone a la interdependencia de los mismos. De hecho, el concepto de
+interdependencia solo puede entenderse a partir de la autonomía. La interdependencia
+se predica respecto de entidades autónomas, de lo contrario carecería de sentido. La
+significación de estos conceptos, entonces, debe vedar un entendimiento que, por vía
+de enfatizar la conexidad entre los derechos, lleve que la exigibilidad de uno de ellos
+sea condición necesaria para la exigibilidad de otros.
+
+43. La “autonomía” hace alusión a que cada derecho tiene un contenido jurídico
+propio, distinto del de otros. Los diversos derechos se refieren a diferentes bienes
+(salud, libertad, educación, vida, etc.), para cuya tutela o protección existe un
+conjunto de obligaciones que deben cumplirse. El contenido de cada derecho presenta
+particularidades, que dan sentido a su reconocimiento jurídico diferenciado.
+
+44. Así, solo por poner un ejemplo, teniendo como base señalamientos del Comité
+de Derechos Económicos, Sociales y Culturales de las Naciones Unidas (en adelante
+“Comité DESC”), el derecho a la seguridad social, conforme está plasmado en el Pacto
+Internacional de Derechos Económicos, Sociales y Culturales, implica, entre otras
+
+14
+cuestiones, el establecimiento por parte de los Estados de planes de seguridad social,
+que concedan prestaciones a las personas a partir de una edad determinada por la
+legislación; y que prevean “ayuda” para todas las personas que cumplan la edad
+prescrita aun cuando “no tengan cubiertos los períodos mínimos de cotización
+exigidos, o por cualquier otra causa no tengan derecho a disfrutar de una pensión de
+vejez o de otro tipo de prestación o ayuda de la seguridad social y carezcan de
+cualquier otra fuente de ingresos”.
+
+45. Parece que esta obligación estatal de prever prestaciones relacionadas con la
+vejez, no relacionada necesariamente con una actividad laboral, excede el contenido
+obligacional que podría desprenderse de otros derechos, pues no deriva a priori de
+ellos. Ello no obsta a que, en diversas circunstancias, la eventual vulneración del
+derecho a la seguridad social pueda tener impacto en el goce de otros derechos. El
+mismo Comité aclara que el derecho a la seguridad social distingue su contenido del
+de otros derechos: “[e]l derecho a la seguridad social contribuye en gran medida a
+reforzar el ejercicio de muchos de los derechos enunciados en el Pacto, […s]in
+embargo, la adopción de medidas para el disfrute de otros derechos enunciados en el
+Pacto no constituirá en sí misma un sustituto de la creación de sistemas de seguridad
+social”42.
+
+46. Lo último señalado, que un derecho puede “reforzar el ejercicio” de otros, se
+relaciona con la interdependencia de los derechos. En 1993, la Declaración y Programa
+de Acción de Viena, que marcó la agenda internacional sobre Derechos Humanos a
+nivel global, estableció que “[t]odos los derechos humanos son universales,
+indivisibles e interdependientes y están relacionados entre sí. La comunidad
+internacional debe tratar los derechos humanos en forma global…”. En 2012 esto fue
+reafirmado en el ámbito americano, en la Carta Social de las Américas, que señala “la
+universalidad, indivisibilidad e interdependencia de todos los derechos humanos y su
+papel esencial para el desarrollo social y la realización del potencial humano” 43. Ningún
+derecho puede disfrutarse de forma aislada, sino que ese disfrute depende del disfrute
+de todos los demás derechos.
+
+47. El concepto de “interdependencia” alude al vínculo entre los derechos, que hace
+que la concreción o satisfacción de unos dependa de la de otros. Así, por ejemplo, no
+podría pensarse que puede realmente realizarse la libertad de conciencia y religión si,
+a su vez, no se garantiza la libertad de pensamiento y expresión.
+
+48. La autonomía de los DESCA a partir del artículo 26 no niega (no podría hacerlo)
+su carácter interdependiente, entre sí y con otros derechos civiles y políticos. La Corte
+IDH, al examinar casos que involucraron derechos protegidos por esa disposición, con
+frecuencia ha decidido de conformidad con tal carácter. Pueden mencionarse, al
+respecto, algunos ejemplos.
+
+49. En el caso Poblete Vilches Vs. Chile, la Corte IDH advirtió que la falta de
+obtención de consentimiento informado para un tratamiento médico, afectó no solo el
+ejercicio del derecho a la salud, sino también el derecho a acceder a información y a
+tomar decisiones libres sobre el propio cuerpo, lo que incidió en la autonomía personal
+y la vida privada y familiar. Por otra parte, dado que se concluyó que hubo una
+
+42
+Comité DESC. 39º Periodo de Sesiones (2007) Observación General No. 19. El Derecho a la
+Seguridad Social (artículo 9 del Pacto), párrs. 15 y 28.
+43
+OEA. Asamblea General. Carta Social de las Américas. Aprobada en la segunda sesión plenaria,
+celebrada el 4 de junio de 2012 Doc. OEA/Ser.P AG/doc.5242/12 rev. 1.
+
+15
+relación entre omisiones en prestaciones de salud y padecimientos y la muerte de la
+víctima, se declararon violados los derechos a la vida y a la integridad personal “en
+relación” con el derecho a la salud44.
+
+50. En su decisión sobre el caso San Miguel Sosa y otras Vs. Venezuela, el Tribunal
+Interamericano constató que los hechos del caso mostraban que la terminación
+arbitraria de una relación laboral se había utilizado como forma de represalia y
+“discriminación política” por el ejercicio de derechos de participación política y libertad
+de expresión y que, al respecto, no se garantizó a las víctimas el acceso a la justicia.
+Por ello determinó una vulneración al derecho al trabajo (artículo 26) “en relación” con
+“los derechos a la participación política, a la libertad de expresión y de acceso a la
+justicia, así como con el principio de no discriminación”45.
+
+51. En el caso Asociación Nacional de Cesantes y Jubilados de la Superintendencia
+Nacional de Administración Tributaria (ANCEJUB-SUNAT) Vs. Perú, la Corte IDH señaló
+además que uno de “de los elementos fundamentales de la seguridad social lo
+constituye su relación con la garantía de otros derechos” y que ese derecho se
+“interrelaciona” con el derecho a la vida digna, que se vio incidido en el caso.
+Asimismo, concluyó que la falta de percepción de montos pecuniarios a los que las
+víctimas tenían derecho dado su derecho a la pensión, afectó también el derecho de
+propiedad. En el caso, todo lo anterior se vinculó con el incumplimiento y demora
+respecto de sentencias relativas a pensiones. La Corte IDH determinó que se violaron
+los derechos a la seguridad social, a una vida digna y a la propiedad “en relación” con
+los derechos a las garantías judiciales y a la protección judicial 46.
+
+52. En el caso Cuscul Pivaral y otros Vs. Guatemala se determinó una vulneración
+al derecho a la salud y el incumplimiento, respecto de ese derecho, de la prohibición
+de discriminación y del principio de progresividad; pero además que la falta de
+tratamiento médico adecuado tuvo un nexo causal con los padecimientos y la muerte
+de determinadas personas, por lo que declaró violado los derechos a la integridad
+personal y a la vida “en relación” con el artículo 26, que protege el derecho a la
+salud47.
+
+53. En el caso Hernández Vs. Argentina el Tribunal advirtió que hubo una falta de
+atención médica a una persona privada de la libertad, y que “el sufrimiento y el
+deterioro a la integridad personal causado por la falta de atención médica adecuada —
+y el consecuente daño a su salud— de una persona privada de libertad pueden
+constituir por sí mismos tratos crueles, inhumanos y degradantes”. Entendió entonces
+que hubo una lesión tanto a la integridad personal (que configuró un trato
+degradante) como al derecho a la salud48.
+
+44
+Cfr. Caso Poblete Vilches y otros Vs. Chile. Fondo, Reparaciones y Costas. Sentencia de 8 de marzo
+de 2018. Serie C No. 349, párrs. 136 a 143, 156, 161 a 173 y 198.
+45
+Caso San Miguel Sosa y otras Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 8 de
+febrero de 2018. Serie C No. 348, párrs. 221 y 222.
+46
+Cfr. Asociación Nacional de Cesantes y Jubilados de la Superintendencia Nacional de Administración
+Tributaria (ANCEJUB-SUNAT) Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+de 21 de noviembre de 2019. Serie C No. 394, párrs. 149, 150 y 184 a 196.
+47
+Cfr. Caso Cuscul Pivaral y otros Vs. Guatemala. Excepción Preliminar, Fondo, Reparaciones y
+Costas. Sentencia de 23 de agosto de 2018. Serie C No. 359, párrs 127, 139 , 148, 158, 159, 163 y 164 y
+puntos resolutivos 5 y 6.
+48
+Cfr. Caso Hernández Vs. Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia
+de 22 de noviembre de 2019. Serie C No. 395, párrs. 54 a 61 y 96.
+
+16
+54. Ahora bien, los ejemplos citados (a los que podrían adicionarse otros) se
+diferencian de un entendimiento que, so pretexto de advertir una conexidad entre los
+derechos, niegue de plano su autonomía.
+
+55. En el marco específico de la aplicación del artículo 26 de la Convención
+Americana, si se colige, como lo ha hecho la Corte IDH, que esa disposición protege
+DESCA, y que el Tribunal Interamericano tiene competencia para decidir sobre
+presuntas violaciones a los mismos, no se advierte motivo para luego hacer depender
+su examen de su vinculación con alguno de los demás derechos establecidos en la
+Convención Americana o, eventualmente, en otros tratados que asignen competencia
+a la Corte IDH.
+
+56. Una intelección como la señalada derivaría en una injustificada jerarquización
+de los derechos plasmados en los artículos 3 a 25 de la Convención Americana, sobre
+aquellos incluidos en su artículo 26. Esto sería contrario a la igual jerarquía que, a
+priori, tienen ambos grupos de derechos, y que puede desprenderse de expresiones
+del propio Preámbulo de la Convención Americana, que dice que “(…) sólo puede
+realizarse el ideal del ser humano libre, exento del temor y la miseria, si se crean
+condiciones que permitan a cada persona gozar de sus derechos económicos, sociales
+y culturales, tanto como de sus derechos civiles y políticos”.
+
+57. De ahí que en el caso Lagos del Campo Vs. Perú, en el que se declaró por
+primera vez violaciones directas a los DESCA vía el artículo 26 del Pacto de San José,
+se consideró que la Corte IDH “ha reiterado la interdependencia e indivisibilidad
+existente entre los derechos civiles y políticos, y los económicos, sociales y culturales,
+puesto que deben ser entendidos integralmente y de forma conglobada como derechos
+humanos, sin jerarquía entre sí y exigibles en todos los casos ante aquellas
+autoridades que resulten competentes para ello”49.
+
+58. Por otra parte, una forma de examen que, aun considerando el artículo 26 del
+Pacto de San José haga depender la aplicación de dicha norma de la conexidad de un
+derecho recogido en la misma a otro que no lo esté, llevaría a una comprensión de los
+DESCA parcial y limitada. Ello debido a que el contenido de los derechos incluidos en
+el artículo 26 que serían justiciable ante el Tribunal Interamericano, se limitaría a
+aquél que pudiera relacionarse con el contenido de otro derecho civil o político
+incorporado en otras disposiciones de la Convención Americana.
+
+59. El resultado de una interpretación de estas características, que considero no
+resulta justificada, sería, en términos prácticos, volver al estado de cosas anterior al
+cambio jurisprudencial generado a partir del caso Lagos del Campo en 2017. De tal
+manera que dicho entendimiento llevaría a que la eventual determinación de una
+violación al artículo 26 del Pacto de San José solo se efectuaría si algún aspecto de un
+DESCA incluido en la norma puede desprenderse de otro derecho previamente
+declarada su violación. Es decir, la mención del artículo 26 resultaría meramente
+accesoria, no sustancial, jerarquizando y estableciendo categorías entre derechos
+humanos.
+
+49
+Cfr. Caso Lagos del Campo Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 31 de agosto de 2017. Serie C No. 340, párr. 141.
+
+17
+ III. LAS REPARACIONES CON ENFOQUE DE
+DERECHOS ECONÓMICOS, SOCIALES, CULTURALES Y AMBIENTALES
+
+60. Un aspecto central desde la perspectiva DESCA es el capitulo de reparaciones
+denominado “Medidas para la restitución de los derechos al medio ambiente sano, a la
+alimentación, al agua y a la identidad cultural”. Lo anterior es único en la
+jurisprudencia interamericana en materia indígena, ya que no centra las reparaciones
+desde una visión de la “tierra” como aspecto de posesión comunal, sino que se
+fundamenta en la reparación integral de aspectos diferenciados del “territorio” y que
+fueron declarados violados de manera autónoma en la Sentencia.
+
+61. En efecto, la determinación en forma autónoma a los derechos al medio
+ambiente sano, a la alimentación adecuada, al agua y a la participación en la vida
+cultural, tuvo consecuencias concretas en las medidas de reparación ordenadas en la
+Sentencia. Al evidenciarse las afectaciones a tales derechos, resultó apropiado
+determinar reparaciones que tuvieran por objeto atender a tales lesiones en forma
+específica. Un eventual entendimiento contrario, que hubiera subsumido la
+problemática en el derecho de propiedad, podría haber derivado en reparaciones más
+acotadas dirigidas solo a restituir este derecho.
+62. De ese modo, aunadas a medidas para la delimitación, demarcación y titulación
+de la propiedad, así como para el traslado de la población no indígena fuera de la
+misma, se han ordenado otras medidas de restitución, específicamente dirigidas a los
+derechos a un medio ambiente sano, a la alimentación adecuada, al agua y a la
+identidad cultural: a) la elaboración por parte del Estado de un estudio en el que
+identifique situaciones críticas de falta de acceso a agua potable o alimentación y la
+formulación e implementación de un plan de acción al respecto; b) la elaboración y
+presentación de otro estudio que establezca acciones a instrumentar para lograr en
+forma permanente la conservación de aguas existentes en el territorio indígena, el
+acceso a agua potable y alimentación, y evitar la continuidad de pérdida de
+forestación y lograr su paulatina recuperación, y c) la constitución de un fondo de
+desarrollo comunitario destinado a financiar acciones para la recuperación de la
+cultura indígena50.
+63. Debe resaltarse que la Corte IDH, advirtiendo la complejidad propia del caso y
+de las acciones ordenadas, ha procurado que la definición precisa de las acciones
+puntuales a implementar surja de determinaciones posteriores, con intervención de
+autoridades estatales y las comunidades indígenas víctimas y sus representantes. En
+este proceso, la Sentencia prevé una intervención activa del Tribunal Interamericano,
+a partir de la evaluación de los estudios referidos.
+64. En cuanto al fondo de desarrollo comunitario, también las definiciones
+puntuales para su utilización —sin perjuicio de las pautas básicas establecidas por la
+Corte IDH— serán determinadas a partir de la intervención tanto del Estado como de
+las comunidades indígenas. Así, la Sentencia prevé: a) que los objetivos a que debe
+destinarse en el fondo sean definidos por las comunidades indígenas; b) que, sobre la
+base de lo anterior, el diseño y ejecución de programas sea definido a partir de la
+“participación activa” de las comunidades indígenas y sus representantes, y c) que la
+administración del fondo, para cumplir lo anterior, esté a cargo de un Comité que, en
+su integración, contará con representación de las comunidades indígenas y del Estado.
+
+50
+Cfr. Caso Comunidades Indígenas Miembros del a Asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 331 a
+342.
+
+18
+65. Este modo de establecer las medidas de reparación correlativas a afectaciones
+a DESCA busca cumplir distintos fines. Por una parte, posibilitar la debida participación
+de las comunidades indígenas víctimas, por sí mismas, y también con la intervención
+de sus representantes, en la determinación de acciones que incidirán en el modo en
+que recuperarán el goce de sus derechos. Por otra parte, permitir una mayor
+efectividad de las medidas, dada las definiciones más precisas que se posibilitan a
+partir de la interacción participativa, informes técnicos y planes de trabajo detallados,
+conforme lo mandado en la Sentencia. A su vez, esta mayor precisión y efectividad se
+persigue, además, —por lo que podría denominarse un “control dinámico” de la
+observancia de las medidas—, en que algunas definiciones de las mismas podrían
+realizarse en el curso del proceso de supervición de su cumplimiento, con intervención
+de los diversos actores del proceso, inclusive la Comisión Interamericana. En ese
+sentido, la Sentencia indica que la Corte IDH, previas observaciones de los
+representantes de las víctimas y la Comisión Ineramericana, evaluará los planes de
+acción que presente el Estado, pudiendo requerir, según el caso, su ampliación o que
+sean completados.
+66. La Sentencia contempla también un papel activo de la Comisón Interamericana,
+exhortando a la misma, siempre “en el marco de sus posibilidades y funciones”, a
+“facilita[r]” la interacción entre las partes, a fin de “coadyuvar” al cumplimiento de las
+medidas. Por último, también se ha procurado tener el debido respeto a las funciones
+y deberes estatales en la determinación de las acciones. Debe destacarse, en ese
+sentido, no solo que es el Estado quien debe, bajo las pautas ya referidas, desarrollar
+estudios y planificar las acciones a realizar, sino también se aclara que las medidas
+que se adopten deben ser adecuadas, guardando “armonía con políticas públicas
+estatales, planes de gobierno y la normativa nacional o provincial pertinente” 51.
+67. Resulta frecuente que se objete la intervención de tribunales en litigios que
+involucren DESCA, considerando aspectos prestacionales de estos derechos —que no
+son ajenos a los derechos civiles y políticos—, con base en razones que, de diversos
+modos, aluden a la falta de legitimidad o capacidad de los órganos jurisdiccionales
+respecto a la definición de políticas púbicas. Así, por ejemplo, se alude a la falta de
+información técnica o presupuestaria de los tribunales, a su incapacidad para evaluar
+adecuadamente dicha información, o a la ilegitimidad de tal ejercicio (atribuido, en
+general, a órganos ejecutivos o legislativos). Aspectos como los señalados presentan
+ciertamente, y de acuerdo a cada caso, desafíos importantes para la actividad
+jurisdiccional. No obstante, no pueden llevar a negar o mermar la justiciabilidad o
+eficacia de derechos plenamente vigentes y autónomos. La Sentencia, al respecto, ha
+procurado asumir tal desafío, buscando un modo de implementación de las medidas
+de reparación que, a la vez, sea eficaz para restitiur los derechos lesionados y atienda
+a las dificultades y complejidad que presentan las acciones necesarias para tal fin.
+68. Del modo referido, la Corte IDH ha procurado lograr, a la vez de un examen
+autónomo de los DESCA, establecer medidas de reparación acordes a la lesión de los
+mismos, y que estas resulten realmente idóneas en la materia. Ello, a partir de
+posibilitar definiciones posteriores más precisas para su implementación, siempre
+supervisada por la Corte IDH y en los tiempos que se estiman suficientes para su
+ejecución.
+69. De este modo las reparaciones como las indicadas en ese capítulo tienen un
+verdadero trasfondo de derechos sociales y buscan restaurar el goce del contenido de
+
+51
+Cfr. Caso Comunidades Indígenas Miembros del a Asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párr. 333,
+nota 325.
+
+19
+cada uno de los derechos indicados y declarados violados en la Sentencia. Considero
+que esta especificación en cuanto a las medidas de reparación, constituye una
+muestra de la posibilidad que tiene el Tribunal Interamericano para ir estableciendo
+reparaciones acorde con las violaciones a DESCA y conforme a las particularidades de
+cada caso.
+
+IV. LOS AMICI CURIAE COMO MEDIO DE DIÁLOGO DE LA SOCIEDAD CIVIL
+CON LA CORTE INTERAMERICANA
+
+70. Los primeros cinco reglamentos del Tribunal Interamericano no contemplaban
+la figura del amicus curiae. Sin embargo, ello no fue impedimento para que desde el
+primer caso contencioso en el que la Corte IDH se pronunció sobre el fondo, se
+recibieran diversos amici curiae por organizaciones no gubernamentales52, lo que abrió
+el camino procedimiental para que siguiera como una práctica habitual ante la Corte
+IDH. Fue hasta el año 2009 cuando, a través de una reforma al entonces reglamento,
+se introduce la definición de dicha institución, así como la primera regulación
+específica para su presentación53.
+
+71. Así, la figura del amicus curiae hace referencia a “la persona o institución,
+ajena al litigio y al proceso que presenta a la Corte razonamientos en torno a los
+hechos contenidos en el sometimiento del caso o formula consideraciones jurídicas
+sobre la materia del proceso, a través de un documento o de un alegato en
+audiencia”54.
+
+72. El actual Reglamento de la Corte IDH, vigente desde enero de 2010, establece
+la posibilidad de presentar un escrito en calidad de amicus curiae en los casos
+contenciosos del Tribunal Interamericano, así como también en los procedimientos de
+supervisión de cumplimiento de sentencia y de medidas provisionales 55; en lo que
+respecta a su función consultiva, el Reglamento prevé que “cualquier persona” puede
+presentar “su opinión escrita sobre los puntos sometidos a la consulta56.
+
+73. Esta institución, ha tenido una gran presencia en la jurisprudencia de la Corte
+IDH. Esto se ve reflejado por el hecho de que se han presentado escritos de amicus
+curiae en 143 casos contenciosos y se han emitido opiniones escritas en 23 opiniones
+consultivas. También se han presentado en procedimientos de medidas provisionales y
+de supervisión de cumplimiento de sentencias, aunque en menor cantidad57. En
+palabras de la propia Corte IDH sobre su utilidad58:
+
+52
+En el Caso Velásquez Rodríguez Vs. Honduras (Fondo. Sentencia de 29 de julio de 1988), las
+siguientes organizaciones no gubernamentales presentaron escritos en calidad de amicus curiae: Amnesty
+International, Association of the Bar of the City of New York, Lawyers Committee for Human Rights y
+Minnesota Lawyers International Human Rights Committee.
+53
+Reglamento de la Corte Interamericana de Derechos Humanos, aprobado por la Corte en su XLIX
+Período Ordinario de Sesiones celebrado del 16 al 25 de noviembre de 2001 y reformado parcialmente por
+la Corte en su LXXXII Período Ordinario de Sesiones, celebrado del 19 al 31 de enero de 2009.
+54
+Reglamento Vigente de la Corte Interamericana, artículo 2, numeral 3.
+55
+Artículo 44 del Reglamento de la Corte Interamericana.
+56
+Artículo 73.3 del Reglamento de la Corte Interamericana.
+57
+Por ejemplo, Caso Durand y Ugarte Vs. Perú. Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 8 de febrero de 2018, párr. 10; Caso Barrios Altos Vs. Perú.
+Supervisión de Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de
+7 de septiembre de 2012, párr. 9; y Caso Barrios Altos y Caso La Cantuta Vs. Perú. Supervisión de
+
+20
+ 60. Especial mención tienen para esta Corte la presentación de amicus curiae, de los cuales
+reconoce el gran aporte que han hecho al Sistema Interamericano a través de la exposición
+de razonamientos en torno a hechos de casos concretos, consideraciones jurídicas sobre la
+materia del proceso y otras temáticas específicas. Como el Tribunal lo ha señalado en
+diversas oportunidades, aportan argumentos u opiniones que pueden servir como elementos
+de juicio relativos a aspectos de derecho que se ventilan ante el mismo.
+
+74. En lo que respecta a la temática indígena o tribal, la Corte IDH ha recibido en
+su función contenciosa escritos de amicus curiae en diez casos que han versado
+esencialmente sobre aspectos de la tierra y el territorio59, desplazamiento forzado 60,
+participación política61 y masacres62. El caso Lakha Honat se suma a los anteriores. Su
+utilidad en la presente Sentencia resulta evidente, ya que en diversas secciones se
+incorpora el valioso contenido de los amici curiae remitidos por organizaciones,
+instituciones y personas63.
+
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 30 de mayo de
+2018, párr. 15.
+58
+Cfr. Artículo 55 de la Convención Americana sobre Derechos Humanos. Opinión Consultiva OC-
+20/09 de 29 de septiembre de 2009. Serie A No. 20, párr. 60. Adicionalmente, en los casos Kimel Vs.
+Argentina, y Castañeda Gutman Vs. México, la Corte IDH indicó que dichos escritos “[…] son presentaciones
+de terceros ajenos a la disputa que aportan a la Corte argumentos u opiniones que pueden servir como
+elementos de juicio relativos a aspectos de derecho que se ventilan ante la misma. En este sentido, pueden
+ser presentados en cualquier momento antes de la deliberación de la sentencia correspondiente. Además,
+conforme a la práctica de esta Corte, los amici curiai pueden incluso referirse a cuestiones relacionadas con
+el cumplimiento mismo de la sentencia . Por otra parte, la Corte resalta que los asuntos que son de su
+conocimiento poseen una trascendencia o interés general que justifica la mayor deliberación posible de
+argumentos públicamente ponderados, razón por la cual los amici curiai tienen un importante valor para el
+fortalecimiento del Sistema Interamericano de Derechos Humanos, a través de reflexiones aportadas por
+miembros de la sociedad, que contribuyen al debate y amplían los elementos de juicio con que cuenta la
+Corte”. Cfr. Caso Kimel Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 2 de mayo de 2008.
+Serie C No. 177, párr. 14; y Caso Castañeda Gutman Vs. México. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 6 de agosto de 2008. Serie C No. 184, párr. 16.
+
+59
+Cfr. Caso de la Comunidad Mayagna (Sumo) Awas Tingni Vs. Nicaragua. Fondo, Reparaciones y
+Costas. Sentencia de 31 de agosto de 2001. Serie C No. 79, párrs. 38, 41, 42, 52 y 61; Caso Comunidad
+Indígena Yakye Axa Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 17 de junio de 2005. Serie C
+No. 125, párr. 19; Caso Pueblo Indígena Kichwa de Sarayaku Vs. Ecuador. Fondo y Reparaciones. Sentencia
+de 27 de junio de 2012. Serie C No. 245, párr. 13; Caso Comunidad Garífuna Triunfo de la Cruz y sus
+miembros Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 8 de octubre de 2015. Serie C No.
+305, párr. 11; Caso Pueblos Kaliña y Lokono Vs. Surinam. Fondo, Reparaciones y Costas. Sentencia de 25
+de noviembre de 2015. Serie C No. 309, párr. 9; y Caso Pueblo Indígena Xucuru y sus miembros Vs. Brasil.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 5 de febrero de 2018. Serie C No.
+346, párr. 11.
+60
+Cfr. Caso de la Comunidad Moiwana Vs. Surinam. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 15 de junio de 2005. Serie C No. 124, párr. 16; y Caso de las Comunidades
+Afrodescendientes desplazadas de la Cuenca del Río Cacarica (Operación Génesis) Vs. Colombia.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20 de noviembre de 2013. Serie C
+No. 270, párr. 10.
+61
+Cfr. Caso Yatama Vs. Nicaragua. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 23 de junio de 2005. Serie C No. 127, párrs. 17, 34, 38 y 42.
+62
+Cfr. Caso Miembros de la Aldea Chichupac y comunidades vecinas del Municipio de Rabinal Vs.
+Guatemala. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 30 de noviembre de
+2016. Serie C No. 328, párr. 9.
+63
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párr. 50,
+nota 33; párr. 54, nota 42; párr. 144, nota 141; párr. 146, nota 142; párr. 161, nota 150; párr. 165, nota
+153; párr. 165, nota 154; párr. 174, nota 161; párr. 174, nota 162; párr. 203, nota 193; párr. 216, nota
+210; párr. 246, nota 247; párr. 250, notal 251; párr. 254, nota 260; párr. 258, nota 263; párr. 261, nota
+270; párr. 275, nota 288; párr. 279, nota 289; párr. 353, nota 331; párr. 355, nota 334, y párr. 356, nota
+335.
+
+21
+75. Así, en el caso Lakha Honat fueron presentados un total de 8 escritos en esta
+calidad ante la Corte IDH, por parte de 20 diferentes organizaciones, instituciones y
+personas de la sociedad civil, quienes sometieron diversas observaciones y expresaron
+ricos argumentos, que comparten ciertas líneas temáticas. En los escritos fue común
+el abordaje del derecho al territorio ancestral de los pueblos indígenas, con especial
+énfasis en el derecho a la consulta64, así como aspectos relativos a la ocupación
+parcial por parte de colonos y la necesidad de que los territorios de pueblos indígenas
+y tribales sean de suficiente extensión y calidad65.
+
+76. Otra vertiente de los referidos escritos se refiere a la justiciabilidad directa y la
+protección autónoma de los derechos económicos, sociales, culturales y ambientales.
+Sobre esta línea se presentaron argumentos para declarar que los derechos humanos
+a la alimentación, a la identidad cultural, al medio ambiente sano e incluso al derecho
+al agua —este último, no alegado por los representantes de las víctimas ni por la
+Comisión Interamericana, pero que fue incorporado vía iura novit curia en la
+Sentencia—, eran derechos protegidos por el artículo 26 de la Convención Americana
+de acuerdo a la metodología previa de la jurisprudencia de la Corte IDH y que, de
+acuerdo a esos escritos, fueron vulnerados en este caso por el Estado argentino 66.
+
+77. Además, se propusieron criterios mediante las cuales el Tribunal
+Interamericano, a partir de su metodología fijada desde el caso Lagos del Campo de
+2017, debería interpretar tanto el contenido como el régimen de obligaciones de los
+derechos antes mencionados. De esta forma, los referidos escritos afianzaron el
+camino jurisprudencial emprendido por esta Corte IDH, pero ahora con una visión y
+bajo un enfoque sobre la relación existente de los DESCA y los territorios ancestrales
+indígenas, con lo que se demuestra la necesidad e importancia de seguir abordando
+estas problemáticas de manera autónoma, directa e integral.
+
+78. También los amici curiae presentados aportaron elementos muy importantes
+que quedaron reflejados en la Sentencia, relacionados con los procesos de “fisión-
+
+64
+Al respecto, véase el Amicus Curiae presentado por la Fundación Ambiente y Recursos Naturales,
+págs. 6-13.
+65
+Véase Amicus Curiae del Centro de Derechos Humanos de la Pontificia Universidad Católica del
+Ecuador, en su totalidad; asimismo, Amicus Curiae elaborado de manera conjunta por la Fundación para el
+Debido Proceso, la Clínica de Derechos Humanos de la Universidad de Ottawa, el Instituto de Democracia y
+Derechos Humanos de la Pontificia Universidad Católica del Perú (IDEHPUCP), el Núcleo de Estudios en
+Sistemas Internacionales de Derechos Humanos (NESIDH) de la Universidad Federal de Paraná (UFPR), la
+Clínica Internacional de Derechos Humanos CUCSH – Universidad de Guadalajara, y el O'Neill Institute for
+National and Global Health Law, Georgetown University Law Center, pág. 9-23; y finalmente, ver Amicus
+Curiae presentado por la organización “Tierra Viva a los pueblos indígenas del Chaco”, págs. 10-16.
+66
+Véase Amicus Curiae de Olivier De Schutter, en colaboración con Clínica de Derechos Humanos de
+la Facultad de Derecho de la Universidad de Miami y la Clínica de Derecho Ambiental de la Universidad de
+Saint-Louis, en su totalidad; asimismo, ver Amicus Curiae elaborado de manera conjunta por la Fundación
+para el Debido Proceso, la Clínica de Derechos Humanos de la Universidad de Ottawa, el Instituto de
+Democracia y Derechos Humanos de la Pontificia Universidad Católica del Perú (IDEHPUCP), el Núcleo de
+Estudios en Sistemas Internacionales de Derechos Humanos (NESIDH) de la Universidad Federal de Paraná
+(UFPR), la Clínica Internacional de Derechos Humanos CUCSH – Universidad de Guadalajara, y el O'Neill
+Institute for National and Global Health Law, Georgetown University Law Center, pág. 23-51; también, ver
+escrito de Amici Curiae presentado conjuntamente por Asociación Civil por la Igualdad y la Justicia, Amnesty
+International, Asociación Interamericana para la Defensa del Ambiente, Comisión Colombiana de Juristas,
+Dejusticia, FIAN International, International Women's Rights Action Watch Asia Pacific y Minority Rights
+Group International, coordinado por la secretaría de la Red Internacional de Derechos Económicos, Sociales
+y Culturales (Red-DESC), en su totalidad.
+
+22
+fusión”67, problemáticas del régimen legal interno respecto a la propiedad comunitaria
+indígena68, la importancia de los estudios de impacto ambiental realizada por
+entidades independientes y técnicamente capaces o sobre el derecho al medio
+ambiente sano69, a la alimentación, al agua y a la identidad cultural de los pueblos
+70
+indígenas , o la importancia que tiene el derecho al medio ambiente sano como un
+componente prioritario de las políticas de desarrollo y con el fin de combatir el cambio
+climático, así como su vínculo con los pueblos indígenas en la Agenda 2030 de las
+Naciones Unidas71.
+
+79. Con todo lo anterior, es posible señalar que la Corte IDH tiene como pilar
+fundamental en su labor, la comunicación permanente con organizaciones,
+instituciones y la sociedad en general, lo cual se realiza en ambas direcciones; es
+decir, la Corte IDH mediante establecimiento de estándares regionales en materia de
+derechos humanos, y las organizaciones, instituciones y personas mediante su activa
+participación en los procesos y procedimientos mediante la figura del amicus curiae, lo
+que fortalece el diálogo multidimensional a favor del orden público interamericano en
+la región.
+
+80. El amicus curiae se erige ante el Tribunal Interamericano como una importante
+herramienta que enriquece el trabajo jurisprudencial de esta Corte IDH y la efectiva
+protección de los derechos humanos, y cada vez tiene una mayor atención por parte
+de las organizaciones no gubernamentales, instituciones académicas y personas de la
+sociedad civil, que tienen un interés legítimo en los temas que se discuten ante los
+órganos del Sistema Interamericano. Pese a que no son vinculantes y que carecen de
+valor probatorio72, le permiten al Tribunal Interamericano favorecerse con mayores
+elementos conforme al derecho nacional e internacional, y de esta manera tener una
+panorámica de las implicaciones de la decisión, nutriéndose de valiosas
+consideraciones desde la sociedad civil.
+
+81. En el Sistema Interamericano se ha incentivado no sólo el acercamiento a los
+estándares emitidos por el Tribunal Interamericano, sino también su apertura para
+recibir observaciones y opiniones en el ejercicio de su competencia contenciosa y
+consultiva, con lo que se garantiza que exista un diálogo de emisión y recepción de
+ideas recíproco, y no sólo unidireccional.
+
+67
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, nota 33.
+68
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, nota 154.
+69
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, notas 162,
+193 y 288.
+70
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, notas 210,
+247, 260, 263 y 270.
+71
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de enero de 2020. Serie C No. 400, nota 193.
+72
+Caso de Personas dominicanas y haitianas expulsadas Vs. República Dominicana. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 28 de agosto de 2014. Serie C No. 282, párr. 15.
+
+23
+82. Es necesario seguir impulsando el diálogo constructivo y virtuoso que se genera
+con la participación de las organizaciones, instituciones y personas mediante la figura
+del amicus curiae ante la Corte IDH y así procurar un ámbito de ideas incluyente, para
+la mayor y mejor protección de los derechos humanos en la región, lo que permite un
+Derecho Americano en permanente evolución.
+
+V. CONCLUSIONES
+
+83. El caso Lakha Honhat constituye el primer caso contencioso en el cual la Corte
+IDH se pronuncia de manera directa y autónoma sobre los derechos al medio
+ambiente sano, a la alimentación, al agua y a la identidad cultural, este último como
+proyección del derecho a disfrutar de la vida cultural 73.
+
+84. Al respecto, por cada uno de los derechos analizados se realiza un ejercicio de
+identificación de las disposiciones tanto de derecho internacional 74 como las
+pertinentes en relación con el derecho constitucional comparado75, pero en lo
+particular la forma en la que dichos derechos han sido reconocidos e integrados por el
+derecho constitucional argentino76. Además, es pertinente destacar que Argentina no
+presentó excepción preliminar cuestionando la competencia de la Corte IDH sobre la
+posibilidad de conocer sobre la vulneración autónoma de estos derechos; por el
+contrario, el Estado se limitó a emitir argumentos por los cuales consideró que dichos
+derechos no fueron vulnerados en el presente caso, lo que demuestra que no existía
+controversia sobre la justiciabilidad de los mismos.
+
+85. También es la primera ocasión en el que se declara violado el artículo 26 de la
+Convención Americana en un caso de pueblos y comunidades indígenas y tribales,
+conforme a la metodología seguida en los precedentes sobre la justiciabilidad directa
+de los DESCA. En el caso se ha puesto de relieve la estrecha vinculación entre los
+derechos a participar en la vida cultural, en lo atinente a su identidad cultural, al
+medio ambiente sano, a la alimentación adecuada y al agua, que son analizados desde
+una visión de garantía para las comunidades que fueron víctimas. Particularmente, la
+Sentencia enfoca el contenido de estos derechos atendiendo al sujeto del cual se trata,
+es decir, pueblos y comunidades indígenas; la Sentencia comprende que éstos tienen,
+y manifiestan, una particular forma de ver y comprender el entorno que los rodea, a la
+luz de su propia cosmovisión, por lo que requieren una forma integral de evaluar las
+posibles violaciones que se derivan del Pacto de San José.
+
+86. La presente Sentencia se erige como respuesta a una de las grandes deudas
+que tiene la jurisprudencia interamericana en la materia indigena, en lo particular
+porque desarrolla y pone como eje central al “territorio” como concepto que
+comprende no sólo la “tierra”, sino tambien otros elementos que fueron tutelados de
+
+73
+Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párr. 201.
+74
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 202,
+210, 222 a 224 y 231.
+75
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 206,
+215, y 236.
+76
+Cfr. Caso Comunidades indígenas miembros de la asociación Lhaka Honhat (Nuestra Tierra) Vs.
+Argentina. Fondo, Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párrs. 204,
+214, 225 y 235.
+
+24
+manera autónoma, en esta oportunidad a través del artículo 26 de la Convención
+Americana. Este razonamiento permite que las comunidades y pueblos indigenas y
+tribales de la región encuentren en este precedente un mayor acceso a la justicia y
+una visión holística en la protección a sus derechos, lo que también debe verse en
+sintonía con la Agenda 2030 de la ONU77 y sus Objetivos de Desarrollo Sostenible
+(ODS)78.
+
+87. En suma, el caso Lakha Honhat es un elemento más en la consolidación de la
+línea jurisprudencial en materia de DESCA en el Sistema Interamericano y, en general,
+contribuye a una mayor claridad en el contenido de los derechos y en las obligaciones
+estatales para la protección de los derechos sociales en nuestra región. Se trata de
+una aproximación que ha adoptado la Corte IDH para lograr que todos los derechos —
+civiles, políticos, económicos, sociales, culturales y ambientales— sean vistos como
+tales, a la luz de la interdependencia e indivisibilidad de los mismos, sin jerarquía
+entre sí, y para que los Estados cumplan y materialicen de mejor forma sus
+obligaciones de respeto y garantía a los derechos humanos. Lo anterior resulta
+especialmente importante para ciertos grupos en situación de vulnerabilidad en la
+región, como las comunidades y pueblos indígenas y tribales (que siguen siendo “los
+más pobres entre los pobres”79), sufriendo “injusticias históricas”80, y que no solo
+
+77
+Como se expresa en un documento reciente de la OIT, “la Agenda 2030 reconoce que para eliminar
+la pobreza, las políticas de desarrollo también deben combatir las desigualdades, inclusive las originadas por
+cuestiones de género u origen étnico (Naciones Unidas, ODS 10), a través de la búsqueda simultánea del
+desarrollo económico y el respeto de los derechos. Para aprovechar esta oportunidad, es fundamental que
+se preste especial atención a la situación de los pueblos indígenas y tribales, a su participación y a sus
+contribuciones, y que se traduzca en acciones orientadas al logro de los ODS: Los próximos diez años que
+quedan hasta 2030 serán decisivos si se quieren invertir de manera duradera los patrones existentes de
+desigualdad y exclusión”. OIT, Aplicación del Convenio sobre pueblos indígenas y tribales núm. 169 de la
+OIT: Hacia un futuro inclusivo, sostenible y justo, febrero de 2020.
+78
+Por ejemplo, se ha indicado que los siguientes ODS de la Agenda 2030, se relacionan
+especialmente con las prioridades de desarrollo de los pueblos indígenas: Objetivo 1. Poner fin a la pobreza
+en todas sus formas y en todo el mundo; Objetivo 2. Poner fin al hambre, lograr la seguridad alimentaria y
+la mejora de la nutrición y promover la agricultura sostenible; Objetivo 3. Garantizar una vida sana y
+promover el bienestar de todos a todas las edades; Objetivo 4. Garantizar una educación inclusiva y
+equitativa de calidad y promover oportunidades de aprendizaje permanente para todos; Objetivo 5. Lograr
+la igualdad de género y empoderar a todas las mujeres y las niñas; Objetivo 13. Adoptar medidas urgentes
+para combatir el cambio climático y sus efectos; Objetivo 15. Proteger, restablecer y promover el uso
+sostenible de los ecosistemas terrestres, gestionar sosteniblemente los bosques, luchar contra la
+desertificación, detener e invertir la degradación de las tierras y detener la pérdida de biodiversidad. Véase:
+ONU, Consejo Económico y Social, Foro Permanente para las Cuestiones Indigenas, Informe de la Reunión
+de Expertos sobre los Pueblos Indigenas y la Agenda 2030, E/C.19/2016/2, 18 de febrero de 2016, párr. 16.
+79
+Aplicación del Convenio sobre pueblos indígenas y tribales núm. 169 de la OIT: Hacia un futuro
+inclusivo, sostenible y justo, Ginebra, 2019, p. 20. En dicho estudio se advierte la desigualdad e inequidad
+sociales que afrontan estos pueblos, a la luz de los desafíos sociales y ambientales actuales. La ONU ha
+señalado haciendo referencia a este estudio, que “América Latina es la región del mundo con la mayor
+proporción de indígenas en la pobreza extrema”, en el que los “grupos indígenas y tribales del mundo
+tienen tres veces más probabilidades de padecer pobreza extrema que otras comunidades y las mujeres se
+encuentran al fondo de todos los indicadores sociales y económicos. Un análisis por regiones señala a
+América Latina como el área donde esos pueblos sufren más el flagelo en relación con el total de la
+población”. Véase ONU, 3 de febrero de 2020: https://news.un.org/es/story/2020/02/1468982.
+80
+Como se reconoce en el Preámbulo de la Declaración Americana sobre los Derechos de los Pueblos
+Indígenas, motivo de negociaciones por casi dos décadas, los Estados del continente expresan su
+preocupación “por el hecho de que los pueblos indígenas han sufrido injusticias históricas como resultado,
+entre otras cosas, de la colonización y de haber sido desposeídos de sus tierras, territorios y recursos, lo
+que les ha impedido ejercer, en particular, su derecho al desarrollo de conformidad con sus propias
+necesidades e intereses”; y por ello reconocen la “urgente necesidad de respetar y promover los derechos
+intrínsecos de los pueblos indígenas, que derivan de sus estructuras políticas, económicas y sociales y de
+sus culturas, de sus tradiciones espirituales, de su historia y de su filosofía, especialmente los derechos a
+sus tierras, territorios y recursos”. Preámbulo de la Declaración Americana sobre los Derechos de los
+
+25
+dependen físicamente de los recursos que se encuentran en su territorio, sino que
+también tienen una simbiosis espiritual con los mismos.
+
+Eduardo Ferrer Mac-Gregor Poisot
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
+
+Pueblos Indígenas, aprobada en la segunda sesión plenaria de la Asamblea General de la OEA, celebrada el
+14 de junio de 2016.
+
+26

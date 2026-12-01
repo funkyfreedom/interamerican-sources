@@ -1,0 +1,823 @@
+source: https://summa.cejil.org/api/files/102181.pdf
+record: https://summa.cejil.org/en/entity/rc1eob3zrvrc0udi
+original_name: Gonzales Lluy y otros. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 1 de setiembre de 2015. Voto Ferrer Mac Gregor.pdf
+language: spa
+pages: 14
+---
+VOTO CONCURRENTE DEL
+JUEZ EDUARDO FERRER MAC-GREGOR POISOT
+
+CASO GONZALES LLUY Y OTROS VS. ECUADOR
+
+SENTENCIA DE 1 DE SEPTIEMBRE DE 2015
+(Excepciones Preliminares, Fondo, Reparaciones y Costas)
+
+Los Jueces Roberto F. Caldas y Manuel E. Ventura Robles se adhirieron al presente Voto del
+Juez Eduardo Ferrer Mac-Gregor Poisot.
+
+INTRODUCCIÓN: SOBRE EL DERECHO A LA EDUCACIÓN
+Y EL DERECHO A LA SALUD
+
+1. Este es el primer caso en la historia de la Corte Interamericana de Derechos
+Humanos (en adelante “Corte IDH” o “Tribunal Interamericano”) en el que se declara la
+violación de una norma prevista en el Protocolo Adicional a la Convención Americana sobre
+Derechos Humanos en Materia de Derechos Económicos, Sociales y Culturales (en adelante
+“Protocolo de San Salvador”) 1. En efecto, en el caso Gonzales Lluy y otros se declara la
+violación del “derecho a la educación” consagrado en el artículo 13 del mencionado
+Protocolo, teniendo en cuenta que Talía Gabriela Gonzales Lluy fue expulsada a los 5 años
+de edad del jardín infantil en el que se encontraba estudiando por motivos relacionados a su
+situación de salud y de persona con VIH 2, señalando la autoridad que Talía podía ejercer su
+derecho a la educación “mediante una instrucción particularizada y a distancia”3.
+
+2. La Corte IDH concluyó que el riesgo real y significativo de contagio que pusiese en
+riesgo la salud de las niñas y niños compañeros de Talía era sumamente reducido. En el
+marco de un juicio de necesidad y estricta proporcionalidad de la medida, el Tribunal
+Interamericano resaltó que el medio escogido constituía la alternativa más lesiva y
+desproporcionada de las disponibles para cumplir con la finalidad de proteger la integridad
+de las demás niñas y niños del establecimiento educativo. Asimismo, la autoridad nacional
+utilizó argumentos abstractos y estereotipados para fundamentar una decisión que resultó
+extrema e innecesaria, por lo que la decisión constituyó un trato discriminatorio en contra
+de Talía. Además —tal como profundizo en un apartado posterior—, la Corte IDH consideró
+que la víctima sufrió una discriminación derivada de su condición de persona viviendo con
+VIH, de niña, de mujer y en condición de pobreza, utilizando el Tribunal Interamericano por
+primera vez el concepto de “interseccionalidad” para el análisis de la discriminación.
+
+1
+Adoptado en San Salvador, El Salvador, el 17 de noviembre de 1988, en el Decimoctavo Período Ordinario
+de Sesiones de la Asamblea General de la Organización de Estados Americanos (“OEA”), entrando en vigor el 16 de
+noviembre de 1999. Hasta la fecha este Protocolo está vigente en 16 países: Argentina, Bolivia, Brasil, Colombia,
+Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, México, Nicaragua, Panamá, Paraguay, Perú, Suriname y
+Uruguay.
+2
+El Tribunal Distrital de lo Contencioso Nº 3 declaró inadmisible el recurso de amparo constitucional,
+considerando que “exist[ía] un conflicto de intereses, entre los derechos y garantías individuales de [Talía] frente a
+los intereses de un conglomerado estudiantil, colisión que hac[ía] que predomin[ara]n los sociales o colectivos,
+como lo es, el derecho a la vida, frente al derecho de la educación”. Cfr. párr. 141 de la Sentencia.
+3
+Párr. 144 de la Sentencia.
+ -2-
+
+3. Por otra parte, siguiendo su jurisprudencia previa respecto a la obligación de
+regulación, supervisión y fiscalización de la prestación de servicios de salud, el Tribunal
+Interamericano declaró la violación de los artículos 4 y 5 de la Convención Americana
+respecto al derecho a la vida y del derecho a la integridad personal. En el presente caso la
+declaración de la violación del “derecho a la vida” tuvo la particularidad de involucrar una
+argumentación que va mucho más allá del concepto de “vida digna” y que involucra un
+análisis de circunstancias extremas como las del presente caso, donde los hechos
+generadores de responsabilidad internacional están asociados a un riesgo grave para la vida
+de Talía Gonzales Lluy, riesgo con el que tendrá que vivir durante toda su vida. La
+declaración de la responsabilidad estatal tuvo en cuenta el contexto particular de
+vulnerabilidad enfrentado por la familia Lluy y las condiciones particulares de Talía en tanto
+mujer, niña, pobre y persona con VIH.
+
+4. Concurro plenamente con lo establecido en la Sentencia. Emito el presente Voto
+porque estimo necesario enfatizar y profundizar algunos elementos del caso, que considero
+fundamentales para el desarrollo del Sistema Interamericano de Derechos Humanos: I) el
+concepto de “interseccionalidad” en la discriminación (párrs. 5-12); II) la posibilidad de
+haber abordado el “derecho a la salud” de manera directa y eventualmente haber declarado
+la violación del artículo 26 de la Convención Americana (párrs. 13-17); y III) la necesidad
+de seguir avanzando hacia la justiciabilidad plena de los derechos económicos, sociales,
+culturales y ambientales en el Sistema Interamericano (párrs. 18-23).
+
+I. INTERSECCIONALIDAD DE LA DISCRIMINACIÓN
+
+5. El Tribunal Interamericano consideró que el Estado violó el “derecho a la educación”
+contenido en el artículo 13 del Protocolo de San Salvador4, en relación con los artículos 19
+(derechos del niño) y 1.1 (obligación de respetar los derechos) de la Convención Americana
+en perjuicio de Talía Gonzales Lluy, debido a la discriminación sufrida teniendo en
+consideración su condición de persona viviendo con VIH, de niña, de mujer y en condición
+de pobreza.
+4
+“Artículo 13: Derecho a la Educación:
+1. Toda persona tiene derecho a la educación.
+2. Los Estados partes en el presente Protocolo convienen en que la educación deberá orientarse hacia
+el pleno desarrollo de la personalidad humana y del sentido de su dignidad y deberá fortalecer el respeto por los
+derechos humanos, el pluralismo ideológico, las libertades fundamentales, la justicia y la paz. Convienen,
+asimismo, en que la educación debe capacitar a todas las personas para participar efectivamente en una sociedad
+democrática y pluralista, lograr una subsistencia digna, favorecer la comprensión, la tolerancia y la amistad entre
+todas las naciones y todos los grupos raciales, étnicos o religiosos y promover las actividades en favor del
+mantenimiento de la paz.
+3. Los Estados partes en el presente Protocolo reconocen que, con objeto de lograr el pleno ejercicio
+del derecho a la educación:
+a. la enseñanza primaria debe ser obligatoria y asequible a todos gratuitamente;
+b. la enseñanza secundaria en sus diferentes formas, incluso la enseñanza secundaria técnica y profesional, debe
+ser generalizada y hacerse accesible a todos, por cuantos medios sean apropiados y en particular, por la
+implantación progresiva de la enseñanza gratuita;
+c. la enseñanza superior debe hacerse igualmente accesible a todos, sobre la base de la capacidad de cada uno,
+por cuantos medios sean apropiados y en particular, por la implantación progresiva de la enseñanza gratuita;
+d. se deberá fomentar o intensificar, en la medida de lo posible, la educación básica para aquellas personas que
+no hayan recibido o terminado el ciclo completo de instrucción primaria;
+e. se deberán establecer programas de enseñanza diferenciada para los minusválidos a fin de proporcionar una
+especial instrucción y formación a personas con impedimentos físicos o deficiencias mentales.
+4. Conforme con la legislación interna de los Estados partes, los padres tendrán derecho a escoger el
+tipo de educación que habrá de darse a sus hijos, siempre que ella se adecue a los principios enunciados
+precedentemente.
+5. Nada de lo dispuesto en este Protocolo se interpretará como una restricción de la libertad de los
+particulares y entidades para establecer y dirigir instituciones de enseñanza, de acuerdo con la legislación interna
+de los Estados partes”.
+ -3-
+
+6. La Corte IDH por primera vez utiliza el concepto de “interseccionalidad” de la
+discriminación en los siguientes términos:
+
+290. Como se observa, la Corte nota que en el caso Talía confluyeron en forma
+interseccional múltiples factores de vulnerabilidad y riesgo de discriminación asociados a su
+condición de niña, mujer, persona en situación de pobreza y persona viviendo con VIH. La
+discriminación que vivió Talía no sólo fue ocasionada por múltiples factores, sino que derivó
+en una forma específica de discriminación que resultó de la intersección de dichos
+factores, es decir, si alguno de dichos factores no hubiese existido, la discriminación
+habría tenido una naturaleza diferente. En efecto, la pobreza impactó en el acceso inicial
+a una atención en salud que no fue de calidad y que, por el contrario, generó el contagio con
+VIH. La situación de pobreza impactó también en las dificultades para encontrar un mejor
+acceso al sistema educativo y tener una vivienda digna. Posteriormente, en tanto niña con
+VIH, los obstáculos que sufrió Talía en el acceso a la educación tuvieron un impacto negativo
+para su desarrollo integral, que es también un impacto diferenciado teniendo en cuenta el rol
+de la educación para superar los estereotipos de género. Como niña con VIH necesitaba mayor
+apoyo del Estado para impulsar su proyecto de vida. Como mujer, Talía ha señalado los
+dilemas que siente en torno a la maternidad futura y su interacción en relaciones de pareja, y
+ha hecho visible que no ha contado con consejería adecuada. En suma, el caso de Talía ilustra
+que la estigmatización relacionada con el VIH no impacta en forma homogénea a todas las
+personas y que resultan más graves los impactos en los grupos que de por sí son marginados.
+(Negrilla fuera de texto).
+
+7. El concepto de interseccionalidad permite profundizar la línea jurisprudencial del
+Tribunal Interamericano sobre los alcances del principio de no discriminación, teniendo en
+cuenta que en el presente caso se configuró una discriminación múltiple asociada al carácter
+compuesto en las causas de la discriminación. En efecto, la discriminación contra Talía
+estuvo asociada a factores como ser mujer, persona con VIH, persona con discapacidad, ser
+menor de edad, y su estatus socioeconómico. Estos aspectos la hicieron más vulnerable y
+agravaron los daños que sufrió. La intersección de estos factores en una discriminación con
+características específicas constituyó una discriminación múltiple que, a su vez, constituyó
+una discriminación interseccional. Sin embargo, no toda discriminación múltiple,
+necesariamente, está asociada a interseccionalidad.
+
+8. En efecto, respecto a la discriminación múltiple o compuesta, el Comité de Derechos
+Económicos, Sociales y Culturales de Naciones Unidas ha sostenido que algunos individuos o
+grupos sufren discriminación por más de uno de los motivos prohibidos, y que esa
+discriminación acumulativa afecta a las personas de manera especial y concreta y merece
+particular consideración y medidas específicas para combatirla5. Para que sea posible
+considerar una discriminación como “múltiple” es necesario que existan varios factores que
+motiven dicha discriminación. En similar sentido la Convención Interamericana sobre la
+Protección de los Derechos Humanos de las Personas Mayores, adoptada por la Asamblea
+General de la OEA en junio de 2015, define la discriminación múltiple como “[c]ualquier
+distinción, exclusión o restricción hacia la persona mayor fundada en dos o más factores de
+discriminación”6.
+
+9. Ahora bien, lo múltiple alude al carácter compuesto de las causas de discriminación.
+Un aspecto diferente lo constituye determinar la forma como, en algunos casos, interactúan
+
+5
+Comité de Derechos Económicos, Sociales y Culturales de Naciones Unidas. Observación General No. 20,
+E/C.12/GC/20 de 2 de julio de 2009, párr. 17.
+6
+Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores,
+aprobada por la Asamblea General de la OEA el 15 de junio de 2015, artículo 2.
+ -4-
+
+esas causas entre sí, lo cual implica valorar si se proyectan en forma separada o en forma
+simultánea.
+
+10. Por su parte, la interseccionalidad de la discriminación no sólo describe una
+discriminación basada en diferentes motivos, sino que evoca un encuentro o concurrencia
+simultánea de diversas causas de discriminación. Es decir, que en un mismo evento se
+produce una discriminación debido a la concurrencia de dos o más motivos prohibidos. Esa
+discriminación puede tener un efecto sinérgico, que supere la suma simple de varias formas
+de discriminación, o puede activar una forma específica de discriminación que sólo opera
+cuando se combinan varios motivos de discriminación. No toda discriminación múltiple sería
+discriminación interseccional. La interseccionalidad evoca un encuentro o concurrencia
+simultánea de diversas causas de discriminación. Ello activao visibiliza una discriminación
+que sólo se produce cuando se combinan dichos motivos 7.
+
+11. La discriminación interseccional se refiere entonces a múltiples bases o factores
+interactuando para crear un riesgo o una carga de discriminación única o distinta. La
+interseccionalidad es asociada a dos características. Primero, las bases o los factores son
+analíticamente inseparables como la experiencia de la discriminación no puede ser
+desagregada en diferentes bases. La experiencia es transformada por la interacción.
+Segundo, la interseccionalidad es asociada con una experiencia cualitativa diferente,
+creando consecuencias para esos afectados en formas que son diferentes por las
+consecuencias sufridas por aquellos que son sujetos de solo una forma de discriminación8.
+Este enfoque es importante porque permite visibilizar las particularidades de la
+discriminación que sufren grupos que históricamente han sido discriminados por más de uno
+de los motivos prohibidos establecidos en varios tratados de derechos humanos.
+
+12. En suma, la interseccionalidad en el presente caso es fundamental para entender la
+injusticia específica de lo ocurrido a Talía y a la familia Lluy, la cual solo puede entenderse
+en el marco de la convergencia de las diversas discriminaciones ocurridas. La
+interseccionalidad constituye un daño distinto y único, diferente a las discriminaciones
+valoradas por separado. Ninguna de las discriminaciones valoradas en forma aislada
+explicaría la particularidad y especificidad del daño sufrido en la experiencia interseccional.
+En el futuro la Corte IDH podrá ir precisando los alcances de este enfoque, lo cual
+contribuirá a redimensionar el principio de no discriminación en cierto tipo de casos.
+
+7
+Para un mayor desarrollo doctrinal sobre el tema, ver Aylward, Carol, “Intersectionality: Crossing the
+Theoretical and Praxis Divide”, Journal of Critical Race Inquiry, Vol 1, No 1; y Góngora Mera, Manuel Eduardo,
+“Derecho a la salud y discriminación interseccional: Una perspectiva judicial de experiencias latinoamericanas,” en
+Clérico, Laura, Ronconi, Liliana, y Aldao, Martín (eds.): Tratado de Derecho a la Salud, Buenos Aires, Abeledo
+Perrot, 2013, págs. 133-159.
+8
+Asamblea General de Naciones Unidas. World Conference Against Racism, Racial Discrimination,
+Xenophobia and Related Intolerance. “The idea of ‘intersectionality’ seeks to capture both the structural and
+dynamic consequences of the interaction between two or more forms of discrimination or systems of
+subordination”. “Whatever the type of intersectional discrimination, the consequence is that different forms of
+discrimination are more often than not experienced simultaneously by marginalized women”. A/CONF.189/PC.3/5
+de 27 de julio de 2001, párrs. 23 y 32. Al respecto, el Comité de la CEDAW ha reconocido que la discriminación
+contra la mujer basada en el sexo y el género está indisolublemente vinculada a otros factores que afectan a la
+mujer, como la raza, el origen étnico, la religión o las creencias, la salud, la condición jurídica y social, la edad, la
+clase, la casta, la orientación sexual y la identidad de género. Comité para la Eliminación de la Discriminación
+contra la Mujer de Naciones Unidas. Dictamen Comunicación Nro. 17/2008, Alyne da Silva Pimentel Teixeira Vs.
+Brasil. CEDAW/C/49/D/17/2008 de 27 de septiembre de 2011, párr. 7.7.
+ -5-
+
+II. LA POSIBILIDAD DE HABER ABORDADO EL DERECHO A LA SALUD DE
+MANERA DIRECTA Y AUTÓNOMA (ARTÍCULOS 26 Y 1.1 DE LA CONVENCIÓN
+AMERICANA)
+
+13. En el caso Suárez Peralta Vs. Ecuador9, me permití exponer en un Voto Concurrente
+las razones por las cuales estimo que el “derecho a la salud” puede ser interpretado como
+un derecho susceptible de justiciabilidad directa en el marco de lo dispuesto por el artículo
+26 de la Convención Americana.
+
+14. En el presente caso surge con mayor intensidad la pertinencia de un análisis basado
+en el “derecho a la salud”. La Corte IDH avanza un poco en esta materia al delinear algunos
+aspectos específicos sobre el alcance de este derecho que no habían sido establecidos
+previamente en su jurisprudencia. Por ejemplo, el Tribunal Interamericano alude a algunos
+estándares relacionados con el acceso a medicamentos y, en particular, precisa en qué
+forma el acceso a los fármacos antirretrovíricos es solo uno de los elementos de una
+respuesta eficaz para las personas que viven con VIH, dado que las personas que viven con
+VIH requieren un enfoque integral que comprende una secuencia continua de prevención,
+tratamiento, atención y apoyo10. Por otra parte, la Corte IDH alude a algunos temas sobre el
+acceso a la información en salud11; derecho a la salud de las niñas y los niños12, y el
+derecho a la salud de las niñas y los niños con VIH/SIDA13. Sin embargo, el análisis de la
+Corte IDH es realizado a la luz de su tradicional jurisprudencia sobre la conexidad de la
+salud con los derechos a la vida y a la integridad personal.
+
+15. Al respecto, como lo expuse en el mencionado Voto Concurrente del Caso Suárez
+Peralta (2013), existen al menos estas consideraciones por las cuales conviene abordar de
+manera directa el derecho a la salud:
+
+5. Partiendo de la premisa de que el Tribunal Interamericano tiene plena competencia para
+analizar violaciones de todos los derechos reconocidos en la Convención Americana incluyendo
+los relativos al artículo 2614, entre los cuales se encuentra el derecho al Desarrollo Progresivo
+de los Derechos Económicos, Sociales y Culturales, que comprende el derecho a la salud —
+como se reconoce en la Sentencia que motiva el presente voto razonado—, considero que en
+el presente caso se debió analizar directamente este derecho social, debido a la competencia
+que entiendo tiene esta Corte IDH para pronunciarse sobre una posible violación a la garantía
+de los derechos económicos, sociales y culturales, especialmente del derecho a la salud.
+
+9
+Cfr. Caso Suárez Peralta Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+de 21 de mayo de 2013. Serie C No. 261.
+10
+Cfr. Párrs. 193 a 197 de la Sentencia.
+11
+Cfr. Párr. 198 de la Sentencia.
+12
+Cfr. Párr. 174 de la Sentencia.
+13
+Cfr. Párrs. 198 y 199 de la Sentencia.
+14
+Cfr. Caso Acevedo Buendía y otros (“Cesantes y Jubilados de la Contraloría”) Vs. Perú. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 1 de julio de 2009. Serie C No. 198, párr. 16: “el Tribunal
+ha señalado anteriormente que los términos amplios en que está redactada la Convención indican que la Corte
+ejerce una jurisdicción plena sobre todos sus artículos y disposiciones”, y así decide entrar al fondo del asunto al
+desestimar la excepción preliminar planteada por el Estado, precisamente sobre la supuesta incompetencia de la
+Corte IDH respecto del artículo 26 de la Convención Americana.
+ -6-
+
+6. En efecto, la competencia de la Corte IDH para conocer del derecho a la salud se encuentra
+directamente en el artículo 26 (Desarrollo Progresivo) del Pacto de San José (a través de
+distintas vías interpretativas (infra párrs. 33-72), en relación con los artículos 1.1 (Obligación
+de Respetar los Derechos) y 2 (Deber de Adoptar Disposiciones de Derecho Interno), así como
+del artículo 29 (Normas de Interpretación) de la propia Convención Americana. Además,
+considerando los artículos 34.i) y 45 h) de la Carta de la Organización de los Estados
+Americanos, el artículo XI de la Declaración Americana de los Derechos y Deberes del Hombre,
+y el artículo 25.1 de la Declaración Universal de Derechos Humanos (los dos últimos
+instrumentos de conformidad con lo previsto en el artículo 29.d del Pacto de San José), así
+como otros instrumentos y fuentes internacionales que le otorgan contenido, definición y
+alcances al derecho a la salud —como lo ha hecho la Corte IDH respecto de los derechos
+civiles y políticos—, como lo son los artículos 10 del Protocolo Adicional a la Convención
+Americana sobre Derechos Económicos, Sociales y Culturales, 17 y 33.2 de la Carta Social de
+las Américas, 12.1 y 12.2.d) del Pacto Internacional de Derechos Económicos, Sociales y
+Culturales, 12.1 de la Convención sobre la Eliminación de Todas las Formas de Discriminación
+contra la Mujer, 24 y 25 de la Convención sobre los Derechos del Niño, entre otros
+instrumentos y fuentes internacionales —incluso nacionales vía el artículo 29.b) de la
+Convención Americana—. Y lo anterior sin que sea obstáculo el artículo 19.6 del Protocolo de
+San Salvador, que refiere sólo a la justiciabilidad de algunos derechos sindicales y de
+educación, toda vez que es el propio artículo 26 de la Convención Americana el que otorga
+esta posibilidad, como veremos más adelante.
+
+7. Evidentemente, esta posición demanda un mayor escrutinio en la interpretación normativa
+interamericana en su conjunto y particularmente del artículo 26 del Pacto de San José, que
+prevé “la plena efectividad” de los derechos económicos, sociales y culturales, sin que los
+elementos de “progresividad” y de “recursos disponibles” a que alude este precepto, puedan
+configurarse como condicionantes normativos para la justiciabilidad de dichos derechos, sino
+en todo caso constituyen aspectos sobre su implementación de conformidad con las
+particularidades de cada Estado. De hecho, tal como se señaló en el caso Acevedo Buendía,
+pueden surgir casos donde el control judicial se concentre en alegadas medidas regresivas o
+en indebido manejo de los recursos disponibles (es decir, control judicial respecto al avance
+progresivo).
+
+8. Además, esta exigencia argumentativa requiere una visión e interpretación evolutiva,
+acorde con los tiempos actuales, lo que exige considerar los avances del derecho comparado
+—especialmente de las altas jurisdicciones nacionales de los Estados Partes, incluso de la
+tendencia en otros países del mundo—, así como una interpretación que analice el corpus juris
+interamericano en su conjunto, especialmente la relación de la Convención Americana y el
+Protocolo de San Salvador.
+
+[…]
+
+11. En efecto, sin negar los avances alcanzados en la protección de los derechos económicos,
+sociales y culturales por la vía indirecta y en conexión con otros derechos civiles y políticos —
+que ha sido la reconocida práctica de este Tribunal Interamericano—; en mi opinión, este
+proceder no otorga una eficacia y efectividad plena de esos derechos, desnaturaliza su
+esencia, no abona al esclarecimiento de las obligaciones estatales sobre la materia y, en
+definitiva, provoca traslapes entre derechos, lo que lleva a confusiones innecesarias en los
+tiempos actuales de clara tendencia hacia el reconocimiento y eficacia normativa de todos los
+derechos conforme a los evidentes avances que se advierten en los ámbitos nacional y en el
+derecho internacional de los derechos humanos.
+
+[…]
+
+15. La posibilidad de que este Tribunal Interamericano se pronuncie sobre el derecho a la
+salud deriva, en primer término, de la “interdependencia e indivisibilidad” existente entre los
+derechos civiles y políticos con respecto de los económicos, sociales y culturales. En efecto, en
+la Sentencia que motiva el presente voto razonado, expresamente se reconoce ese carácter,
+ -7-
+
+ya que deben ser entendidos integralmente como derechos humanos, sin jerarquía entre sí y
+exigibles en todos los casos ante aquellas autoridades que resulten competentes para ello.
+
+[…]
+
+18. Lo importante de esta consideración sobre la interdependencia de los derechos civiles y
+políticos en relación con los económicos, sociales y culturales, realizada por la Corte IDH en el
+Caso Acevedo Buendía y otros Vs. Perú, radica en que dicho pronunciamiento se efectúa al
+estudiar los alcances interpretativos del artículo 26 de la Convención Americana, respecto de
+un derecho (seguridad social) no reconocido expresamente como justiciable en el artículo 19.6
+del Protocolo de San Salvador. Previo al análisis de fondo, el Tribunal Interamericano
+expresamente había desestimado la excepción preliminar de falta de competencia ratione
+materiae opuesta por el Estado demandado[.]
+
+19. La Corte IDH, sin hacer mención al Protocolo de San Salvador para determinar si tenía
+competencia sobre el mismo, al estimar que no era necesario toda vez que no se alegó
+violación directa a dicho instrumento internacional, desestimó la excepción preliminar del
+Estado, al considerar, por una parte, que como cualquier otro órgano con funciones
+jurisdiccionales, el Tribunal Interamericano tiene el poder inherente a sus atribuciones de
+determinar el alcance de su propia competencia (compétence de la compétence); y, por otra
+parte, que “la Corte debe tener en cuenta que los instrumentos de reconocimiento de la
+cláusula facultativa de la jurisdicción obligatoria (artículo 62.1 de la Convención) presuponen
+la admisión, por los Estados que la presentan, del derecho de la Corte a resolver cualquier
+controversia relativa a su jurisdicción. Además, el Tribunal ha señalado anteriormente que los
+términos amplios en que está redactada la Convención indican que la Corte ejerce una
+jurisdicción plena sobre todos sus artículos y disposiciones”.
+
+20. En este importante precedente, la Corte IDH desestimó la excepción del Estado
+demandado que expresamente alegaba que carecía de competencia dicho órgano jurisdiccional
+para pronunciarse sobre un derecho no justiciable en términos del artículo 19.6 del Protocolo
+de San Salvador. Es decir, el Tribunal Interamericano al desestimar dicha excepción preliminar
+y estudiar el fondo del asunto, consideró su competencia para conocer y resolver (incluso
+poder declarar violado) el artículo 26 del Pacto de San José. No obstante, en el caso particular
+estimó que no resultaba infracción a dicho precepto convencional. Al estudiar el fondo del
+asunto, la Corte IDH consideró que los derechos económicos, sociales y culturales a que se
+refiere el artículo 26 están sujetos a las obligaciones generales contenidas en los artículos 1.1
+y 2 de la Convención Americana, como lo están los derechos civiles y políticos previstos en los
+artículos 3 a 25.
+
+[…]
+
+27. Desde mi perspectiva, estos alcances [de la interdependencia] implican: a) establecer una
+relación fuerte y de igual importancia entre derechos civiles y políticos y los derechos
+económicos, sociales y culturales; b) obligar a interpretar todos los derechos de manera
+conjunta —que en algunos ocasiones arrojan contenidos traslapados o superpuestos— y a
+valorar las implicaciones que tiene el respeto, protección y garantía de unos derechos sobre
+otros para su implementación efectiva; c) otorgar una visión autónoma a los derechos
+económicos, sociales y culturales, conforme a su esencia y características propias; d)
+reconocer que pueden ser violados de manera autónoma, lo que podría conducir —como
+sucede con los derechos civiles y políticos— a declarar violado el deber de garantía de los
+derechos derivados del artículo 26 del Pacto de San José, en relación con las obligaciones
+generales previstas en los artículos 1 y 2 de la Convención Americana; e) precisar las
+obligaciones que deben cumplir los Estados en materia de derechos económicos, sociales y
+culturales; f) permitir una interpretación evolutiva del corpus juris interamericano y de manera
+sistemática, especialmente para advertir los alcances del artículo 26 de la Convención con
+respecto al Protocolo de San Salvador[,] y g) proporcionar un fundamento más para utilizar
+otros instrumentos e interpretaciones de organismos internacionales relativas a los derechos
+económicos, sociales y culturales con el fin de darles contenido.
+ -8-
+
+[…]
+
+34. Al pensar sobre las implicaciones del derecho a la salud, es necesaria una revaluación
+interpretativa del Artículo 26 de la Convención Americana, única norma de dicho Pacto que se
+refiere “a los derechos que se derivan de las normas económicas, sociales y sobre educación,
+ciencia y cultura, contenidas en la Carta de la Organización de los Estados Americana,
+reformada por el Protocolo de Buenos Aires”, partiendo de que el Tribunal Interamericano
+ejerce una jurisdicción plena sobre todos sus artículos y disposiciones, entre los cuales se
+encuentra dicha disposición convencional.
+
+35. Además, el artículo 26 está dentro de la Parte I (Deberes de los Estados y Derechos
+Protegidos) de la Convención Americana y, por lo tanto, le es aplicable las obligaciones
+generales de los Estados previstas en los artículos 1.1 y 2 del mismo Pacto, como fue
+reconocido por el propio Tribunal Interamericano en el Caso Acevedo Buendía Vs. Perú. Existe,
+sin embargo, una aparente tensión interpretativa con los alcances que deben darse al artículo
+26 del Pacto de San José en relación con el artículo 19.6 del Protocolo de San Salvador que
+limita la justiciabilidad de los derechos económicos, sociales y culturales a sólo a ciertos
+derechos.
+
+[…]
+
+36. Desde mi perspectiva, se requiere un desarrollo interpretativo del Artículo 26 del Pacto de
+San José en la jurisprudencia de la Corte IDH que podría representar nuevos derroteros para
+la efectividad de los derechos económicos, sociales y culturales, tanto en sus dimensiones
+individual y colectiva. Y podría configurarse un nuevo contenido en el futuro a través de
+interpretaciones evolutivas que refuercen el carácter interdependiente e indivisible de los
+derechos humanos.
+
+37. En ese sentido, considero oportuno el llamado que la muy distinguida jueza Margarette
+May Macaulay —de la anterior integración de la Corte IDH— realizara en su voto concurrente
+hace unos meses, en el Caso Furlan y Familiares Vs. Argentina, dirigido a actualizar el sentido
+normativo de dicho precepto convencional. La ex jueza señaló que el Protocolo de San
+Salvador “no establece ninguna disposición cuya intención fuera limitar el alcance de la
+Convención Americana”. […]
+
+38. La jueza Macaulay precisó que correspondía a la Corte IDH actualizar el sentido normativo
+del Artículo 26 […].
+
+39. Además de lo expresado, pueden considerarse algunos argumentos adicionales a esta
+interpretación de la relación entre la Convención Americana y el Protocolo de San Salvador,
+relativo a la competencia de la Corte para conocer de violaciones directas a derechos
+económicos, sociales y culturales a la luz del Artículo 26 del Pacto de San José.
+
+40. En primer lugar, resulta indispensable partir de la importancia de tener en cuenta la
+interpretación literal del Artículo 26 respecto a la competencia establecida para proteger todos
+los derechos establecidos en el Pacto de San José, lo que incluyen los derechos previstos en
+los artículos 3 a 26 (Capítulos II: “Derechos Civiles y Políticos, y Capítulo III: “Derechos
+Económicos, Sociales y Culturales”). Como ya lo referí, la Corte IDH así lo ha reconocido de
+manera expresa en la sentencia en el caso Acevedo Buendía y otros Vs. Perú […].
+
+42. Ahora bien, en ningún precepto del Protocolo de San Salvador se realiza referencia alguna
+sobre los alcances de las obligaciones generales a que se refieren los artículos 1.1 y 2 de la
+Convención Americana. Si el Pacto de San José no está siendo modificado expresamente, la
+interpretación que corresponde debe ser la menos restringida respecto a sus alcances. En este
+aspecto, es importante resaltar que la misma Convención Americana dispone un procedimiento
+específico para su modificación. Si el Protocolo de Salvador pretendía derogar o modificar el
+alcance del artículo 26, ello debió haberse establecido en forma expresa e inequívoca. La clara
+redacción del artículo 19.6 del Protocolo no permite inferir conclusión alguna respecto a la
+ -9-
+
+literalidad de la relación del artículo 26 con los artículos 1.1 y 2 de la Convención Americana,
+tal y como ha reconocido la Corte IDH.
+
+43. Sobre la interpretación del artículo 26 y su relación con el Protocolo de San Salvador se
+han generado diversas posiciones. En mi opinión, lo que corresponde es aplicar el principio de
+interpretación más favorable no sólo en relación con aspectos sustantivos de la Convención
+sino también en aspectos procesales relacionados con la atribución de competencia, siempre y
+cuando exista un conflicto interpretativo concreto y genuino. Si el Protocolo de San Salvador
+expresamente hubiera señalado que debía entenderse que el artículo 26 ya no tenía vigencia,
+no podría el intérprete llegar a una conclusión en contrario. Sin embargo, ninguna norma del
+Protocolo se refiere a disminuir o limitar el alcance de la Convención Americana.
+
+44. Por el contrario, una de las normas del Protocolo señala que este instrumento no debe ser
+interpretado para desconocer otros derechos vigentes en los Estados Parte, lo cual incluye los
+derechos que se derivan del artículo 26 en el marco de la Convención Americana. Asimismo,
+en términos del artículo 29.b) de la Convención Americana, no puede realizarse una
+interpretación restrictiva de los derechos.
+
+45. Corresponde entonces resolver este —aparente— problema a partir de una interpretación
+sistemática, teleológica, evolutiva y que tenga en cuenta la interpretación más favorable para
+impulsar la mejor protección del ser humano y el objeto y fin del artículo 26 de la Convención
+Americana respecto a la necesidad de garantizar efectivamente los derechos económicos,
+sociales y culturales. En un conflicto interpretativo corresponde otorgar prevalencia a una
+interpretación sistemática de las normas relevantes.
+
+46. En este sentido, la Corte IDH ha señalado en otras oportunidades que los tratados de
+derechos humanos son instrumentos vivos, cuya interpretación tiene que acompañar la
+evolución de los tiempos y las condiciones de vida actuales. Asimismo, también ha sostenido
+que esa interpretación evolutiva es consecuente con las reglas generales de interpretación
+establecidas en el artículo 29 de la Convención Americana, así como en la Convención de
+Viena sobre el Derecho de los Tratados. Al efectuar una interpretación evolutiva la Corte le ha
+otorgado especial relevancia al derecho comparado, razón por la cual ha utilizado normativa
+nacional o jurisprudencia de tribunales internos a la hora de analizar controversias específicas
+en los casos contenciosos.
+
+47. Es claro que la Corte IDH no puede declarar la violación del derecho a la salud en el marco
+del Protocolo de San Salvador, porque así se advierte de la literalidad del artículo 19.6 del
+mismo. Sin embargo, es posible entender entonces al Protocolo de San Salvador como uno de
+los referentes interpretativos sobre el alcance del derecho a la salud que protege el artículo 26
+de la Convención Americana. El Protocolo Adicional, a la luz del corpus juris de derechos
+humanos, ilustra sobre el contenido que deben tener las obligaciones de respeto y garantía
+respecto a este derecho. Es decir, el Protocolo de San Salvador orienta sobre la aplicación que
+corresponde del artículo 26 en conjunto con las obligaciones establecidas en los artículos 1.1 y
+2 del Pacto de San José.
+
+[…]
+
+57. Hasta el momento, la Corte IDH ha utilizado diversos aspectos del corpus juris sobre el
+derecho a la salud para fundamentar su argumentación sobre el alcance del derecho a la vida
+o a la integridad personal, utilizando el concepto de vida digna u otro tipo de análisis basados
+en la conexidad de la salud con estos derechos civiles (…). Esta estrategia argumentativa es
+valiosa y ha permitido un importante avance de la jurisprudencia interamericana. Sin
+embargo, el principal problema de esta técnica argumentativa es que impide un análisis a
+profundidad sobre el alcance de las obligaciones de respeto y garantía frente al derecho a la
+salud, como sucedió en la Sentencia que motiva el presente voto razonado. Asimismo, existen
+algunos componentes de los derechos sociales que no pueden ser reconducidos a estándares
+de derechos civiles y políticos. Como se ha puesto de relieve, “podría perderse la especificidad
+tanto de derechos civiles y políticos (que empiezan a abarcarlo todo) como de derechos
+sociales (que no logran proyectar sus especificidades)”.
+ -10-
+
+58. Atendiendo a que la Corte IDH en su jurisprudencia evolutiva ya ha aceptado
+explícitamente la justiciabilidad del artículo 26 […], en mi opinión, ahora el Tribunal
+Interamericano tendría que resolver varios aspectos de este precepto convencional que
+plantea la difícil tarea de definir en el futuro tres cuestiones distintas, referidas a i) qué
+derechos protege, ii) qué tipo de obligaciones derivan de tales derechos, y iii) qué
+implicaciones tiene el principio de progresividad. […]
+
+16. Asimismo, respecto a argumentos según los cuales la Convención Americana no
+consagraría derechos sociales porque si estos derechos ya se encontraban en dicho tratado
+los Estados Parte hubieran preferido efectuar una enmienda del mismo para complementar
+o expandir el alcance de esos derechos —y no un protocolo—; en nuestro Voto Conjunto
+Concurrente a la Sentencia en el reciente caso Canales Huapaya y otros Vs. Perú, el Juez
+Roberto F. Caldas y el que escribe, precisamos que era posible una interpretación distinta
+sobre la relación entre “tratados” y sus “protocolos” en el derecho internacional de los
+derechos humanos, tal como se puede observar en varios protocolos adicionales a tratados
+que establecen regulación complementaria a la materia desarrollada en el tratado
+respectivo, es decir, que los protocolos no están restringidos a la consagración de derechos
+nuevos15. Y lo anterior lo consideramos válido a la luz de una interpretación sistemática de
+los artículos 26, 31 y 77 del Pacto de San José.
+
+17. En el caso particular, el análisis del derecho a la salud como derecho autónomo
+hubiera permitido evaluar con mayor profundidad temáticas asociadas a la disponibilidad de
+antirretrovirales en determinadas épocas, los problemas de accesibilidad geográfica por la
+necesidad de trasladarse de una ciudad a otra para lograr una mejor atención, entre otros
+aspectos. En relación con este tipo de temas, su análisis a la luz del derecho a la vida y el
+derecho a la integridad personal puede resultar limitada, dado que estos derechos no
+incorporan directamente cierto tipo de obligaciones asociadas específicamente al derecho a
+la salud. Por el entendimiento de la relación entre el derecho a la salud y los sistemas de
+salud es importante para aplicar adecuadamente un enfoque de derechos respecto a estas
+temáticas de especial relevancia y sensibilidad para la región.
+
+III. LA NECESIDAD DE SEGUIR AVANZANDO HACIA LA JUSTICIABILIDAD PLENA
+DE LOS DERECHOS ECONÓMICOS, SOCIALES, CULTURALES Y AMBIENTALES
+EN EL SISTEMA INTERAMERICANO
+
+18. Desde el primer caso de fondo que tuve que conocer como Juez titular de la Corte
+IDH me pronuncié a favor de la justiciabilidad directa del derecho a la salud, realizando una
+interpretación evolutiva del artículo 26 de la Convención Americana en relación con los
+artículos 1.1 y 2, conjuntamente con el artículo 29 de dicho tratado; y a la luz de una
+interpretación sistemática con los artículos 4 y 19.6 del Protocolo de San Salvador16.
+
+19. En el presente caso me permito reiterar la necesidad de defender una interpretación
+que intenta otorgar primacía al valor normativo del artículo 26 de la Convención Americana.
+No se trata de ignorar el Protocolo de San Salvador ni menoscabar el artículo 26 del Pacto
+de San José. Debe asumirse la interpretación a la luz de ambos instrumentos. Bajo ese
+
+15
+Voto Conjunto Concurrente de los Jueces Roberto F. Caldas y Eduardo Ferrer Mac-Gregor Poisot. Caso
+Canales Huapaya y otros Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de
+junio de 2015, especialmente párrs. 26 a 29. En dicho voto aludimos a ejemplos relacionados con Protocolos
+Adicionales al Convenio Europeo de Derechos Humanos y al Pacto Internacional de Derechos Civiles y Políticos.
+16
+Voto Concurrente del Juez Eduardo Ferrer Mac-Gregor Poisot, en el Caso Suárez Peralta Vs. Ecuador.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 21 de mayo de 2013. Serie C No. 261.
+ -11-
+
+entendido el Protocolo Adicional no puede restar valor normativo a la Convención Americana
+si expresamente no se planteó tal objetivo en aquel instrumento respecto de las
+obligaciones erga omnes que prevén los artículos 1 y 2 de la Convención Americana,
+obligaciones generales que aplican para todos los derechos, incluso para los derechos
+económicos, sociales y culturales, como expresamente lo ha reconocido el Tribunal
+Interamericano17.
+
+20. La interpretación evolutiva18 a la que se ha hecho referencia busca otorgar eficacia
+real a la protección interamericana en la materia, que luego de veinticinco años de adopción
+del Protocolo de San Salvador, y a casi tres lustros de su entrada en vigor, resulta mínima
+su efectividad; requiriendo una interpretación más dirigida a establecer el mayor efecto útil
+posible a las normas interamericanas en su conjunto, como lo ha venido realizando el
+Tribunal Interamericano respecto de los derechos civiles y políticos.
+
+21. Resulta de la esencia del derecho a la salud su interdependencia con el derecho a la
+vida y el derecho a la integridad personal. Ello no justifica, sin embargo, negar la autonomía
+sobre el alcance de aquel derecho social, a partir del artículo 26 de la Convención
+Americana en relación con las obligaciones de respeto y garantía contenidos en el artículo
+1.1 del propio Pacto, que exige interpretar el Pacto de San José a la luz del corpus iuris en
+materia de derecho a la salud —como en efecto se hace en el Caso Gonzales Lluy y otros
+que motiva el presente voto razonado, aunque se le denomina integridad personal,
+limitando significativamente por la vía de la conexidad los alcances reales del derecho a la
+salud—19. Tal como señalé en mi Voto Concurrente en el caso Suárez Peralta:
+
+102. Lo que involucra esta visión de justiciabilidad directa es que la metodología para imputar
+responsabilidad internacional se circunscribe a las obligaciones respecto al derecho a la salud.
+Ello implica la necesidad de una argumentación más específica en torno a la razonabilidad y
+proporcionalidad de cierto tipo de medidas de política pública. Dado lo delicado de una
+valoración en tal sentido, las decisiones de la Corte IDH adquieren más transparencia y
+
+17
+Cfr. Caso Acevedo Buendía y otros (“Cesantes y Jubilados de la Contraloría”) Vs. Perú, supra, párr. 100.
+
+18
+La interpretación evolutiva del artículo 26 de la Convención Americana también tiene fundamento a la luz
+de la normativa constitucional y de las prácticas de las altas jurisdicciones nacionales, especialmente para la
+justiciabilidad del “derecho a la salud”; como tratamos de evidenciar en los párrs. 73 a 87, del Voto Concurrente en
+el Caso Suárez Peralta Vs. Ecuador. Sobre las prácticas judiciales para la protección del derecho a la salud en
+distintos países del mundo, véase Yamin, Alicia Ely y Gloppen, Siri (coords.) La lucha por los derechos de la salud.
+¿Puede la justicia ser una herramienta de cambio?, Buenos Aires, Siglo XXI, 2013.
+
+19
+En los párrs. 172 y 173 de la Sentencia que motiva el presente Voto, se remarca “la interdependencia e
+indivisibilidad existente entre los derechos civiles y políticos y los derechos económicos, sociales y culturales, ya
+que deben ser entendidos integralmente como derechos humanos, sin jerarquía entre sí y exigibles en todos los
+casos ante aquellas autoridades que resulten competentes para ello”. Asimismo, se recurre a una amplia
+normatividad relacionada con el derecho a la salud: “la Declaración Americana de los Derechos y Deberes del
+Hombre establece en su Artículo XI que toda persona tiene el derecho ‘a que su salud sea preservada por medidas
+sanitarias y sociales, relativas a […] la asistencia médica, correspondientes al nivel que permitan los recursos
+públicos y los de la comunidad’. Por su parte, el Artículo 45 de la Carta de la OEA requiere que los Estados
+Miembros “dedi[quen] sus máximos esfuerzos [… para el] [d]esarrollo de una política eficiente de seguridad social’.
+En este sentido, el artículo 10 del Protocolo Adicional a la Convención Americana sobre Derechos Humanos en
+materia de Derechos Económicos, Sociales y Culturales, ratificado por Ecuador el 25 de marzo de 1993, establece
+que toda persona tiene derecho a la salud, entendida como el disfrute del más alto nivel de bienestar físico, mental
+y social, e indica que la salud es un bien público. Adicionalmente, en julio de 2012, la Asamblea General de la
+Organización de Estados Americanos enfatizó la calidad de los establecimientos, bienes y servicios de salud, lo cual
+requiere la presencia de personal médico capacitado, así como de condiciones sanitarias adecuadas”. Véase, OEA.
+Indicadores de Progreso para Medición de Derechos Contemplados en el Protocolo de San Salvador,
+OEA/Ser.L/XXV.2.1, Doc 2/11 rev.2 de 16 de diciembre de 2011, párrs. 66 y 67. Incluso, en la Sentencia se
+consideran los elementos esenciales del derecho a la salud, relativos a la disponibilidad, accesibilidad, aceptabilidad
+y calidad, a que se refiere el Comité del Pacto Internacional de Derechos Económicos, Sociales y Culturales de la
+ONU (Observación General N. 14), de conformidad con el párr. 173 de la Sentencia que motiva el presente Voto.
+ -12-
+
+fortaleza si el análisis se hace directamente desde esta vía respecto a obligaciones en torno al
+derecho a la salud en lugar de respecto al ámbito más relacionado con las consecuencias de
+ciertas afectaciones respecto a la integridad personal, esto es, por la vía indirecta o por
+conexidad con los derechos civiles. En este mismo sentido, las reparaciones que
+tradicionalmente otorga la Corte, y que en muchos casos impactan en prestaciones
+relacionadas con el derecho a la salud, como las medidas de rehabilitación o satisfacción,
+pueden adquirir un verdadero nexo de causalidad entre el derecho violado y la medida
+dispuesta con todos sus alcances. A su vez, hablar de justiciabilidad directa implica
+transformar la metodología a partir de la cual se valora el cumplimiento de las obligaciones de
+respeto y garantía (artículo 1.1 del Pacto de San José), que ciertamente es distinto respecto al
+derecho a la vida y el derecho a la integridad personal, que respecto al derecho a la salud y
+otros derechos sociales, económicos y culturales.
+
+103. La ciudadanía social ha avanzado significativamente en el mundo entero y, por supuesto,
+en los países del continente americano. La justiciabilidad “directa” de los derechos
+económicos, sociales y culturales constituye no sólo una opción interpretativa y argumentativa
+viable a la luz del actual corpus juris interamericano; representa también una obligación de la
+Corte IDH, como órgano jurisdiccional del Sistema Interamericano, avanzar hacia esa
+dirección sobre la justicia social, al tener competencia sobre todas las disposiciones del Pacto
+de San José. La garantía efectiva de los derechos económicos, sociales y culturales es una
+alternativa que abriría nuevos derroteros en aras de la transparencia y realización plena de los
+derechos, sin artilugios y de manera frontal, y así reconocer lo que desde hace tiempo viene
+realizando la Corte IDH de manera indirecta o en conexión con los derechos civiles y políticos.
+
+104. En definitiva, se trata de reconocer lo que de facto realiza el Tribunal Interamericano y
+las altas jurisdicciones nacionales de los países de la región, teniendo en cuenta el corpus juris
+en derechos sociales nacional, interamericano y universal, lo que además constituiría una
+mayor y efectiva protección de los derechos sociales fundamentales, con obligaciones más
+claras hacia los Estados parte. Todo ello va en sintonía con los signos actuales de eficacia
+plena de los derechos humanos (en los ámbitos nacional e internacional), sin distingo o
+categorización entre ellos, particularmente importante en la región latinoamericana donde
+lamentablemente persisten altos índices de desigualdad, permanecen porcentajes
+significativos de la población en la pobreza e incluso en la indigencia, y existen múltiples
+formas de discriminación hacia los más vulnerables.
+
+105. El Tribunal Interamericano no puede quedar al margen del debate contemporáneo sobre
+los derechos sociales fundamentales20 —que tienen un largo camino andado en la historia de
+los derechos humanos—, y que son motivo de continua transformación para su plena
+realización y efectividad en las democracias constitucionales de nuestros días.
+
+106. Ante este escenario de dinamismo en la materia en el ámbito nacional y el Sistema
+Universal, es previsible que la Comisión Interamericana o las presuntas víctimas o sus
+representantes, invoquen en el futuro con mayor intensidad eventuales vulneraciones a las
+garantías de los derechos económicos, sociales y culturales derivados del artículo 26 de la
+Convención Americana, en relación con las obligaciones generales previstas en los artículos 1 y 2
+del propio Pacto de San José. Especialmente, las presuntas víctimas pueden invocar dichas
+vulneraciones por sus nuevas facultades en el acceso directo que ahora tienen ante la Corte IDH,
+a partir del nuevo Reglamento de este órgano jurisdiccional, vigente desde 2010.
+
+107. Como nuevo integrante del Tribunal Interamericano no es mi deseo introducir debates
+estériles en el seno del Sistema Interamericano y, particularmente, en su órgano de
+protección de naturaleza jurisdiccional; simplemente pretendo llamar a la reflexión —por ser
+
+20
+Al respecto, véase von Bogdandy, Armin, Fix-Fierro, Héctor, Morales Antoniazzi, Mariela y Ferrer Mac-
+Gregor, Eduardo (coords.), Construcción y papel de los derechos sociales fundamentales. Hacia un Ius
+Constitutionale Commune en América Latina, México, UNAM-IIJ-Instituto Iberoamericano de Derecho
+Constitucional-Max-Planck-Institut für ausländisches öffentiliches Recht und Völkerrecht, 2011.
+ -13-
+
+mi profunda convicción— sobre la legítima posibilidad interpretativa y argumentativa para
+otorgar vía el artículo 26 del Pacto de San José efectividad directa a los derechos económicos,
+sociales y culturales, especialmente en el caso concreto sobre el derecho a la salud. La
+posibilidad está latente para avanzar hacia una nueva etapa en la jurisprudencia
+interamericana, lo cual no representa ninguna novedad si atendemos a que, por un lado, la
+Comisión Interamericana así lo ha entendido en varias oportunidades y, por otro, la propia
+Corte IDH ha reconocido explícitamente la justiciabilidad del artículo 26 de la Convención
+Americana en 200921.
+
+108. En conclusión, a más de veinticinco años de continua evolución de la jurisprudencia
+interamericana resulta legítimo —y razonable por el camino de la hermenéutica y la
+argumentación convencional— otorgar pleno contenido normativo al artículo 26 del Pacto de
+San José, en consonancia y congruencia con el corpus juris interamericano en su integralidad.
+Este sendero permitiría interpretaciones dinámicas a la altura de nuestro tiempo, que podrían
+conducir hacia una efectividad plena, real, directa y transparente de todos los derechos, sean
+civiles, políticos, económicos, sociales y culturales, sin jerarquía y categorizaciones que
+menoscaben su realización, como se desprende del Preámbulo de la Convención Americana,
+cuyo espíritu e ideal permea al Sistema Interamericano en su conjunto.
+
+22. Pasados casi 46 años desde la suscripción de la Convención Americana y 27 años
+desde la adopción del Protocolo de San Salvador, es necesario dar pasos con mayor claridad
+hacia la justiciabilidad directa de los derechos económicos, sociales, culturales y
+ambientales teniendo en cuenta los avances del derecho internacional de los derechos
+humanos22 y atendiendo a los claros avances de los Estados Parte de la Convención
+Americana. Sobre esto último destaco en particular la Carta Social de las Américas de 2012
+y muy en particular la reciente Convención Interamericana sobre la Protección de los
+Derechos Humanos de las Personas Mayores, aprobada el 15 de junio de 2015. En efecto, el
+artículo 3623 de esta Convención dispone la posibilidad de que opere el sistema de
+peticiones individuales en relación con los derechos previstos en dicha Convención, los
+cuales incluyen, entre otros, el derecho a la seguridad social (artículo 17), derecho al
+trabajo (artículo 18), derecho a la salud (artículo 19), y derecho a la vivienda (artículo 24).
+Como puede observarse, este paso adoptado por varios Estados Parte de la OEA evidencia
+una tendencia cada vez mayoritaria hacia la plena justiciabilidad de los derechos
+económicos, sociales y culturales.
+
+21
+Cfr. Caso Acevedo Buendía y otros (“Cesantes y Jubilados de la Contraloría”) Vs. Perú, supra, párrs. 99-
+103.
+22
+Protocolo Adicional al Pacto Internacional de Derechos Económicos Sociales y Culturales, suscrito por el
+Ecuador.
+23
+Artículo 36. Sistema de peticiones individuales. Cualquier persona o grupo de personas, o entidad no
+gubernamental legalmente reconocida en uno o más Estados Miembros de la Organización de los Estados
+Americanos, puede presentar a la Comisión Interamericana de Derechos Humanos peticiones que contengan
+denuncias o quejas de violación de alguno de los artículos de la presente Convención por un Estado Parte. / Para el
+desarrollo de lo previsto en el presente artículo se tendrá en cuenta la naturaleza progresiva de la vigencia de los
+derechos económicos, sociales y culturales objeto de protección por la presente Convención. / Asimismo, todo
+Estado Parte puede, en el momento del depósito de su instrumento de ratificación o de adhesión a la presente
+Convención, o en cualquier momento posterior, declarar que reconoce la competencia de la Comisión
+Interamericana de Derechos Humanos para recibir y examinar las comunicaciones en que un Estado Parte alegue
+que otro Estado Parte ha incurrido en violaciones de los derechos humanos establecidos en la presente Convención.
+En dicho caso, se aplicarán todas las normas de procedimiento pertinentes contenidas en la Convención Americana
+sobre Derechos Humanos. / […] Todo Estado Parte puede, en el momento del depósito de su instrumento de
+ratificación o de adhesión a la presente Convención, o en cualquier momento posterior, declarar que reconoce
+como obligatoria y de pleno derecho y sin acuerdo especial la competencia de la Corte Interamericana de Derechos
+Humanos sobre todos los casos relativos a la interpretación o aplicación de la presente Convención. En dicho caso,
+se aplicarán todas las normas de procedimiento pertinentes contenidas en la Convención Americana sobre
+Derechos Humanos.
+ -14-
+
+23. Por todos los argumentos expuestos en este Voto, esta interpretación hermeneútica
+no menoscaba la legitimidad de la Corte. Esa legitimidad tampoco se ha menguado al
+adoptarse criterios jurisprudenciales que tenían menos base normativa, como ha ocurrido al
+declararse la existencia de ciertos derechos innominados no previstos convencionalmente24.
+Por el contrario, la interpretación sistemática, integral y evolutiva, cimentada en la base
+normativa prevista en el artículo 26 de la Convención Americana y en sus relaciones con los
+artículos 1.1 y 2 de la misma, bajo la idea de que este artículo debe tener efecto útil porque
+no ha sido derogado, otorgan plena legitimación a este Tribunal Interamericano a dar pasos
+más decididos hacia la justiciabilidad directa de los derechos económicos, sociales y
+culturales, más aún si se tiene en cuenta la tragedia diaria asociada a la negación
+sistemática de estos derechos en los países de las Américas.
+
+Eduardo Ferrer Mac-Gregor Poisot
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
+
+24
+Así por ejemplo, en el Caso del Pueblo Indígena Kichwa de Sarayaku Vs. Ecuador la Corte IDH interpretó
+el “derecho a la consulta previa, libre e informada” de las comunidades y pueblos indígenas y tribales en el
+reconocimiento de los derechos a la cultura propia o identidad cultural, reconocidos en el Convenio 169 de la OIT.
+En el Caso Chitay Nech Vs. Guatemala, la Corte IDH estableció la obligación especial de garantizar el “derecho a la
+vida cultural” de los niños indígenas. Además, en el Caso de la Masacre de las Dos Erres Vs. Guatemala, para
+analizar la responsabilidad del Estado respecto de los derechos al nombre (artículo 18), a la familia (artículo 17) y
+del niño (artículo 19, de la Convención Americana), la Corte IDH consideró que el derecho de toda persona a recibir
+protección contra injerencias arbitrarias o ilegales en su familia forma parte, implícitamente, del derecho a la
+protección a la familia y del niño. En similar sentido, en el Caso Gelman Vs. Uruguay, la Corte IDH desarrolló el
+denominado “derecho a la identidad” (el cual no se encuentra expresamente contemplado en la Convención
+Americana) sobre la base de lo dispuesto en el artículo 8 de la Convención sobre Derechos del Niño, que establece
+que tal derecho comprende, entre otros, el derecho a la nacionalidad, al nombre y a las relaciones de familia. En el
+Caso Gomes Lund y Otros (“Guerrilha do Araguaia”) Vs. Brasil, el Tribunal Interamericano declaró violado el
+“derecho a conocer la verdad” (derecho no previsto de manera autónoma en la Convención Americana) . Por otra
+parte, en el Caso Masacres de El Mozote y lugares aledaños Vs. El Salvador, la Corte complementó su
+jurisprudencia en relación con el derecho a la propiedad privada contemplado en el artículo 21 de la Convención al
+referirse a los artículos 13 y 14 del Protocolo II adicional a los Convenios de Ginebra de 1949 relativo a la
+protección de las víctimas de los conflictos armados sin carácter internacional de 8 de junio de 1977 .
+Posteriormente, en el Caso Masacre de Santo Domingo Vs. Colombia, el Tribunal Interamericano interpretó los
+alcances del mismo artículo 21 utilizando tratados distintos a la Convención Americana. De esta forma, se refirió a
+la Norma 7 de Derecho Internacional Humanitario Consuetudinario, relativa a la distinción entre bienes de carácter
+civil y objetivos militares y el artículo 4.2.g del Protocolo II, respecto del acto de pillaje, para llenar de contenido el
+derecho a la propiedad privada previsto en el artículo 21 de la Convención Americana.
+Como se puede apreciar de estos ejemplos de la jurisprudencia interamericana, ha sido una práctica reiterada de la
+Corte IDH utilizar distintos instrumentos y fuentes internacionales más allá del Pacto de San José para definir los
+contenidos e incluso ampliar los alcances de los derechos previstos en la Convención Americana y precisar las
+obligaciones de los Estados, en tanto dichos instrumentos y fuentes internacionales forman parte de un muy
+comprensivo corpus iuris internacional en la materia, utilizando, también el Protocolo de San Salvador. La
+posibilidad de utilizar el Protocolo de San Salvador para darle contenido y alcances a los derechos económicos,
+sociales y culturales derivados del artículo 26 de la Convención Americana, en relación con las obligaciones
+generales previstas en los artículos 1 y 2 de la misma es viable conforme lo ha venido realizando el Tribunal
+Interamericana para dotar de contenido a muchos derechos convencionales utilizando distintos tratados y fuentes
+distintos del Pacto de San José. De ahí que también podría utilizarse el Protocolo de San Salvador, junto con otros
+instrumentos internacionales, para establecer el contenido y alcances del derecho a la salud que protege el artículo
+26 de la Convención Americana.

@@ -1,0 +1,1130 @@
+source: https://summa.cejil.org/api/files/99100.pdf
+record: https://summa.cejil.org/en/entity/u3y2m8lmk6ueg66r
+original_name: Rodríguez Vera y otros. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 14 de noviembre de 2014. Voto Mac Gregor, Ventura, Vio Grossi.pdf
+language: spa
+pages: 21
+---
+VOTO CONCURRENTE DEL
+JUEZ EDUARDO FERRER MAC-GREGOR POISOT
+
+CASO RODRÍGUEZ VERA Y OTROS (DESAPARECIDOS DEL PALACIO DE
+JUSTICIA) VS. COLOMBIA
+
+SENTENCIA DE 14 DE NOVIEMBRE DE 2014
+(Excepciones Preliminares, Fondo, Reparaciones y Costas)
+
+Introducción: la necesidad de reconocer el derecho a la verdad como derecho
+autónomo en el Sistema Interamericano de Derechos Humanos
+
+1. La desaparición forzada de personas constituye, lamentablemente, una de las
+violaciones graves a los derechos humanos más tratadas en la jurisprudencia de la
+Corte Interamericana de Derechos Humanos (en adelante “la Corte” o “el Tribunal
+Interamericano”). Su primer caso contencioso, en 1988, versó sobre la desaparición
+forzada de Manfredo Velásquez Rodríguez en Honduras. Desde entonces, la Corte ha
+conocido de 42 casos relativos a desapariciones forzadas, dentro de los 182 casos
+contenciosos que ha resuelto hasta la fecha 1. A partir de ese primer caso, la Corte
+
+1
+Cfr. Caso Velásquez Rodríguez Vs. Honduras. Fondo. Sentencia de 29 de julio de 1988. Serie C No. 4; Caso
+Godínez Cruz Vs. Honduras. Fondo. Sentencia de 20 de enero de 1989. Serie C No. 5; Caso Neira Alegría y otros
+Vs. Perú. Fondo. Sentencia de 19 de enero de 1995. Serie C No. 20; Caso Caballero Delgado y Santana Vs.
+Colombia. Fondo. Sentencia de 8 de diciembre de 1995. Serie C No. 22; Caso de la “Panel Blanca” (Paniagua
+Morales y otros) Vs. Guatemala. Fondo. Sentencia de 8 de marzo de 1998. Serie C No. 37; Caso Castillo Páez Vs.
+Perú. Fondo. Sentencia de 3 de noviembre de 1997. Serie C No. 34; Caso Garrido y Baigorria Vs. Argentina. Fondo.
+Sentencia de 2 de febrero de 1996. Serie C No. 26; Caso Blake Vs. Guatemala. Fondo. Sentencia de 24 de enero de
+1998. Serie C No. 36; Caso Benavides Cevallos Vs. Ecuador. Fondo, Reparaciones y Costas. Sentencia de 19 de
+junio de 1998. Serie C No. 38; Caso Durand y Ugarte Vs. Perú. Fondo. Sentencia de 16 de agosto de 2000. Serie C
+No. 68; Caso del Caracazo Vs. Venezuela. Fondo. Sentencia de 11 de noviembre de 1999. Serie C No. 58; Caso
+Trujillo Oroza Vs. Bolivia. Fondo. Sentencia de 26 de enero de 2000. Serie C No. 64; Caso Bámaca Velásquez Vs.
+Guatemala. Fondo. Sentencia de 25 de noviembre de 2000. Serie C No. 70; Caso 19 Comerciantes Vs. Colombia.
+Fondo, Reparaciones y Costas. Sentencia de 5 de julio de 2004. Serie C No. 109; Caso Molina Theissen Vs.
+Guatemala. Fondo. Sentencia de 4 de mayo de 2004. Serie C No. 106; Caso de las Hermanas Serrano Cruz Vs. El
+Salvador. Fondo, Reparaciones y Costas. Sentencia de 1 de marzo de 2005. Serie C No. 120; Caso de la "Masacre
+de Mapiripán" Vs. Colombia. Sentencia de 15 de septiembre de 2005. Serie C No. 134; Caso Gómez Palomino Vs.
+Perú. Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2005. Serie C No. 136; Caso Blanco Romero
+y otros Vs. Venezuela. Sentencia de 28 de noviembre de 2005. Serie C No. 138; Caso de la Masacre de Pueblo Bello
+Vs. Colombia. Sentencia de 31 de enero de 2006. Serie C No. 140; Caso Goiburú y otros Vs. Paraguay. Fondo,
+Reparaciones y Costas. Sentencia de 22 de septiembre de 2006. Serie C No. 153; Caso La Cantuta Vs. Perú. Fondo,
+Reparaciones y Costas. Sentencia de 29 de noviembre de 2006. Serie C No. 162; Caso Heliodoro Portugal Vs.
+Panamá. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 12 de agosto de 2008. Serie C No.
+186; Caso Tiu Tojín Vs. Guatemala. Fondo, Reparaciones y Costas. Sentencia de 26 de noviembre de 2008. Serie C
+No. 190; Caso Ticona Estrada y otros Vs. Bolivia. Fondo, Reparaciones y Costas. Sentencia de 27 de noviembre de
+2008. Serie C No. 191; Caso Anzualdo Castro Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 22 de Septiembre de 2009. Serie C No. 202; Caso Radilla Pacheco Vs. México. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 23 de Noviembre de 2009. Serie C No. 209; Caso Chitay
+Nech y otros Vs. Guatemala. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de mayo de
+2010. Serie C No. 212; Caso Ibsen Cárdenas e Ibsen Peña Vs. Bolivia. Fondo, Reparaciones y Costas. Sentencia de
+1 de septiembre de 2010 Serie C No. 217; Caso Gomes Lund y otros ("Guerrilha do Araguaia") Vs. Brasil.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de noviembre de 2010. Serie C No.
+219; Caso Gelman Vs. Uruguay. Fondo y Reparaciones. Sentencia de 24 de febrero de 2011. Serie C No.221; Caso
+Torres Millacura y otros Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 26 de agosto de 2011. Serie C
+No. 229; Caso Contreras y otros Vs. El Salvador. Fondo, Reparaciones y Costas. Sentencia de 31 de agosto de
+2011. Serie C No. 232; Caso González Medina y familiares Vs. República Dominicana. Excepciones Preliminares,
+Fondo, Reparaciones y Costas. Sentencia de 27 de febrero de 2012. Serie C No. 240; Caso Masacres de Río Negro
+Vs. Guatemala. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 4 de septiembre de 2012. Serie
+C No. 250; Caso Masacres de El Mozote y lugares aledaños Vs. El Salvador. Fondo, Reparaciones y Costas.
+ -2-
+
+Interamericana ha resaltado que la práctica de la desaparición forzada viola
+numerosas disposiciones de la Convención y “significa una ruptura radical de este
+tratado, en cuanto implica el craso abandono de los valores que emanan de la
+dignidad humana y de los principios que más profundamente fundamentan el
+sistema interamericano y la misma Convención. La existencia de esa práctica,
+además, supone el desconocimiento del deber de organizar el aparato del Estado de
+modo que se garanticen los derechos reconocidos en la Convención” 2.
+
+2. Es en el marco de esta línea jurisprudencial sobre desaparición forzada que,
+desde su primer caso contencioso, la Corte afirmó la existencia de un “derecho de los
+familiares de la víctima de conocer cuál fue el destino de ésta y, en su caso, dónde se
+encuentran sus restos, [lo cual] representa una justa expectativa que el Estado debe
+satisfacer con los medios a su alcance” 3 . Asimismo, la Corte ha indicado que la
+privación de la verdad acerca del paradero de una víctima de desaparición forzada
+acarrea una forma de trato cruel e inhumano para los familiares cercanos4, y que dicha
+violación del derecho a la integridad personal puede estar vinculada a una violación de
+su derecho a conocer la verdad 5 . Los familiares de la persona desaparecida tienen
+derecho a que los hechos sean investigados y que los responsables sean procesados y,
+en su caso, sancionados6.
+
+3. Aquel primer pronunciamiento sirvió de base para lo que hoy se denomina “el
+derecho a la verdad” o “el derecho a conocer la verdad” y desde entonces el Tribunal
+Interamericano ha venido reconociendo de manera progresiva su existencia, así como
+su contenido y sus dos dimensiones (individual y colectiva).
+
+4. En este sentido, el Tribunal Interamericano ha considerado que los familiares de
+las víctimas de graves violaciones a derechos humanos y la sociedad tienen el derecho
+a conocer la verdad, por lo que deben ser informados de lo sucedido 7 . En la
+
+Sentencia de 25 de octubre de 2012. Serie C No. 252; Caso Gudiel Álvarez y otros (Diario Militar) Vs. Guatemala.
+Fondo Reparaciones y Costas. Sentencia de 20 noviembre de 2012. Serie C No. 253; Caso García y Familiares Vs.
+Guatemala. Fondo Reparaciones y Costas. Sentencia de 29 noviembre de 2012. Serie C No. 258; Caso Osorio
+Rivera y Familiares Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 26 de
+noviembre de 2013. Serie C No. 274; Caso Rochac Hernández y otros Vs. El Salvador. Fondo, Reparaciones y
+Costas. Sentencia de 14 de octubre de 2014. Serie C No. 285, y Caso Rodriguez Vera y Otros (Desaparecidos del
+Palacio de Justicia) Vs. Colombia. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia del 14 de
+Noviembre del 2014. Serie C No. 287.
+2
+Cfr. Caso Velásquez Rodríguez Vs. Honduras. Fondo. Sentencia de 29 de julio de 1988. Serie C No. 4, párr.
+158, y Caso Osorio Rivera y Familiares Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 26 de noviembre de 2013. Serie C No. 274, párr. 114.
+3
+Cfr. Caso Velásquez Rodríguez Vs. Honduras. Fondo. Sentencia de 29 de julio de 1988. Serie C No. 4, párr.
+181, y Caso Rochac Hernández y otros Vs. El Salvador. Fondo, Reparaciones y Costas. Sentencia de 14 de octubre
+de 2014. Serie C No. 285, párr. 140.
+4
+Cfr. Caso Trujillo Oroza Vs. Bolivia. Reparaciones y Costas. Sentencia de 27 de febrero de 2002. Serie C No.
+92, párr. 114, y Caso Rochac Hernández y otros Vs. El Salvador. Fondo, Reparaciones y Costas. Sentencia de 14 de
+octubre de 2014. Serie C No. 285, párr. 122.
+5
+Cfr. Caso Anzualdo Castro Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de
+septiembre de 2009. Serie C No. 202, párr. 113, y Caso Gudiel Álvarez y otros (“Diario Militar”) Vs. Guatemala.
+Fondo Reparaciones y Costas. Sentencia de 20 noviembre de 2012. Serie C No. 253, párrs. 301 y 302.
+6
+Cfr. Caso Blake Vs. Guatemala. Fondo. Sentencia de 24 de enero de 1998. Serie C No. 36, párr. 97, y Caso
+Rochac Hernández y otros Vs. El Salvador. Fondo, Reparaciones y Costas. Sentencia de 14 de octubre de 2014.
+Serie C No. 285, párr. 140.
+7
+Cfr. Caso Bámaca Velásquez Vs. Guatemala. Reparaciones y Costas. Sentencia de 22 de febrero de 2002.
+Serie C No. 91, párrs. 76 y 77, y Caso García y Familiares Vs. Guatemala. Fondo, Reparaciones y Costas. Sentencia
+de 29 de noviembre de 2012. Serie C No. 258, párr. 176.
+ -3-
+
+jurisprudencia de la Corte Interamericana el derecho a conocer la verdad se ha
+considerado tanto un derecho que corresponde a los Estados de respetar y garantizar,
+como una medida de reparación que tienen la obligación de satisfacer. Este derecho
+también ha sido reconocido en diversos instrumentos de Naciones Unidas y por la
+Asamblea General de la Organización de los Estados Americanos8. En el año 2006, en
+seguimiento de una resolución de la Comisión de Derechos Humanos, el Alto
+Comisionado de las Naciones Unidas para los Derechos Humanos elaboró un estudio
+sobre el derecho a la verdad. En dicho estudio, el Alto Comisionado concluyó que el
+derecho a la verdad es “un derecho autónomo e inalienable”, “estrechamente
+relacionado con el deber del Estado de proteger y garantizar los derechos humanos, y
+con su obligación de realizar investigaciones eficaces de las violaciones manifiestas de
+los derechos humanos y de las infracciones graves del derecho humanitario, así como de
+garantizar recursos efectivos y reparación”; pero que a la vez “está estrechamente
+vinculado a otros derechos, como el derecho a un recurso efectivo, el derecho a la
+protección jurídica y judicial, el derecho a la vida familiar, el derecho a una investigación
+eficaz, el derecho a ser oído por un tribunal competente, independiente e imparcial, el
+derecho a obtener reparación, el derecho a no sufrir torturas ni malos tratos y el derecho
+a solicitar y a difundir información”9.
+
+5. No obstante lo anterior, como se expone en el párrafo 510 de la Sentencia, en la
+mayoría de sus casos “la Corte ha considerado que el derecho a la verdad ‘se
+encuentra subsumido en el derecho de la víctima o de sus familiares a obtener de los
+órganos competentes del Estado el esclarecimiento de los hechos violatorios y las
+responsabilidades correspondientes, a través de la investigación y el juzgamiento que
+previenen los artículos 8 y 25.1 de la Convención’” y sólo en una ocasión esta Corte
+(en el caso Gomes Lund y otros (Guerrilla de Araguaia) vs. Brasil) expresamente
+declaró una violación al derecho a la verdad como derecho autónomo, lo cual significó
+la violación del artículo 13 de la Convención Americana en relación con los artículos
+1.1, 8.1 y 25 del mismo tratado internacional10.
+
+8
+Cfr. inter alia, Informe de la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos.
+Estudio sobre el Derecho a la Verdad, U.N. Doc. E/CN.4/2006/91 de 9 de enero de 2006; Asamblea General de la
+OEA, Resoluciones: AG/RES. 2175 (XXXVI-O/06) de 6 de junio de 2006, AG/RES. 2267 (XXXVII-O/07) de 5 de
+junio de 2007; AG/RES. 2406 (XXXVIII-O/08) de 3 de junio de 2008; AG/RES. 2509 (XXXIX-O/09) de 4 de junio de
+2009, y AG/RES. 2595 (XL-O/10) de 8 de junio de 2010, AG/RES. 2662 (XLI-O/11) de 7 de junio de 2011, AG/RES.
+2725 (XLII-O/12) de 4 de junio de 2012, AG/RES. 2800 (XLIII-O/13) de 5 de junio de 2013, AG/RES. 2822 (XLIV-
+O/14) de 4 de junio de 2014 en el Informe de Diane Orentlicher, Experta independiente encargada de actualizar el
+Conjunto de principios para la lucha contra la impunidad (E/CN.4/2005/102) de 18 de febrero de 2005. En el mismo
+sentido, la antigua Comisión de Derechos Humanos de las Naciones Unidas, en el Conjunto de Principios
+actualizados para la protección y promoción de los derechos humanos mediante la lucha contra la impunidad, de
+2005, estableció, inter alia, que: i) cada pueblo tiene el derecho inalienable a conocer la verdad acerca de los
+acontecimientos sucedidos en el pasado en relación con la perpetración de crímenes aberrantes (principio 2); ii) el
+Estado debe preservar los archivos y otras pruebas relativas a violaciones de los derechos humanos y facilitar el
+conocimiento de tales violaciones, como medida encaminada a preservar del olvido la memoria colectiva y, en
+particular, evitar que surjan tesis revisionistas y negacionistas (principio 3); iii) independientemente de las acciones
+que puedan entablar ante la justicia, las víctimas y sus familias tienen el derecho imprescriptible a conocer la
+verdad acerca de las circunstancias en que se cometieron las violaciones y, en caso de fallecimiento o desaparición,
+acerca de la suerte que corrió la víctima (principio 4), y iv) incumbe a los Estados adoptar las medidas adecuadas,
+incluidas las medidas necesarias para garantizar el funcionamiento independiente y eficaz del poder judicial, para
+hacer efectivo el derecho a saber. Las medidas apropiadas para asegurar ese derecho pueden incluir procesos no
+judiciales que complementen la función del poder judicial. En todo caso los Estados deben garantizar la
+presentación de archivos relativos a violaciones de derechos humanos y la posibilidad de consultarlos. Al respecto,
+cfr. Conjunto de principios actualizados para la protección y la promoción de los derechos humanos mediante la
+lucha contra la impunidad (E/CN.4/2005/102/Add.1) de 8 de febrero de 2005.
+9
+Informe de la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos. Estudio sobre
+el derecho a la verdad, U.N. Doc. E/CN.4/2006/91 de 9 de enero de 2006, párrs. 55 a 57.
+10
+Cfr. Caso Gomes Lund y otros (Guerrilha do Araguaia) Vs. Brasil. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 24 de noviembre de 2010. Serie C No. 219, párr. 201 y punto resolutivo
+ -4-
+
+6. Formulo el presente voto concurrente debido a que estimo que la Corte, a la luz
+de la etapa jurisprudencial en que se encuentra el Tribunal Interamericano, de los
+avances en el derecho internacional de los derechos humanos, así como de la
+legislación y jurisprudencia de distintos Estados parte de la Convención sobre el
+derecho a conocer la verdad, en el caso que nos ocupa pudo haber declarado violado
+este derecho de manera autónoma (como anteriormente lo había realizado en el caso
+Gomes Lund y otros vs. Brasil) y no subsumirlo en los artículos 8 y 25 como se realiza
+en la Sentencia. Particularmente teniendo en cuenta que han transcurrido 29 años
+desde los hechos del presente caso sin que exista certeza para los familiares de la
+mayoría de los desaparecidos sobre la verdad de lo ocurrido, debido a que, en palabras
+de este Tribunal Interamericano en la presente Sentencia, “El Estado no ha podido
+ofrecer una versión definitiva y oficial de lo sucedido a las presuntas víctimas” a pesar de
+las investigaciones y acciones emprendidas 11 ; por lo que estimo que la Corte puede
+avanzar en el futuro en su jurisprudencia para afianzar el pleno reconocimiento del
+derecho a conocer la verdad, reconociendo la autonomía de este derecho y
+estableciendo con mayor claridad su contenido, dimensiones y significación. Para una
+mayor claridad, se divide el presente voto en los siguientes apartados: (i) desarrollo
+del derecho a la verdad en la jurisprudencia de la Corte Interamericana (párrs. 7-15);
+(ii) desarrollo por otros órganos e instrumentos internacionales y ordenamientos
+jurídicos internos (párrs. 16-22), y (iii) conclusión (párrs. 23-29).
+
+I. Desarrollo del derecho a la verdad en la jurisprudencia
+de la Corte Interamericana
+
+7. En 1997, en el caso Castillo Páez vs. Perú, la Comisión Interamericana por primera
+vez alegó ante la Corte la presunta violación del derecho a la verdad. La Corte señaló
+que esto “se ref[ería] a la formulación de un derecho no existente en la Convención
+Americana aunque p[odría] corresponder a un concepto todavía en desarrollo doctrinal y
+jurisprudencial, lo cual en este caso se enc[ontró] ya resuelto por la decisión de la Corte
+al establecer el deber que tiene el Perú de investigar los hechos que produjeron las
+violaciones a la Convención Americana” 12. Posteriormente en el año 2000, en el caso
+Bámaca Vélasquez vs. Guatemala, la Corte reconoció que las acciones del Estado
+impidieron que los familiares de la víctima conocieran “la verdad acerca de la suerte
+corrida por [la víctima]”. Sin embargo, aclaró que “el derecho a la verdad se
+enc[ontraba] subsumido en el derecho de la víctima o sus familiares a obtener de los
+órganos competentes del Estado el esclarecimiento de los hechos violatorios y las
+responsabilidades correspondientes, a través de la investigación y el juzgamiento que
+previenen los artículos 8 y 25 de la Convención”13.
+
+8. Al año siguiente, en el caso Barrios Altos vs. Perú, el Estado reconoció la violación
+del derecho a la verdad14. Por su parte, la Comisión vinculó el derecho a la verdad no
+
+sexto, que establece: “El Estado es responsable por la violación del derecho a la libertad de pensamiento y de
+expresión consagrado en el artículo 13 de la Convención Americana sobre Derechos Humanos, en relación con
+los artículos 1.1, 8.1 y 25 de dicho instrumento, por la afectación del derecho a buscar y a recibir información,
+así como del derecho a conocer la verdad de lo ocurrido” (subrayado añadido).
+11
+Párrs. 299 y 511 de la Sentencia.
+12
+Cfr. Caso Castillo Páez Vs. Perú. Fondo. Sentencia de 3 de noviembre de 1997. Serie C No. 34, párr. 86.
+13
+Cfr. Caso Bámaca Vélasquez Vs. Guatemala. Fondo. Sentencia de 25 de noviembre de 2000. Serie C No. 70,
+párrs. 200 y 201.
+14
+Cfr. Caso Barrios Altos vs. Perú. Fondo. Sentencia de 14 de marzo de 2001. Serie C No. 75, párr. 46.
+ -5-
+
+solamente a los artículos 8 y 25 de la Convención Americana sino también al artículo
+13, en lo relativo al derecho a buscar y recibir información 15. La Corte consideró que se
+impidió a las víctimas sobrevivientes, sus familiares y a los familiares de las víctimas
+que fallecieron, conocer la verdad acerca de los hechos ocurridos en Barrios Altos, pero
+recordó que este derecho está subsumido en el derecho de la víctima o sus familiares a
+obtener de los órganos competentes del Estado el esclarecimiento de los hechos
+violatorios y las responsabilidades correspondientes, a través de la investigación y el
+juzgamiento que previenen los artículos 8 y 25 de la Convención 16.
+
+9. Se observa en la jurisprudencia interamericana que ese mismo año la Corte
+comenzó a relacionar el derecho de conocer la verdad (denominándolo “derecho de
+conocer lo que sucedió”) con el deber del Estado de investigar las violaciones a los
+derechos, de sancionar a los responsables de las mismas y de combatir la impunidad 17.
+Esta idea se fortaleció en la sentencia de reparaciones y costas del caso Bámaca
+Vélasquez vs. Guatemala donde se citaron los desarrollos de Naciones Unidas sobre el
+derecho que toda persona tiene a la verdad, y se reconoció que es un derecho de los
+familiares de la víctima y de la sociedad como un todo18. Asimismo, se señaló que dicho
+derecho da lugar a una expectativa de reparación a las víctimas que el Estado debe
+satisfacer19.
+
+10. Posteriormente, en los años 2005 y 2006 en el marco de los casos Blanco Romero
+y otros vs. Venezuela, Servellón García y otros vs. Honduras, Masacre de Pueblo Bello
+vs. Colombia y Montero Aranguren y otros (Retén de Catia) vs. Venezuela, la Corte
+consideró que el derecho a la verdad no era “un derecho autónomo consagrado en los
+artículos 8, 13, 25 y 1.1 de la Convención Americana”, sino que el mismo “se encuentra
+subsumido en el derecho de la víctima o sus familiares a obtener de los órganos
+competentes del Estado el esclarecimiento de los hechos violatorios y las
+
+15
+Cfr. Caso Barrios Altos vs. Perú. Fondo. Sentencia de 14 de marzo de 2001. Serie C No. 75, párr. 45.
+16
+Cfr. Caso Barrios Altos vs. Perú. Fondo. Sentencia de 14 de marzo de 2001. Serie C No. 75, párrs. 47 a 49.
+17
+Cfr. Caso de la “Panel Blanca” (Paniagua Morales y otros) Vs. Guatemala. Reparaciones y costas. Sentencia de
+25 de mayo de 2001. Serie C No. 76, párr. 200; Caso de los “Niños de la Calle” (Villagrán Morales y otros) Vs.
+Guatemala. Reparaciones y Costas. Sentencia de 26 de mayo de 2001. Serie C No. 77, párr. 100; Caso Cantoral
+Benavides Vs. Perú. Reparaciones y Costas. Sentencia de 3 de diciembre de 2001. Serie C No. 88, párr. 69, y Caso
+Bámaca Velásquez Vs. Guatemala. Reparaciones y Costas. Sentencia de 22 de febrero de 2002. Serie C No. 91,
+párr. 74.
+18
+Cfr. Bámaca Velásquez Vs. Guatemala. Reparaciones y Costas. Sentencia de 22 de febrero de 2002. Serie C
+No. 91, párr. 76. En el mismo sentido, se han pronunciado casos posteriores tales como Caso Bulacio Vs. Argentina.
+Fondo, Reparaciones y Costas. Sentencia de 18 de septiembre de 2003. Serie C No. 100, párrs. 114 y 115; Caso
+Molina Theissen Vs. Guatemala. Reparaciones y Costas. Sentencia de 3 de julio de 2004. Serie C No. 108; párrs. 81
+y 82; Caso 19 Comerciantes Vs. Colombia. Fondo, Reparaciones y Costas. Sentencia de 5 de julio de 2004. Serie C
+No. 109, párrs. 188 y 261; Caso del Penal Miguel Castro Castro Vs. Perú. Fondo, Reparaciones y Costas. Sentencia
+de 25 de noviembre de 2006. Serie C No. 160, párrs. 347 y 440; Caso Escué Zapata Vs. Colombia. Fondo,
+Reparaciones y Costas. Sentencia de 4 de julio de 2007. Serie C No. 165, párr. 165; Caso González y otras
+(“Campo Algodonero”) Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 16 de
+noviembre de 2009. Serie C No. 205, párr. 388; Caso Ibsen Cárdenas e Ibsen Peña Vs. Bolivia. Fondo,
+Reparaciones y Costas. Sentencia de 1 de septiembre de 2010 Serie C No. 217, párr. 225; Caso Gelman Vs.
+Uruguay. Fondo y Reparaciones. Sentencia de 24 de febrero de 2011 Serie C No.221, párr. 192; Caso Luna López
+Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 10 de octubre de 2013. Serie C No. 269, párr. 156;
+Caso Veliz Franco y otros Vs. Guatemala. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 19
+de mayo de 2014. Serie C No. 277, párr. 250, y Caso Rochac Hernández y otros Vs. El Salvador. Fondo,
+Reparaciones y Costas. Sentencia de 14 de octubre de 2014. Serie C No. 285, párr. 234.
+19
+Cfr. Bámaca Velásquez Vs. Guatemala. Reparaciones y Costas. Sentencia de 22 de febrero de 2002. Serie C
+No. 91, párr. 76.
+ -6-
+
+responsabilidades correspondientes, a través de la investigación y el juzgamiento” 20. Sin
+embargo, se reiteró que los familiares de víctimas de graves violaciones de derechos
+humanos tienen el derecho a conocer la verdad21.
+
+11. En los demás casos donde se han alegado y examinado posibles violaciones del
+derecho a la verdad, la Corte no ha indicado expresamente que no considere autónomo
+este derecho. Sin embargo, ha señalado que considera que dicho derecho se encuentra
+subsumido en el derecho de la víctima o sus familiares a obtener de los órganos
+competentes del Estado el esclarecimiento de los hechos violatorios y las
+responsabilidades correspondientes, a través de la investigación y el juzgamiento dentro
+del análisis de la violación de los artículos 8 y 25 22 , o dentro de la obligación de
+investigar, ordenada como una forma de reparación23.
+
+12. En el 2007, en el caso Zambrano Vélez y otros vs. Ecuador la Corte reconoció el
+principio de complementariedad entre la verdad extrajudicial, que surge como resultado
+de una comisión de la verdad, y la verdad judicial producto de una decisión o sentencia
+judicial. En dicha decisión, la Corte estableció que “una comisión de la verdad, […]
+puede contribuir a la construcción y preservación de la memoria histórica, el
+esclarecimiento de hechos y la determinación de responsabilidades institucionales,
+sociales y políticas en determinados períodos históricos de una sociedad”, pero estas
+“verdades históricas […] no deben ser entendidas como un sustituto del deber del
+Estado de asegurar la determinación judicial de responsabilidades individuales o
+estatales por los medios jurisdiccionales correspondientes, ni con la determinación de
+responsabilidad internacional que corresponda a este Tribunal”. Este Tribunal
+Interamericano expresamente estableció que “[s]e trata de determinaciones de la
+verdad que son complementarias entre sí, pues tienen todas un sentido y alcance
+
+20
+Cfr. Caso Blanco Romero y otros Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre
+de 2005. Serie C No. 138, párr. 62; Caso Servellón García y otros Vs Honduras. Sentencia de 21 de septiembre de
+2006. Serie C No. 152, párr. 76; Caso de la Masacre de Pueblo Bello Vs. Colombia. Sentencia de 31 de enero de
+2006. Serie C No. 140, párr. 220, y Caso Montero Aranguren y otros (Retén de Catia) Vs. Venezuela. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 5 de julio de 2006. Serie C No. 150, párr. 55.
+21
+Cfr. Caso Blanco Romero y otros Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre
+de 2005. Serie C No. 138, párr. 95. Véase también, Caso Servellón García y otros Vs Honduras. Sentencia de 21 de
+septiembre de 2006. Serie C No. 152, párr. 195; Caso de la Masacre de Pueblo Bello Vs. Colombia. Sentencia de 31
+de enero de 2006. Serie C No. 140, párr. 220.
+22
+Véase, por ejemplo, Caso Baldeón García Vs. Perú. Fondo, Reparaciones y Costas. Sentencia de 6 de abril de
+2006. Serie C No. 147, párr. 166; Caso Radilla Pacheco Vs. México. Excepciones Preliminares, Fondo, Reparaciones
+y Costas. Sentencia de 23 de Noviembre de 2009. Serie C No. 209, párr. 180; Caso Chitay Nech y otros Vs.
+Guatemala. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de mayo de 2010. Serie C
+No. 212, párr. 206, y Caso Osorio Rivera y Familiares Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 26 de noviembre de 2013. Serie C No. 274, párr. 220. Asimismo, existe un conjunto de casos
+donde además se ha señalado que no procede emitir un pronunciamiento sobre la alegada violación al artículo 13
+en relación con el derecho a la verdad. Cfr. Caso de la Masacre de la Rochela Vs. Colombia. Fondo, Reparaciones y
+Costas. Sentencia de 11 de de mayo de 2007. Serie C No. 163, párr. 147; Caso Anzualdo Castro Vs. Perú.
+Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de Septiembre de 2009. Serie C No. 202,
+párrs. 119 y 120; Caso Contreras y otros Vs. El Salvador. Fondo, Reparaciones y Costas. Sentencia de 31 de agosto
+de 2011 Serie C No. 232, párr. 173, y Caso Masacres de El Mozote y lugares aledaños Vs. El Salvador. Fondo,
+Reparaciones y Costas. Sentencia de 25 de octubre de 2012 Serie C No. 252, párr. 298. Por otra parte, en ciertos
+casos se ha establecido que el derecho a la verdad está subsumido en los artículos 8.1, 25 y 1.1 de la Convención,
+pero no se ha incluido dicha consideración dentro de la motivación específica incluida en el punto resolutivo. Cfr.
+Caso Familia Barrios Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 24 de noviembre de 2011. Serie C
+No. 237, párr. 291, y Caso González Medina y familiares Vs. República Dominicana. Excepciones Preliminares,
+Fondo, Reparaciones y Costas. Sentencia de 27 de febrero de 2012 Serie C No. 240, párr. 263.
+23
+Cfr. Caso Almonacid Arellano y otros Vs. Chile. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 26 de septiembre de 2006. Serie C No. 154, párr. 148, y Caso Rochac Hernández y otros Vs. El
+Salvador. Fondo, Reparaciones y Costas. Sentencia de 14 de octubre de 2014. Serie C No. 285, párr. 234
+ -7-
+
+propios, así como potencialidades y límites particulares, que dependen del contexto en
+el que surgen y de los casos y circunstancias concretas que analicen” 24 , lo cual ha
+reiterado posteriormente en otros casos25.
+
+13. Posteriormente, en el año 2009 en el caso Anzualdo Castro Vs. Perú la Corte debió
+resolver un alegato específico de los representantes y de la Comisión para que se
+declarara una violación autónoma del derecho a la verdad, el cual de acuerdo a los
+representantes estaba vinculado a los derechos contenidos en los artículos 1.1, 8, 13 y
+25 de la Convención Americana26. Al respecto, el Tribunal Interamericano reiteró que en
+casos de desaparición forzada los familiares de la persona desaparecida tienen “derecho
+a que los hechos sean investigados y que los responsables sean procesados y, en su
+caso, sancionados. La Corte ha reconocido que el derecho a conocer la verdad de los
+familiares de víctimas de graves violaciones de derechos humanos se enmarca en el
+derecho de acceso a la justicia. Asimismo, la Corte ha fundamentado la obligación de
+investigar como una forma de reparación, ante la necesidad de reparar la violación del
+derecho a conocer la verdad en el caso concreto”. Además, la Corte estableció que “el
+derecho a conocer la verdad tiene como efecto necesario que en una sociedad
+democrática se conozca la verdad sobre los hechos de graves violaciones de derechos
+humanos”, “mediante la obligación de investigar las violaciones de derechos humanos”,
+“la divulgación pública de los resultados de los procesos penales e investigativos”, así
+como mediante el establecimiento de “comisiones de la verdad, […] que contribuy[a]n a
+la construcción y preservación de la memoria histórica, el esclarecimiento de hechos y
+la determinación de responsabilidades institucionales, sociales y políticas en
+determinados períodos históricos de una sociedad”. Teniendo en cuenta lo anterior, la
+Corte concluyó que por el transcurso del tiempo “sin que se conozca aún toda la verdad
+sobre los hechos, ni [el] paradero” de la víctima, y que “[d]esde el momento de su
+desaparición, agentes estatales han adoptado medidas para ocultar la verdad de lo
+sucedido”, “los procesos internos en el ámbito penal no han constituido recursos
+efectivos para determinar la suerte o localizar el paradero de la víctima, ni para
+garantizar los derechos de acceso a la justicia y de conocer la verdad, mediante la
+investigación y eventual sanción de los responsables y la reparación integral de las
+consecuencias de las violaciones”, lo cual constituía una violación de los derechos
+reconocidos en los artículos 8.1 y 25.1 de la Convención Americana 27. Por otra parte, la
+Corte consideró que del caso no se desprendían hechos específicos de los cuales se
+pudiera derivar una violación del artículo 13 de la Convención 28, estableciéndose así el
+criterio por el cual una violación de dicha disposición, en virtud del derecho a la verdad,
+requiere de circunstancias y hechos concretos que sean violatorios del derecho a buscar
+y recibir información y no solamente del derecho a una investigación efectiva 29.
+24
+Caso Zambrano Vélez y otros Vs. Ecuador. Fondo, Reparaciones y Costas. Sentencia de 4 de julio de 2007.
+Serie C No. 166, párr. 128.
+25
+Ver, inter alia, Caso Gudiel Álvarez y otros (Diario Militar) Vs. Guatemala. Fondo, Reparaciones y Costas.
+Sentencia de 20 de noviembre de 2012. Serie C No. 253, párr. 298, y Caso García y familiares Vs. Guatemala.
+Fondo, Reparaciones y Costas. Sentencia de 29 de noviembre de 2012. Serie C No. 258, párr. 176.
+26
+Anteriormente, en caso de la Masacre de la Rochela los representantes habían presentado el mismo alegato
+respecto al artículo 13. Sin embargo la Corte lo rechazó señalando que “el derecho a la verdad se encuentra
+subsumido en [las violaciones a] los artículos 8 y 25 de la Convención”. Caso de la Masacre de la Rochela Vs.
+Colombia. Fondo, Reparaciones y Costas. Sentencia de 11 de de mayo de 2007. Serie C No. 163, párr. 147.
+27
+Caso Anzualdo Castro Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de
+Septiembre de 2009. Serie C No. 202, párrs. 118, 119, 168 y 169.
+28
+Caso Anzualdo Castro Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de
+Septiembre de 2009. Serie C No. 202, párr. 120.
+29
+Caso Anzualdo Castro Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de
+Septiembre de 2009. Serie C No. 202, párr. 120.
+ -8-
+
+14. En seguimiento a lo anterior, en el año 2010 en el caso Gomes Lund y otros
+(Guerrilla de Araguaia) vs. Brasil, este Tribunal Interamericano estableció que “toda
+persona, incluyendo los familiares de las víctimas de graves violaciones a derechos
+humanos, tiene el derecho a conocer la verdad” 30 . No obstante, a diferencia de su
+jurisprudencia hasta ese momento, la Corte declaró una violación al derecho a la verdad
+de manera autónoma 31 . La Corte consideró que el derecho a la verdad estaba
+relacionado con el acceso a la justicia y, en ese caso, además con el derecho a buscar y
+recibir información consagrado en el artículo 13 de la Convención Americana, debido a
+la imposibilidad de los familiares de las víctimas de desaparición forzada de obtener
+información sobre las operaciones militares donde desaparecieron sus seres queridos,
+por medio de una acción judicial de acceso a la información.
+
+15. Por otra parte, en el año 2012 en el caso Gudiel Álvarez y otros (“Diario Militar”)
+vs. Guatemala, la Corte examinó el derecho a la verdad en el marco del derecho a la
+integridad personal de los familiares. En dicho caso, se alegó la violación al derecho a
+conocer la verdad y al derecho al acceso a la información, debido al descubrimiento de
+un documento de inteligencia militar guatemalteco, conocido como el “Diario Militar”,
+que contenía información sobre la desaparición de las víctimas, así como del Archivo
+Histórico de la Policía Nacional, lo cual había sido ocultado a la Comisión para el
+Esclarecimiento Histórico (CEH) a pesar de múltiples solicitudes de información por
+parte de dicha Comisión a las autoridades militares y policiales32. En dicho caso, la Corte
+resaltó que a varios de los familiares no se les permitió el conocimiento de la verdad
+histórica a través de la CEH sobre lo sucedido a sus seres queridos debido a la negativa
+de las autoridades estatales de entregar información33.
+
+30
+Cfr. Caso Gomes Lund y otros ("Guerrilha do Araguaia") Vs. Brasil. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 24 de noviembre de 2010. Serie C No. 219, párrs. 200 y 201. Véase supra
+nota 11 del presente voto.
+31
+En la parte resolutiva de la Sentencia se señaló que el “Estado es responsable por la violación del derecho a la
+libertad de pensamiento y de expresión consagrado en el artículo 13 de la Convención Americana sobre Derechos
+Humanos, en relación con los artículos 1.1, 8.1 y 25 de dicho instrumento, por la afectación del derecho a buscar y
+a recibir información, así como del derecho a conocer la verdad de lo ocurrido”. Cfr. Caso Gomes Lund y otros
+("Guerrilha do Araguaia") Vs. Brasil. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de
+noviembre de 2010. Serie C No. 219, punto resolutivo sexto.
+32
+La Corte rechazó que hubiese una violación al derecho al acceso a la información (artículo 13 de la
+Convención) ya que las negativas de información no estaban relacionadas con una solicitud concreta de información
+dirigida por las presuntas víctimas a las autoridades estatales para obtener dicha información, sino que constituían
+formas de obstrucción de las investigaciones (en la medida en que se trataba de solicitudes de información al
+Ministerio de la Defensa por parte de autoridades estatales encargadas de la investigación) que la Corte analizó al
+pronunciarse sobre las investigaciones de las desapariciones forzadas como una violación de los artículos 8.1 y 25.1
+de la Convención Americana. Cfr. Caso Gudiel Álvarez y otros (“Diario Militar”) Vs. Guatemala. Fondo, Reparaciones
+y Costas. Sentencia de 20 de noviembre de 2012. Serie C No. 253, párr. 269.
+33
+El Tribunal “destac[ó] que con la aparición del Diario Militar en 1999 y del Archivo Histórico de la Policía en
+2005, ambos por vías extraoficiales […], se evidenció el ocultamiento de información estatal sobre los hechos del
+presente caso a la CEH. Ello, aunado a la impunidad que persiste en el presente caso […], permit[ió] a esta Corte
+concluir que se ha[bía] impedido a los familiares el esclarecimiento de la verdad tanto por vías judiciales como por
+vías extrajudiciales”. La Corte consideró que esos hechos constituían una violación de los artículos 5.1 y 5.2 de los
+familiares de las víctimas. Cfr. Caso Gudiel Álvarez y otros (“Diario Militar”) Vs. Guatemala. Fondo, Reparaciones y
+Costas. Sentencia de 20 de noviembre de 2012. Serie C No. 253, párrs. 300 y 302. Sin embargo, la Corte diferenció
+este caso del caso García y familiares vs. Guatemala, que era fácticamente similar. En este último, la Corte
+consideró que la CEH sí había contado con elementos suficientes para hacer una determinación específica sobre el
+señor García y además no existía total impunidad, ya que habían sido condenados judicialmente dos autores
+materiales y estaban siendo procesados dos presuntos autores intelectuales. Por tanto, la Corte no consideró
+necesario hacer un pronunciamiento adicional respecto de la alegada violación del derecho a la verdad formulada
+por las representantes. Cfr. Caso García y familiares Vs. Guatemala. Fondo, Reparaciones y Costas. Sentencia de 29
+de noviembre de 2012. Serie C No. 258, párr. 177.
+ -9-
+
+II. Desarrollo por otros órganos e instrumentos internacionales y
+ordenamientos jurídicos internos
+
+16. Como se mencionó previamente (supra párr. 4), diversos pronunciamientos de
+Naciones Unidas y de la Organización de Estados Americanos han reconocido el derecho
+a la verdad.
+
+17. En particular, la Organización de las Naciones Unidas ha reconocido la existencia
+del derecho a la verdad a través de pronunciamientos de la Asamblea General 34 , el
+Secretario General35 y el Consejo de Seguridad36, así como de numerosas resoluciones e
+informes cuya elaboración y publicación estuvo a cargo de los organismos con
+competencia en materia de derechos humanos vinculados a esta organización 37. En este
+sentido, el Alto Comisionado de la Naciones Unidas para los Derechos Humanos señaló
+que el derecho a la verdad era un derecho autónomo, inalienable e independiente, pues
+
+34
+La Asamblea General de Naciones Unidas, en algunas de sus resoluciones, ha expresado su profunda
+preocupación por la angustia y el pesar de las familias afectadas por las desapariciones forzadas. Cfr. Asamblea
+General de Naciones Unidas. Resoluciones N° 3220 (XXIX) de 6 de noviembre de 1974, N° 33/173 de 20 de
+diciembre de 1978, N° 45/165 de 18 de diciembre de 1990, y N° 47/132 de 22 de febrero de 1993. Asimismo, se
+ha pronunciado respecto de la importancia de la determinación de la verdad con respecto a casos de genocidio,
+crímenes de guerra, crímenes de lesa humanidad y violaciones graves a los derechos humanos. Cfr. Asamblea
+General de Naciones Unidas. Resoluciones N° 55/118 de 1 de marzo de 2001, N° 57/105 de 13 de febrero de 2003,
+N° 57/161 de 28 de enero de 2003 y N° 60/147 de 21 de marzo de 2006.
+35
+El Secretario General de Naciones Unidas ha reconocido la existencia del derecho a la verdad a través de su
+boletín titulado "Observancia del derecho internacional humanitario por las fuerzas de las Naciones Unidas", en el
+cual se establece la norma de que las Naciones Unidas respetarán el derecho de las familias a conocer el paradero
+de sus miembros enfermos, heridos y fallecidos y ha destacado la importancia de la verdad en el marco de la
+justicia de transición. Cfr. Boletín del Secretario General de Naciones Unidas. Observancia del derecho internacional
+humanitario por las fuerzas de Naciones Unidas. ST/SGB/1999/13. 6 de agosto de 1999, regla 9.8, e Informe del
+Secretario General de Naciones Unidas. El estado de derecho y la justicia de transición en las sociedades que sufren
+o han sufrido conflictos. S/2011/634. 12 de octubre de 2011.
+36
+El Consejo de Seguridad de Naciones Unidas ha emitido resoluciones resaltando la importancia de la
+determinación de la verdad con respecto a los delitos de lesa humanidad, el genocidio, los crímenes de guerra y las
+violaciones manifiestas de los derechos humanos. Cfr. Resoluciones de Consejo de Seguridad N° 1468 (2003) de 20
+de marzo de 2003, N° 1470 (2003) de 28 de marzo de 2003 y N° 1606 (2005) de 20 de junio de 2005.
+37
+Véase, por ejemplo, que en 1981 el Grupo de Trabajo sobre Desapariciones Forzadas, reconoció el derecho
+de los familiares a conocer el paradero de la víctima como un derecho autónomo. Primer informe del Grupo de
+trabajo sobre desapariciones forzadas. Cfr. Reporte del Grupo de Trabajo sobre Desapariciones Forzadas.
+E/CN.4/1435. 22 de enero de 1981, párr. 187. En 1995, en su octavo informe anual presentado ante la Comisión
+de Derechos Humanos del Consejo Económico y Social de Naciones Unidas, el Relator Especial sobre Estados de
+Emergencia concluyó que el derecho a la verdad había alcanzado estatus de norma consuetudinaria. Cfr.
+Commission on Human Rights, Sub-Commission on Prevention of Discrimination and Protection of Minorities. The
+Administration of Justice and the Human Rights of Detainees: Question of Human Rights and States of Emergency.
+E/CN.4/Sub.2/1995/20. 20 de junio de 1995, párrs. 39 a 40. En 2005, la Alta Comisionada de las Naciones Unidas
+para los Derechos Humanos se pronunció reafirmando el derecho a la verdad respecto de las víctimas y sus
+familiares. Cfr. Comisión de Derechos Humanos de Naciones Unidas. Informe de la Alta Comisionada de las
+Naciones Unidas para los Derechos Humanos sobre la situación de los derechos humanos en Colombia.
+E/CN.4/2005/10. 28 de febrero de 2005, párr. 5. La antigua Comisión de Derechos Humanos de Naciones Unidas se
+pronunció respecto del derecho a la verdad, resaltando la importancia de respetar y garantizar el derecho a la
+verdad en relación con la aprobación de leyes de amnistía y el derecho de los familiares de personas desaparecidas
+a conocer el paradero de sus seres queridos. Cfr. Comisión de Derechos Humanos de Naciones Unidas. Resoluciones
+N° 1989/62 de 8 de marzo de 1989, N° 2002/60 de 25 de abril de 2002, N° 2005/35 de 19 de abril de 2005 y N°
+2005/66 de 20 de abril de 2005. El Consejo de Derechos Humanos de Naciones Unidas ha reconocido la
+importancia de respetar y garantizar el derecho a la verdad para combatir la impunidad y proteger los derechos
+humanos, así como también ha destacado la importancia de que la comunidad internacional reconozca el derecho
+de las víctimas, sus familiares y la sociedad en su conjunto de conocer la verdad sobre las graves violaciones al
+derecho internacional humanitario y a los derechos humanos. Cfr. Consejo de Derechos Humanos de Naciones
+Unidas. Resoluciones N° 9/11 de 24 de septiembre de 2008 y N° 12/12 de 1 de octubre de 2009.
+ - 10 -
+
+“[l]a verdad es fundamental para la dignidad inherente del ser humano”. Asimismo,
+definió que:
+
+El derecho a la verdad entraña tener un conocimiento pleno y completo de los actos
+que se produjeron, las personas que participaron en ellos y las circunstancias
+específicas, en particular de las violaciones perpetradas y su motivación. En los casos
+de desaparición forzosa, desaparición de personas, niños secuestrados o nacidos
+durante la cautividad de una mujer víctima de una desaparición forzosa, ejecuciones
+secretas y ocultación del lugar de sepultura de la víctima, el derecho a la verdad tiene
+también una faceta especial: el conocimiento de la suerte y el paradero de las
+víctimas38.
+
+18. El Comité Internacional de la Cruz Roja (CICR) ha afirmado que el derecho a la
+verdad es una norma del derecho internacional consuetudinario aplicable tanto a los
+conflictos armados internacionales como a los internos, de modo que cada parte en el
+conflicto debe tomar todas las medidas factibles para conocer el paradero de las
+personas presuntamente desaparecidas a raíz de un conflicto armado y debe comunicar
+a sus familiares todo dato de que dispusieran acerca de su suerte 39.
+
+19. En ámbitos regionales también se han emitido declaraciones referidas al derecho a
+la verdad. En la XXVIII Cumbre de Jefes de Estado, celebrada en Asunción el 20 de
+junio de 2005, los Estados miembros y asociados del Mercado Común del Sur
+(MERCOSUR) adoptaron una declaración en la que se reafirmaba el derecho a la verdad
+de las víctimas de violaciones de los derechos humanos y sus familiares40. En el ámbito
+europeo, la Unión Europea se ha pronunciado respecto del derecho a la verdad en sus
+resoluciones sobre personas desaparecidas 41 , desarme y desmovilización de grupos
+paramilitares y en el contexto de negociaciones de paz42.
+
+20. Finalmente, la Asamblea General de la Organización de Estados Americanos (OEA)
+ha “reconoc[ido] la importancia de respetar y garantizar el derecho a la verdad para
+contribuir a acabar con la impunidad y promover y proteger los derechos humano[s]”, a
+través de múltiples resoluciones adoptadas desde 2006 hasta la actualidad
+específicamente sobre el derecho a la verdad 43.
+
+21. Por otra parte, de manera particular en relación con las desapariciones forzadas,
+la Convención Internacional para la Protección de Todas las Personas contra las
+Desapariciones Forzadas reconoce de manera expresa “el derecho de conocer la verdad
+sobre las circunstancias de la desaparición forzada, la evolución y resultados de la
+
+38
+Cfr. Informe de la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos. Estudio
+sobre el derecho a la verdad, U.N. Doc. E/CN.4/2006/91 de 9 de enero de 2006, párrs. 57 y 59.
+39
+Cfr. Resolution II of the XXIV International Conference of the Red Cross and Red Crescent (Manila, 1981),
+véase también: Regla 117 en Henckaerts, Jean Marie y Doswald-Beck, Louise. Customary International
+Humanitarian Law, Volume I, Rules, Cambridge Press University, 2005, p. 421.
+40
+Cfr. Comunicado conjunto de los Presidentes de los Estados partes del MERCOSUR y de los Estados asociados
+en la XXVIII Cumbre de Jefes de Estado de 20 de junio de 2005 celebrada en Asunción, Paraguay.
+41
+Cfr. Parlamento Europeo. Resolution on missing persons in Cyprus, de 11 de enero de 1983.
+42
+Conclusions of the Council of the European Union on Colombia, 3 October 2005, Luxemburg, parr. 4.
+43
+Cfr. Asamblea General de la Organización de Estados Americanos, Resoluciones: AG/RES. 2175 (XXXVI-O/06)
+de 6 de junio de 2006, AG/RES. 2267 (XXXVII-O/07) de 5 de junio de 2007, AG/RES. 2406 (XXXVIII-O/08) de 3 de
+junio de 2008, AG/RES. 2509 (XXXIX-O/09) de 4 de junio de 2009, AG/RES. 2595 (XL-O/10) de 8 de junio de
+2010, AG/RES. 2662 (XLI-O/11) de 7 de junio de 2011, AG/RES. 2725 (XLII-O/12) de 4 de junio de 2012, AG/RES.
+2800 (XLIII-O/13) de 5 de junio de 2013, AG/RES. 2822 (XLIV-O/14) de 4 de junio de 2014.
+ - 11 -
+
+investigación y la suerte de la persona desaparecida” 44 . Asimismo, el Conjunto de
+principios para la protección y la promoción de los derechos humanos mediante la lucha
+contra la impunidad desarrollan y reconocen “el derecho inalienable a conocer la
+verdad”, tanto en relación con las víctimas y sus familiares como de la sociedad. En
+dichos principios, se establece expresamente que “[i]ndependientemente de las
+acciones que puedan entablar ante la justicia, las víctimas y sus familias tienen el
+derecho imprescriptible a conocer la verdad acerca de las circunstancias en que se
+cometieron las violaciones y, en caso de fallecimiento o desaparición, acerca de la
+suerte que corrió la víctima”45.
+
+22. Adicionalmente, el derecho a la verdad ha sido reconocido por los derechos
+internos y tribunales constitucionales y órganos jurisdiccionales de distintos Estados
+parte de la Convención46. De particular relevancia para este caso resulta que, la Corte
+Constitucional de Colombia ha indicado, al menos desde 2002, que en casos de
+
+44
+Cfr. Convención Internacional para la Protección de Todas las Personas contra las Desapariciones Forzadas,
+artículo 24. De manera similar, el artículo 32 del Protocolo Adicional I a los Convenios de Ginebra de 1949 relativo a
+la protección de las víctimas de los conflictos armados internacionales, reconoce el derecho a conocer el paradero
+de las personas desaparecidas; mientras que los Convenios de Ginebra del 12 de agosto de 1949 incorporan varias
+disposiciones que imponen a las partes en conflicto la obligación de resolver el problema de los combatientes
+desaparecidos y establecer un organismo central de búsqueda. Cfr. Protocolo I adicional a los Convenios de Ginebra
+de 1949 relativo a la protección de las víctimas de los conflictos armados internacionales, de 12 de agosto de 1977,
+y artículos 16 y 17 del IV Convenio de Ginebra relativo a la protección debida a las personas civiles en tiempo de
+guerra de 12 de agosto de 1949; artículos 18, 19 y ss. del II Convenio de Ginebra para aliviar la suerte que corren
+los heridos, los enfermos y los náufragos de las fuerzas armadas en el mar de 12 de agosto de 1949, y artículo 15,
+16 y ss. del I Convenio de Ginebra para aliviar la suerte que corren los heridos y los enfermos de las fuerzas
+armadas en campaña de 12 de agosto de 1949.
+45
+Conjunto de principios actualizado para la protección y la promoción de los derechos humanos mediante la
+lucha contra la impunidad, UN Doc. E/CN.4/2005/102/Add.1, de 8 de febrero de 2005, Principios 1 a 5.
+46
+Véanse, por ejemplo, ARGENTINA: Acuerdo de la Cámara en lo Criminal y Correccional Federal de la Capital
+Federal de 1 de setiembre de 2003 en la Causa No. 761 “E.S.M.A., Hechos denunciados como ocurridos en la
+Escuela de Mecánica de la Armada”; Corte Suprema de Justicia de la Nación. Caso Suárez Mason, Carlos Guillermo.
+Fallos 321:2031 de 13 de agosto de 1998, y Corte Suprema de Justicia de la Nación. Caso Escuela Mecánica de la
+Armada. Fallos 311:401 de 29 de marzo de 1988; COLOMBIA: Corte Constitucional. Casos T-249/03 del 20 de
+Enero de 2003 y C-228 del 3 de Abril de 2002; sobre la conexión intrínseca entre el derecho a la reparación y el
+derecho a la verdad y a la justicia (Sentencia C-715 de 2012); el desconocimiento del derecho a la verdad en
+norma que no establece la pérdida de beneficios por no confesión de todos los delitos en el procedimiento de
+justicia y paz (Sentencia C-370 de 2006); el derecho a la verdad y el suministro de información a familiares
+de víctima así como el acceso público a los registros de casos ejecutoriados en el procedimiento de justicia y
+paz (Sentencia C-575 de 2006); el alcance, finalidad, dimensiones y doble connotación del derecho a la
+verdad (Sentencias C-370 de 2006, C-454 de 2006, C-1033 de 2006, T-299 de 2009, C-753 de 2013, C-872
+de 2003, C-579 de 2013, C-180 de 2014 y C-936 de 2010); su carácter subjetivo y objetivo (Sentencia C-
+872 de 2003) y su contenido mínimo (Sentencia C-936 de 2010). Asimismo se ha aludido a su dimensión
+colectiva (Sentencias C-370/06 y C-454 de 2006), su relación con el esclarecimiento de las circunstancias del
+desplazamiento (Sentencias T-327 de 2001, T-882 de 2005, T-1076 de 2005, T-367 de 2010). Además, se ha
+aludido a garantías que aseguren su ejercicio (Sentencia C-872 de 2003), su relación con la participación del
+perjudicado en proceso penal por desplazamiento forzado (Sentencia T-367 de 2010) y la forma como las
+víctimas en faltas disciplinarias constitutivas de violaciones del derecho internacional de los derechos humanos
+y del derecho humanitario tienen derecho a la verdad y a que se concrete la justicia disciplinaria (Sentencia C-
+666 de 2008); MÉXICO: Primera Sala/Jurisprudencia 40/2013. Rubro: Amparo directo en materia penal. La víctima
+u ofendido del delito tiene legitimación para promoverlo cuando se impugnan apartados jurídicos diversos al de la
+reparacióndel daño de la sentencia definitiva. 10ª. Época, 1ª Sala, S.J.F. y su Gaceta, Libro XII, Julio de 2013,
+Tomo 1, pág. 123. Tesis Aislad,. T.C.C. I.90.P.61, Rubro: Desaparición forzada de personas. El hecho de que el
+juez de Distrito no admita la demanda de amparo, no es obstáculo para que los familiares de los
+desaparecidos ejerzan su derecho a saber la verdad y el rumbo de las investigaciones, mediante la obtencion
+de las copias de la averiguación previa correspondiente. 10ª. Época, T.C.C., Gaceta S.J.F., Libro 10,
+Septiembre de 2014, Tomo III, pág. 2312; y Tesis Aislada, T.C.C. XXVII.1º. (VIII Región), Rubro: Reparación
+del daño de la víctima u ofendido del delito. Contenido de este derecho fundamental (Legislación del Estado
+de Chiapas), 10ª. Época, T.C.C., S.J.F. y su Gaceta, Libro XXIV, Septiembre de 2013, Tomo 3, pág. 2660; y
+PERÚ: Tribunal Constitucional del Perú. Caso Genaro Villegas Namuche. Sentencia de 18 de marzo de 2004.
+Expediente No. 2488-2002-HC/TC.
+ - 12 -
+
+desaparición forzada “exist[e …] un interés en conocer la verdad y establecer las
+responsabilidades individuales” 47 , y que el derecho a la verdad en el delito de
+desaparición forzada implica el derecho a conocer el destino final de la persona
+desaparecida48.
+
+III. Conclusión
+
+23. Del avance jurisprudencial de este Tribunal Interamericano y del desarrollo de los
+órganos e instrumentos internacionales y ordenamientos jurídicos internos, se
+desprende con claridad que el derecho a la verdad actualmente es reconocido como un
+derecho autónomo e independiente. Si bien el referido derecho no se encuentra
+contenido de forma expresa en la Convención Americana, ello no impide que la Corte
+Interamericana pueda examinar una alegada violación al respecto y declarar su
+violación. De conformidad con el artículo 29.c del Pacto de San José, ninguna
+disposición de la Convención debe ser interpretada en el sentido de “excluir otros
+derechos y garantías que son inherentes al ser humano o que se derivan de la forma
+democrática representativa de gobierno” 49. Al respecto, se resalta que conforme fue
+expuesto en el párrafo anterior, el derecho a la verdad ha sido reconocido en el
+derecho colombiano y es considerado parte del derecho a la reparación, a la verdad y a
+la justicia, como corolario necesario para lograr la paz (supra párr. 22).
+
+24. Sin perjuicio de lo anterior, quien suscribe el presente voto considera que el
+derecho a la verdad si bien está relacionado principalmente con el derecho de acceso a
+la justicia —derivado de los artículos 8 y 25 de la Convención—, no debe
+necesariamente quedar subsumido en el examen realizado en las demás violaciones a
+47
+La Corte Constitucional de Colombia (sentencia T-249/03, párrs. 15 a 18), ha señalado que:
+“El interés en erradicar la impunidad por el delito de desaparición forzada compete a la sociedad en su
+conjunto. [P]ara satisfacer dicho interés es necesario que se conozca toda la verdad de los hechos, y que se
+atribuyan las responsabilidades individuales e institucionales correspondientes. En esa medida, tanto el
+interés en que se conozca la verdad, como en que se atribuyan responsabilidades individuales e
+institucionales por los hechos, sobrepasan el ámbito del interés individual de las víctimas. Por el contrario,
+constituyen verdaderos intereses generales de carácter prevalente en los términos del artículo 1º de la Carta
+Política.
+En efecto, el conocimiento público de los hechos, el señalamiento de responsabilidades institucionales e
+individuales y la obligación de reparar los daños causados son mecanismos útiles para crear conciencia entre
+las personas acerca de la magnitud de los daños causados por el delito. […]
+El derecho a la verdad y a la justicia son bienes jurídicos que tienen un marcado valor individual (víctima y
+sus familiares), pero en ciertas circunstancias, adquieren carácter colectivo. Este carácter colectivo tiene
+dimensiones distintas, alcanzando el nivel de la sociedad cuando los cimientos de una sociedad civilizada y los
+mínimos constitutivos del orden jurídico –paz, derechos humanos y restricción y uso racional de la fuerza
+militar- se amenazan y está en entredicho el cumplimiento de las funciones básicas del Estado. La paz se
+construye a partir del respeto de los derechos humanos, el control al uso desbordado de la fuerza y el logro de
+la seguridad colectiva. El que la paz sea un derecho y un deber de obligatorio cumplimiento, supone un interés
+colectivo en conocer y prevenir todo aquello que la amenace. La interpretación propuesta –aquella que
+excluye el interés de la sociedad, por estar representado en el Estado -, implica una restricción inadmisible del
+derecho a la verdad y a la justicia, que cercena las posibilidades de paz en Colombia. Por lo mismo, genera
+una restricción desproporcionada de los derechos de los residentes del país a lograr la paz, ver protegidos sus
+derechos constitucionales y realizado el cumplimiento de los deberes establecidos en el ordenamiento jurídico.
+Implica, finalmente, negar la posibilidad de una participación efectiva en el control del ejercicio del poder
+estatal”.
+48
+Corte Constitucional de Colombia. Sentencia C-370 de 2006.
+49
+Con base en dicha disposición se han reconocido y declarado violaciones al derecho a la identidad, tampoco
+reconocido de manera explícita en la Convención. Cfr. Caso Gelman Vs. Uruguay. Fondo y Reparaciones. Sentencia
+de 24 de febrero de 2011 Serie C No.221, párr. 112; Caso Contreras y otros Vs. El Salvador. Fondo, Reparaciones y
+Costas. Sentencia de 31 de agosto de 2011 Serie C No. 232, párr. 117, y Caso Rochac Hernández y otros Vs. El
+Salvador. Fondo, Reparaciones y Costas. Sentencia de 14 de octubre de 2014. Serie C No. 285, párr. 117.
+ - 13 -
+
+los derechos a las garantías judiciales y protección judicial que fueron declaradas en el
+presente caso 50 , ya que este entendimiento propicia la desnaturalización, esencia y
+contenido propio de cada derecho 51. Además, aun cuando el derecho a la verdad se
+enmarca fundamentalmente en el derecho de acceso a la justicia52, dependiendo del
+contexto y circunstancias particulares del caso, el derecho a la verdad puede afectar
+distintos derechos consagrados en la Convención Americana 53 , como lo reconoció la
+Corte en el caso Gomes Lund y otros (Guerrilla de Araguaia) vs. Brasil respecto del
+derecho de acceso a la información (artículo 13 de la Convención) y en el caso Gudiel
+Álvarez y otros (“Diario Militar”) vs. Guatemala respecto del derecho a la integridad
+personal (artículo 5 de la Convención).
+
+25. En virtud de las consideraciones anteriores, dado el carácter evolutivo de la
+jurisprudencia interamericana en la temática y atendiendo a los avances por los
+órganos e instrumentos internacionales (incluida la Asamblea General de la OEA 54) y
+ordenamientos jurídicos internos (como es el caso de Colombia) 55, estimo que la Corte
+debe reconsiderar sus criterios en los que considera que el derecho a la verdad se
+encuentra necesariamente “subsumido” en el derecho de las víctimas y sus familiares a
+obtener de los órganos competentes del Estado el esclarecimiento de los hechos
+violatorios y las responsabilidades correspondientes; para proceder, de ser el caso, a
+declarar su violación como derecho autónomo e independiente. Lo anterior clarificaría
+el contenido, dimensiones y verdaderos alcances del derecho a conocer la verdad.
+
+26. En el presente caso, después de 29 años las víctimas aún esperan el
+esclarecimiento de los hechos. El Estado todavía cuestiona la desaparición forzada de
+la mayoría de las víctimas. A pesar de la creación de una Comisión de la Verdad sobre
+los hechos y de varias decisiones judiciales, tal como se expone en el párrafo 510 de la
+
+50
+Párrs. 509 a 511 de la Sentencia.
+51
+Algo similiar se ha venido realizando, por ejemplo, con la subsunción del artículo 25 (garantías judiciales)
+a las consecuencias de la violación del artículo 8.2.h) (garantías judiciales: el derecho a recurrir el fallo ante
+juez o tribunal superior) de la Convención Americana. Sobre el particular, véase la “segunda parte” de mi voto
+concurrente en el Caso Liakat Ali Alibux vs. Suriname. Cfr. Caso Liakat Ali Alibux Vs. Suriname. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Voto concurrente del Juez Eduardo Ferrer Mac-Gregor Poisot,
+segunda parte.
+52
+Cfr. Ver inter alia, Caso Velásquez Rodríguez Vs. Honduras. Fondo. Sentencia de 29 de julio de 1988. Serie C
+No. 4, párr. 181; Caso Bámaca Velásquez Vs. Guatemala. Fondo. Sentencia de 25 de noviembre de 2000. Serie C
+No. 70, párr. 201; Caso Barrios Altos Vs. Perú. Fondo. Sentencia de 14 de marzo de 2001. Serie C No. 75, párr. 48;
+Caso Almonacid Arellano y otros Vs. Chile. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de
+26 de septiembre de 2006. Serie C No. 154, párr. 148; Caso La Cantuta Vs. Perú. Fondo, Reparaciones y Cotas.
+Sentencia de 29 de noviembre de 2006. Serie C No. 162, párr. 222; Caso Heliodoro Portugal Vs. Panamá.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 12 de agosto de 2008. Serie C No. 186,
+párrs. 243 y 244, y Caso Kawas Fernández Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 3 de abril de
+2009. Serie C No. 196, párr. 117.
+53
+En este sentido, en su estudio sobre el derecho a la verdad, el Alto Comisionado de las Naciones Unidas para
+los Derechos Humanos recogió que distintas declaraciones e instrumentos internacionales han reconocido el
+derecho a la verdad vinculado con el derecho a obtener y solicitar información, el derecho a la justicia, el deber de
+combatir la impunidad frente a las violaciones de derechos humanos, el derecho a un recurso judicial efectivo y el
+derecho a la vida privada y familiar. Además, en relación con los familiares de las víctimas, ha sido vinculado con el
+derecho a la integridad de los familiares de la víctima (salud mental), el derecho a obtener una reparación en casos
+de graves violaciones a los derechos humanos, el derecho a no ser objeto de tortura ni malos tratos y, en ciertas
+circunstancias, el derecho de los niños y niñas a recibir una protección especial. Cfr. Informe de la Oficina del Alto
+Comisionado de las Naciones Unidas para los Derechos Humanos. Estudio sobre el derecho a la verdad, U.N. Doc.
+E/CN.4/2006/91 de 9 de enero de 2006.
+54
+Véase supra párr. 20 y nota al pie 43 del presente voto.
+55
+Véase supra párr. 22 y notas al pie 46 y 47 del presente voto.
+ - 14 -
+
+Sentencia56, aún no existe una versión oficial de lo ocurrido y tanto los familiares de las
+víctimas desaparecidas como las víctimas que sobrevivieron los hechos, se han visto
+constantemente enfrentadas a la negación de los mismos, además de que en la
+Sentencia “la Corte resalta que desde que ocurrieron los hechos se han evidenciado una
+serie de conductas que han facilitado el ocultamiento de lo ocurrido o impedido y
+dilatado su esclarecimiento por parte de las autoridades judiciales y de la Fiscalía”57.
+
+27. Por otra parte, es necesario resaltar que en el marco de desapariciones forzadas,
+el derecho a conocer el paradero de la víctima desaparecida constituye un componente
+esencial del derecho a la verdad. La incertidumbre sobre lo sucedido a sus seres
+queridos es una de las principales fuentes del sufrimiento psíquico y moral de los
+familiares de las víctimas desaparecidas (supra párr. 2). En el presente caso, luego de
+29 años, solamente los familiares de Ana Rosa Castiblanco Torres y Carlos Horacio
+Urán Rojas han visto parcialmente satisfecha dicha incertidumbre. Si bien
+recientemente se han desarrollado algunas actividades de búsqueda, la Corte concluyó
+en su Sentencia que el Estado omitió por años realizar una labor de búsqueda seria,
+coordinada y sistemática para localizar el paradero de los desaparecidos y esclarecer lo
+sucedido58.
+
+28. No debe pasar inadvertido que expresamente en la Sentencia se establece que
+“el Estado reconoció su responsabilidad por omisión por la falta de investigación de estos
+hechos”59 y que “a pesar de las diferentes investigaciones y procesos judiciales iniciados,
+el Estado no ha podido ofrecer una versión definitiva y oficial de lo sucedido a las
+presuntas víctimas hace 29 años, así como no ha ofrecido información adecuada que
+desvirtúe los distintos indicios que han surgido sobre la desaparición forzada de la
+mayoría de las víctimas”60.
+
+29. Por consiguiente, quien suscribe el presente voto es de la opinión que en esta
+Sentencia la Corte pudo haber declarado la violación autónoma del derecho a conocer
+la verdad —como lo había realizado anteriormente en el caso Gomes Lund y otros
+(Guerilla de Araguaia) vs. Brasil 61 —. Estimo que la violación a este derecho puede
+56
+De manera específica al analizar el alegato sobre la violación al derecho a la verdad, la Corte señala:
+“511. En el presente caso, transcurridos 29 años de los hechos aún no se conoce toda la verdad sobre lo
+ocurrido a las víctimas del presente caso o su paradero. Asimismo, la Corte resalta que desde que ocurrieron los
+hechos se han evidenciado una serie de conductas que han facilitado el ocultamiento de lo ocurrido o impedido y
+dilatado su esclarecimiento por parte de las autoridades judiciales y de la Fiscalía. Por otra parte, a pesar de la
+creación de una comisión extrajudicial y de los esfuerzos desarrollados por el Poder Judicial para establecer la
+verdad de lo ocurrido, la Corte destaca que las conclusiones del Informe de la Comisión de la Verdad no han sido
+aceptadas por los distintos órganos del Estado a quienes correspondería la ejecución de sus recomendaciones.
+En este sentido, este Tribunal recuerda que el Estado alegó ante esta Corte que dicha Comisión no era oficial y
+que su informe no representaba la verdad de lo ocurrido56 (supra párr. 80). De esta forma, la posición del Estado
+ha impedido a las víctimas y familiares ver satisfecho su derecho al establecimiento de la verdad por vía de dicha
+comisión extrajudicial. Para la Corte un informe como el de la Comisión de la Verdad es importante, pero
+complementario y no sustituye la obligación del Estado de establecer la verdad a través de procesos
+judiciales56. La Corte resalta que a 29 años de los hechos no existe una versión oficial de lo ocurrido a la
+mayoría de las víctimas de este caso. (subrayado añadido).
+57
+Párr. 510 de la Sentencia.
+58
+Párrs. 478 a 485 y 513 de la Sentencia.
+59
+Párr. 299 de la Sentencia.
+60
+Párr. 299 de la Sentencia.
+61
+Como se reconoce en el párr. 511 de la Sentencia, en el Caso Gomes Lund y otros “la Corte declaró una
+violación autónoma del derecho a la verdad que, por las circunstancias específicas de dicho caso, constituyó,
+además de una violación al derecho de acceso a la justicia y recurso efectivo, una violación del derecho a buscar
+y recibir información, consagrado en el artículo 13 de la Convención”. Véase asimismo supra notas al pie 10 y
+31 del presente voto.
+ - 15 -
+
+válidamente realizarse de manera autónoma y no pretender subsumirlo en las demás
+violaciones declaradas en los artículos 8 y 25 de la Convención Americana. El derecho a
+conocer la verdad es actualmente un derecho autónomo reconocido por diversos
+órganos e instrumentos internacionales y en ordenamientos nacionales, lo que puede
+llevar en el futuro a esta Corte Interamericana a considerar su violación de manera
+independiente, lo que abonaría a clarificar su propio contenido y alcances.
+
+Eduardo Ferrer Mac-Gregor Poisot
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
+
+Los Jueces Eduardo Vio Grossi y Manuel E. Ventura Robles se adhirieron al presente
+Voto del Juez Eduardo Ferrer Mac-Gregor Poisot e hicieron las siguientes
+consideraciones de carácter particular.
+ - 16 -
+
+ADHESIÓN DEL JUEZ EDUARDO VIO GROSSI
+AL VOTO CONCURRENTE DEL
+JUEZ EDUARDO FERRER MAC-GREGOR POISOT
+
+CASO RODRÍGUEZ VERA Y OTROS (DESAPARECIDOS DEL PALACIO DE
+JUSTICIA) VS. COLOMBIA
+
+SENTENCIA DE 14 DE NOVIEMBRE DE 2014
+(Excepciones Preliminares, Fondo, Reparaciones y Costas)
+
+Adhiero al Voto Concurrente indicado en el título en atención a que, como es obvio, lo
+comparto, estimando, empero, conveniente resaltar lo que sigue:
+
+1.- La Convención Americana sobre Derechos Humanos señala, en el segundo párrafo
+de su Preámbulo “que los derechos esenciales del hombre … tienen como fundamento
+los atributos de la persona humana”. Esta misma idea la contemplada dicha Convención
+en su artículo 29.c), al disponer que “ (n)inguna disposición de la (misma) puede ser
+interpretada en el sentido de … excluir otros derechos y garantías que son inherentes al
+ser humano.” Téngase presente, además, que la propia Convención señala, en su
+artículo 1, que los derechos a que se refiere son “reconocidos” por ella y no establecidos
+o consagrados por ella. De suerte, pues, que expresamente contempla la posibilidad de
+que pueden existir otros derechos humanos inherentes al ser humano, como sería el
+derecho a la verdad, no “reconocidos” explícitamente en ella.
+
+2.- Por otra parte, en la letra b) del artículo 29 recién citado, se establece
+que (n)inguna disposición de la (misma) puede ser interpretada en el sentido de …
+limitar el goce y ejercicio de cualquier derecho o libertad que pueda estar reconocido …
+de acuerdo con otra convención en que sea parte uno de dichos Estados”. Y resulta que
+en el caso de autos, la Convención Internacional para la Protección de Todas las
+Personas contra las Desapariciones Forzadas, ratificada por Colombia y vigente en dicho
+país desde el 10 de agosto de 2012, expresamente reconoce, en su artículo 24.2, el
+derecho a la verdad al establecer que “(c)ada víctima tiene el derecho de conocer la
+verdad sobre las circunstancias de la desaparición forzada, la evolución y resultados de
+la investigación y la suerte de la persona desaparecida”. De manera, entonces, que si
+bien dicha Convención no se encontraba vigente en Colombia al momento de los hechos
+de la causa en comento, el derecho a la verdad por ella reconocido no puede ser
+limitado por una interpretación de la Convención Americana sobre Derechos Humanos,
+lo que ocurriría si se considerara que el referido derecho no está previsto, aunque sea
+tácitamente, en esta última.
+
+3.- Además, en la letra c) el mismo artículo 29 de la Convención Americana sobre
+Derechos Humanos se dispone que “(n)inguna disposición de la presente Convención
+puede ser interpretada en el sentido de… excluir otros derechos y garantías … que se
+derivan de la forma democrática representativa de gobierno”, entre los que habría que
+contemplar al derecho a exigir del Estado, como componente fundamental del ejercicio
+de la democracia, según lo estipula el artículo 4 de la Carta Democrática
+Interamericana, “ la transparencia de las actividades gubernamentales”. Ciertamente,
+ésta no se daría precisamente en el caso de desaparición forzada de personas, en que,
+de acuerdo al artículo 2 de la mencionada Convención Internacional para la Protección
+ - 17 -
+
+de Todas las Personas contra las Desapariciones Forzadas, uno de los elemento de esta
+figura jurídica es precisamente “la negativa a reconocer (la) privación de libertad o del
+ocultamiento de la suerte o el paradero de la persona desaparecida, sustrayéndola a la
+protección de la ley”. La misma idea expresa el artículo II de la Convención
+Interamericana sobre Desaparición Forzada de Personas, cuyo depósito del instrumento
+de ratificación por parte de Colombia es de fecha 12 de abril de 2005, al indicar como
+parte del concepto de la desaparición forzada de personas, la “falta de información o de
+la negativa a reconocer (la) privación de libertad o de informar sobre el paradero de la
+persona, con lo cual se impide el ejercicio de los recursos legales y de las garantías
+procesales pertinentes”. Vale decir, la desaparición forzada de personas
+conceptualmente importa que, en definitiva, se vulnera el derecho a la verdad sobre el
+destino de éstas.
+
+4.- Vinculado a lo anterior, procede, resaltar lo que se señala en el párrafo 20 del Voto
+Concurrente al que se adhiere, en cuanto que han sido los propios Estados Partes de la
+Convención Americana sobre Derechos Humanos los que, participando en las Asambleas
+Generales de la Organización de los Estados Americanos, han reconocido el derecho a la
+verdad, vinculándolo, entre otras, tanto a la Convención Internacional para la Protección
+de Todas las Personas contra las Desapariciones Forzadas como a la Convención
+Interamericana sobre Desaparición Forzada de Personas, esto es, han realizado, acorde
+a lo previsto en el artículo 31.3.a) de la Convención de Viena sobre el Derecho de los
+Tratados, una interpretación auténtica de aquellas, es decir, por medio de un “acuerdo
+ulterior entre las partes acerca de la interpretación del tratado o de la aplicación de sus
+disposiciones”. Y, como ya se ha señalado, ambos instrumentos deben considerarse al
+interpretar a la Convención Americana sobre Derechos Humanos.
+
+5.- Con relación a todo lo expuesto habría que insistir, en consecuencia, en que el
+derecho a la verdad, más que estar subsumido en otros derechos, esto es, más que ser
+considerado como parte de un conjunto más amplio de derechos, es el supuesto o
+fundamento de esos otros derechos y, por lo mismo, que no se expresa única y
+exclusivamente a través de ellos. Así, el derecho a la verdad no puede ser concebido
+para ser ejercido solo por medio de una acción judicial ante “un juez o tribunal
+competente, independiente e imparcial, establecido con anterioridad por la ley”, como
+reza el artículo 8 de la Convención Americana sobre Derechos Humanos o de un
+“recurso sencillo y rápido o a cualquier otro recurso efectivo ante los jueces o tribunales
+competentes”, como lo dispone el artículo 25 de la misma, sino que igualmente puede
+ser hecho valer, a través de otros mecanismos, ante otra autoridad estatal competente,
+la que, si lo respeta, evita que el Estado incurra en responsabilidad internacional y hace
+innecesaria la intervención, en los términos del segundo párrafo del Preámbulo de la
+Convención Americana sobre Derechos Humanos, de la ”protección internacional, de
+naturaleza convencional coadyuvante o complementaria de la que ofrece el derecho
+interno de los Estados americanos”.
+
+6.- En suma, el derecho a la verdad es, a la vez, fundamento a otros derechos, los que,
+por tanto, no serían comprendidos ni se explicarían sin él, y objetivo último de los
+mismos, pues sin verdad no hay justicia ni reparación. Como lo manifiesta la
+Convención Internacional para la Protección de Todas las Personas contra las
+Desapariciones Forzadas, la falta de verdad sustrae a la persona desaparecida de la
+“protección de la ley” o como lo expresa la Convención Interamericana sobre
+Desaparición Forzada de Personas, tal carencia de verdad “impide el ejercicio de los
+recursos legales y de las garantías procesales pertinentes”.
+ - 18 -
+
+7.- Por todo lo afirmado, debe entenderse el derecho a la verdad, entonces, como
+implícitamente incluido en la Convención Americana sobre Derechos Humanos y, por
+ende, en su interpretación. En especial, dado que, de no ser así, no se comprendería lo
+prescrito en los artículos 8 y 25, los que, en último término, no persiguen otra cosa que
+la verdad de lo acontecido en el caso en que ellos se invoquen y apliquen o, en otras
+palabras, no son más que instrumentos para alcanzar aquella.
+
+Eduardo Vio Grossi
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
+ - 19 -
+
+ADHESIÓN DEL JUEZ MANUEL E. VENTURA ROBLES
+AL VOTO CONCURRENTE DEL
+JUEZ EDUARDO FERRER MAC-GREGOR POISOT
+
+CASO RODRÍGUEZ VERA Y OTROS (DESAPARECIDOS DEL PALACIO DEL
+JUSTICIA) VS. COLOMBIA
+
+SENTENCIA DE 14 DE NOVIEMBRE DE 2014
+(Excepciones Preliminares, Fondo, Reparaciones y Costas)
+
+1. El adherir al voto concurrente del Juez Eduardo Ferrer Mac-Gregor Poisot en el
+presente caso, me permitirá expresar una vieja preocupación sobre la autonomía del
+derecho a la verdad y la subsunción que ha hecho la Corte del mismo en los artículos 8
+y 25 de la Convención Americana sobre Derechos Humanos (en adelante “la Convención
+Americana” o “la Convención”). Criterio que, durante muchos años y en muchas
+ocasiones, compartí como Juez.
+
+2. El voto concurrente del Juez Ferrer Mac-Gregor Poisot me permite decir por
+primera vez por escrito que la gran mayoría de los 180 casos que ha resuelto la Corte
+Interamericana de Derechos Humanos (en adelante “la Corte Interamericana”, “la Corte”
+o “este Tribunal”) a partir del año 1987, en que inicia el ejercicio de su función
+jurisdiccional, no se han podido cerrar y dar por cumplido las responsabilidades
+estatales, principalmente, por no haberle señalado a los Estados que habían violado el
+derecho a la verdad y que éste, naturalmente, está ligado a la obligación de investigar
+los hechos de los casos.
+
+3. Haber puesto de relieve esto desde ese entonces y no hasta el 2010 en el caso
+Gomes Lund y otros ("Guerrilha do Araguaia") Vs. Brasil 62, hubiera permitido a la Corte
+ser más enfática con los Estados en cuanto a su obligación de investigar y la impunidad
+no tendría las dimensiones que goza hoy en día en el sistema interamericano de
+protección de derechos humanos, la cual es alarmante.
+
+4. Naturalmente que comparto plenamente los criterios vertidos en el voto
+concurrente por el Juez Ferrer Mac-Gregor Poisot, así como la adhesión del Juez Vio
+Grossi, lo que me facilita la oportunidad para señalar la problemática antes señalada en
+el caso concentro de Rodriguez Vera y otros (Desaparecidos del Palacio de Justicia) vs.
+Colombia.
+
+5. La Corte interamericana, desde hace muchos años, ha señalado que la
+responsabilidad internacional del Estado puede provenir de omisiones y acciones de
+cualquiera de los órganos del mismo, el Poder Ejecutivo, Legislativo o Judicial 63 . La
+exclusión por los representantes del objeto del caso de la posible responsabilidad del
+Estado por el exceso en el uso de la fuerza durante la retoma del Palacio de Justicia 64,
+
+62
+Cfr. Caso Gomes Lund y otros ("Guerrilha do Araguaia") Vs. Brasil. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 24 de noviembre de 2010. Serie C No. 219, párr. 201.
+63
+Cfr. Caso Velásquez Rodríguez Vs. Honduras. Fondo. Sentencia de 29 de julio de 1988. Serie C No. 4,
+párr. 164, y Caso J. Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 27 de
+noviembre de 2013. Serie C No. 275, párr. 257.
+64
+Dicha exclusión fue solicitada por los representantes durante el trámite del caso ante la Comisión. Cfr.
+nota 53 de la Sentencia.
+ - 20 -
+
+limitó enormemente la dimensión del caso y lo centró en solo un aspecto del mismo:
+primordialmente las desapariciones forzadas de trece personas, y la posterior ejecución
+extrajudicial de una de estas.
+
+6. Sin embargo, cabe resaltar, que la limitación más grande e importante a la cual se
+vio sometida la Corte al analizar este caso, se refiere a que la Comisión Interamericana
+de Derechos Humanos (en adelante “la Comisión”) incluyó, en el sometimiento del caso
+a la Corte mediante el Informe del artículo 50 de la Convención, muy poca información
+sobre el papel que jugó en la operación la parte política-civil del Poder Ejecutivo. No así
+la militar sobre la que hay abundante información. La participación del Poder Judicial
+podrían ser objeto, en su momento, de las investigaciones pertinentes cuando se
+terminen de fallar los casos respectivos.
+
+7. En cuanto a la responsabilidad por la participación del aparato político civil del
+Poder Ejecutivo en la operación, la Corte tuvo que limitarse a señalar, en el párrafo 98
+de la Sentencia, que la última intervención del Presidente de la República, Superior
+Jerárquico de las Fuerzas Armadas, se produjo a las nueve de la mañana del 7 de
+noviembre de 1985, cuando anunció por radio que “el Ejército ya tenía totalmente
+controlado el Palacio y solo quedaba un reducto guerrillero, por lo que se iniciaría la
+Operación Rastrillo”. La Corte no pudo profundizar en este campo, además porque han
+sido infructuosos los tres intentos realizados parra investigar los hechos en el seno del
+poder legislativo65.
+
+8. Lo anterior muestra la necesidad de haber declarado la violación del derecho a
+conocer la verdad en forma autónoma, para poder determinar si funcionarios civiles del
+Poder Ejecutivo o miembros del Poder Legislativo comprometieron la responsabilidad
+internacional del Estado, con motivo de la tragedia del Palacio de Justicia. Así que,
+consecuentemente, la Corte tuvo que limitarse a ordenar en la parte considerativa y
+resolutiva que el Estado “debe remover todos los obstáculos, de facto y de jure, que
+mantienen la impunidad en este caso, y llevar a cabo las investigaciones amplias,
+sistemáticas y minuciosas, que sean necesarias para determinar, juzgar, y, en su caso,
+sancionar a todos los responsables” de los hechos del caso subjudice.
+
+9. Si la Comisión se hubiera centrado a la hora de someter este caso al Tribunal, y la
+Corte al considerarlo y decidirlo, en la importancia del derecho a conocer la verdad para
+evitar la impunidad, muy posiblemente, la investigación de este caso hubiera podido ser
+más amplia y en la historia de Colombia quedaría más claro todo lo relativo a esta
+tragedia que conmovió a la sociedad colombiana.
+
+10. No está demás reiterar para aquellos que no conocen el derecho internacional de
+los derechos humanos que no correspondía a la Corte Interamericana haberse
+pronunciado sobre el papel cruel e inhumano que desempeñó la guerrilla del M-19. Eso
+es responsabilidad de los tribunales de justicia en la jurisdicción interna colombiana. A
+la Corte Interamericana solo le corresponde señalar, si existe, la responsabilidad
+internacional del Estado, por violaciones a la Convención Americana. Tampoco le
+corresponde establecer responsabilidades penales individuales.
+
+11. A la luz de estas consideraciones se puede comprender mejor la sentencia de la
+Corte y, sobretodo, la necesidad de que ésta empiece a declarar violaciones autónomas
+
+65
+Párrafos 214 y 215 de la Sentencia.
+ - 21 -
+
+del derecho a conocer la verdad, con los fundamentos jurídicos que han señalado los
+Jueces Ferrer Mac-Gregor Poisot y Vio Grossi. Esto, sin duda alguna, lo pongo de nuevo
+de relieve, permitiría combatir la impunidad en nuestro continente.
+
+Manuel E. Ventura Robles
+Juez
+
+Pablo Saavedra Alessandri
+Secretario

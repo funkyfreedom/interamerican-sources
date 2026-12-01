@@ -1,0 +1,363 @@
+source: https://summa.cejil.org/api/files/1673115727170xc2a1l1fn9b.pdf
+record: https://summa.cejil.org/en/entity/bt6vmwfrqti
+original_name: Mina Cuero. Sentencia de 7 de septiembre de 2022. Voto Perez Manrique.pdf
+language: spa
+pages: 7
+---
+VOTO RAZONADO CONCURRENTE DEL
+
+JUEZ RICARDO C. PÉREZ MANRIQUE
+
+CORTE INTERAMERICANA DE DERECHOS HUMANOS
+
+CASO MINA CUERO VS. ECUADOR
+
+SENTENCIA DE 7 DE SEPTIEMBRE DE 2022
+
+(Excepción preliminar, Fondo, Reparaciones y Costas)
+
+I. INTRODUCCIÓN
+
+1. En la sentencia se declara la violación de los artículos de los 8.1, 8.2, 8.2 b), y 8.2 c),
+23.1 c), 25 y 26 de la Convención Americana sobre Derechos Humanos, en relación con las
+obligaciones de respetar y garantizar los derechos que establece el artículo 1.1 del mismo
+instrumento internacional, así como del derecho reconocido en el artículo 8.2 h) de la
+Convención Americana sobre Derechos Humanos, en relación con la obligación de adoptar
+disposiciones de derecho interno que establece el artículo 2 del mismo instrumento
+internacional. La responsabilidad internacional del Ecuador surgió por las mencionadas
+violaciones observadas en el proceso disciplinario que culminó con la destitución del señor
+Mina Cuero del cargo de policía.
+
+2. Por medio del presente voto, concurro con lo dispuesto en la sentencia, pero siendo la
+primera decisión que el Tribunal dicta con su nueva integración, considero necesario hacer
+referencia a los fundamentos de mi posición respecto de la justiciabilidad de los DESCA,
+reiterando lo sostenido en votos anteriores y aportando algunas reflexiones sobre el caso en
+particular. Finalmente, abordaré una cuestión que en mi opinión debió ser considerada por la
+mayoría en cuanto a la vulneración del principio del ne bis in idem.
+
+3. El presente voto se estructura de la siguiente manera: 1) Justiciabilidad de los DESCA; 2)
+Sobre la vulneración a los derechos políticos de la víctima; 3) Consideraciones sobre la
+aplicación al caso del principio ne bis in idem, y 4) Conclusiones
+
+II. JUSTICIABILIDAD DIRECTA DE LOS DESCA
+
+4. La justiciabilidad de los DESCA ha sido objeto de discusión tanto por la doctrina como
+en la Corte IDH y, han existido por lo menos tres posturas al respecto, tal como mencioné,
+entre otros, en mi voto concurrente a la sentencia de 21 de noviembre de 2019 del caso
+Asociación Nacional de Cesantes y Jubilados de la Superintendencia Nacional de Administra-
+ción Tributaria (ANCEJUB-SUNAT) Vs. Perú 1.
+
+5. La primera postura plantea que el análisis de violaciones individuales a los DESCA carece
+de una ‘‘justiciabilidad directa’’. Esto no quiere decir que no sean justiciables, sino que lo son
+de manera ‘‘indirecta’’. Es decir, para poder recurrir a analizar una violación a dichos
+
+1
+Cfr. Caso Asociación Nacional de Cesantes y Jubilados de la Superintendencia Nacional de Administración
+Tributaria (ANCEJUB-SUNAT) Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 21 de
+noviembre de 2019. Serie C No. 394.
+
+1
+derechos, la Corte Interamericana sólo lo podrá hacerlo a través de su relación con los dere-
+chos civiles y políticos, reconocidos expresamente por los artículos 3 al 25 de la Convención.
+A su vez, también podrían ser declarados vulnerados de manera directa únicamente dos de-
+rechos: el derecho a la educación y los derechos sindicales. Esto debido a que ambos derechos
+se encontrarían reconocidos como ‘‘justiciables’’ expresamente por el Protocolo Adicional a la
+Convención Americana sobre Derechos Humanos en Materia de Derechos Económicos Sociales
+y Culturales (en adelante “Protocolo de San Salvador”), específicamente en su artículo 19.6 2.
+
+6. La segunda visión, en contradicción con la primera, aboga por la ‘‘justiciabilidad directa’’.
+Sostiene que la Corte tiene competencia para conocer violaciones autónomas a los derechos
+económicos, sociales, culturales y ambientales con fundamento en el artículo 26 de la Con-
+vención, entendiendo que serían justiciables de forma individual 3. Esta posición, a su vez,
+subsume el análisis de las violaciones a los DESCA al artículo 26, reconociendo una remisión
+directa a las normas económicas, sociales y sobre educación, ciencia y cultura, contenidas en
+la Carta de la OEA. El análisis de las vulneraciones a los DESCA se realizará siempre en cuanto
+una violación al artículo 26, referenciando a la Carta de la OEA o la Declaración Americana,
+dejando de lado una integración con los derechos civiles y políticos.
+
+7. La tercera postura, que es a la que me afilio, es la que podemos denominar de la ‘‘postura
+de la simultaneidad’’. Tal como lo he mencionado en votos concurrentes anteriores y
+reiterando los fundamentos allí planteados 4, mi posición respecto de esta postura diversa
+2
+Esta fue la posición mayoritaria de la Corte Interamericana hasta antes de la emisión de la Sentencia del caso
+Lagos del Campo Vs. Perú. Entre otros casos en que se evidencia esta posición se encuentran: "Instituto de
+Reeducación del Menor" Vs. Paraguay. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 2 de
+septiembre de 2004. Serie C No. 112, y el Caso Comunidad Indígena Yakye Axa Vs. Paraguay. Fondo, Reparaciones
+y Costas. Sentencia de 17 de junio de 2005. Serie C No. 125. Por mencionar dos ejemplos, así como en el Caso
+Gonzales Lluy y otros Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 1 de
+septiembre de 2015. Serie C No. 298. Asimismo, en el caso de que los derechos establecidos en el párrafo a) del
+artículo 8 y del artículo 13 fuesen violados por una acción imputable directamente a un Estado parte del presente
+Protocolo, tal situación podría dar lugar, mediante la participación de la Comisión Interamericana de Derechos
+Humanos, y cuando proceda de la Corte Interamericana de Derechos Humanos, a la aplicación del sistema de
+peticiones individuales regulado por los artículos 44 a 51 y 61 a 69 de la Convención Americana sobre Derechos
+Humanos.
+3
+Cfr. Caso Lagos del Campo Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de
+31 de agosto de 2017. Serie C No. 340, párrs. 142 y 154; Caso Trabajadores Cesados de Petroperú y otros Vs. Perú.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 23 de noviembre de 2017. Serie C No. 344,
+párr. 192; Caso San Miguel Sosa y otras Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 8 de febrero de
+2018. Serie C No. 348, párr. 220; Caso Poblete Vilches y otros Vs. Chile. Fondo, Reparaciones y Costas. Sentencia
+de 8 de marzo de 2018. Serie C No. 349, párr. 100; Caso Cuscul Pivaral y otros Vs. Guatemala. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 23 de agosto de 2018. Serie C No. 359, párrs. 75 a 97; Caso Muelle
+Flores Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 6 de marzo de 2019. Serie C
+No. 375, párrs. 34 a 37; Caso Asociación Nacional de Cesantes y Jubilados de la Superintendencia Nacional de
+Administración Tributaria (ANCEJUB-SUNAT) Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 21 de noviembre de 2019. Serie C No. 394, párrs. 33 a 34; Caso Hernández Vs. Argentina. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2019. Serie C No. 395, párr. 62, y Caso
+Comunidades Indígenas Miembros de la Asociación Lhaka Honhat (Nuestra Tierra) Vs. Argentina. Fondo,
+Reparaciones y Costas. Sentencia de 6 de febrero de 2020. Serie C No. 400, párr. 195.
+4
+Cfr. Voto concurrente a la sentencia de 21 de noviembre de 2019 del caso Asociación Nacional De Cesantes Y
+Jubilados De La Superintendencia Nacional De Administración Tributaria (ANCEJUB-SUNAT) Vs. Perú; a la sentencia
+de 22 de noviembre de 2019 del Caso Hernández Vs. Argentina; Caso Comunidades Indígenas Miembros de la
+Asociación Lhaka Honhat (Nuestra Tierra) Vs. Argentina, y a la sentencia de 15 de Julio de 2020 del Caso Empleados
+de la Fábrica de Fuegos en Santo Antônio de Jesús y sus Familiares Vs. Brasil.
+
+2
+nace a partir del pleno reconocimiento de la universalidad, indivisibilidad, interdependencia e
+interrelación entre los derechos humanos, que sirve de sustento para la competencia de la
+Corte a la hora de conocer sobre violaciones individuales de los derechos económicos,
+sociales, culturales y ambientales. Lo anterior bajo la convicción de que los Derechos
+Humanos son interdependientes e indivisibles, de manera tal que los derechos civiles y
+políticos se encuentran entrelazados con los derechos económicos, sociales, culturales y
+ambientales. Unos derechos no pueden disfrutarse plenamente sin los otros. Me afilio a la
+‘‘postura de la simultaneidad’’. Reafirmo que esta visión permite ver al ser humano de manera
+integral como titular pleno de derechos y esto influye en la justiciabilidad de sus derechos. En
+particular, resultan inescindibles en circunstancias como las del presente caso.
+
+8. Es así que, he afirmado que la interdependencia e indivisibilidad permite ver al ser humano
+de manera integral como titular pleno de derechos y esto influye en la justiciabilidad de sus
+derechos. La Declaración Americana sobre Derechos Humanos reconoce tanto derechos civiles
+y políticos como económicos sociales y culturales. Similar visión se afirma en el Preámbulo de
+la Convención Americana: “Reiterando que con arreglo a la Declaración Universal de los De-
+rechos Humanos solo puede realizarse el ideal del ser humano libre, exento del temor y de la
+miseria, si se crean condiciones que permitan a cada persona gozar de sus derechos econó-
+micos, sociales y culturales, tanto como sus derechos civiles y políticos…”, posteriormente en
+su Considerando encomienda la celebración de una Convención sobre DESC. A su vez en el
+Preámbulo del Protocolo de San Salvador: “Considerando la estrecha relación que existe entre
+la vigencia de los derechos económicos sociales y culturales y la de los derechos civiles y
+políticos, por cuanto las diferentes categorías de derechos constituyen un todo indisoluble que
+encuentra su base en el reconocimiento de la dignidad de la persona humana, por lo cual
+exigen una tutela y promoción permanente con el objeto de lograr su vigencia plena, sin que
+jamás pueda justificarse la violación de unos en aras de la realización de otros”.
+
+9. Dentro de esta visión, el artículo 26 de la Convención funciona como un artículo marco,
+en el entendido que hace alusión de forma general a los derechos económicos, sociales, cul-
+turales y ambientales, para cuya lectura y determinación nos remite a la Carta de la OEA. A
+su vez, el propio Protocolo de San Salvador individualiza da contenido a los derechos econó-
+micos, sociales, culturales y ambientales. Destaco que, dada la gran importancia de estos
+derechos, el Protocolo establece que deben ser reafirmados, desarrollados perfeccionados y
+protegidos (ver Preámbulo). Finalmente, existe un conjunto de instrumentos del corpus juris
+interamericano que también hacen referencia a los DESCA.
+
+10. A partir de esta visión el artículo 26 se integra como un artículo marco, que ampara
+los DESCA, lo cual permite una mayor y más coherente confluencia con los otros artículos de
+la Convención a la hora de determinar el sentido y alcance de las violaciones. Esta interpre-
+tación trasciende la artificial división entre derechos de distintas categorías, con distintos
+grados de efectividad que en el caso de los DESCA niega el acceso a la justicia interamericana
+para su salvaguarda. Máxime cuando la Corte Interamericana interviene en casos de la zona
+más desigual del planeta. Al reafirmar la postura de la simultaneidad buscamos dejar de lado
+los reduccionismos que pueden llegar a significar las dos posturas antes mencionadas. Por un
+lado, una postura que elimine la posibilidad de declarar al artículo 26 como vulnerado, al final
+de cuentas termina invisibilizando del todo la autonomía y existencia de los DESCA como
+derechos reales, justiciables y, por tanto, vigentes. Por otro lado, una postura que sólo con-
+sidere al artículo 26 como el único instrumento de aplicación cuando se trate de DESCA,
+desconoce la interdependencia e interrelación con los derechos civiles y políticos.
+
+11. El caso bajo examen demuestra perfectamente la necesidad de protección de manera
+coherente y congruente no sólo desde ámbito de los DESCA sino a partir de un análisis con-
+globado de las violaciones en simultaneidad con los derechos civiles y políticos. Reitero, que,
+
+3
+en ningún caso, los derechos humanos pueden ser tratados de manera aislada y sin conside-
+rarlos en su conjunto, porque la compleja realidad convoca a la necesidad de análisis que
+privilegien la interdependencia e interrelación entre los mismos. Este caso ejemplifica de ma-
+nera muy clara esta confluencia, pues se trata de destitución de un integrante de la policía
+de Ecuador en violación de los artículos los 8.1, 8.2, 8.2 b), y 8.2 c), 8.2 h, 23.1 c), 25 y 26
+de la Convención Americana sobre Derechos Humanos. Es necesario destacar en consecuencia
+que se trata de manera conjunta de garantías del debido proceso, de acceso a la justicia y de
+derechos políticos vinculados con la estabilidad laboral y el derecho a la protección frente a
+despidos arbitrarios. Requerimos así un análisis pleno a la luz de dichos derechos que integre,
+como uno de sus componentes el derecho a la estabilidad laboral y el derecho a la protección
+frente a despidos arbitrarios. En contraste, abordar el análisis únicamente desde los derechos
+civiles y políticos involucrados sería limitado, como también lo sería centrarnos únicamente
+en la cuestión laboral. A la hora de interpretar y aplicar la Convención Americana, este Tribu-
+nal es, antes que todo, una Corte regional de derechos humanos y su perspectiva es tal que
+debe poder comprender el panorama general. En esta línea resulta entonces necesario abor-
+dar estas vulneraciones desde la coexistencia de varios derechos de las víctimas, indivisibles
+y justiciables ante esta Corte per se. El acceso a la justicia interamericana en este caso, como
+en otros diversos ya conocidos por este Tribunal, va a constituir una llave para el acceso a los
+otros derechos. Hago notar que la metáfora de la llave no significa que estemos ante una
+visión que restrinja la justiciabilidad de manera directa al derecho al trabajo (o cualquier otro
+DESCA), sino que se trata de una justiciabilidad en simultáneo debido a la interrelación entre
+derechos. Reitero que no estamos ante la tesis de la conexidad, sino de la simultaneidad. En
+consecuencia, no podría, considerarse que el artículo 19.6 del Protocolo de San Salvador es
+un impedimento para que la Corte ingrese a considerar su violación conjunta, pues en aplica-
+ción del principio pro persona (art. 29 c) y d) de la Convención Americana no es razonable
+sostener que existen derechos humanos que no contemplan la protección del Sistema Inter-
+americano de Protección de los Derechos Humanos.
+
+12. En el presente caso, se declaran violados los artículos 8.1, 8.2, 8.2 b), y 8.2 c), 23.1 c),
+25 y 26, en relación con el artículo 1.1 y el 8.2 h en relación con el 2 de la Convención. Se
+optó por votar en los Resolutivos la violación artículo por artículo, lo que considero desconoce
+los principios de indivisibilidad, interdependencia y simultaneidad como lo desarrollé ut supra.
+Entiendo que a partir de la concepción que he sostenido respecto de la interpretación y apli-
+cación de la Convención, el derecho a la estabilidad laboral y el derecho a la protección frente
+a despidos arbitrarios es justiciable en función de la coexistencia de la violación a varios
+derechos convencionales, sin necesidad de recurrir a justificaciones a partir de la invocación
+autónoma del artículo 26 convencional. La invocación del artículo 26 es a mí entender inne-
+cesaria o por lo menos sobreabundante.
+
+III. VULNERACIÓN A LOS DERECHOS POLÍTICOS EN LA DESTITUCIÓN DE UN
+FUNCIONARIO PÚBLICO
+
+13. La presente Sentencia versa sobre un tema que ha sido varias veces conocido por la
+Corte y que es cardinal al mantenimiento del Estado de Derecho en la región. Me refiero a la
+garantía establecida en el artículo 23.1 c) del acceso en condiciones de igualdad a la función
+pública. Tal como reconoce la Sentencia la Corte ‘‘ha interpretado que el acceso en
+condiciones de igualdad es una garantía insuficiente si no está acompañada por la protección
+efectiva de la permanencia en aquello a lo que se accede 5, lo que indica que los
+procedimientos de nombramiento, ascenso, suspensión y destitución de funcionarios públicos
+
+5 Cfr. Caso Reverón Trujillo Vs. Venezuela. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de
+30 de junio de 2009. Serie C No. 197, párr. 138, y Caso Pavez Pavez Vs. Chile. Fondo, Reparaciones y Costas.
+Sentencia de 4 de febrero de 2022. Serie C No. 449, párr. 85.
+
+4
+deben ser objetivos y razonables, es decir, deben respetar las garantías del debido proceso
+aplicables’’ 6.
+
+14. En distintas ocasiones la Corte se había pronunciado sobre procesos de destitución de
+funcionarios públicos, considerando específicamente la garantía de estabilidad o inamovilidad
+en el cargo 7. Este caso en particular el Tribunal ha considerado que las garantías contenidas
+en el artículo 23.1 c) de la Convención eran aplicables al señor Mina Cuero, ya que como se
+establece en el párrafo 110 in fine “la desvinculación del señor Mina Cuero desconoció las
+garantías del debido proceso, lo que afectó de forma arbitraria su permanencia en el cargo
+de policía”.
+
+15. En la destitución, se vinculan el derecho al debido proceso, los derechos políticos y el
+derecho al trabajo. No es posible comprender aisladamente las vulneraciones, en cuanto su
+división no refleja la vulneración conjunta que existe en el caso, con prescindencia de si
+tratare de derechos civiles y políticos o derechos económicos, sociales, culturales y
+ambientales (DESCA).
+
+16. De esta forma, la destitución de Mina Cuero fue determinada a través de un procedimiento
+en el que fueron vulneradas las garantías del debido proceso, y a su vez la vulneración de su
+derecho a la estabilidad laboral.
+
+IV.PRINCIPIO DE NE BIS IN IDEM
+
+17. Respecto de la vulneración del principio ne bis in idem, el Tribunal establece que:
+
+97. En el caso concreto, según la Resolución del Tribunal de Disciplina que impuso la
+sanción de destitución a la presunta víctima, esta habría cometido las infracciones
+disciplinarias previstas en los numerales 5 y 26 del artículo 64 del Reglamento de
+Disciplina de la Policía Nacional, los que regulaban:
+
+Artículo 64. Constituyen faltas atentatorias o de tercer[a] clase: […] 5. Los que
+ejecutaren cualquier acto que revele falta de consideración y respeto al superior,
+dentro o fuera del servicio; […] 26. Realizar actos de manifiesta violencia o
+indisciplina contra un superior siempre que el hecho no constituya delito; […].
+
+98. Asimismo, le fueron aplicadas al señor Mina Cuero las circunstancias
+agravantes contenidas en las literales c), d) y m) del artículo 30 del mismo
+Reglamento, las que establecían:
+
+Artículo 30. Para los mismos efectos de graduación de la sanción disciplinaria, son
+circunstancias agravantes: […] c) Que el hecho se haya ejecutado en presencia del
+personal, de tal manera que pueda considerarse como mal ejemplo en el
+mantenimiento del orden y de la disciplina; d) El ser reincidente en el cometimiento
+de faltas en relación al tiempo y a la gravedad; […] y, m) Cualquier otra circunstancia
+que a juicio del superior aumente la gravedad de la falta o haga presumir la
+peligrosidad del sancionado.
+
+103. Asimismo, el Tribunal advierte que la falta de especificación relativa a qué
+sanciones previas se consideraron y aplicaron como circunstancias agravantes y la
+imposición de la sanción más grave posible, muestra un apartamiento del deber de
+motivación, que además significó una vulneración al principio ne bis in idem, en tanto
+
+6 Cfr. Caso Moya Solís Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 3 de
+junio de 2021. Serie C No. 425, párr. 108, y Caso Pavez Pavez Vs. Chile, supra, párr. 85.
+7 Cfr. Caso Reverón Trujillo Vs. Venezuela, supra, párr. 138, y Caso Cuya Lavy y otros Vs. Perú. Excepciones
+preliminares, Fondo, Reparaciones y Costas. Sentencia de 28 de septiembre de 2021. Serie C No. 438, párr. 160.
+
+5
+ se habría aplicado la circunstancia agravante contenida en el literal c) del artículo 30
+del Reglamento de Disciplina de la Policía Nacional, referida a la ejecución del hecho
+“en presencia del personal”, es decir, tomando en cuenta para dicha agravante la
+misma conducta objeto de reproche, como lo era la falta de respeto hacia otros
+miembros de la institución policial.
+
+18. Los tratados internacionales incorporan el principio del ne bis in idem, así en el Pacto
+Internacional de Derechos Civiles y Políticos el artículo 7) establece: “Nadie podrá ser juzgado
+ni sancionado por un delito por el cual haya sido ya condenado o absuelto por una sentencia
+firme de acuerdo con ley y el procedimiento penal de cada país”. La Convención Americana
+sobre Derechos Humanos dispone en el artículo 8, inciso 4): “El inculpado absuelto por una
+sentencia firme no podrá ser sometido a nuevo juicio por los mismos hechos”. El Estatuto de
+Roma lo consiga en el artículo 20.
+
+19. El principio tiene una vertiente material, lo que significa que nadie puede ser sancionado
+dos veces por el mismo hecho, siempre y cuando se aprecie identidad de sujeto, hecho y
+fundamento, es decir, que se dé el mismo contenido de injusto, o sea la lesión de un mismo
+bien jurídico o un mismo interés protegido. En otras palabras y según interpretación
+sostenida, el fundamento de ambas sanciones debe ser idéntico.
+
+20. Cabe señalar que, en el caso, de la lectura armónica de los artículos 30 y 64 citados, la
+circunstancia agravante refiere a que el hecho se haya ejecutado en presencia del personal,
+de tal manera que pueda considerarse como mal ejemplo en el mantenimiento del orden y de
+la disciplina, mientras que la falta que se imputa a la presunta víctima consiste en realizar
+cualquier acto que revele falta de consideración y respeto al superior. Desde mi punto de
+vista, el elemento constitutivo refiere exclusivamente a los actos de indisciplina respecto a
+los superiores. En contraposición, la circunstancia de agravación se configura por la presencia,
+en el momento de consumación, de personal distinto a los superiores respecto de quienes se
+podría configurar la falta, por considerarse un mal ejemplo. A mi criterio la alteratoria de
+responsabilidad consiste en agravar el hecho por algo no previsto en la figura básica pues la
+falta de consideración y respeto al superior pudo haberse configurado sin presencia del
+personal. La posición que sustento sobre la no vulneración del principio ne bis in idem en un
+caso del agravante, como en el bajo estudio, de manera alguna significa un distanciamiento
+o reversión de la jurisprudencia constante de este Tribunal en la valoración, interpretación y
+aplicación del principio 8.
+
+V. CONCLUSIONES
+
+1) Los Derechos Económicos Sociales, Culturales y Ambientales son justiciables de manera
+directa ante la Corte Interamericana de Derechos Humanos, por cuanto los Derechos
+
+8
+Véase Caso Rosadio Villavicencio Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de
+14 de octubre de 2019. Serie C No. 388, párrs. 101 y 105; Caso Loayza Tamayo Vs. Perú. Fondo. Sentencia de 17
+de septiembre de 1997. Serie C No. 33, párrs 66 y 68; Caso Lori Berenson Mejía Vs. Perú. Fondo, Reparaciones y
+Costas. Sentencia de 25 de noviembre de 2004. Serie C No.119, párr. 199; Caso Mohamed Vs. Argentina. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 23 noviembre de 2012. Serie C No. 255, párr. 120, y Caso
+J. Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 27 de noviembre de 2013 Serie C No.
+275, párrs. 259 y 267.Véase también Caso Almonacid Arellano y otros Vs. Chile. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 26 de septiembre de 2006. Serie C No.154, párrafo 154. Caso La Cantuta Vs.
+Perú. Fondo, Reparaciones y Costas. Sentencia de 29 de noviembre de 2006. Serie C No.162, párrafo 153. Caso
+Nadege Dorzema y otros Vs. República Dominicana. Fondo, Reparaciones y Costas. Sentencia de 24 de octubre de
+2012. Serie C No.251, párrafo 195. Caso de la Masacre de La Rochela Vs. Colombia. Fondo, Reparaciones y Costas.
+Sentencia de 11 de mayo de 2007. Serie C No.162, párrafo 197.
+
+6
+humanos son universales, indivisibles, interdependientes y sus violaciones son simultáneas
+con otros derechos.
+
+2) A partir de tal consideración, la referencia al artículo 26 de la Convención Americana es
+una norma marco que permite acceder a su definición y contenido juntamente con el Protocolo
+de San Salvador y el corpus iuris internacional, pero insuficiente por sí solo para justificar el
+acceso a la Corte.
+
+3) En el caso la violación a varios derechos civiles y políticos es simultánea e indivisible de la
+violación al derecho a involucrado.
+
+4) En el caso cobra especial relevancia la violación simultánea, en un mismo acto del art. 23.1
+c) de la Convención Americana.
+
+5) Entiendo que no se violó el principio ne bis in idem por las razones expresadas.
+
+Ricardo Pérez Manrique
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
+
+7

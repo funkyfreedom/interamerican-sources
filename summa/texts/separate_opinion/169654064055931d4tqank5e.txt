@@ -1,0 +1,1892 @@
+source: https://summa.cejil.org/api/files/169654064055931d4tqank5e.pdf
+record: https://summa.cejil.org/en/entity/q1yhbmycmcg
+original_name: Molina Theissen. Resolución de la CorteIDH de 4 de septiembre de 2023. Voto Perez Goldberg.pdf
+language: spa
+pages: 31
+---
+VOTO PARCIALMENTE DISIDENTE DE LA
+
+JUEZA PATRICIA PEREZ GOLDBERG
+
+CORTE INTERAMERICANA DE DERECHOS HUMANOS
+
+CASO MOLINA THEISSEN VS. GUATEMALA
+
+RESOLUCIÓN DE 4 DE SEPTIEMBRE DE 2023
+
+SOLICITUD DE MEDIDAS PROVISIONALES Y
+SUPERVISIÓN DE CUMPLIMIENTO DE SENTENCIA
+
+Contenido
+
+I. Introducción ......................................................................................... 2
+II. Ratificación de los estándares de la Corte sobre prisión preventiva ..... 2
+A. Introducción ..................................................................................... 2
+B. Breve referencia a los estándares de la Corte en materia de prisión
+preventiva ................................................................................................. 4
+B.1 La libertad durante el proceso es la regla general, la prisión preventiva la
+excepción ............................................................................................................................. 5
+B.2 La prisión preventiva es una medida cautelar y no una punitiva .................... 8
+B.3 Fines legítimos de la prisión preventiva ................................................................ 9
+B.4 Idoneidad, necesidad y estricta proporcionalidad ............................................. 10
+B.5 La gravedad del delito no es por sí misma justificación suficiente de la
+prisión preventiva ............................................................................................................ 11
+B.6 Debe ser objeto de revisión periódica ................................................................. 12
+B.7 Deber de tramitar con celeridad aquellos procesos penales en los cuales el
+imputado se encuentre privado de su libertad .......................................................... 13
+III. Acerca de la vigencia de la orden de 24 de marzo de 2023 ................. 13
+A. Hechos ............................................................................................13
+B. Consideraciones ...............................................................................15
+B.1 Supuesto desacato por parte de la Corte Suprema y de la Sala de
+Apelaciones ....................................................................................................................... 15
+B.2 Supuesto desacato por parte de la Fiscalía ........................................................ 17
+B.3 Clases de plazos que ha empleado la Corte tratándose de órdenes de no
+innovar ............................................................................................................................. 17
+IV. Sobre la declaración de incumplimiento y/o desacato ........................ 23
+A. Sobre las modalidades que han sido utilizadas por la Corte para declarar
+un incumplimiento y/o un desacato..............................................................24
+B. Consideraciones relacionadas con el caso concreto ...............................25
+V. Acerca de la comunicación a la Asamblea General de la OEA, conforme
+a lo establecido por el artículo 65 de la CADH........................................... 26
+A. Objeto de la comunicación del artículo 65 de la CADH en el presente caso ..
+......................................................................................................26
+B. Ausencia de finalidad de la comunicación en el caso sub-lite ..................26
+C. Entidad del incumplimiento para activar el mecanismo del artículo 65 .....27
+D. Casos en que se declaró el desacato, pero no se aplicó el mecanismo
+previsto en el artículo 65 ............................................................................30
+VI. Conclusiones ...................................................................................... 31
+
+1
+Con el habitual respeto a la decisión mayoritaria de la Corte Interamericana de
+Derechos Humanos (en adelante, “la Corte” o el “Tribunal”), emito este voto 1 con el
+propósito de expresar las razones por las que en este caso no es posible interpretar
+que el Estado de Guatemala ha desacatado la orden emitida por este Tribunal, en los
+términos que se expresarán a continuación:
+
+I. Introducción
+
+1. En la resolución materia del presente voto, el Tribunal ordenó por unanimidad
+al Estado adoptar un conjunto de medidas orientadas a: proceder con debida
+diligencia frente a cualquier posible riesgo para las víctimas y para el objeto del
+proceso penal sobre la responsabilidad por la desaparición forzada de Marco Antonio
+Molina Theissen y otros delitos graves; la pronta resolución de los recursos de
+apelación pendientes; poner fin a la criminalización e intimidación de las víctimas
+mediante un proceso penal basado en la negación de la desaparición forzada de
+Marco Molina Theissen y al aseguramiento de las garantías para que los operadores
+de justicia puedan ejercer sus funciones libremente y sin temor a represalias 2.
+2. Asimismo, decidió mantener abierto el procedimiento de supervisión respecto
+de algunos puntos pendientes de ejecución que no fueron materia de análisis en esta
+resolución. Finalmente, ordenó al Estado adoptar las medidas necesarias para dar
+efectivo y pronto cumplimiento a las reparaciones pendientes e instruyó la remisión
+de un informe relativo al cumplimiento de la obligación de investigar efectivamente
+los hechos del caso.
+3. Todas estas medidas -imprescindibles y con las que concuerdo plenamente-
+se enmarcan tanto en el objetivo de velar por la protección de las víctimas, como en
+el firme propósito de garantizar su acceso a la justicia y de instar por la pronta
+identificación, juzgamiento y sanción de los autores materiales e intelectuales de la
+desaparición forzada de Marco Antonio Molina Thiessen. Este proceder de la Corte
+busca propiciar el fin de la impunidad por los luctuosos hechos que afectaron al niño,
+impunidad que, sin duda, no hace más que aumentar el dolor que esta pérdida ha
+causado a sus familiares.
+
+II. Ratificación de los estándares de la Corte sobre prisión preventiva
+
+A. Introducción
+
+4. Mediante sentencia de 3 de julio de 2004 esta Corte estableció la
+responsabilidad internacional del Estado de Guatemala en relación con la
+desaparición forzada de Marco Antonio Molina Thiessen y la perpetración de otros
+delitos graves, ordenando al Estado actuar con la diligencia debida para investigar,
+juzgar y sancionar a todos los partícipes en las conductas delictuosas que afectaron
+a Marco Antonio y a su núcleo familiar 3.
+5. En su decisión, la Corte estableció que el Estado tiene, en consecuencia, el
+deber de desplegar sus máximos esfuerzos para garantizar a las víctimas el pleno
+
+1
+Agradezco a Esteban Oyarzún por el trabajo de investigación realizado, al Dr. Julio Cordón por
+sus informaciones y al Dr. Jorge Errandonea por su valiosa contribución en la aportación de ideas, trabajo
+investigativo y organización del presente voto.
+2
+Caso Molina Theissen Vs. Guatemala. Solicitud de Medidas Provisionales y Supervisión de
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 4 de
+septiembre de 2023, puntos resolutivos segundo a quinto.
+3
+Caso Molina Theissen Vs. Guatemala. Solicitud de Medidas Provisionales y Supervisión de
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 4 de
+septiembre de 2023, visto Nº1.
+
+2
+acceso a la justicia, en términos de que efectivamente los hechos que motivaron el
+dictado de la referida sentencia puedan ser esclarecidos y que las personas
+involucradas en los mismos puedan asumir las responsabilidades correspondientes,
+poniéndose término a la impunidad que, en términos generales, ha imperado en el
+caso.
+6. Si bien han existido avances en el proceso pues de hecho se han emitido
+condenas en primera instancia, el largo tiempo transcurrido sin que los recursos
+pendientes hayan sido resueltos afecta el derecho al acceso oportuno de las víctimas
+a la justicia, manteniéndose una situación de incerteza jurídica que resulta
+revictimizante para ellas.
+7. Efectivamente, como hemos indicado en la Resolución sobre Solicitud de
+Medidas Provisionales y Supervisión de Sentencia de fecha 4 de septiembre, resulta
+extremadamente preocupante que en el curso de los 19 años que han transcurrido
+desde la emisión de la sentencia de la Corte, los fallos condenatorios por estos
+gravísimos hechos no se encuentren aún firmes. Tal dilación ha llevado a este
+Tribunal a reiterar al Estado que los recursos pendientes sean resueltos de forma
+pronta, aplicando los parámetros convencionales relativos al carácter permanente del
+delito de desaparición forzada.
+8. Efectuada dicha prevención, es importante distinguir dos planos relacionados
+-pero diferentes- en relación con la situación procesal de las personas condenadas
+en primera instancia por estos graves hechos. Dicha distinción reviste la mayor
+relevancia de cara a los principios que resultan aplicables en el ámbito de las medidas
+cautelares, según se explicará.
+9. Desde el punto de vista procedimental, las personas pueden estar privadas de
+libertad durante el proceso en caso de que se hubiese decretado una medida cautelar
+por parte del Tribunal competente (es decir antes de que dicho proceso concluya por
+sentencia firme) o bien encontrarse en esta condición porque están cumpliendo una
+pena privativa de libertad, luego de que fuera pronunciada una condena definitiva.
+10. Las personas que se encuentran en prisión preventiva y respecto de las cuales
+no se ha dictado una sentencia pasada en autoridad de cosa juzgada, se encuentran
+amparadas por la presunción de inocencia, regla de trato que debe mantenerse hasta
+que exista un pronunciamiento definitivo de responsabilidad a su respecto. En otros
+términos, “una persona es inocente hasta que su culpabilidad sea demostrada” 4.
+11. Las garantías procesales reconocidas en favor de las personas en prisión
+preventiva y, en general, de quienes estén sujetos a medidas cautelares personales
+han sido establecidas en la Convención Americana y desarrolladas por la
+jurisprudencia de esta Corte para todas las personas que se encuentren en esa
+situación. Dichas garantías operan aún para aquellos sindicados de haber cometido
+los hechos que más repudio causan a la comunidad y que con su actuar han vulnerado
+más gravemente el derecho internacional de los derechos humanos. El respeto de
+tales garantías no propicia ni tampoco implica impunidad por los hechos cuya
+participación se atribuye a una persona privada de libertad, precisamente porque la
+referida medida cautelar no puede ni debe ser entendida como una pena.
+12. Sin duda, la prisión preventiva es la medida cautelar más gravosa que
+contemplan los ordenamientos jurídicos y, durante décadas, este Tribunal ha
+desarrollado un nutrido conjunto de estándares que fijan sus características, límites
+
+4
+Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de
+2019. Serie C No. 391, párr. 101.
+
+3
+y objetivos. De entre todos ellos hay uno que resulta central: la prisión preventiva
+tiene una naturaleza cautelar y no puede constituirse en una pena anticipada 5.
+13. Dicho de otro modo, es conceptualmente errado situar la discusión acerca de
+la imposición, sustitución o cesación de la prisión preventiva en el ámbito de la
+punición, pues ello equivaldría a desnaturalizar el fin de este tipo de medida.
+14. Por cierto, todas las reflexiones que se hacen en este voto en materia de
+prisión preventiva dicen relación con el exclusivo objeto de subrayar el carácter
+cautelar y no punitivo dicha medida y de ningún modo aplican ni pueden extenderse
+a la situación de las personas privadas de libertad que se encuentran condenadas en
+virtud de una sentencia firme por graves violaciones a los derechos humanos. Ello
+precisamente porque en ese último caso la privación de libertad es la forma que
+reviste el cumplimiento de la pena impuesta a tales personas, en retribución por su
+participación en hechos gravísimos que ofenden y repugnan no solo a las víctimas y
+a sus familiares, sino a la comunidad en su conjunto.
+15. En la resolución sobre Supervisión de Sentencia el Pleno de la Corte
+precisamente dispuso que el Estado debía “ejercer la debida diligencia […] para
+asegurar el objeto del proceso penal sobre la responsabilidad por la desaparición
+forzada de Marco Antonio Molina Theissen y otros delitos graves”. Esta obligación de
+celeridad resulta imperiosa y acuciante a la luz de la naturaleza del caso, la excesiva
+dilación del proceso y el inconmensurable sufrimiento de las víctimas, quienes han
+visto truncadas sus aspiraciones de justicia durante las casi dos décadas que
+continúan esperando una sentencia que establezca la responsabilidad de los autores
+de estos hechos. Este caso no puede ni debe permanecer en la impunidad.
+16. En la especie, la medida provisional solicitada consistía en que la Corte
+ordenara al Estado que “se abstenga de adoptar medidas destinadas a garantizar la
+impunidad de las personas condenadas en este caso”, en relación con la sentencia
+de amparo emitida por la Corte de Constitucionalidad de Guatemala (en adelante,
+CC) que requería a la Sala Primera de la Corte de Apelaciones del Ramo Penal de
+Procesos de Mayor Riesgo y de Extinción de Dominio (en adelante, Sala de
+Apelaciones) pronunciarse sobre la sustitución de la prisión preventiva de dichas
+personas.
+17. La Corte decidió no pronunciarse respecto de la solicitud de medidas
+provisionales formulada y por tanto no ordenó las mismas, lo que ratifica los
+estándares que este Tribunal ha establecido en materia de prisión preventiva desde
+el Caso Suárez Rosero vs. Ecuador, esto es, desde 1997 en adelante.
+
+B. Breve referencia a los estándares de la Corte en materia de prisión
+preventiva
+
+18. En la solicitud de medidas provisionales se plantearon algunas preocupaciones
+que es conveniente identificar y analizar a la luz de los principios y estándares que
+ha desarrollado la Corte en relación con tales tópicos.
+19. Sin embargo, antes de ello resulta conveniente recordar que en el principio de
+presunción de inocencia “subyace el propósito de las garantías judiciales, al afirmar
+la idea de que una persona es inocente hasta que su culpabilidad sea demostrada” 6.
+Desde una perspectiva de filosofía político – penal, las garantías penales deben
+examinarse en compañía del conjunto subsidiario de garantías procesales, que se
+
+5
+Caso Suárez Rosero Vs. Ecuador. Fondo. Sentencia de 12 de noviembre de 1997. Serie C No. 35,
+párr. 77, y Caso Bissoon y otro Vs. Trinidad y Tobago. Fondo y Reparaciones. Sentencia de 14 de
+noviembre de 2022. Serie C No. 472, párr. 37.
+6
+Caso Suárez Rosero Vs. Ecuador. Fondo. Sentencia de 12 de noviembre de 1997. Serie C No. 35,
+párr. 77, y Caso Ricardo Canese Vs. Paraguay. Fondo, Reparaciones y Costas. Sentencia de 31 de agosto
+de 2004. Serie C No. 111, párr. 153.
+
+4
+expresan en una serie de principios que responden las preguntas de cómo y cuándo
+juzgar. Entre esos principios se encuentra la presunción de inocencia, la separación
+entre acusación y juzgamiento, y los derechos del acusado en la defensa. Para
+Ferrajoli, las garantías procesales son las que se relacionan con la formación del
+juicio, es decir con la recolección de pruebas, el desarrollo de la defensa y la
+formación de la convicción judicial 7. Si bien el principio de presunción de inocencia
+deriva de forma clara de la familia de las garantías procesales, Ferrajoli recuerda que
+este principio ha sido objeto de ataque concéntrico desde finales del siglo XIX “en
+sintonía con la involución autoritaria de la cultura penalista (…)” 8.
+20. Sin duda, la medida cautelar personal que se encuentra en mayor grado de
+tensión con el referido principio es la de prisión preventiva. Desde la perspectiva del
+rol que ésta juega en el proceso penal, Maier apunta a la entidad o gravedad de la
+misma, señalando que se trata de la injerencia más grave en la libertad personal “(…)
+y al mismo tiempo, la más evidente contradicción con el principio de inocencia que
+ampara al imputado” 9.
+21. Ahora bien, más allá de las críticas que se han formulado a la prisión
+preventiva, la doctrina se ha dedicado mayoritariamente a cercar sus contornos para
+delimitarla a fines específicos del proceso. Para Ferrajoli, la prisión preventiva “acabó
+siendo justificada por todo el pensamiento liberal clásico” 10. Para este autor, dicha
+medida cautelar asume el carácter de un medio de prevención ante los sospechosos
+o, peor aún, una ejecución anticipada de la pena, y se transforma desde una función
+procesal a una verdadera medida de policía 11.
+22. Pues bien, volviendo a nuestra idea matriz, es indudable que el principio de
+inocencia constituye la columna vertebral de las garantías procesales que se
+aseguran a las personas enfrentadas a un proceso penal y además de ser una regla
+probatoria constituye una regla de trato que debe observarse desde el primer acto
+del procedimiento hasta la terminación del mismo. Solo la sentencia condenatoria
+firme pone fin a la referida presunción. En este caso concreto, conviene tener en
+cuenta que conforme al artículo 14 de la Constitución Política de la República de
+Guatemala “[t]oda persona es inocente, mientras no se le haya declarado
+responsable judicialmente, en sentencia debidamente ejecutoriada”.
+23. En suma, para efectos ilustrativos, a continuación, se hará una sucinta
+relación de los estándares pertinentes, relacionándolos -en lo que corresponda- con
+el presente caso.
+
+B.1 La libertad durante el proceso es la regla general, la prisión
+preventiva la excepción
+
+24. Una de las consideraciones planteadas en la solicitud de medidas provisionales
+fue que en este caso había habido “constantes intentos de lograr la liberación de los
+responsables de los graves hechos a los que se refiere este caso”, y que dicha
+liberación implicaría un desacato a lo ordenado por la Corte en 2004. Asimismo, se
+señaló que la circunstancia de que permanezcan en el Hospital Militar hace que
+“cuent[e]n con las condiciones adecuadas para que sea atendida cualquier afectación
+de salud que presenten y desde ningún punto de vista, se hace necesaria su liberación
+para la garantía de sus derechos”.
+
+7
+Cfr. FERRAJOLI, Derecho y Razón, Teoría del Garantismo Penal, Trotta (2011: 539).
+8
+Cfr. FERRAJOLI, Derecho y Razón, Teoría del Garantismo Penal, Trotta (2011: 550).
+9
+Cfr. MAIER, Derecho Procesal Penal, Tomo III, Ad-Hoc (2016: 412).
+10
+Cfr. FERRAJOLI, Derecho y Razón, Teoría del Garantismo Penal, Trotta (2011: 553).
+11
+Cfr. FERRAJOLI, Derecho y Razón, Teoría del Garantismo Penal, Trotta (2011: 554).
+
+5
+25. Al respecto, en primer lugar, es necesario recordar que en virtud de la
+presunción de inocencia sólo es posible considerar a una persona responsable de un
+hecho en la medida en que se ha dictado una sentencia firme en su contra.
+26. Seguidamente, cabe tener en cuenta que la existencia de solicitudes
+destinadas a modificar la vigencia de una medida de prisión preventiva forma parte
+del derecho de toda persona cuya responsabilidad penal se investiga y que se
+encuentra privada de libertad, a obtener dicha libertad mientras se desarrolla el
+proceso. La circunstancia de que la privación de libertad se materialice en un recinto
+hospitalario no troca su naturaleza. Afirmar que por el hecho de que una persona
+esté presa en un hospital no es necesaria su liberación (o que tal posibilidad no deba
+analizarse), supondría sostener que la privación de libertad es la regla y no la
+excepción.
+27. Por otra parte, es apropiado tener presente que lo ordenado al Estado en la
+sentencia dictada por este Tribunal en 2004 fue, en lo pertinente, que éste “debe
+investigar efectivamente los hechos del presente caso, con el fin de identificar, juzgar
+y sancionar a los autores materiales e intelectuales de la desaparición forzada de
+Marco Antonio Molina Theissen y el resultado de este proceso debe ser públicamente
+divulgado […]” 12.
+28. En este sentido es claro que lo instruido por la Corte fue investigar, juzgar y
+sancionar a los responsables de los hechos del caso, no emitiendo -por resultar ajeno
+a las competencias de este Tribunal- ninguna orden sobre el tipo de medidas
+cautelares que debería imponérseles durante el proceso. Evidentemente, como lo ha
+expresado la Corte en reiteradas oportunidades, “son las autoridades nacionales las
+encargadas de valorar la pertinencia del mantenimiento de las medidas cautelares
+que emiten conforme a su propio ordenamiento” 13.
+29. En cuanto a la posible aplicación de medidas alternativas a la privación de
+libertad, se señaló en la Solicitud de Medidas Provisionales que el otorgamiento de
+alguna medida alternativa de libertad “no tendría otro fin que garantizar su
+impunidad”. Lo anterior revela una concepción que haría equivalentes u homólogas
+la prisión preventiva y la pena privativa de libertad. Ello en el sentido de entender
+que el estar sujeto a una medida cautelar distinta a la prisión preventiva, configuraría
+la materialización de una forma de impunidad por los delitos objeto del proceso.
+30. Si bien la prisión preventiva pertenece a la familia de las medidas cautelares
+personales, cabe recordar que no es la única herramienta disponible. A partir del
+impacto que tiene la prisión preventiva en relación a la presunción de inocencia y al
+derecho a un juicio previo a la aplicación de una pena, así como del parecido que
+
+12
+Caso Molina Theissen Vs. Guatemala. Reparaciones y Costas. Sentencia de 3 de julio de 2004.
+Serie C No. 108, párr. 82 y punto resolutivo tercero.
+13
+Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 107; Caso Yvon
+Neptune Vs. Haití. Fondo, Reparaciones y Costas. Sentencia de 6 de mayo de 2008. Serie C No. 180, párr.
+108; Caso Bayarri Vs. Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 30 de
+octubre de 2008. Serie C No. 187, párr. 74; Caso J. Vs. Perú. Excepción Preliminar, Fondo, Reparaciones
+y Costas. Sentencia de 27 de noviembre de 2013. Serie C No. 275, párr. 163; Caso Norín Catrimán y otros
+(Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs. Chile. Fondo, Reparaciones y Costas.
+Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 311; Caso Argüelles y otros Vs. Argentina.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20 de noviembre de 2014. Serie C
+No. 288, párr. 122; Caso Mujeres Víctimas de Tortura Sexual en Atenco Vs. México. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre de 2018. Serie C No. 371, párr. 255; Caso
+Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de 2019. Serie C
+No. 391, párr. 111; Caso Montesinos Mejía Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 27 de enero de 2020. Serie C No. 398, párr. 116; Caso Carranza Alarcón Vs. Ecuador.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 3 de febrero de 2020. Serie C No.
+399, párr. 83; Caso Villarroel Merino y otros Vs. Ecuador. Excepciones preliminares, Fondo, Reparaciones
+y Costas. Sentencia de 24 de agosto de 2021. Serie C No. 430, párr. 92, y Caso Tzompaxtle Tecpile y
+otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de noviembre de
+2022. Serie C No. 470, párr. 114.
+
+6
+esta medida guarda, en sus efectos privativos de la libertad, con la pena misma, es
+que su aplicación debe quedar reservada a los casos en que sus objetivos no sean
+posibles de obtener mediante otra medida cautelar personal.
+31. Esto implica que la prisión preventiva es flexible en su aplicación y revocación,
+pues puede quedar sin lugar o sustituirse por otra medida personal cuando han
+desaparecido los fundamentos que la motivaron. Como afirma Bovino, la aplicación
+de la medida en razón de riesgo de un peligro concreto implica que ese peligro no
+puede ser neutralizado a través de medidas cautelares menos graves 14.
+32. En síntesis, la prisión preventiva es esencialmente revocable cuando no
+subsisten los requisitos en que se sustenta o los motivos que la hayan justificado 15.
+Como comentan Horvitz y López, esto es consecuencia del principio de
+instrumentalidad que rige las medidas cautelares, en virtud del cual estas sólo
+permanecen en tanto subsisten las consideraciones que les dieron base 16. De eso
+deriva, además, la posibilidad de sustituir dinámicamente la prisión por otras
+medidas.
+33. Sobre lo anterior, corresponde reiterar que el carácter excepcional de la
+prisión preventiva ha sido subrayado por este Tribunal en múltiples oportunidades.
+Así, por ejemplo, en el Caso Herrera Espinoza y otros Vs. Ecuador la Corte recordó
+“el principio de la libertad del procesado mientras se resuelve sobre su
+responsabilidad penal” 17.
+34. Conforme a la jurisprudencia de este Tribunal, la prisión preventiva es la
+medida más severa que se puede aplicar al imputado de un delito, motivo por el cual
+su aplicación “debe tener un carácter excepcional, en virtud de que se encuentra
+limitada por los principios de legalidad, presunción de inocencia, necesidad y
+proporcionalidad, indispensables en una sociedad democrática” 18.
+35. En conjunto con lo señalado precedentemente, en el Asunto Milagro Sala
+respecto de Argentina, a propósito de una solicitud de medidas provisionales, la Corte
+manifestó lo siguiente:
+“[…] que debe prevalecer el principio de la libertad del procesado mientras se
+resuelve sobre su responsabilidad penal, por lo cual la regla debe ser la libertad
+del procesado no su internamiento. La privación preventiva de la libertad es una
+medida excepcional que sólo debe otorgarse en la medida en que sea necesaria
+para el cumplimiento de fines procesales. Los Estados están en la obligación de
+
+14
+Cfr. BOVINO, Problemas del Derecho Procesal Penal Contemporáneo, Editores del Puerto (1998:
+139).
+15
+Cfr. HORVITZ Y LOPEZ, Derecho Procesal Penal Chileno, Editorial Jurídica de Chile (2002:417).
+16
+Cfr. HORVITZ Y LOPEZ, Derecho Procesal Penal Chileno, Editorial Jurídica de Chile (2002:423).
+17
+Caso Herrera Espinoza y otros Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 1 de septiembre de 2016. Serie C No. 316, párr. 143.
+18
+Caso Acosta Calderón Vs. Ecuador. Fondo, Reparaciones y Costas. Sentencia de 24 de junio de
+2005. Serie C No. 129, párr. 74. En el mismo sentido: Caso Palamara Iribarne Vs. Chile. Fondo,
+Reparaciones y Costas. Sentencia de 22 de noviembre de 2005. Serie C No. 135, párr. 197; Caso López
+Álvarez Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 1 de febrero de 2006. Serie C No. 141,
+párr. 67; Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 93; Caso Usón
+Ramírez Vs. Venezuela. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 20 de
+noviembre de 2009. Serie C No. 207, párr. 144; Caso Herrera Espinoza y otros Vs. Ecuador. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 1 de septiembre de 2016. Serie C No. 316, párr.
+143; Caso Villarroel Merino y otros Vs. Ecuador. Excepciones preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 24 de agosto de 2021. Serie C No. 430, párrs. 89 y 90; Caso Cortez Espinoza Vs. Ecuador.
+Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 18 de octubre de 2022. Serie C
+No. 468, párr. 135; Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párrs. 104 y 105, y Caso
+García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+de 25 de enero de 2023. Serie C No. 482, párrs. 157 y 158.
+
+7
+ sustituir las medidas privativas de libertad por medidas alternativas, tales como
+el arresto domiciliario, tobilleras, medidas de presentación o cualquier otra que
+permita la legislación interna, siempre que sea necesaria y proporcional para la
+consecución de los fines procesales” 19.
+
+B.2 La prisión preventiva es una medida cautelar y no una punitiva
+
+36. La Corte ha analizado la potencial violación del artículo 7.5 de la Convención
+Americana (en adelante CADH), teniendo en cuenta lo establecido en el artículo 8.2
+de la misma, que consagra la presunción de inocencia 20. Esta relación es esencial, ya
+que se debe comenzar desde la base de la presunción de inocencia del individuo
+acusado y de su derecho a la libertad personal para comprender la implicación del
+artículo 7.5 de la CADH 21 . Así, esta disposición no solo protege contra prisiones
+preventivas prolongadas, sino que también incluye la evaluación de la justificación
+de la privación de libertad en sí misma.
+37. En consecuencia, la Corte ha sido enfática en señalar que la prisión preventiva
+es excepcional y debe tener carácter cautelar, nunca punitivo o anticipativo de una
+condena 22. En otras palabras, lo anterior significa que tiene por objetivo conjurar
+peligros procesales y no imponer un castigo anticipado a la persona respecto de quien
+se decreta. Como señaló este Tribunal en el Caso Romero Feris Vs. Argentina, “las
+medidas privativas de la libertad en el marco de procedimientos penales son
+convencionales, siempre que tengan un propósito cautelar, es decir que sean un
+medio para la neutralización de riesgos procesales, en particular, la norma se refiere
+a la finalidad relacionada con la comparecencia al proceso” 23.
+38. En esta línea la doctrina ha señalado que los efectos limitantes a la libertad
+personal deben distinguirse de la pena. Las medidas cautelares no pueden constituir
+una anticipación de la pena, pues ello afectaría el derecho al juicio previo y la
+presunción de inocencia 24. Esto implica que las medidas cautelares personales no
+pueden destinarse al cumplimiento de finalidades retributivas o preventivas, que
+
+19
+Asunto Milagro Sala respecto de Argentina. Solicitud de Medidas Provisionales. Resolución de la
+Corte Interamericana de Derechos Humanos de 23 de noviembre de 2017, párr. 31.
+20
+Caso Usón Ramírez Vs. Venezuela. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 20 de noviembre de 2009. Serie C No. 207, párr. 144.
+21
+Caso Suárez Rosero Vs. Ecuador. Fondo. Sentencia de 12 de noviembre de 1997. Serie C No. 35,
+párr. 77.
+22
+Caso Suárez Rosero Vs. Ecuador. Fondo. Sentencia de 12 de noviembre de 1997. Serie C No. 35,
+párr. 77; Caso Tibi Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 7
+de septiembre de 2004. Serie C No. 114, párr. 180; Caso Acosta Calderón Vs. Ecuador. Fondo,
+Reparaciones y Costas. Sentencia de 24 de junio de 2005. Serie C No. 129, párr. 111; Caso López Álvarez
+Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 1 de febrero de 2006. Serie C No. 141, párr.
+69; Caso Usón Ramírez Vs. Venezuela. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de
+20 de noviembre de 2009. Serie C No. 207, párr. 144; Caso J. Vs. Perú. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 27 de noviembre de 2013. Serie C No. 275, párr. 162; Caso Norín
+Catrimán y otros (Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs. Chile. Fondo,
+Reparaciones y Costas. Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 311; Caso Mujeres
+Víctimas de Tortura Sexual en Atenco Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 28 de noviembre de 2018. Serie C No. 371, párrs. 254 y 255; Caso Villarroel Merino y otros
+Vs. Ecuador. Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021.
+Serie C No. 430, párrs. 89 y 93; Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párrs. 104 y 113, y Caso
+García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+de 25 de enero de 2023. Serie C No. 482, párrs. 157 y 168.
+23
+Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de
+2019. Serie C No. 391, párr. 100. En el mismo sentido: Caso Hernández Vs. Argentina. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2019. Serie C No. 395, párr.
+108, y Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr. 107.
+24
+Cfr. HORVITZ Y LOPEZ, Derecho Procesal Penal Chileno, Editorial Jurídica de Chile (2002:346).
+
+8
+suelen asociarse a la pena. Los fines a que esta clase de medidas sirven son, para
+Horvitz y López, el correcto establecimiento de la verdad y la actuación de la ley
+penal 25. Ambos objetivos se encontrarán en riesgo únicamente en caso de que el
+imputado se ausente de los actos del procedimiento o bien destruya u oculte pruebas.
+
+B.3 Fines legítimos de la prisión preventiva
+
+39. En línea con el subapartado anterior, la jurisprudencia de la Corte ha
+restringido a dos los fines legítimos para la imposición de la prisión preventiva a una
+persona: a) el aseguramiento de que no impedirá el desarrollo eficiente de las
+investigaciones, y b) que no eludirá la acción de la justicia 26 . Ambos fines son
+establecidos en virtud de su coherencia con el principio de proporcionalidad 27.
+40. En este sentido Bovino ha señalado que se trata de una coerción justificada
+en fines específicos, y que es por ende distinta de la coerción sancionatoria de la
+pena 28. En todo caso, destaca este autor que las tendencias actuales son incluso más
+restrictivas, y consideran como finalidad legítima de la prisión preventiva un único
+supuesto de peligro procesal, cual es la posible fuga del imputado que impide su
+comparecencia en juicio 29. Conforme a esa mirada, el riesgo de que el imputado
+entorpezca la investigación podría ser abordado mediante otras medidas distintas a
+la privación de libertad.
+41. Adicionalmente, se debe tener en cuenta que ninguno de estos peligros
+procesales se presume, “sino que debe realizarse la verificación de los mismos en
+
+25
+Cfr. HORVITZ Y LOPEZ, Derecho Procesal Penal Chileno, Editorial Jurídica de Chile (2002:346).
+26
+Caso Suárez Rosero Vs. Ecuador. Fondo. Sentencia de 12 de noviembre de 1997. Serie C No. 35,
+párr. 77; Caso Palamara Iribarne Vs. Chile. Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre
+de 2005. Serie C No. 135, párr. 198; Caso Tibi Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones
+y Costas. Sentencia de 7 de septiembre de 2004. Serie C No. 114, párr. 180; Caso Acosta Calderón Vs.
+Ecuador. Fondo, Reparaciones y Costas. Sentencia de 24 de junio de 2005. Serie C No. 129, párr. 111;
+Caso López Álvarez Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 1 de febrero de 2006. Serie
+C No. 141, párr. 69; Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 93; Caso Bayarri
+Vs. Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 30 de octubre de 2008.
+Serie C No. 187, párr. 74; Caso Barreto Leiva Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de
+17 de noviembre de 2009. Serie C No. 206, párr. 111; Caso Usón Ramírez Vs. Venezuela. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 20 de noviembre de 2009. Serie C No. 207, párr.
+144; Caso J. Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 27 de noviembre
+de 2013. Serie C No. 275, párr. 159; Caso Argüelles y otros Vs. Argentina. Excepciones Preliminares,
+Fondo, Reparaciones y Costas. Sentencia de 20 de noviembre de 2014. Serie C No. 288, párr. 120; Caso
+Wong Ho Wing Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 30 de junio
+de 2015. Serie C No. 297, párr. 250; Caso Rosadio Villavicencio Vs. Perú. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 14 de octubre de 2019. Serie C No. 388, párr. 201; Caso Romero
+Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de 2019. Serie C No. 391,
+párr. 99; Caso Jenkins Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+de 26 de noviembre de 2019. Serie C No. 397, párr. 76; Caso Montesinos Mejía Vs. Ecuador. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de enero de 2020. Serie C No. 398, párr.
+109; Caso Carranza Alarcón Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 3 de febrero de 2020. Serie C No. 399, párr. 75; Caso Villarroel Merino y otros Vs. Ecuador.
+Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021. Serie C No.
+430, párr. 88; Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y
+Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr. 106, y Caso García Rodríguez y otro
+Vs. México. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de enero de 2023.
+Serie C No. 482, párr. 159.
+27
+Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 93, y Caso Barreto
+Leiva Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 17 de noviembre de 2009. Serie C No.
+206, párrs. 121 y 122.
+28
+Cfr. BOVINO, Problemas del Derecho Procesal Penal Contemporáneo, Editores del Puerto (1998:
+137).
+29
+Cfr. BOVINO, Problemas del Derecho Procesal Penal Contemporáneo, Editores del Puerto (1998:
+142).
+
+9
+cada caso, fundado en circunstancias objetivas y ciertas del caso concreto” 30. Así, la
+Corte ha indicado que la exigencia de dichos fines encuentra fundamento en los
+artículos 7.3, 7.5 y 8.2 de la Convención 31.
+42. En idéntico sentido, Bovino señala que la existencia del peligro procesal no se
+presume, pues ello significaría que la exigencia quede vacía de contenido. De ahí que
+el tribunal de control deba atender a las circunstancias objetivas del caso concreto
+que deben fundarse racionalmente y ser sometidas a control 32.
+
+B.4 Idoneidad, necesidad y estricta proporcionalidad
+
+43. Considerando los bienes jurídicos especialmente relevantes que están en
+juego a la hora de analizar la figura de la prisión preventiva, la Corte ha establecido
+la importancia de recurrir a una ponderación racional al restringir el derecho a la
+libertad personal. De esta manera, ha indicado que, para que la prisión preventiva
+no sea arbitraria, además de cumplir con los presupuestos materiales, ha de ser
+idónea, necesaria y estrictamente proporcional.
+44. En cuanto a la idoneidad, la Corte ha señalado que las medidas que se adopten
+han de ser idóneas para alcanzar el fin que se persiga 33. Por su parte, respecto al
+
+30
+Cfr. Caso Barreto Leiva Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 17 de
+noviembre de 2009. Serie C No. 206, párr. 115; Caso J. Vs. Perú. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 27 de noviembre de 2013. Serie C No. 275, párr. 159; Caso Norín
+Catrimán y otros (Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs. Chile. Fondo,
+Reparaciones y Costas. Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 312; Caso Wong Ho
+Wing Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 30 de junio de 2015.
+Serie C No. 297, párr. 250; Caso Amrhein y otros Vs. Costa Rica. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 25 de abril de 2018. Serie C No. 354, párr. 357; Caso Mujeres
+Víctimas de Tortura Sexual en Atenco Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 28 de noviembre de 2018. Serie C No. 371, párr. 251; Caso Romero Feris Vs. Argentina.
+Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de 2019. Serie C No. 391, párr. 99; Caso
+Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de 2019. Serie C
+No. 391, párr. 99; Caso Hernández Vs. Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 22 de noviembre de 2019. Serie C No. 395, párr. 108; Caso Villarroel Merino y otros Vs.
+Ecuador. Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021.
+Serie C No. 430, párr. 88; Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo,
+Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr. 106, y Caso García
+Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de
+enero de 2023. Serie C No. 482, párr. 159.
+31
+Caso García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 25 de enero de 2023. Serie C No. 482, párr. 159.
+32
+Cfr. BOVINO, Problemas del Derecho Procesal Penal Contemporáneo, Editores del Puerto (1998:
+145).
+33
+Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 93; Caso Argüelles
+y otros Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20 de
+noviembre de 2014. Serie C No. 288, párr. 120; Caso Mujeres Víctimas de Tortura Sexual en Atenco Vs.
+México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre de 2018.
+Serie C No. 371, párr. 251; Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia
+de 15 de octubre de 2019. Serie C No. 391, párr. 98; Caso Hernández Vs. Argentina. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2019. Serie C No. 395, párr. 107; Caso
+Jenkins Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 26 de
+noviembre de 2019. Serie C No. 397, párr. 76; Caso Montesinos Mejía Vs. Ecuador. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de enero de 2020. Serie C No. 398, párr.
+111; Caso Carranza Alarcón Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 3 de febrero de 2020. Serie C No. 399, párr. 75; Caso Villarroel Merino y otros Vs. Ecuador.
+Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021. Serie C No.
+430, párr. 90; Caso González y otros Vs. Venezuela. Fondo y Reparaciones. Sentencia de 20 de septiembre
+de 2021. Serie C No. 436, párr. 85; Caso Cortez Espinoza Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 18 de octubre de 2022. Serie C No. 468, párr. 135; Caso Tzompaxtle
+Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de
+noviembre de 2022. Serie C No. 470, párr. 105, y Caso García Rodríguez y otro Vs. México. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de enero de 2023. Serie C No. 482, párr.
+158.
+
+10
+criterio de necesidad, se ha destacado que aquello implica “que sean absolutamente
+indispensables para conseguir el fin deseado y que no exista una medida menos
+gravosa respecto al derecho intervenido entre todas aquellas que cuentan con la
+misma idoneidad para alcanzar el objetivo propuesto” 34. Esta forma de interpretación
+va en línea con lo señalado precedentemente, esto es, que la libertad durante el
+proceso es la regla general y la prisión preventiva la excepción.
+45. Con respecto a la proporcionalidad de las medidas cautelares privativas de la
+libertad, la Corte ha indicado que aquello implica que “el sacrificio inherente a la
+restricción del derecho a la libertad no resulte exagerado o desmedido frente a las
+ventajas que se obtienen mediante tal restricción y el cumplimiento de la finalidad
+perseguida” 35 . En consecuencia, cuando estemos ante una medida que no logre
+cumplir con cada uno de estos requisitos, ello se traducirá en una violación del
+artículo 7 de la Convención debido a su carácter evidentemente arbitrario.
+
+B.5 La gravedad del delito no es por sí misma justificación suficiente
+de la prisión preventiva
+
+46. La Corte ha señalado que ni las características personales del supuesto autor
+ni la gravedad del delito que se le imputa son circunstancias suficientes para la
+
+34
+Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 93; Caso Argüelles
+y otros Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20 de
+noviembre de 2014. Serie C No. 288, párr. 120; Caso Mujeres Víctimas de Tortura Sexual en Atenco Vs.
+México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre de 2018.
+Serie C No. 371, párr. 251; Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia
+de 15 de octubre de 2019. Serie C No. 391, párr. 98; Caso Hernández Vs. Argentina. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2019. Serie C No. 395, párr. 107; Caso
+Jenkins Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 26 de
+noviembre de 2019. Serie C No. 397, párr. 76; Caso Montesinos Mejía Vs. Ecuador. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de enero de 2020. Serie C No. 398, párr.
+111; Caso Carranza Alarcón Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 3 de febrero de 2020. Serie C No. 399, párr. 75; Caso Villarroel Merino y otros Vs. Ecuador.
+Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021. Serie C No.
+430, párr. 90; Caso González y otros Vs. Venezuela. Fondo y Reparaciones. Sentencia de 20 de septiembre
+de 2021. Serie C No. 436, párr. 85; Caso Cortez Espinoza Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 18 de octubre de 2022. Serie C No. 468, párr. 135; Caso Tzompaxtle
+Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de
+noviembre de 2022. Serie C No. 470, párr. 105, y Caso García Rodríguez y otro Vs. México. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de enero de 2023. Serie C No. 482, párr.
+158.
+35
+Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 93; Caso Argüelles
+y otros Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20 de
+noviembre de 2014. Serie C No. 288, párr. 120; Caso Mujeres Víctimas de Tortura Sexual en Atenco Vs.
+México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre de 2018.
+Serie C No. 371, párr. 251; Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia
+de 15 de octubre de 2019. Serie C No. 391, párr. 98; Caso Hernández Vs. Argentina. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 22 de noviembre de 2019. Serie C No. 395, párr. 107; Caso
+Jenkins Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 26 de
+noviembre de 2019. Serie C No. 397, párr. 76; Caso Montesinos Mejía Vs. Ecuador. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de enero de 2020. Serie C No. 398, párr.
+111; Caso Carranza Alarcón Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 3 de febrero de 2020. Serie C No. 399, párr. 75; Caso Villarroel Merino y otros Vs. Ecuador.
+Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021. Serie C No.
+430, párr. 90; Caso González y otros Vs. Venezuela. Fondo y Reparaciones. Sentencia de 20 de septiembre
+de 2021. Serie C No. 436, párr. 85; Caso Cortez Espinoza Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 18 de octubre de 2022. Serie C No. 468, párr. 135; Caso Tzompaxtle
+Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de
+noviembre de 2022. Serie C No. 470, párr. 105, y Caso García Rodríguez y otro Vs. México. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 25 de enero de 2023. Serie C No. 482, párr.
+158.
+
+11
+imposición de la prisión preventiva 36. El atender única y exclusivamente a la gravedad
+del delito desnaturaliza su finalidad eminentemente procesal y la convierte en una
+pena anticipada 37. Así pues, esto se ha visto reforzado por lo señalado por la Corte:
+“El articulo 8.2 por su parte, contiene el derecho a la presunción de inocencia,
+según el cual una persona es inocente hasta que su culpabilidad sea demostrada.
+De esta garantía se desprende que los elementos que acreditan la existencia de
+los fines legítimos tampoco se presumen, sino que el juez debe fundar su decisión
+en circunstancias objetivas y ciertas del caso concreto, que corresponde acreditar
+al titular de la persecución penal y no al acusado, quien además debe tener la
+posibilidad de ejercer el derecho de contradicción y estar debidamente asistido
+por un abogado. Asimismo, la Corte ha sostenido que la gravedad del delito que
+se le imputa no es, por sí misma, justificación suficiente de la prisión
+preventiva” 38.
+
+En línea con lo anterior, la Corte ha indicado que, para determinar o no la procedencia
+de la prisión preventiva, el peligro de fuga no es susceptible de ser medido en
+consideración a “la gravedad de la posible pena a imponer”, sino que han de tenerse
+en cuenta “otros factores relevantes que puedan confirmar la existencia de [tal]
+peligro de fuga” 39. Adicionalmente, la Corte también ha señalado que “el peligro de
+que el acusado obstaculice la conducción adecuada de los procedimientos no se puede
+inferir in abstracto, [sino que] tiene que estar respaldado por evidencia objetiva” 40.
+
+B.6 Debe ser objeto de revisión periódica
+
+47. La Corte ha indicado que la prisión preventiva debe ser sometida a revisión
+periódica 41. En tal sentido, cabe tener en cuenta que la Corte ha resaltado que “en
+
+36
+Caso López Álvarez Vs. Honduras. Fondo, Reparaciones y Costas. Sentencia de 1 de febrero de
+2006. Serie C No. 141, párr. 69; Caso Bayarri Vs. Argentina. Excepción Preliminar, Fondo, Reparaciones
+y Costas. Sentencia de 30 de octubre de 2008. Serie C No. 187, párr. 74; Caso J. Vs. Perú. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 27 de noviembre de 2013. Serie C No. 275, párr.
+159; Caso Norín Catrimán y otros (Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs.
+Chile. Fondo, Reparaciones y Costas. Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 312; Caso
+Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de 2019. Serie C
+No. 391, párr. 101; Caso Villarroel Merino y otros Vs. Ecuador. Excepciones preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 24 de agosto de 2021. Serie C No. 430, párr. 91; Caso Cortez
+Espinoza Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 18 de
+octubre de 2022. Serie C No. 468, párr. 135, y Caso Tzompaxtle Tecpile y otros Vs. México. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr.
+108.
+37
+Caso J. Vs. Perú. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 27 de
+noviembre de 2013. Serie C No. 275, párr. 162.
+38
+Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas.
+Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr. 108. En el mismo sentido, Caso Bayarri Vs.
+Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 30 de octubre de 2008. Serie
+C No. 187, párrs. 74 y 110.
+39
+Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de
+2019. Serie C No. 391, párr. 105, y Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr. 109.
+40
+Caso Romero Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de
+2019. Serie C No. 391, párr. 105, y Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar,
+Fondo, Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr. 109.
+41
+Caso Norín Catrimán y otros (Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs.
+Chile. Fondo, Reparaciones y Costas. Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 311; Caso
+Argüelles y otros Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia de 20
+de noviembre de 2014. Serie C No. 288, párr. 121; Caso Mujeres Víctimas de Tortura Sexual en Atenco
+Vs. México. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 28 de noviembre de 2018.
+Serie C No. 371, párr. 255; Caso Rosadio Villavicencio Vs. Perú. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 14 de octubre de 2019. Serie C No. 388, párr. 210; Caso Romero
+Feris Vs. Argentina. Fondo, Reparaciones y Costas. Sentencia de 15 de octubre de 2019. Serie C No. 391,
+párr. 111; Caso Jenkins Vs. Argentina. Excepciones Preliminares, Fondo, Reparaciones y Costas. Sentencia
+
+12
+los casos de personas detenidas los jueces no tienen que esperar hasta el momento
+de dictar sentencia absolutoria para que los detenidos recuperen su libertad, sino que
+deben valorar periódicamente que las causas y fines que justificaron la privación de
+libertad se mantienen” 42. En otras palabras, las autoridades judiciales deben evaluar
+“si la finalidad, necesidad y proporcionalidad de la medida se mantienen, y si el plazo
+de la privación a la libertad ha sobrepasado los límites que imponen la ley y, en su
+caso, la razón de dicha extensión” 43. Como consecuencia de ello, en caso de que en
+algún momento se considere que la prisión preventiva no cumple con los requisitos
+y finalidades correspondientes, se deberá ordenar la liberación del imputado, sin que
+tal decisión afecte la continuación del procedimiento respectivo 44.
+
+B.7 Deber de tramitar con celeridad aquellos procesos penales en los
+cuales el imputado se encuentre privado de su libertad
+
+48. Asimismo, la Corte ha indicado que el artículo 7.5 de la CADH, el cual garantiza
+el derecho de toda persona detenida en prisión preventiva a ser juzgada dentro de
+un plazo razonable o ser puesta en libertad, sin perjuicio de que continúe el proceso
+“impone, a su vez, una obligación judicial de tramitar con mayor diligencia y prontitud
+aquellos procesos penales en los cuales el imputado se encuentre privado de su
+libertad” 45.
+
+III. Acerca de la vigencia de la orden de 24 de marzo de 2023
+
+49. Para entender cabalmente este asunto, primero es preciso consignar
+cronológicamente las actuaciones y resoluciones dictadas en el presente caso durante
+el curso de este año. Luego de ello, se formularán algunas consideraciones relativas
+a la vigencia de la orden de no innovar expedida por este Tribunal.
+
+A. Hechos
+
+50. El 6 de marzo la CC acogió un amparo presentado por las personas
+condenadas en primera instancia 46 por los hechos examinados por la Corte
+Interamericana en el Caso Molina Theissen vs. Guatemala, requiriendo a la Sala de
+Apelaciones pronunciarse sobre la solicitud de sustitución de la prisión preventiva
+planteada por los recurrentes y ordenando que “en el caso concreto se realice [el]
+
+de 26 de noviembre de 2019. Serie C No. 397, párr. 83; Caso Montesinos Mejía Vs. Ecuador. Excepciones
+Preliminares, Fondo, Reparaciones y Costas. Sentencia de 27 de enero de 2020. Serie C No. 398, párr.
+116; Caso Carranza Alarcón Vs. Ecuador. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 3 de febrero de 2020. Serie C No. 399, párr. 83; Caso Villarroel Merino y otros Vs. Ecuador.
+Excepciones preliminares, Fondo, Reparaciones y Costas. Sentencia de 24 de agosto de 2021. Serie C No.
+430, párr. 92; Caso González y otros Vs. Venezuela. Fondo y Reparaciones. Sentencia de 20 de septiembre
+de 2021. Serie C No. 436, párrs. 99 y 114; Caso Tzompaxtle Tecpile y otros Vs. México. Excepción
+Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párr.
+114, y Caso García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 25 de enero de 2023. Serie C No. 482, párr. 184.
+42
+Caso Chaparro Álvarez y Lapo Íñiguez Vs. Ecuador. Excepciones Preliminares, Fondo,
+Reparaciones y Costas. Sentencia de 21 de noviembre de 2007. Serie C No. 170, párr. 117. En el mismo
+sentido, Caso García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 25 de enero de 2023. Serie C No. 482, párr. 184.
+43
+Caso García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 25 de enero de 2023. Serie C No. 482, párr. 184.
+44
+Caso García Rodríguez y otro Vs. México. Excepciones Preliminares, Fondo, Reparaciones y
+Costas. Sentencia de 25 de enero de 2023. Serie C No. 482, párr. 184.
+45
+Caso Caso Bayarri Vs. Argentina. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia
+de 30 de octubre de 2008. Serie C No. 187, párr. 70.
+46
+FLGM (84 años), MACC (81 años) y MBLG (89 años).
+
+13
+control convencional 47 , es decir, la aplicación de los tratados y convenios
+internacionales en materia de derechos humanos, de los que Guatemala forma
+parte”. En este sentido, dicho tribunal señaló que “la aplicación de los tratados y
+convenios internacionales en materia de derechos humanos […] poseen preminencia
+sobre el derecho interno” 48.
+51. Tres días después, las representantes de las víctimas presentaron una
+solicitud de medidas provisionales a fin de que la Corte ordenara al Estado de
+Guatemala abstenerse de “adoptar medidas destinadas a garantizar la impunidad de
+las personas condenadas en este caso”.
+52. El 24 de marzo la Corte Interamericana ordenó al Estado de Guatemala
+abstenerse “de ejecutar la referida decisión de la Corte de Constitucionalidad de
+Guatemala hasta tanto este Tribunal se pronuncie sobre la solicitud de medidas
+provisionales en el 157º Periodo Ordinario de Sesiones [en adelante, POS] por
+realizarse del 17 al 29 de abril de 2023” 49.
+53. Mediante carta de 19 de abril, al trasmitir una comunicación del Estado, la
+Secretaría de la Corte, siguiendo instrucciones del Pleno del Tribunal, informó que se
+otorgaban plazos de 2 y 3 semanas a la representación de las víctimas y a la Comisión
+para que presentaran sus observaciones al referido informe estatal “de forma tal que
+el Tribunal pueda pronunciarse sobre la solicitud de medidas provisionales en su
+158[º POS]” (el cual se extendió desde el 15 al 26 de mayo).
+54. En cumplimiento de la orden emanada de la Corte, el 20 de abril la Sala de
+Apelaciones decidió abstenerse de ejecutar la decisión de amparo de la CC indicando
+que “[…] la Corte Interamericana de Derechos Humanos está realizando una
+ordenanza al Estado de Guatemala, que en el presente caso nosotros como un órgano
+jurisdiccional, somos quienes estamos en este momento representando al Estado de
+Guatemala, ya que impartimos justicia de conformidad con la Constitución […] y las
+demás leyes. Y es a nosotros entonces en el presente caso a quien nos compete
+acatar la resolución emitida por la Corte Interamericana de Derechos Humanos en la
+que […] se ordena al Estado de Guatemala que se abstenga de ejecutar la referida
+decisión de la Corte de Constitucionalidad de Guatemala, hasta tanto este Tribunal
+
+47
+Tal como lo ha señalado la Corte, el artículo 2 de la Convención Americana sobre Derechos
+Humanos “obliga a los Estados Partes a adoptar, con arreglo a sus procedimientos constitucionales y a las
+disposiciones de la Convención [Americana], las medidas legislativas o de otro carácter que fueren
+necesarias para hacer efectivos los derechos y libertades protegidos por la Convención. Dicho deber implica
+la adopción de medidas en dos vertientes. Por una parte, la supresión de las normas y prácticas de
+cualquier naturaleza que entrañen violación a las garantías previstas en la Convención, ya sea porque
+desconozcan esos derechos o libertades o porque su ejercicio se ve obstaculizado. Por otra, la expedición
+de normas y el desarrollo de prácticas conducentes a la efectiva observancia de dichas garantías”. Al
+referirse a las obligaciones que derivan del artículo 2 de la Convención, la Corte ha reiterado que "cuando
+un Estado ha ratificado un tratado internacional como la Convención Americana, todos sus órganos,
+incluidos sus jueces, están sometidos a aquél, lo cual les obliga a velar por que los efectos de las
+disposiciones de la Convención no se vean mermados por la aplicación de normas contrarias a su objeto
+y fin, por lo que - en el marco de sus respectivas competencias y de las regulaciones procesales
+correspondientes- las magistraturas y órganos vinculados a la administración de justicia en todos los
+niveles están en la obligación de ejercer ex officio un control de convencionalidad entre las normas internas
+y la Convención Americana, y en esta tarea, deben tener en cuenta no solamente el tratado, sino también
+la interpretación que del mismo ha hecho la Corte Interamericana, intérprete última de la Convención
+Americana". Caso Tzompaxtle Tecpile y otros Vs. México. Excepción Preliminar, Fondo, Reparaciones y
+Costas. Sentencia de 7 de noviembre de 2022. Serie C No. 470, párrs. 116, 218 y 219.
+48
+La referida resolución indica que -al resolver sobre la solicitud de arraigo domiciliario-, la Sala de
+Apelaciones debió considerar lo establecido por el artículo 51 de la Constitución Política en cuanto a la
+protección de la salud de los ancianos, la Ley de Protección para las Personas de la Tercera Edad, el
+Protocolo de San Salvador, las Reglas Mínimas de las Naciones Unidas sobre las Medidas no Privativas de
+la Libertad y lo resuelto por la Corte en los casos Poblete Vilches y otros Vs. Chile, Comunidad indígena
+Yakye Axa Vs. Paraguay, Tibi Vs. Ecuador y Chinchilla Sandoval y otros Vs. Guatemala.
+49
+Caso Molina Theissen Vs. Guatemala. Solicitud de Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 24 de marzo de 2023, Considerando 8 y punto resolutivo
+primero.
+
+14
+se pronuncie sobre la solicitud de medidas provisionales en el 157º POS, por
+realizarse del 17 al 29 de abril de 2023”.
+55. El 24 de abril la abogada de los tres condenados presentó un recurso de
+amparo ante la Corte Suprema de Justicia, Cámara de Amparo y Antejuicio (en
+adelante, Corte Suprema) instando por la ejecución de la resolución de la Corte de
+Constitucionalidad. Dicha solicitud fue apoyada por la Fiscalía, mediante escrito de 4
+de mayo de 2023 en la cual comparece a efectos de solicitar asistencia para la
+ejecución de lo resuelto en amparo.
+56. Con fecha 6 de junio la Corte Suprema ordenó a la Sala de Apelaciones emitir
+una nueva resolución de conformidad a lo decidido por la CC.
+57. El 9 de junio, es decir, después de vencido el plazo fijado por la Corte para la
+vigencia de la orden de no innovar (26 de mayo, último día del 158º POS), la Sala
+de Apelaciones otorgó la medida cautelar de arraigo domiciliario.
+
+B. Consideraciones
+
+58. Expuestos los hechos del caso, cabe analizar los argumentos por los que la
+mayoría de la Corte entiende que Guatemala desacató la orden de no innovar emitida
+por este Tribunal. Asimismo, corresponde mostrar cómo ha procedido la Corte en
+materia de fijación de plazos, tratándose de esta clase de órdenes.
+59. La idea central de este acápite es que sólo puede haber desacato en los
+términos del artículo 65 de la CADH y 30 del Estatuto de la Corte, respecto de una
+resolución de este Tribunal que se encuentre actualmente vigente.
+
+B.1 Supuesto desacato por parte de la Corte Suprema y de la Sala
+de Apelaciones
+
+60. El primer fundamento esgrimido por la mayoría de la Corte para sostener el
+incumplimiento del Estado radicaría en la conducta de las autoridades judiciales. Se
+comienza reprochando a la Corte Suprema haber acogido la solicitud de ejecución de
+la sentencia de amparo dictada por la CC, ordenando a la Sala de Apelaciones “emitir
+nueva resolución de conformidad con lo considerado y decidido en la sentencia
+emitida por la Corte de Constitucionalidad […] bajo los apercibimientos establecidos
+en el fallo relacionados y las responsabilidades que prevé la Ley de Amparo,
+Exhibición Personal y de Constitucionalidad”.
+61. En seguida se objeta a la Sala de Apelaciones haber resuelto la sustitución de
+la prisión preventiva de tres de los condenados en primera instancia por arraigo
+domiciliario, no obstante existir una orden de la Corte Interamericana de abstenerse
+de dar cumplimiento a la sentencia de la CC (que precisamente disponía la revisión
+de las cautelares impuestas). 50
+62. Sin embargo, tal desacato no se configuró pues, al momento en que la Sala
+de Apelaciones sustituyó la medida cautelar de prisión preventiva por la de arraigo
+domiciliario, la orden de no innovar no se encontraba vigente.
+63. En efecto, con base en la exposición de los hechos expuestos al inicio, es
+posible constatar que este Tribunal ordenó al Estado abstenerse de innovar en
+relación con las medidas cautelares vigentes respecto de las personas condenadas
+en primera instancia hasta el 157º POS (que concluía el 29 de abril). Posteriormente,
+antes del término del período de sesiones, concretamente el 19 de abril, la Corte
+prorrogó el término de vigencia de la orden de no innovar, señalando que otorgaba
+
+50
+La resolución se refiere a tres de los cuatro condenados en primera instancia. Posteriormente, en
+respuesta a un pedido de información que el Presidente de la Corte formuló al Estado, este informó que
+solo se ejecutó el cambio de medida respecto de uno de ellos, porque los otros dos se encontraban en
+prisión preventiva en razón de otros procesos.
+
+15
+plazos a la representación de las víctimas y a la Comisión para presentar sus
+observaciones respecto de un informe estatal, a fin de que el Tribunal pudiera
+pronunciarse sobre la solicitud de medidas provisionales en su 158º POS (que
+terminaba el 26 de mayo).
+64. Antes de la finalización del referido 158º POS no hubo ulteriores prórrogas del
+requerimiento de no innovar formulado al Estado, por lo que dicha orden dejó de
+estar vigente. Tampoco se dictó una nueva orden de no innovar en forma posterior
+al vencimiento de dicho plazo. Cabe tener presente que la Corte abordó la solicitud
+en septiembre, es decir, más de 5 meses después de que ordenara al Estado
+abstenerse de modificar la situación cautelar de las personas condenadas en primera
+instancia.
+65. Resulta evidente que la Corte no estableció una medida de duración indefinida,
+sino que fijó un lapso durante el cual el Estado debía abstenerse de ejecutar la
+sentencia de la CC de 6 de marzo de 2023, plazo que fue prorrogado el 19 de abril.
+En síntesis, estableció un período de tiempo, transcurrido el cual la orden expiraba.
+En otros términos, al aludir a sucesivos períodos de sesiones –el 157º y luego el
+158º- la Corte fijó un plazo extintivo durante el cual el Estado debía suspender la
+decisión del asunto. En consecuencia, cumplido el plazo, la orden dejaba de estar
+vigente, con lo que el Estado podía reanudar su actividad.
+66. En cuanto a lo anterior, es relevante reiterar que la Corte no estableció la
+orden de no innovar en términos abiertos, esto es, con plazo indefinido, ni tampoco
+amplió el plazo más allá del 158º POS.
+67. Así las cosas, no habiendo una orden de no innovar vigente al haber expirado
+el término otorgado por la Corte, resulta lógico suponer que las autoridades internas
+estaban en la obligación de dar cumplimiento a la orden de la CC de 6 de marzo.
+Como se dijo antes, dicha resolución ordenaba a la Sala de Apelaciones pronunciarse
+sobre la solicitud de sustitución de la prisión preventiva de los recurrentes. Lo anterior
+responde también a obligaciones asumidas por los Estados, contenidas en la CADH,
+y en particular el artículo 25.2.c referido al derecho a la protección judicial, el cual
+dispone que “[l]os Estados Parte se comprometen […] a garantizar el cumplimiento,
+por las autoridades competentes, de toda decisión en que se haya estimado
+procedente el recurso”.
+68. En otros términos, de conformidad con lo dispuesto en dicho instrumento, las
+autoridades internas debían ejecutar la orden de la CC para no incurrir en infracción
+de sus obligaciones constitucionales y compromisos internacionales. Al respecto,
+cabe recordar que la Corte ha señalado en cuanto al derecho a la protección judicial
+contenido en el artículo 25.2.c., que este derecho refleja el compromiso de los
+Estados de garantizar el cumplimiento, por las autoridades competentes, de toda
+decisión en que se haya estimado procedente un recurso que ampare a las personas
+contra actos que violen sus derechos fundamentales. Por tanto, la efectividad de las
+sentencias y de las providencias judiciales depende de su ejecución debido a que una
+sentencia con carácter de cosa juzgada otorga certeza sobre el derecho o
+controversia discutida en el caso concreto y, por ende, tiene como uno de sus efectos
+la obligatoriedad o necesidad de cumplimiento. Lo contrario, supone la negación
+misma del derecho involucrado 51.
+69. Al respecto, es necesario tener presente que la sentencia de la referida CC
+ordenaba la revisión de la prisión preventiva de los recurrentes, medida cautelar que
+como lo ha expresado la Corte, debe ser aplicada en carácter de última ratio y ser
+objeto de revisión periódica. En tal sentido, este Tribunal ha sido enfático en señalar
+
+51
+Caso Acevedo Jaramillo y otros Vs. Perú. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 7 de febrero de 2006. Serie C No. 144, párrs. 216 y 220., y Caso Comunidad Garífuna de
+Punta Piedra y sus miembros Vs. Honduras. Excepciones Preliminares, Fondo, Reparaciones y Costas.
+Sentencia de 8 de octubre de 2015. Serie C No. 304, párrs. 244 y 245.
+
+16
+que los estándares que deben regir la prisión preventiva se caracterizan por su
+excepcionalidad, el carácter temporal limitado, la estricta necesidad y
+proporcionalidad 52. Asimismo, ha indicado que los fines que busque alcanzar deben
+ser propios de su naturaleza cautelar (fines de aseguramiento procesal de acuerdo a
+las necesidades que se justifiquen en el proceso concreto) y no puede constituirse
+como una pena anticipada que contravenga el principio de presunción de inocencia
+que protege al imputado 53.
+70. Por último, en relación con la actuación de las autoridades judiciales, la
+mayoría de la Corte cree ver en la referencia que la Corte Suprema hizo en su
+resolución a que la solicitud de medidas provisionales planteadas a la Corte
+Interamericana “aún se encuentra en trámite”, un indicio de que la orden de no
+innovar se entendía vigente para el Estado. Sin embargo, por el contrario, la
+referencia que hace la Corte Suprema es prístina en cuanto a que la petición de
+medidas provisionales estaba “en trámite”, es decir, no había existido
+pronunciamiento a su respecto aún. Tal mención no puede interpretarse como una
+afirmación respecto a que el plazo de la orden de no innovar se encontrase vigente,
+pues, de hecho, había expirado el último día del 158º POS, según se ha explicado.
+
+B.2 Supuesto desacato por parte de la Fiscalía
+
+71. Un segundo argumento de la mayoría de la Corte para sustentar que existió
+desacato por parte del Estado es que con fecha 4 de mayo de 2023 – es decir antes
+del 26 de mayo, último día del 158º del POS- la Fiscalía interpuso un recurso en
+contra de la Sala de Apelaciones que no había dado cumplimiento a la sentencia de
+la CC. En su escrito solicitó “se ordene a la Sala denunciada en dicho amparo, cumpla
+en forma debida con lo ordenado en dicha sentencia [de 6 de marzo de 2023], bajo
+los apercibimientos de ley, debiéndose tomar las medidas necesarias para tal
+ejecución; y de no cumplirse éstas, se certifique lo conducente al orden penal”.
+72. Tal referencia da cuenta de la normatividad que habría sido invocada por los
+fiscales y que, prima facie, podría ser eventualmente considerada como coactiva para
+los operadores de justicia. Ello ameritaría un examen profundo y detallado sobre el
+particular, que no es del caso realizar acá sin todos los elementos de juicio
+pertinentes y, además, porque esta cuestión no ha sido traída a la consideración de
+esta Corte 54. Sin embargo, el hecho de que el ente persecutor haya deducido un
+recurso no configura un supuesto de desacato de la orden de este Tribunal. Como se
+dijo antes, la Corte Interamericana había ordenado al Estado no ejecutar la sentencia
+de la CC, la que a su vez disponía pronunciarse sobre la sustitución de la prisión
+preventiva que afectaba a los condenados en primera instancia. Pues bien, con
+relación a este punto, corresponde recordar que la única autoridad que puede
+decretar, sustituir o dejar sin efecto las medidas cautelares respecto de una persona
+es un tribunal, no un fiscal. En términos generales, los fiscales pueden solicitar la
+aplicación, modificación o la cesación de las medidas cautelares al tribunal, pero
+carecen de la potestad para decidir sobre dicha materia.
+
+B.3 Clases de plazos que ha empleado la Corte tratándose de órdenes
+de no innovar
+
+73. Como se ha expresado, lo que debió analizarse a efectos de evaluar un
+eventual desacato es la actuación de la Sala de Apelaciones. Dicho tribunal sustituyó
+
+52
+Caso Norín Catrimán y otros (Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs.
+Chile. Fondo, Reparaciones y Costas. Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 361.
+53
+Caso Norín Catrimán y otros (Dirigentes, Miembros y Activista del Pueblo Indígena Mapuche) Vs.
+Chile. Fondo, Reparaciones y Costas. Sentencia de 29 de mayo de 2014. Serie C No. 279, párr. 361.
+54
+Sin perjuicio, por cierto, de lo ordenado al Estado en el punto resolutivo 5 de la Resolución objeto
+del presente voto, de 4 de septiembre de 2023.
+
+17
+la prisión preventiva por arraigo domiciliario, con posterioridad a la expiración de
+la orden de no innovar expedida por este Tribunal, por lo tanto, mal pudo existir un
+desacato respecto de una orden que ya no se encontraba vigente.
+74. Esta forma de interpretar los plazos se encuentra en armonía con la
+jurisprudencia constante de la Corte en este ámbito. En efecto, si se examina con
+cuidado cuál ha sido el proceder de este Tribunal respecto al establecimiento de
+plazos en materia de órdenes de no innovar, es posible identificar la utilización de
+distintas fórmulas.
+75. Ha habido casos en que la Corte ha indicado específicamente la duración
+de la orden de no innovar. Así por ejemplo, en el Caso Barrios Altos y Caso La
+Cantuta Vs. Perú, ante la solicitud de medidas provisionales, la Corte requirió al
+Estado del Perú́ que, para garantizar el derecho de acceso a la justicia de las víctimas
+de los referidos casos, se abstuviese de ejecutar la orden del Tribunal Constitucional
+del Perú́ de disponer la libertad del condenado por sentencia firme, Alberto Fujimori
+Fujimori, hasta tanto este Tribunal internacional pueda decidir sobre la solicitud de
+medidas provisionales en el 147º Período Ordinario de Sesiones 55. Durante dicho
+período de sesiones, con fecha 7 de abril de 2022, la Corte efectivamente se
+pronunció sobre la medida solicitada 56.
+76. Igual cosa aconteció en el Caso Masacres de El Mozote y lugares aledaños Vs.
+El Salvador, en que el Presidente de la Corte requirió al Estado suspender
+inmediatamente el trámite legislativo del proyecto de “Ley Especial de Justicia
+Transicional y Restaurativa para la Reconciliación Nacional” que se encontraba en la
+Comisión Política de la Asamblea Legislativa, “hasta que el pleno de la Corte
+Interamericana conozca y se pronuncie sobre esta solicitud de medidas provisionales
+durante su próximo periodo de sesiones” 57. En este caso la Corte se pronunció al
+respecto el 3 de septiembre de 2019 durante el 62º Período Extraordinario de
+Sesiones, que fue precisamente el período siguiente al de la fecha de dicha orden de
+no innovar 58.
+77. En otros eventos la Corte ha fijado un plazo específico de duración de la
+medida y lo ha ido renovando sucesivamente, antes de la expiración de este.
+Ejemplo de ello es lo acaecido en el Caso Wong Ho Wing vs. Perú en que el Presidente
+de la Corte ordenó al Estado abstenerse de extraditar al Sr. Wong mientras la solicitud
+de medidas provisionales no fuese resuelta por el pleno de la Corte en el 87º POS,
+prorrogando la Corte dicho plazo en diez oportunidades entre mayo de 2010 y enero
+de 2014 59 . Finalmente, la Corte dejó abierta la medida, requiriendo al Estado
+posponer la extradición del señor Wong, hasta tanto la Corte resuelva sobre el
+cumplimiento de una parte de la sentencia según se puede apreciar en el siguiente
+cuadro:
+
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en los Considerandos 4 a
+Resolución del Presidente de la 7, se abstenga de extraditar al señor
+Wong Ho Wing mientras esta solicitud de
+
+55
+Caso Barrios Altos y Caso La Cantuta Vs. Perú. Solicitud de Medidas Provisionales. Resolución de
+la Corte Interamericana de Derechos Humanos de 30 de marzo de 2022, punto resolutivo primero.
+56
+Caso Barrios Altos y Caso La Cantuta Vs. Perú. Solicitud de Medidas Provisionales y Supervisión
+de Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 7 de abril
+de 2022.
+57
+Caso Masacres de El Mozote y lugares aledaños Vs. El Salvador. Medidas Urgentes y Supervisión
+de Cumplimiento de Sentencia. Resolución del Presidente de la Corte Interamericana de Derechos
+Humanos de 28 de mayo de 2019, punto resolutivo primero.
+
+59
+Mediando un levantamiento temporal de la medida entre octubre de 2011 y junio de 2012.
+
+18
+Corte Interamericana de Derechos medidas provisionales no sea resuelta por
+Humanos de 24 de marzo del 2010. el pleno de la Corte Interamericana de
+Derechos Humanos”.
+
+“Ordenar que el presente asunto sea
+conocido por el pleno de la Corte
+Interamericana de Derechos Humanos
+durante su LXXXVII Período Ordinario de
+Sesiones, que se celebrará en la sede del
+Tribunal del 17 al 28 de mayo de 2010”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución
+Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 17 de diciembre de
+Humanos de 28 de mayo de 2010. 2010, de manera de permitir a la Comisión
+Interamericana de Derechos Humanos que
+examine y se pronuncie sobre la petición
+P-366-09 interpuesta ante dicho órgano el
+27 de marzo de 2009”.
+Asunto Wong Ho Wing respecto “Convocar a la Comisión Interamericana
+Perú. Medidas Provisionales. de Derechos Humanos, a la República del
+Resolución de la Corte Perú́ y al representante legal del
+Interamericana de Derechos beneficiario, a una audiencia pública que
+Humanos de 26 de noviembre del se celebrará en la sede de la Corte
+2010. Interamericana de Derechos Humanos
+durante el próximo Período Ordinario de
+Sesiones, el cual tendrá́ lugar del 21 de
+febrero al 5 de marzo de 2011, con el
+propósito de recibir los alegatos de las
+partes sobre la solicitud de prórroga de las
+medidas provisionales […]”.
+
+“Mantener la vigencia de las presentes
+medidas provisionales hasta el 31 de
+marzo de 2011, con el fin de permitir la
+realización de la audiencia pública
+solicitada por el Estado”.
+
+“Requerir al Estado que, de conformidad
+con lo dispuesto en la presente Resolución
+se abstenga de extraditar al señor
+Wong Ho Wing hasta el 31 de marzo de
+2011, de conformidad con los términos
+que la resolución de 28 de mayo de 2010”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución,
+Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 15 de julio de
+Humanos de 4 de marzo de 2011. 2011”.
+
+“Requerir al Estado que remita a la Corte
+Interamericana de Derechos Humanos, a
+más tardar el 14 de abril de 2011, el
+informe y la documentación indicada en el
+Considerando 17 de la presente
+Resolución”.
+
+19
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución,
+Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 15 de diciembre de
+Humanos de 1 de julio de 2011. 2011”.
+Caso Wong Ho Wing respecto de “Levantar las medidas provisionales
+Perú. Medidas Provisionales. ordenadas por la Corte Interamericana de
+Resolución de la Corte Derechos Humanos el 28 de mayo de
+Interamericana de Derechos 2010, ratificadas posteriormente, con el fin
+Humanos de 10 de octubre de de proteger la vida e integridad personal
+2011. del señor Wong Ho Wing”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que remita la
+Perú. Medidas Provisionales. información solicitada por la Corte
+Resolución de la Corte Interamericana de Derechos Humanos […],
+Interamericana de Derechos a más tardar, el 25 de mayo de 2012”.
+Humanos de 27 de abril de 2012.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución
+Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 14 de diciembre de
+Humanos de 26 de junio de 2012. 2012, de manera de permitir que la
+Comisión Interamericana de Derechos
+Humanos examine y se pronuncie sobre el
+caso No. 12.794”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución
+Resolución del Presidente en se abstenga de extraditar al señor
+ejercicio de la Corte Interamericana Wong Ho Wing hasta el 1 de marzo de
+de Derechos Humanos de 6 de 2013, de manera de permitir que la
+diciembre de 2012. Comisión Interamericana de Derechos
+Humanos examine y se pronuncie sobre el
+caso No. 12.794”.
+
+“Disponer que el presente asunto sea
+conocido por el pleno de la Corte
+Interamericana de Derechos Humanos
+durante su 98° Período Ordinario de
+Sesiones, que se celebrará en la sede del
+Tribunal del 4 al 16 de febrero de 2013”.
+
+“Requerir al Estado y a la Comisión
+Interamericana de Derechos Humanos que
+presenten a la Corte Interamericana de
+Derechos Humanos la información
+requerida en el Considerando 11 de la
+presente Resolución a más tardar el 15 de
+enero de 2013”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución
+Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 1 de junio de 2013,
+Humanos de 13 de febrero de de manera de permitir que la Comisión
+2013. Interamericana de Derechos Humanos
+examine y se pronuncie sobre el caso No.
+12.794”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución
+
+20
+ Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 30 de agosto de
+Humanos de 22 de mayo de 2013. 2013, de manera de permitir que la
+Comisión Interamericana de Derechos
+Humanos examine y se pronuncie sobre el
+caso No. 12.794”.
+Asunto Wong Ho Wing respecto de “Requerir al Estado que, de conformidad
+Perú. Medidas Provisionales. con lo dispuesto en la presente Resolución
+Resolución de la Corte se abstenga de extraditar al señor
+Interamericana de Derechos Wong Ho Wing hasta el 31 de marzo de
+Humanos de 22 de agosto de 2013. 2014”.
+Caso Wong Ho Wing Vs. Perú. “Requerir al Estado que, de conformidad
+Medidas Provisionales. Resolución con lo dispuesto en la presente Resolución,
+de la Corte Interamericana de se abstenga de extraditar al señor
+Derechos Humanos de 29 de enero Wong Ho Wing hasta que la Corte resuelva
+de 2014. el presente caso de manera definitiva en el
+marco de su jurisdicción contenciosa”.
+
+“Requerir al Estado que mantenga
+informado al Tribunal sobre la situación de
+privación de libertad del señor Wong Ho
+Wing, para lo cual deberá́ presentar a la
+Corte Interamericana de Derechos
+Humanos un informe a más tardar el 2 de
+junio de 2014”.
+Caso Wong Ho Wing Vs. República “Desestimar la solicitud de ampliación de
+de Perú. Medidas Provisionales. medidas provisionales presentada por el
+Resolución de la Corte representante del señor Wong Ho Wing”.
+Interamericana de Derechos
+Humanos de 31 de marzo de 2014. “Reiterar al Estado que, de conformidad
+con lo dispuesto en la Resolución de 29 de
+enero de 2014, se abstenga de
+extraditar al señor Wong Ho Wing hasta
+que la Corte resuelva el presente caso de
+manera definitiva en el marco de su
+jurisdicción contenciosa”.
+Caso Wong Ho Wing Vs. Perú. “Requerir al Estado que posponga la
+Solicitud de Medidas Provisionales. ejecución de la extradición del señor
+Resolución del Presidente de la Wong Ho Wing a la República Popular
+Corte Interamericana de Derechos China, hasta tanto la Corte resuelva sobre
+Humanos de 28 de mayo de el cumplimiento de lo dispuesto en el
+2016. 60 punto resolutivo 11 de la Sentencia, en los
+términos indicados en las consideraciones
+de esta resolución”.
+
+“Reiterar al Estado que, en el marco del
+proceso de extradición del señor Wong Ho
+Wing, deberá́ brindar las garantías
+sustantivas y procesales identificadas en
+los párrafos 204 y 205 de la Sentencia
+frente a la decisión adoptada por el Poder
+Ejecutivo, de conformidad con lo
+
+60
+Cabe hacer presente que entre esta resolución y la anterior, se emitió la Sentencia el 30 de junio de
+2015, en cuyo punto resolutivo 12 se dispuso lo siguiente: Las medidas provisionales ordenadas en el
+presente caso quedan sin efecto, en la medida en que quedan reemplazadas por las medidas de reparación
+que se ordenan en la presente Sentencia a partir de la fecha de notificación de la misma, de conformidad
+con lo establecido en el párrafo 303.
+
+21
+ estipulado en el artículo 68.1 de la
+Convención Americana sobre Derechos
+Humanos”.
+
+“Solicitar al Estado que, a más tardar el 3
+de junio de 2016, informe a la Corte sobre
+las medidas adoptadas para cumplir con el
+punto resolutivo 11 de la Sentencia, y
+presente sus observaciones a los escritos
+del representante de la víctima de 26 y 27
+de mayo de 2016”.
+
+78. Resulta claro en este precedente que la Corte fue otorgando sucesivamente
+plazos determinados para prorrogar la vigencia de la orden de no innovar,
+entendiendo en todo momento que, si no ampliaba el plazo, el Estado podría haber
+ejecutado legítimamente la extradición. Fue únicamente cuando decidió dejar abierto
+el plazo que la Corte dejó de prorrogarlo y sólo a partir de ese momento se entendió
+que la orden de no innovar se suspendía indefinidamente. En el caso que nos ocupa
+en este voto, la Corte únicamente amplió el plazo en una oportunidad, y no emitió
+ninguna decisión que dejara abierto el término como sí lo hizo en el caso Wong Ho
+Wing, por lo que no es posible concluir que la orden de no innovar hubiese estado
+vigente.
+79. Finalmente, hay casos en que la Corte ha decidido expresamente no fijar de
+antemano la duración de la medida. Así por ejemplo procedió en el Asunto James
+y otros respecto de Trinidad y Tobago, pues en tal oportunidad ordenó al Estado
+tomar todas las medidas necesarias para preservar la vida e integridad personal de
+los solicitantes condenados a muerte, a fin de no obstaculizar la tramitación de sus
+casos ante el sistema interamericano 61. Dicha medida provisional fue ampliada en
+cinco oportunidades, incluyendo a nuevas personas 62. Finalmente, solicitó al Estado
+tomar las medidas necesarias para proteger la vida y la integridad física de siete
+personas por un periodo adicional de seis meses, como mínimo, luego de lo cual
+evaluaría si levantar o no tales medidas 63.
+80. Igual cosa aconteció en el Caso Raxcacó Reyes y otros Vs. Guatemala en el
+cual la Corte requirió al Estado que adoptara, sin dilación, las medidas necesarias
+para proteger la vida de Ronald Raxcacó y otras tres personas, a fin de no
+obstaculizar el trámite de sus casos ante el sistema interamericano de protección de
+derechos humanos 64 . Posteriormente, al emitirse sentencia, dichas medidas
+quedaron reemplazadas por lo dispuesto en la sentencia de fondo 65.
+
+61
+Asunto James y otros respecto Trinidad y Tobago. Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 14 de junio de 1998, punto resolutivo primero.
+62
+Asunto James y otros respecto Trinidad y Tobago. Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 29 de agosto de 1998; Asunto James y otros respecto Trinidad
+y Tobago. Medidas Provisionales. Resolución de la Corte Interamericana de Derechos Humanos de 25 de
+mayo de 1999; Asunto James y otros respecto Trinidad y Tobago. Medidas Provisionales. Resolución de la
+Corte Interamericana de Derechos Humanos de 27 de mayo de 1999; Asunto James y otros respecto
+Trinidad y Tobago. Medidas Provisionales. Resolución de la Corte Interamericana de Derechos Humanos
+de 25 de septiembre de 1999, y Asunto James y otros respecto Trinidad y Tobago. Medidas Provisionales.
+Resolución de la Corte Interamericana de Derechos Humanos de 26 de noviembre de 2001.
+63
+Asunto James y otros respecto de Trinidad y Tobago. Medidas Provisionales. Resolución de la
+Corte Interamericana de Derechos Humanos de 3 de abril de 2009, punto resolutivo segundo.
+64
+Caso Raxcacó Reyes y otros respecto Guatemala. Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 30 de agosto de 2004, punto resolutivo primero.
+65
+Caso Raxcacó Reyes Vs. Guatemala. Fondo, Reparaciones y Costas. Sentencia de 15 de
+septiembre de 2005. Serie C No. 133, punto resolutivo decimoquinto.
+
+22
+81. También en el Caso Fermín Ramírez vs. Guatemala, la Corte ordenó al Estado
+abstenerse de proceder a la ejecución del Sr. Ramírez adoptando sin dilación “las
+medidas necesarias para proteger la vida e integridad personal del señor Fermín
+Ramírez, con el fin de no obstaculizar el trámite de su caso ante el sistema
+interamericano de protección de los derechos humanos” 66.
+82. En consecuencia, cabe afirmar que cada vez que la Corte ha estimado del caso
+decretar una orden de no innovar en forma indefinida, así lo ha hecho, no fijando un
+plazo específico. Por el contrario, cuando ha querido establecer un plazo así lo ha
+señalado, valiéndose de expresiones como “hasta tanto”, “hasta que” y se ha
+ocupado de renovar el plazo antes de la expiración del mismo.
+83. Por ende, al haberse producido la sustitución de la medida cautelar con
+posterioridad a la expiración del plazo fijado por la Corte, la actuación del Estado no
+configura un acto de desacato respecto de su resolución.
+
+IV. Sobre la declaración de incumplimiento y/o desacato
+
+84. El artículo 65 de la CADH 67 tiene una posición única dentro del sistema
+interamericano de protección de los derechos humanos. A diferencia de los artículos
+46 del Convenio Europeo de Derechos Humanos 68 respecto del Tribunal Europeo de
+Derechos Humanos y del artículo 94 de la Carta de las Naciones Unidas 69 en relación
+con la Corte Internacional de Justicia, esta disposición no establece de manera formal
+un proceso de supervisión de las sentencias emitidas por la Corte 70 . Solamente
+establece una modalidad de "diálogo" entre la Corte y la Asamblea General de la OEA,
+que es la receptora de los informes anuales que emite este Tribunal, y en caso de
+que un Estado no cumpla con sus sentencias, también de las posibles
+recomendaciones 71.
+
+66
+Caso Fermín Ramírez respecto Guatemala. Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 12 de marzo de 2005, punto resolutivo segundo.
+67
+Artículo 65. La Corte someterá a la consideración de la Asamblea General de la Organización en
+cada período ordinario de sesiones un informe sobre su labor en el año anterior. De manera especial y con
+las recomendaciones pertinentes, señalará los casos en que un Estado no haya dado cumplimiento a sus
+fallos.
+68
+Artículo 46. Fuerza obligatoria y ejecución de las sentencias. 1. Las Altas Partes Contratantes se
+comprometen a acatar las sentencias definitivas del Tribunal en los litigios en que sean partes. 2. La
+sentencia definitiva del Tribunal se transmitirá́ al Comité́ de Ministros, que velará por su ejecución. 3.
+Cuando el Comité́ de Ministros considere que la supervisión de la ejecución de una sentencia definitiva
+resulta obstaculizada por un problema de interpretación de dicha sentencia, podrá́ dirigirse al Tribunal con
+objeto de que este se pronuncie sobre dicho problema de interpretación. La decisión de dirigirse al Tribunal
+se tomará por mayoría de dos tercios de los votos de los representantes que tengan derecho a formar
+parte del Comité́. 4. Si el Comité́ considera que una Alta Parte Contratante se niega a acatar una sentencia
+definitiva sobre un asunto en que es parte, podrá́, tras notificarlo formalmente a esa Parte y por decisión
+adoptada por mayoría de dos tercios de los votos de los representantes que tengan derecho a formar parte
+del Comité́, plantear al Tribunal la cuestión de si esa Parte ha incumplido su obligación en virtud del párrafo
+1. 5. Si el Tribunal concluye que se ha producido una violación del párrafo 1, remitirá́ el asunto al Comité́
+de Ministros para que examine las medidas que sea preciso adoptar. En caso de que el Tribunal concluya
+que no se ha producido violación alguna del párrafo 1, reenviará el asunto al Comité́ de Ministros, que
+pondrá́ fin a su examen del asunto.
+69
+Artículo 94. 1. Cada Miembro de las Naciones Unidas compromete a cumplir la decisión de la
+Corte Internacional de Justicia en todo litigio en que sea parte. 2. Si una de las partes en un litigio dejare
+de cumplir las obligaciones que le imponga un fallo de la Corte, la otra parte podrá recurrir al Consejo de
+Seguridad, el cual podrá, si lo cree necesario, hacer recomendaciones o dictar medidas con el objeto de
+que se lleve a efecto la ejecución del fallo.
+70
+HENNEBEL Y TIGROUDJA: The American Convention on Human Rights: A Commentary. Oxford
+University Press, (2022:1369).
+71
+HENNEBEL Y TIGROUDJA: The American Convention on Human Rights: A Commentary. Oxford
+University Press, (2022:1370).
+
+23
+85. A partir del referido artículo 65 la Corte ha establecido la base de su
+jurisdicción para supervisar el cumplimiento de sus sentencias 72. Es por ello que,
+periódicamente, en el marco del procedimiento de supervisión de sentencias, la Corte
+evalúa si sus decisiones han sido cumplidas. En el caso de estimar que una orden judicial
+no ha sido obedecida, puede declarar que la misma ha sido desacatada y,
+eventualmente, comunicar tal circunstancia a la Asamblea General de la OEA.
+86. Evidentemente, el acatamiento de las sentencias y resoluciones que emita la
+Corte es una manifestación de la buena fe con que los Estados cumplen sus obligaciones
+internacionales. Por esa razón la declaración de que ha existido un incumplimiento (sea
+éste calificado como grave o no) o un desacato estatal y la eventual comunicación del
+mismo a la Asamblea General de la OEA es una determinación que debe hacerse
+cuidadosamente, caso a caso, y evaluando integralmente la conducta activa u omisiva
+del Estado.
+87. Antes de introducirnos en el caso que nos ocupa es necesario formular algunas
+consideraciones en relación a las actuaciones que la Corte ejecuta ante un eventual
+incumplimiento estatal. Se trata de una materia en la cual se advierte una pluralidad
+de fórmulas empleadas.
+
+A. Sobre las modalidades que han sido utilizadas por la Corte para
+declarar un incumplimiento y/o un desacato
+
+88. Dependiendo del caso concreto, la Corte podría declarar o no que el Estado ha
+incurrido en un incumplimiento. A veces alude únicamente a un incumplimiento, otras
+veces a un “grave incumplimiento” y/o a un desacato, según se explicará.
+89. En efecto, en ocasiones la Corte ha constatado un incumplimiento, así lo
+señala en su resolución, pero no declara el desacato. Un ejemplo de lo indicado
+puede verse en el Asunto Liliana Ortega y otras respecto de Venezuela. En este
+asunto, la Corte indicó que, “en aplicación del artículo 65 de la Convención, […] el
+Estado incumplió el deber de informar a la Corte Interamericana de Derechos
+Humanos sobre la implementación de las medidas ordenadas por ella”. Pese a dicha
+actuación estatal, no declaró el desacato, sino que solo se limitó a reiterar que el
+Estado debía dar cumplimiento al contenido de las resoluciones de 2 de diciembre de
+2003, esto es, “investigar los hechos denunciados que dieron origen a las […]
+medidas con la finalidad de identificar a los responsables y sancionarlos” 73.
+90. En otras oportunidades ha declarado el desacato, más no el
+incumplimiento. Así aconteció por ejemplo en los Casos Masacres de Río Negro y
+Gudiel Alvarez y otros. En dicha ocasión la Corte notó que el Estado había afirmado
+que “no acepta[ba]” las Sentencias emitidas en esos casos. Debido a la posición
+asumida por Guatemala en la presente etapa de supervisión de cumplimiento de
+sentencia, la Corte indicó que ello “constituye un acto de evidente desacato del
+Estado respecto de la obligatoriedad de las Sentencias dictadas por este Tribunal,
+[…] y un incumplimiento al deber de informar al Tribunal [..]” 74.
+91. En otras instancias ha declarado el incumplimiento y el desacato. Ello
+ocurrió por ejemplo en el Caso Niñas Yean y Bosico y Personas Dominicanas y
+Haitianas Expulsadas, en el cual la Corte sostuvo que “[l]los incumplimientos
+constatados […al] deber de informar y de la obligación de ejecutar las medidas
+
+72
+HENNEBEL Y TIGROUDJA: The American Convention on Human Rights: A Commentary. Oxford
+University Press, (2022:1371).
+73
+Asunto Liliana Ortega y otras respecto Venezuela. Medidas Provisionales. Resolución de la Corte
+Interamericana de Derechos Humanos de 4 de mayo de 2004, puntos resolutivos segundo y quinto.
+74
+Casos Masacres de Río Negro y Gudiel Álvarez y otros Vs. Guatemala. Supervisión de
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 21 de agosto
+de 2014, Considerando 9.
+
+24
+pendientes dispuestas […] en estos dos casos, resultan particularmente graves
+porque parecieran ser una posición de desacato de República Dominicana a la
+obligatoriedad de las Sentencias de esta Corte, fundamentalmente a partir del año
+2014, puesto que la omisión de informar coincide cronológicamente con la emisión
+de la sentencia del Tribunal Constitucional de República Dominicana TC-256-14 que
+declaró la inconstitucionalidad del instrumento de aceptación de competencia de este
+tribunal internacional” 75. Del mismo modo ello en el Caso Yvon Neptune la Corte
+observó que “El Estado ha incumplido durante seis años y cinco meses su deber de
+informar sobre la ejecución de la Sentencia emitida el 6 de mayo de 2008 en el caso
+Yvon Neptune, y ha asumido una actitud de evidente desacato respecto a la
+obligatoriedad de ésta” 76.
+
+B. Consideraciones relacionadas con el caso concreto
+
+92. Con base en estas citas, así como en una revisión sistemática de las resoluciones
+dictadas en esta materia tanto en los procedimientos de supervisión de cumplimiento
+como de medidas provisionales, es posible colegir que para la Corte los conceptos de
+incumplimiento y desacato guardan una relación de género a especie. Así, mientras la
+voz “incumplimiento” se relaciona con la falta de cumplimiento de una orden o mandato
+del tribunal, el término “desacato” designa una forma particular que reviste dicho
+incumplimiento. En efecto, se desprende de las resoluciones en las cuales la Corte
+calificó un incumplimiento como una forma de desacato, que este se configura cuando
+el Estado puso en tela de juicio el carácter vinculante u obligatorio de las decisiones del
+tribunal, o de algún modo disputó la autoridad de la Corte ante sus órganos
+jurisdiccionales nacionales.
+93. Asimismo, al efectuar un análisis de los casos en los cuales la Corte se pronunció
+declarando que se había producido un “desacato” en un caso concreto, es posible
+verificar, que el Tribunal requiere algún elemento adicional además de la constatación
+fáctica de una forma de incumplimiento para poder llegar a la conclusión de que se
+produjo efectivamente una forma de desacato por parte del Estado. En suma, por lo
+general el Tribunal requiere que haya habido una disputa por parte del Estado del
+carácter obligatorio de sus decisiones o de su efecto vinculante.
+94. En el presente caso la Corte estimó que el Estado de Guatemala había incurrido
+en un desacato de la orden de abstenerse de ejecutar la orden de la CC de fecha 6 de
+marzo de 2023, sin embargo, en ningún momento explicó los motivos en virtud de los
+cuales el supuesto incumplimiento de la referida orden de no innovar suponía un
+desconocimiento del carácter vinculante de sus decisiones o de su propia autoridad.
+95. Por el contrario, según consta en la resolución de esta Corte de 4 se septiembre,
+lejos de desconocer la autoridad de este Tribunal o el carácter vinculante de sus
+decisiones, el 20 de abril de 2023 los órganos jurisdiccionales internos a través de una
+decisión de la Sala de Apelaciones decidieron abstenerse de ejecutar la resolución de
+apelación de amparo dictada por la CC el 6 de marzo de 2023, en cumplimiento de los
+resuelto por la Corte el 24 de marzo de 2023.
+96. A su vez, cabe tener presente que la orden de la CC que ordenaba pronunciarse
+sobre la solicitud de sustitución de la medida cautelar sólo fue cumplida una vez vencido
+el plazo fijado por este Tribunal.
+97. Adicionalmente, a diferencia de lo que es posible apreciar en los otros casos en
+los que la Corte ha establecido la configuración de un desacato, en la especie, la
+conducta del Estado no supuso ni explícita ni implícitamente un desconocimiento del
+
+75
+Caso de las Niñas Yean y Bosico y Caso de Personas dominicanas y haitianas expulsadas Vs.
+República Dominicana. Supervisión de Cumplimiento de Sentencias y Competencia. Resolución de la Corte
+Interamericana de Derechos Humanos de 12 de marzo de 2019, Considerando 35.
+76
+Caso Yvon Neptune Vs. Haití. Supervisión de Cumplimiento de Sentencia. Resolución de la Corte
+Interamericana de Derechos Humanos de 20 de noviembre de 2015, punto declarativo primero.
+
+25
+carácter vinculante de las decisiones del Tribunal o de su autoridad. A fin de cuentas,
+la discusión sobre la vigencia del plazo fijado por la Corte a la orden de no innovar no
+evidencia en modo alguno una actitud del Estado que dispute o desconozca la autoridad
+de este Tribunal ni la legitimidad de sus decisiones. Más aún cuando la propia Corte no
+se pronunció sobre la solicitud de medidas provisionales en los plazos que ella misma
+estableció, en un asunto que requiere la máxima celeridad del tribunal, tratándose de
+personas que se encontraban en prisión preventiva.
+98. A la luz de lo anterior, en el presente caso no se configuraron los elementos
+materiales que permitieran concluir que se hubiese producido un desacato.
+
+V. Acerca de la comunicación a la Asamblea General de la OEA, conforme
+a lo establecido por el artículo 65 de la CADH
+
+99. En su resolución de 4 de septiembre, la Corte declaró que Guatemala había
+incurrido en un desacato de la orden de no innovar emitida con fecha 24 de marzo
+de 2023. Además, invocando los artículos 65 de la Convención Americana sobre
+Derechos Humanos y 30 del Estatuto de la Corte, dispuso “incluir en el Informe Anual
+de la Corte Interamericana de Derechos Humanos para 2023 el incumplimiento por
+parte de Guatemala de la medida de no innovar dictada por esta Corte en marco de
+este proceso de supervisión de cumplimiento de sentencia”.
+100. En la especie, el envío de dicha comunicación a la Asamblea General de la OEA
+en los términos indicados resulta improcedente y desproporcionado con base en las
+siguientes razones:
+
+A. Objeto de la comunicación del artículo 65 de la CADH en el presente
+caso
+
+101. En este caso, el motivo de la comunicación del artículo 65 de la CADH que
+instruyó la mayoría de la Corte se circunscribió única y específicamente a la orden de
+no innovar referida a la situación de las personas que se encontraban en prisión
+preventiva y no incluyó ningún otro de los aspectos abordados en el procedimiento
+de supervisión de cumplimiento como, por ejemplo, la falta de diligencia en la
+investigación. En este sentido, considerando que respecto de la referida orden de no
+innovar no se configuró ni un incumplimiento ni un desacato, conforme a lo que se
+ha explicado, no correspondía enviar dicho informe a la Asamblea General.
+
+B. Ausencia de finalidad de la comunicación en el caso sub-lite
+
+102. Por otra parte, la comunicación que se hará a la OEA de este pretendido
+incumplimiento, mediante la consignación del referido desacato en el Informe Anual
+de 2023 que se remitirá a dicho organismo, carece de finalidad. En efecto, las
+informaciones que se remiten a la OEA conforme al artículo 65 persiguen un fin, cual
+es que el Estado cumpla aquello que se le ordenó y es para esos efectos que se
+requiere la colaboración de la Asamblea General, en ejercicio de la función de garantía
+colectiva.
+103. Como es posible apreciar, la resolución objeto de este voto exhibe una doble
+carencia, pues por una parte no contiene orden alguna para el Estado, toda vez que
+no se pronuncia sobre la solicitud de medidas provisionales formulada.
+Adicionalmente, no plantea ninguna petición a la Asamblea General, vinculada al
+supuesto incumplimiento del Estado. En efecto, el artículo 65 señala expresamente
+que “de manera especial y con las recomendaciones pertinentes, señalará los casos
+en que un Estado no haya dado cumplimiento a sus fallos”. Pues bien, la referida
+resolución carece de toda recomendación.
+104. No es posible soslayar que este mecanismo fue diseñado con el objetivo de
+dar efecto útil a una decisión de la Corte que el Estado no ha querido cumplir y cuya
+
+26
+ejecución está pendiente. No se trata de un dispositivo creado para sancionar a un
+Estado, sino para lograr un efecto útil en el cumplimiento de las resoluciones de la
+Corte.
+105. Es claro que en todos los casos en que la Corte ha activado el mecanismo
+previsto en el artículo 65 hay una orden pendiente de acatamiento que requiere,
+eventualmente, de la ayuda de la Asamblea General para hacerse efectiva. Como se
+ha dicho, en este caso no existe una orden de la Corte para cuya ejecución se solicite
+la intervención de la referida Asamblea para que inste al Estado a cumplir, en ejercicio
+de la garantía colectiva.
+106. Esto queda de manifiesto al observarse que en todos los casos posteriores al
+2003 en que la Corte ha aplicado el artículo 65 se hace referencia a la garantía
+colectiva. Además, tratándose de los casos en etapa de supervisión de cumplimiento,
+se adiciona el hecho que se continuará consignando en el informe anual el
+incumplimiento observado.
+107. Así las cosas, pareciera ser que en este caso la comunicación a la Asamblea
+General tiene un objetivo únicamente sancionatorio, lo cual no se condice con el
+espíritu del citado artículo 65.
+
+C. Entidad del incumplimiento para activar el mecanismo del artículo 65
+
+108. Más allá de la fórmula utilizada para relevar el incumplimiento estatal (según
+se observara en el acápite anterior), lo concreto es que no siempre la declaración de
+incumplimiento y/o desacato lleva aparejada la comunicación a la Asamblea General
+de la OEA en los términos del artículo 65 de la CADH.
+109. En efecto existen casos en que, si bien la Corte declara el desacato, no
+efectúa la referida comunicación, como aconteció por ejemplo en el Caso Herzog
+y otros Vs. Brasil, en el cual la Corte señaló que “el Estado no ha implementado
+acción o avance alguno para cumplir con esta medida de reparación y reiniciar la
+investigación para superar la impunidad en que se encuentra la tortura y muerte de
+Vladimir Herzog. Por el contrario, se ha limitado a manifestar que se encuentra en
+una ‘imposibilidad’ de dar cumplimiento a esta medida de reparación con base en su
+derecho interno” indicando que “la posición asumida por Brasil […] constituye un acto
+de evidente desacato de la obligatoriedad de las Sentencias dictadas por este
+Tribunal, contrario al principio internacional de acatar sus obligaciones
+convencionales de buena fe” 77. La misma situación se puede verificar en los Casos
+Masacres de Río Negro y Gudiel Álvarez y otros Vs. Guatemala; Blake, “Niños de la
+Calle” (Villagrán Morales y otros), Bámaca Velásquez, Myrna Mack Chang, Maritza
+Urrutia, Molina Theissen, Masacre Plan de Sánchez, Carpio Nicolle y otros, Tiu Tojín,
+Masacre las Dos Erres, y Chitay Nech Vs. Guatemala; Niñas Yean y Bosico y Personas
+Dominicanas y Haitianas Expulsadas Vs. República Dominicana; Acosta y otros Vs.
+Nicaragua, y Cinco Pensionistas Vs. Perú 78.
+
+77
+Caso Herzog y otros Vs. Brasil. Supervisión de Cumplimiento de Sentencia. Resolución de la Corte
+Interamericana de Derechos Humanos de 30 de abril de 2021, Considerando 7 y punto resolutivo primero.
+Resolución de supervisión de sentencia del Caso de Herzog y otros vs Brasil de 30 de abril de 2021, pág.
+12.
+78
+Casos Masacres de Río Negro y Gudiel Álvarez y otros Vs. Guatemala. Supervisión de
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 21 de agosto
+de 2014, puntos resolutivos primero y segundo; Caso Supervisión conjunta de 11 casos Vs. Guatemala.
+Supervisión de Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos
+de 21 de agosto de 2014, puntos resolutivos primero y segundo; Caso de las Niñas Yean y Bosico y Caso
+de Personas dominicanas y haitianas expulsadas Vs. República Dominicana. Supervisión de Cumplimiento
+de Sentencias y Competencia. Resolución de la Corte Interamericana de Derechos Humanos de 12 de
+marzo de 2019, puntos resolutivos primero y segundo; Caso Acosta y otros Vs. Nicaragua. Supervisión de
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 22 de
+noviembre de 2019, puntos resolutivos primero y segundo, y Caso "Cinco Pensionistas" Vs. Perú.
+
+27
+110. También ha habido situaciones en que la Corte declara el desacato y
+comunica el mismo a la Asamblea General. Así por ejemplo en el Asunto Juan
+Sebastián Chamorro y otros y 45 personas privadas de su libertad en ocho centros
+de detención respecto de Nicaragua la Corte señala que la posición asumida por
+Nicaragua y la efectiva inobservancia de lo ordenado en las Resoluciones de 24 de
+junio, 9 de septiembre, 4 y 22 de noviembre de 2021 y 25 de mayo y 4 de octubre
+de 2022, constituye un acto de desacato permanente a la obligatoriedad de las
+decisiones dictadas por el Tribunal, contrario al principio internacional de acatar sus
+obligaciones convencionales de buena fe y un incumplimiento al deber de informar al
+Tribunal, lo que pone en una situación de desprotección absoluta e incrementa la
+situación de riesgo en que se encuentran los beneficiarios 79. El Tribunal instruyó al
+Presidente de la Corte IDH para que presente ante el Consejo Permanente de la
+Organización de Estados Americanos un informe sobre la situación de desacato
+permanente y desprotección absoluta en que se encuentran los beneficiarios de las
+medidas provisionales. En la Resolución, la Corte urge al Consejo Permanente de la
+OEA para que, en aplicación de la garantía colectiva, en tanto obligación orientada a
+asegurar la efectividad de la Convención Americana, de seguimiento al
+incumplimiento de las Medidas Provisionales. Igual cosa acontece en los Casos López
+Mendoza Vs. Venezuela, Yvon Neptune vs. Haití y Roche Azaña y otros Vs. Nicaragua.
+111. Finalmente ha habido eventos en que la Corte declara que ha existido un
+incumplimiento y resuelve informar del mismo a la Asamblea General, como
+ocurrió por ejemplo en el Asunto James y otros vs. Trinidad y Tobago, en que la Corte
+señaló haber convocado al Estado a una audiencia pública y éste comunicó a la Corte
+que “no asistiría a la audiencia y que no aceptaría responsabilidad alguna como
+consecuencia de la falta de la Comisión Interamericana para organizar sus
+procedimientos en relación con los casos sometidos a ella de personas procesadas a
+pena de muerte dentro de los plazos establecidos en el derecho interno de Trinidad
+y Tobago”. El Estado no asistió a la audiencia y al día siguiente de su celebración la
+Corte emitió una resolución en la que se solicitaba al Estado que “tomara todas las
+medidas necesarias para preservar la vida e integridad de [los beneficiarios de las
+medidas provisionales], así como para no obstruir el procedimiento de sus casos ante
+el Sistema Interamericano […]. El 1 de septiembre de 1998 el Estado informó que,
+en el futuro, no se referiría más a este asunto ni con la Corte ni con la Comisión”. El
+Estado no presentó “ninguno de los informes periódicos que le fueron requeridos, […]
+pese a constantes solicitudes del Tribunal en ese sentido” 80 . Idéntica situación
+aconteció en los Asuntos Liliana Ortega y otras, Luisiana Ríos y otros , Luis Uzcátegui,
+y Marta Colomina y Liliana Velásquez vs. Venezuela 81 ; Neira Alegría y otros vs.
+Perú 82 ; Loayza Tamayo, Castillo Páez y Castillo Petruzzi vs. Perú 83 ; Benavides
+Cevallos vs. Ecuador 84; Apitz Barbera y otros vs Venezuela 85; Hilaire, Constantine y
+
+Supervisión de Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos
+de 25 de noviembre de 2021, puntos resolutivos primero y segundo.
+79
+Asunto Juan Sebastián Chamorro y otros y 45 personas privadas de su libertad en ocho centros
+de detención respecto de Nicaragua. Medidas Provisionales. Resolución de la Corte Interamericana de
+Derechos Humanos de 22 de noviembre de 2022, puntos resolutivos primero a duodécimo.
+80
+Informe anual de 1998.
+81
+Informe anual de 2004.
+82
+Informe anual de 1997.
+83
+Informes anuales de 1999 y 2000.
+84
+Caso Benavides Cevallos Vs. Ecuador. Supervisión de Cumplimiento de Sentencia. Resolución de
+la Corte Interamericana de Derechos Humanos de 27 de noviembre de 2003.
+85
+Caso Apitz Barbera y otros ("Corte Primera de lo Contencioso Administrativo") Vs. Venezuela.
+Supervisión de Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos
+de 23 de noviembre de 2012.
+
+28
+Benjamin y otros, y Caesar vs. Trinidad y Tobago 86; y Ríos y otros, Perozo y otros, y
+Reverón Trujillo vs. Venezuela 87.
+112. Adicionalmente, en cuanto a la entidad de la falta de cumplimiento, sea que
+la comunicación a la Asamblea General de la OEA haya estado precedida de una
+declaración de desacato o de incumplimiento, lo cierto es que si se examina la
+naturaleza de las conductas estatales en cada uno de los casos, es posible apreciar que
+en todos ellos se trata de incumplimientos graves sea por la entidad de los mismos, por
+la reiteración del incumplimiento o por ambas circunstancias, y por esa razón, todos
+ellos concitaron el pronunciamiento unánime de la Corte.
+113. Así se puede apreciar en la siguiente tabla que recoge una muestra de casos en
+que se aplicó el artículo 65:
+Caso/Asunto Motivo artículo 65
+Asunto Juan Sebastián Rechazo y no aceptación de las Medidas Provisionales
+Chamorro y otros respecto
+de Nicaragua
+Caso López Mendoza Vs. Tribunal interno declaró inejecutable la Sentencia de
+Venezuela la Corte
+Caso Yvon Neptune Vs. Haití El Estado no presentó información sobre el
+cumplimiento de la sentencia indicando que esta era
+injusta e inapropiada y que cumplir con ella lo
+expondría a “desestabilización permanente”
+Caso Roche Azaña y otros Estado expresó su voluntad de no cumplir con la
+Vs. Nicaragua sentencia
+Asunto James y otros El Estado no asistió a la audiencia, no presentó los
+respecto de Trinidad y informes periódicos requeridos, y señaló "que no
+Tobago aceptaría responsabilidad alguna como consecuencia
+de la falta de la Comisión Interamericana para
+organizar sus procedimientos en relación con los
+casos sometidos a ella de personas procesadas a
+pena de muerte dentro de los plazos establecidos en
+el derecho interno de Trinidad y Tobago"
+Asuntos Liliana Ortega y Incumplimiento de informar y de cumplir con medidas
+otras, Luisiana Ríos y otros, provisionales
+Luis Uzcátegui, y Marta
+Colomina y Liliana
+Velásquez respecto de
+Venezuela
+Caso Neira Alegría y otros Incumplimiento de determinada reparación dentro
+Vs. Perú del plazo dispuesto en la Sentencia
+Casos Loayza Tamayo, Incumplimiento de la Sentencia
+Castillo Páez y Castillo
+Petruzzi Vs. Perú 88
+
+86
+Casos Hilaire, Constantine y Benjamin y otros y Caesar Vs. Trinidad y Tobago. Supervisión de
+Cumplimiento de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 20 de
+noviembre de 2015.
+87
+Casos Ríos y otros, Perozo y otros y Reverón Trujillo Vs. Venezuela. Supervisión de Cumplimiento
+de Sentencia. Resolución de la Corte Interamericana de Derechos Humanos de 20 de noviembre de 2015.
+88
+En el Informe Anual de 1999 se incluyó bajo el subtítulo “13. Informe del artículo 65 de la
+Convención” que “La Corte ha constatado (supra H.9, 10, 11) la clara negativa del Perú a dar cumplimiento
+a las sentencias de reparaciones de 27 de noviembre de 1998 en los casos Loayza Tamayo y Castillo Páez
+y de fondo de 30 de mayo de 1999 en el caso Castillo Petruzzi y otros. De conformidad con el artículo 65
+de la Convención Americana, la Corte informa a la Asamblea General de la OEA que la República del Perú,
+Estado Parte en la Convención Americana, no ha dado cumplimiento a sus sentencias en los casos
+antedichos, por lo que le solicita que inste a dicho Estado a cumplir con los fallos de la Corte”. Asimismo,
+nuevamente se aplicó a los referidos tres casos el artículo 65 de la Convención Americana en el Informe
+Anual de 2000.
+
+29
+ Caso Benavides Cevallos Incumplimiento de la obligación de investigar por
+Vs. Ecuador prescripción
+Caso Apitz Barbera y otros Tribunal interno declaró inejecutable la sentencia por
+Vs. Venezuela lo que el Estado dice que el fallo es de imposible
+cumplimiento
+Casos Hilarie, Constantine y Incumplimiento de la obligación de informar durante
+Benjamin y otros, y Caesar 9 y 12 años
+Vs. Trinidad y Tobago
+
+114. Como se puede apreciar de la tabla precedente, los casos que motivan la
+comunicación prevista en el artículo 65 trasuntan una actitud de abierta resistencia
+del Estado a cumplir y/ o un desconocimiento de la autoridad del Tribunal o del
+carácter vinculante de sus resoluciones, situación que dista mucho de lo acontecido
+en el caso que nos ocupa.
+
+D. Casos en que se declaró el desacato, pero no se aplicó el mecanismo
+previsto en el artículo 65
+
+115. Cabe tener en cuenta también, que en otros casos si bien se declaró el
+desacato de una resolución, no se hizo uso de la facultad prevista en el artículo 65
+de la CADH. A partir del examen de los motivos tenidos en consideración por la Corte
+para tal declaración se observa que -al igual que en los casos referidos en el acápite
+anterior- la conducta de los Estados también evidencia una actitud de
+desconocimiento de la autoridad del Tribunal o de sus decisiones. Esa situación
+tampoco se presenta en este caso, no obstante, lo cual la Corte asignó al proceder
+del Estado de Guatemala consecuencias reservadas a conductas de máxima
+gravedad.
+
+Caso Motivo desacato
+Caso Masacres de Río Negro y
+No aceptación por parte del Estado de la
+Gudiel Álvarez y otros Vs.
+Sentencia
+Guatemala
+Casos Blake, “Niños de la Calle”
+(Villagrán Morales y otros),
+Bámaca Velásquez, Myrna Mack
+No informar y no aceptación de las
+Chang, Maritza Urrutia, Molina
+conclusiones de las Sentencia por parte del
+Theissen, Masacre Plan de
+Estado
+Sánchez, Carpio Nicolle y otros,
+Tiu Tojín, Masacre las Dos Erres y
+Chitay Nech Vs. Guatemala
+Casos de las Niñas Yean y Bosico,
+y Personas Dominicanas y Incumplimiento de informar y de cumplir con
+Haitianas Expulsadas Vs. ciertas medidas de reparación
+República Dominicana
+Rechazo expreso al cumplimiento de una
+Caso Acosta y otros Vs. Nicaragua
+medida de reparación
+Estado no cumplió con una medida de
+Caso Herzog y otros Vs. Brasil reparación e indicó que la misma es de
+imposible cumplimiento
+Estado no concuerda con la Corte sobre el
+grado de cumplimiento de una medida de
+Caso “Cinco Pensionistas” Vs. Perú reparación, y se refiere a recursos judiciales
+pendientes para excusarse de cumplir con la
+reparación a pesar de la opinión de la Corte
+
+30
+VI. Conclusiones
+
+116. El presente voto tiene por objetivo relevar la obligación del Estado de adoptar
+la totalidad de las medidas ordenadas por esta Corte tanto para proteger a las
+víctimas como para superar la sostenida situación de impunidad en que permanecen
+los hechos por los que se estableció su responsabilidad en el caso Molina Theissen
+Vs. Guatemala. Al igual que los demás integrantes del Tribunal, sostengo que el
+Estado debe desarrollar todas acciones investigativas y judiciales con el objetivo de
+arribar a la determinación definitiva de la responsabilidad de quienes fueron
+partícipes de los repudiables hechos de que da cuenta el presente caso.
+117. Asimismo, busca destacar el hecho que la Corte haya mantenido su
+jurisprudencia constante en materia de prisión preventiva, brindando una síntesis de
+los estándares que ha desarrollado al respecto.
+118. También, pretende explicar un primer punto de divergencia con la decisión
+mayoritaria de la Corte, cual es la ausencia de configuración de un desacato de la
+orden del Tribunal, por parte del Estado de Guatemala. En efecto, sólo puede haber
+desacato en los términos del artículo 65 de la CADH y 30 del Estatuto de la Corte,
+respecto de una resolución de este Tribunal que se encuentre actualmente vigente.
+En tal sentido, la orden de no innovar lo estuvo entre el día en que fue emitida -el
+24 de marzo del presente año- y el último día del 158º POS, el 26 de mayo.
+Transcurrido ese período de dos meses, al no haberse prorrogado la orden, la misma
+dejó de tener vigencia.
+119. Las actuaciones tanto de la Corte Suprema como de la Sala de Apelaciones de
+6 y 9 de junio de 2023 respectivamente, fueron posteriores a la expiración de la
+orden de este Tribunal, y por ende no la incumplieron y no pudieron configurar un
+desacato.
+120. Las actuaciones de las autoridades judiciales internas que se tradujeron en la
+sustitución de la prisión preventiva por arraigo domiciliario para uno de los
+condenados en primera instancia, resultan conformes con la jurisprudencia de este
+Tribunal en materia de control de convencionalidad y con el derecho a la protección
+judicial reconocido en el artículo 25.2.c. Asimismo, son acordes con los estándares
+desarrollados por esta Corte en materia de prisión preventiva, en cuanto esta debe
+ser una medida excepcional sujeta a revisión periódica y cuya naturaleza es cautelar,
+y no punitiva.
+121. Finalmente, este voto persigue explicitar las razones de la discrepancia con la
+decisión de la mayoría de la Corte de aplicar el artículo 65 de la CADH, por considerar
+que dicha comunicación es improcedente y desproporcionada en relación con la
+conducta del Estado de Guatemala.
+122. En efecto, el motivo de dicha comunicación se circunscribe únicamente a la
+orden de no innovar emitida por la Corte y no al conjunto de materias abordadas en
+el procedimiento de supervisión. Además, tal decisión carece de finalidad y la
+conducta del Estado dista mucho del tipo de comportamientos que ha dado lugar a
+la declaración de desacato y/o a la aplicación del artículo 65 en otros casos.
+
+Patricia Pérez Goldberg
+Jueza
+
+Pablo Saavedra Alessandri
+Secretario
+
+31

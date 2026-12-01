@@ -1,0 +1,2078 @@
+source: https://summa.cejil.org/api/files/1718740048707rhdntaho1q.pdf
+record: https://summa.cejil.org/en/entity/yq2gm9fyuv
+original_name: Hendrix. Judgment. March 7, 2023. Vote Mudrovitsch.pdf
+language: eng
+pages: 32
+---
+DISSENTING OPINION OF JUDGE RODRIGO MUDROVITSCH
+
+INTER-AMERICAN COURT OF HUMAN RIGHTS
+
+CASE OF HENDRIX V. GUATEMALA
+
+JUDGMENT OF MARCH 7, 2023
+(Merits)
+
+I. Introduction
+
+1. The case of Hendrix v. Guatemala discusses the international responsibility of the
+State for potential human rights violations in the context of the impediment to the exercise
+of professional activities based on nationality. The alleged victim, Mr. Hendrix, a United
+States citizen, was prevented from registering as a notary before the Guatemalan Lawyers
+and Notaries Professional Association (“CANG”) because he was not Guatemalan by birth
+or by naturalization. After he had filed administrative and judicial remedies, the
+Guatemalan Constitutional Court conditioned his exercise of the profession to the
+acquisition of Guatemalan nationality.
+
+2. The Inter-American Court of Human Rights (“the Inter-American Court” or “the
+Court”) indicated that non-compliance with the condition of “domicile” established in article
+2(1) of the Guatemalan Notarial Code was sufficient justification for the alleged victim to
+be unable to register as a notary in Guatemala. 1 Consequently, the Court also rejected the
+alleged violation of Articles 24, 25 and 26 of the American Convention on Human Rights
+(“the Convention”). 2
+
+3. With the greatest respect for the majority position of the Inter-American Court, I
+consider that, in the instant case, it was necessary to reaffirm the inter-American
+standards in relation to the principle of equality and non-discrimination (Article 24 of the
+Convention) and examine in detail the elements of the proportionality test in relation to
+the measure that restricted rights in cases of impediments to the exercise of a profession
+based on nationality. In addition, I understand that the professional restriction was not
+properly examined by the competent administrative and judicial organs, depriving Mr.
+Hendrix of access to judicial review (Article 25 of the Convention) and of the right to work,
+because he was prevented from exercising the notarial profession (Article 26 of the
+Convention).
+
+4. Consequently, this dissenting opinion is organized in four parts: (II) description of
+the factual context that gave rise to the violations; (III) establishment of the criterion
+applied to Mr. Hendrix by the Guatemala courts (nationality), and analysis of the violation
+of the right to equality and non-discrimination by the adoption of the nationality
+requirement for the exercise of the notarial profession, including the application of the
+proportionality test to the differentiated treatment of nationals and non-nationals involving
+an impediment to the exercise of a profession in Guatemala; (IV) violation of the rights to
+due process and judicial protection, and (V) violation of the right to work.
+
+II. The case before the Court
+
+5. The alleged victim in this case, Mr. Hendrix, is a United States citizen, with a juris
+doctorate degree from the University of Wisconsin-Madison in the United States of
+America, a degree of juris doctor and lawyer from the Universidad Mayor de San Andrés
+
+1
+Cf. Case of Hendrix v. Guatemala. Merits. Judgment of March 7, 2023. Series C No. 485, paras. 70 and 71.
+Hereinafter “judgment”.
+2
+Cf. Judgment, paras. 78 and 79.
+in Bolivia, and a degree in law and the notarial profession from the Universidad de San
+Carlos de Guatemala (“USAC”). 3 At the time of the facts, he worked for the United States
+government. The judgment noted that, 4 between 1997 and 2006, Mr. Hendrix entered
+Guatemala 5 on several occasion, the last time being on April 16, 2006.
+
+6. Among other requisites for the exercise of the profession, article 2 of the
+Guatemalan Notarial Code required the notary to be a lawyer registered with the relevant
+professional association (the Guatemalan Lawyers and Notaries Professional Association)
+and to be a Guatemalan national by birth or naturalization. According to the State, the
+justification for the nationality requirement was the fact that “because the notary
+possesses fe pública (the legal authority to attest documents, or attestation authority), he
+exercises a function, acts on behalf of the State, is subject to oversight and legal
+responsibility and, above all, provides legal certainty. This makes it necessary for the
+notary to prove arraigo (rootedness in the country), and the way to prove this situation is
+by nationality.” 6 According to expert witness Gabriel Orellana Rojas, rootedness is
+composed of two elements: domicile and nationality. 7
+
+7. On November 22, 2000, Mr. Hendrix submitted a request to register as a lawyer
+and notary before the CANG. However, the CANG Board only authorized his registration
+as a lawyer and refused to register him as a notary based on the argument that the legal
+provisions only permitted the registration of professional who were Guatemalan by birth. 8
+On three occasions Mr. Hendrix attempted to obtain reconsideration of the decision, in one
+administrative and two judicial instances, namely: the Assembly of Presidents of
+Professional Associations of Guatemala, the Third Chamber of the Appellate Court, and the
+Guatemalan Constitutional Court.
+
+8. First, Mr. Hendrix filed an appeal against the partial denial of his request by the
+CANG. This appeal was rejected by the Assembly of Presidents of Professional Associations
+of Guatemala on April 22, 2002. 9 In the judicial sphere, on May 9, 2002, he submitted an
+application for amparo before the Third Chamber of the Appellate Court against the
+decisions of the CANG and the Assembly of Presidents of Professional Associations of
+Guatemala, which was also rejected. 10
+
+9. Lastly, Mr. Hendrix filed an appeal before the Guatemalan Constitutional Court,
+arguing that he had acquired the right to exercise the profession of lawyer and notary by
+obtaining the respective academic degrees from the School of Legal and Social Sciences
+of the University de San Carlos de Guatemala. 11 The substantive issue that the
+Constitutional Court was asked to examine was whether article 2(1) of the Notarial Code,
+which prevented non-nationals from registering as notaries, was compatible with article
+
+3
+On September 19, 1997, Mr. Hendrix submitted a request for recognition of his juris doctorate degree
+issued by the University of Wisconsin-Madison (USA) to the Universidad de San Carlos de Guatemala. On
+November 17, 1997, the Board of the USAC School of Legal and Social Sciences admitted his request and awarded
+Mr. Hendrix the title of Doctor in Legal and Social Sciences. Cf. Answering brief of June 14, 2021, paras. 11 and
+12. Subsequently, on August 17, 1998, at the request of Mr. Hendrix, the Board of the USAC School of Legal and
+Social Sciences admitted the alleged victim’s incorporation as a lawyer and notary. Cf. Answering brief of June
+14, 2021, para. 14.
+4
+Cf. Judgment, para. 25.
+5
+Cf. Judgment, para. 25.
+6
+Cf. Answering brief of June 14, 2021, para. 114.
+7
+Cf. Expert opinion provided by Gabriel Rojas during the public hearing held on March 28, 2022.
+8
+Cf. Transcript of “Resolution 3-2001 of February 6, 2001, of the Guatemalan Lawyers and Notaries
+Professional Association recorded in a note of January 16, 2002, of the Board’s Secretary.”
+9
+Cf. Resolution No. 1151-13-02-02 of April 22, 2002, issued by the Assembly of Presidents of Professional
+Associations of Guatemala.
+10
+Cf. Judgment of the Third Chamber of the Appellate Court of June 25, 2002.
+11
+Cf. File No. 1006-2002, Guatemalan Constitutional Court.
+
+2
+81 of the Constitution, 12 which refers to rights acquired as a result of university degrees.
+In response, the Guatemalan Constitutional Court confirmed the denial of the registration
+and, based on article 146 de la Constitution, which equates Guatemalans by birth to
+naturalized Guatemalans, 13 asserted that the registration of Mr. Hendrix as a notary was
+conditional on his naturalization.
+
+10. To date, Mr. Hendrix has been unable to register as a notary, and has not taken
+the necessary steps to acquire Guatemalan nationality. 14
+
+III. Violation of the right to equality and non-discrimination owing to the
+inability to register as a notary due to nationality
+
+11. The majority position adopted by the Inter-American Court was that the State of
+Guatemala did not violate the rights of Mr. Hendrix because he was not a permanent
+resident of that country. This circumstance violated the requirement of domicile, which
+includes the aforementioned rootedness in the country, placing him in a particular situation
+that did not permit equating him to other persons who exercise notarial functions in
+Guatemala. 15 In this way, the Court ruled out the analysis of the requirement of
+“nationality,” since Mr. Hendrix did not meet the requirement of “domicile” in order to
+register as a notary.
+
+12. The failure to address the “nationality” requirement when examining whether there
+had been discrimination in this specific case leads me to disagree with the majority
+position. I understand that, from the moment the exercise of a profession is conditioned
+on renouncing the nationality of origin and acquiring a new nationality, a situation that is
+incompatible with the Convention is created.
+
+13. Consequently, in this section (III.a), I will examine the Court’s approach to the
+requirement of “domicile” and establish the standard that was applied to Mr. Hendrix from
+the time this case was submitted, which is that of nationality. In continuation (III.b), I will
+analyze the violation of Mr. Hendrix’s right to equality and non-discrimination, presenting
+(III.b.i) the conceptual framework that the Inter-American Court attributes to this
+guarantee in relation to the distinctions between national and non-nationals, to then
+(III.b.ii) evaluate whether the restriction applied by the State was compatible with the
+Convention based on the proportionality test usually applied by this Court.
+
+(a) The requirement applied to Mr. Hendrix: discrimination based on
+nationality
+
+14. In order to reject the argument of discriminatory treatment by the State, the
+majority position of the Court based itself on the premise that the petitioner did not comply
+with the requirement of rootedness in Guatemala, because he was not domiciled in the
+country. I consider that this position does not adequately reflect the facts of the case,
+because the criterion used by the Guatemalan jurisdiction to reject Mr. Hendrix’s claim
+was the lack of nationality and not of domicile. In my opinion, the divergence from the
+parameters adopted by the domestic judicial authorities resulted in unacceptable
+distortions in the analysis of the facts as I will demonstrate below.
+
+15. The judgment addresses the difference in treatment based on criteria that are
+neither objective nor reasonable, analyzing whether the petitioner was in an analogous
+
+12
+Cf. Constitution of Guatemala. Article 81. Degrees and diplomas. Degrees and diplomas issued by the State
+have full legal value. The rights acquired for the exercise of the professions accredited by the said degrees must
+be respected and no provisions of any kind may be issued that limit or restrict them.
+13
+Cf. Constitution of Guatemala. Article 146. Naturalization. Those who obtain their naturalization pursuant
+to the law are Guatemalans. Naturalized Guatemalans have the same rights as Guatemalans by birth, subject to
+the limitations established in this Constitution.
+14
+Cf. Judgment, para. 25.
+15
+Cf. Judgment, paras. 75 and 76.
+
+3
+situation to that of Guatemalan nationals who wished to be notaries. When assessing the
+conditions supposedly required by law to register as a notary, the Court found that, in
+addition to nationality, applicants were required to have “roots” in the country. This
+element includes, among other factors, domicile in Guatemala. The judgment then
+examined whether Mr. Hendrix met the requirement of rootedness based on domicile.
+
+That said, before making the analysis proposed by the Commission and by the
+representatives, the Court finds it necessary to determine whether Mr. Hendrix was
+in a similar situation to Guatemala nationals as regards the exercise of the
+notarial profession. Indeed, the right to equality, at least as regards equality of
+treatment, is based on the supposition that individuals in similar factual conditions cannot
+be the object of unjustified differentiated treatment. […]
+
+Consequently, it is first necessary to establish the specific situation of Mr. Hendrix in
+Guatemala because the alleged violation of the right to equality is based on a supposed
+discriminatory treatment and, in order to analyze this, it is necessary to determine
+whether the alleged victim was in a similar factual situation to the other persons who
+exercise notarial functions in Guatemala, so that it is possible to require identical
+treatment by the State. In this regard, it should be recalled that, in Guatemala, according
+to the State, in addition to other requirements, notaries are not only required to
+be Guatemalan nationals by birth or by naturalization, but must also prove their
+rootedness or attachment to the country. […]
+
+[W]hen applying for registration to exercise notarial functions, Mr. Hendrix was not
+resident in Guatemala. The Court notes that article 2 of the Notarial Code requires the
+notary to be domiciled in Guatemala. […] In other words, there was no information
+or evidence that allowed Mr. Hendrix’s roots in or attachment to Guatemala to
+be established and, according to the law, this was a necessary condition to
+exercise notarial public functions according to the different expert opinions presented
+by the State and the Commission. 16
+
+16. After providing the grounds for the conclusion that “the evidence in the case file
+reveals that Mr. Hendrix was in a special situation that could involve an impediment to the
+exercise of the notarial profession,” 17 the judgment discusses the importance of the
+requirement of “rootedness” considering all the competences and functions performed by
+notaries in Guatemala. 18 Based on this, it indicates that:
+
+Owing to the importance of the public functions conducted by notaries, if the notarial
+function is exercised improperly, there is a public interest in the State being able
+to implement the principle of accountability by accessing the necessary
+documentation to conduct the corresponding proceedings, and apply the appropriate
+sanctions. This therefore justifies subjecting the notarial function to permanent
+oversight. In Guatemala, this oversight is exercised by the professional association
+which, on behalf of the State, is responsible for the overall administration of the function,
+and its inspection and control. In this regard, the Court considers that the notary’s
+roots in the country are essential to guarantee the principle of accountability,
+because such roots involve an attachment between the person exercising the
+notarial profession and the country, and this makes it possible to hold such
+persons legally responsible for any errors in the exercise of their function. 19
+
+17. In this regard, it concludes that the requirement of rootedness in the country
+safeguards the possibility of attributing responsibility to notaries who exercise a function
+of public interest. 20 It then reiterates its conclusion that “Mr. Hendrix never put down any
+roots in Guatemala” and “was not in a similar factual situation to the other notaries in
+Guatemala who, being domiciled in Guatemalan territory, had the rootedness required for
+
+16
+Cf. Judgment, paras. 67 to 70.
+17
+Cf. Judgment, para. 67.
+18
+Cf. Judgment, paras. 70 and 71.
+19
+Cf. Judgment, para. 73.
+20
+Cf. Judgment, para. 74.
+
+4
+the exercise of the notarial public function.” 21 And, this meant that, according to the
+majority position, the State had not violated Article 24 of the Convention, in relation to
+Articles 1(1) and 2 of this instrument.
+
+18. Up to a certain point, I agree with the majority position of the Court when it
+identifies that protecting the possibility of holding those who exercise the notarial
+profession under the Guatemalan system accountable is a legitimate objective. I consider
+that the requirement of domicile, which is a component of rootedness, serves this purpose
+and constitutes a legitimate justification for a restriction to the exercise of the profession.
+
+19. Nevertheless, my disagreement lies precisely with the restrictive approach that
+selects domicile as the only element in its analysis of the allegation of discrimination in
+this specific case. This is because the requirement of “nationality” is also a component of
+rootedness and, of itself, constitutes an impediment to the exercise of the profession in
+Guatemala. Moreover, this is precisely the reason alleged by the State in the domestic
+proceedings to prevent Mr. Hendrix from exercising his profession.
+
+20. The right to equality and non-discrimination involves a series of obligations for the
+State. Among its direct obligations, the following can be identified: (i) the obligation not
+to introduce discriminatory provisions into its laws, and (ii) the obligation not to act in a
+discriminatory manner, which includes the situations in which the State applies its laws in
+a way that generates discriminatory situations. As is explained in the judgment ( para.
+21), in order to exercise the notarial profession, article 2(1) of the Guatemalan Notarial
+Code indicates that it is necessary “[t]o be Guatemalan by birth, at least 18 years of
+age, a lay person, and domiciled in the Republic, subject to the provisions of
+paragraph 2 of Article 6.” 22 I believe that, bearing in mind the State’s obligation not to
+introduce discriminatory provisions into its laws, the requirement of both “nationality”
+and “domicile” should be strictly analyzed as possible discriminatory provisions, and
+scrutinized to verify if they conform to the Convention.
+
+21. In addition, even though Mr. Hendrix was not domiciled in Guatemala, that was
+not the specific reason why, at the domestic level, he was prevented from access
+to the profession of notary. In the three internal decisions that prevented him from
+exercising the profession – in both the administrative 23 and the two judicial decisions 24 –
+the objection presented by the State was based on his foreign nationality. Even
+the judgment of the Constitutional Court focused specifically on weighing the right
+acquired by the academic degree against the requirement of possessing Guatemalan
+nationality in order to register with the professional association. 25 Also, I recall that the
+Constitutional Court established naturalization as the only condition for Mr. Hendrix to be
+a notary, without referring to his domicile.
+
+22. Accordingly, the case of Hendrix v. Guatemala has a clear factual framework: the
+conformity with the Convention of the application of the nationality requirement by the
+Guatemalan administrative and judicial authorities. The discussion concerning the
+application of the domicile requirement exceeds this framework because it was not
+addressed by either the Guatemalan notarial or judicial authorities. By making it a focus
+of analysis, the majority position of the Court unduly modified the factual framework of
+
+21
+Cf. Judgment, para. 75.
+22
+The exception refers to “consuls or diplomatic agents of the Republic, accredited and resident abroad, who
+are authorized notaries pursuant to this law,” which is not relevant to this specific case.
+23
+Cf. Transcript of “Resolution 3-2001 of February 6, 2001, of the Guatemalan Lawyers and Notaries
+Professional Association included in the note of January 16, 2002, of the Board’s Secretary.”
+24
+Cf. Judgment of the Third Chamber of the Appellate Court of June 25, 2002; Judgment of the Constitutional
+Court of April 21, 2004.
+25
+Cf. Judgment of the Constitutional Court of April 21, 2004.
+
+5
+the case and altered the very content of the domestic acts that were submitted to its
+jurisdiction.
+
+23. Thus, with due respect, it would correspond to the State’s judicial authorities, at
+the domestic level, to determine whether or not Mr. Hendrix was domiciled in the country.
+When they had the opportunity, the domestic courts did not do so. In this situation, I
+believe that, in light of the Convention, the Court should have given value to the
+requirement they applied rather than to the one they failed to apply.
+
+24. It is also necessary to analyze what the State’s measure was actually based on,
+even in cases in which the characteristic adopted by the State when applying the measure
+was not, in fact, verified, or in cases such as that of Mr. Hendrix, even if there were other
+factual impediments to the exercise of a specific right. 26 It is not sufficient that it was
+possible to justify the State’s measure; it should have been justified for the correct
+reasons.
+
+25. The majority position of the Court, from which I dissent, was based on the following
+question: If the State had applied the most appropriate requirement under the Convention
+– rootedness (domicile) – could Mr. Hendrix have been a notary? As I have been able to
+demonstrate in the preceding paragraphs, this question deviates from the factual
+framework by not assessing the specific conduct of the State. Thus, the question that
+should have been asked is the following: Did the restriction on access to the notarial
+profession based on the nationality requirement violate the Convention? I will devote the
+following sections to answering this second question, which relates to the matter that was
+really submitted to the Court in Hendrix v. Guatemala.
+
+(b) Violation of the right to equality and non-discrimination
+
+(i) Equality and non-discrimination standards in relation to nationality
+
+26. Discrimination, in its broadest and most descriptive sense, consists in according a
+different treatment to anyone who has a specific characteristic or trait precisely because
+that person possesses that trait. 27 In its strictest and most legal sense, discrimination is a
+serious moral offense: it is treating someone differently in a way that prejudices them,
+causing them a disadvantage (often structural and with historical roots), without
+justification - that is to say, for a supposed reason (having this or that socially undervalued
+trait) – which is not a valid reason, 28 in violation of the duty not to accord different
+treatment to individuals in similar circumstances, when the only differentiating factor is
+that trait. 29 Discriminatory treatment is unjust and frequently the result of ignorance,
+stereotyping, prejudice and stigmatization. 30 The type of demeaning treatment produced
+
+26
+It is not a question of applying the concept of “discrimination by perception” directly to Mr. Hendrix, but of
+demonstrating the relevance of the reason for the difference applied by the State, even though this does not
+necessarily lead to different results. For the concept of “discrimination by perception” see Case of Flor Freire v.
+Ecuador. Preliminary objection, merits, reparations and costs. Judgment of August 31, 2016. Series C No. 315.
+Cf. Committee on Economic, Social and Cultural Rights, General Comment No. 20, Non-discrimination in
+economic, social and cultural rights (art 2, para. 2 of the International Covenant on Economic, Social and Cultural
+Rights, para. 16, E/C.12/GC/20.
+27
+Cf. GARDNER, John, Discrimination: The Good, the Bad, and the Wrongful, Proceedings of the Aristotelian
+Society, v. 118, n. 1, p. 55-81, 2018, p. 56.
+28
+Ibid., p. 64 and 65.
+29
+Ibid., p. 73.
+30
+Cf. GARDNER, J, Discrimination as Injustice, Oxford Journal of Legal Studies, v. 16, n. 3, p. 353-368, 1996,
+p. 355. “The primary duties of the law relating to sex and race discrimination are duties to treat people in certain
+ways defined by reference to the way that others are treated. As the very name ‘discrimination’ implies, they
+are duties essentially concerned with people’s relative positions.” SOLANKE, Iyiola, Discrimination as stigma: a
+theory of anti-discrimination law, Oxford; Portland, Oregon: Hart Publishing, 2017; ALEXANDER, Larry, What
+Makes Wrongful Discrimination Wrong? Biases, Preferences, Stereotypes, and Proxies, University of Pennsylvania
+Law Review, v. 141, n. 1, p. 149-219, 1992.
+
+6
+by discrimination is degrading for the person demeaned, because it affects their dignity,
+self-esteem and autonomy. 31
+
+27. The Inter-American Court has already decided that “any treatment that may be
+considered discriminatory with regard to the exercise of any of the rights guaranteed in
+the Convention is, per se, incompatible therewith.” 32 Thus, the act or omission of any
+public authority that violates any of the rights established in the Convention may be
+attributed to the State as source of international responsibility. As mentioned in the
+judgment, 33 the Court establishes a difference between the obligation to respect rights
+without discrimination of Article 1(1) of the Convention and the equality before the law of
+Article 24:
+
+In this regard, the Court considers that the arguments of the representative should not
+be analyzed under the provisions of Article 24 of the Convention but pursuant to the
+general non-discrimination obligation contained in Article 1(1) thereof. The difference
+between the two articles lies in that the general obligation contained in Article
+1(1) refers to the State’s duty to respect and guarantee “non-discrimination” in
+the enjoyment of the rights enshrined in the American Convention, while Article
+24 protects the right to “equal treatment before the law.” In other words, if the
+State discriminates in the respect and guarantee of a Convention-based right, it would be
+violating Article 1(1) and the substantial right concerned. If, on the contrary, the
+discrimination refers to unequal protection under domestic law, it would be violating
+Article 24. 34
+
+28. As Lauterpacht asserts, the right to equality and non-discrimination is the basis for
+all the other freedoms 35 established in different international instruments. Consequently,
+this principle is one of the pillars of the Universal Declaration of Human Rights (Articles 1,
+2 and 7) 36 and of the American Declaration of the Rights and Duties of Man (Article 2) and
+has been reaffirmed in articles 2 and 26 of the International Covenant on Civil and Political
+Rights, in article 14 of the European Convention on Human Rights (and also in article 1 of
+its Protocol No. 12), and in articles 2 and 3 of the African Charter of Human and Peoples’
+Rights.
+
+29. The right to equality and non-discrimination encompasses practices that
+discriminate directly, as well as those that generate disproportionately discriminatory
+effects towards certain persons, even when a discriminatory intention cannot be proved. 37
+
+31
+Cf. HELLMAN, Deborah, When Is Discrimination Wrong? Cambridge, MA: Harvard University Press, 2008.
+32
+Cf. Proposed Amendments to the Naturalization Provisions of the Constitution of Costa Rica, Advisory
+Opinion OC-4/84, January 19, 1984. Series A No. 4, para. 53; Case of Atala Riffo and daughters v. Chile. Merits,
+reparations and costs. Judgment of February 24, 2012. Series C No. 239, para. 78; Case of Nadege Dorzema et
+al. v. Dominican Republic. Merits, reparations and costs. Judgment of October 24, 2012. Series C No. 251, para.
+224.
+33
+Cf. Judgment, paras. 63 to 65.
+34
+Cf. Case of Apitz Barbera et al. (“First Court of Administrative Disputes”) v. Venezuela. Preliminary
+objection, merits, reparations and costs. Judgment of August 5, 2008. Series C No. 182, para. 209.
+35
+Cf. LAUTERPACHT, Hersch. An International Bill of the Rights of Man. Oxford: Oxford University Press, 2013,
+p. 115.
+36
+Universal Declaration of Human Rights.
+Article 1. All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience
+and should act towards one another in a spirit of brotherhood.
+Article 2. Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind,
+such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other
+status. […]
+Article 7. All are equal before the law and are entitled without any discrimination to equal protection of the law. All are
+entitled to equal protection against any discrimination in violation of this Declaration and against any incitement to such
+discrimination.
+37
+Cf. Case of Nadege Dorzema et al. v. Dominican Republic. Merits, reparations and costs. Judgment of
+October 24, 2012. Series C No. 251, para. 234; Case of Norín Catrimán et al. (Leaders, Members and Activist of
+the Mapuche Indigenous People v. Chile. Merits, reparations and costs. Judgment of May 29, 2014. Series C No.
+279, paras. 200 and 201.
+
+7
+Thus, even though the formulation of such laws or practices may seem neutral, they may
+have negative effects in the practice. Among the different occasions that the Court has
+had to rule on the principle of equality and non-discrimination, Advisory Opinion No. 18
+(2003) was paradigmatic because it was the first time the Court acknowledged that the
+right to equality and non-discrimination formed part of jus cogens. 38 Thus, even though
+all States have the obligation to respect the Convention-based guarantees, without
+distinction, the principle “may be considered peremptory under general international law,
+inasmuch as it applies to all States, whether or not they are party to a specific international
+treaty, and gives rise to effects with regard to third parties, including private individuals.” 39
+
+30. Under Advisory Opinion OC-18/03, the State of Mexico consulted the Court on the
+possible restriction by the State of the enjoyment of the labor rights of undocumented
+migrant workers owing to their irregular migratory situation. In this context, the Court
+separated the concepts of “distinction,” which includes the differentiated treatment that is
+compatible with international standards, from “discrimination,” which refers to any
+exclusion, restriction or privilege that is not objective and reasonable. 40
+
+31. In principle, the restriction of rights may be justified when two basic and essential
+requirements are met: the restriction must be based on a specific legal provision and be
+applied proportionately. 41 The application of this general principle is governed by the
+peculiarities of each right analyzed, in light of the international treaty that guides the
+analysis of the monitoring entity, in the case of the Inter-American Court, in particular the
+American Convention.
+
+32. Allegations of the violation of the right to equality and non-discrimination call for a
+specific analysis of whether a differentiation was made based on criteria that were not
+objective and reasonable. 42 Regarding the existence of differentiation, this stage of the
+analysis calls for the identification of a difference in treatment between individuals or
+groups in a similar situation. In the case of the criteria on which the differentiation is
+based, I note that the specific criteria based on which discrimination is prohibited in Article
+1(1) of the Convention (race, color, sex, language, religion, political or other opinions,
+national or social origin, economic position, birth or any other social condition) are merely
+illustrative. 43
+
+33. As I explained in the preceding section, in the instant case, the distinction that
+regulated the restriction of Mr. Hendrix’s rights was his nationality, based on article 2(1)
+of the Guatemalan Notarial Code, which used this criterion to regulate access to the
+notarial profession, and not his domicile. It is evident that the criterion of “nationality” is
+
+38
+Cf. Juridical Condition and Rights of Undocumented Migrants, Advisory Opinion OC-18/03, September 17,
+2003. Series A No. 18, para. 97; Case of Atala Riffo and daughters v. Chile. Merits, reparations and costs.
+Judgment of February 24, 2012. Series C No. 239, para. 79; Case of Duque v. Colombia. Preliminary objections,
+merits, reparations and costs. Judgment of February 26, 2016. Series C No. 310, para. 91; Case of Vélez Loor
+v. Panama. Preliminary objections, merits, reparations and costs. Judgment of November 23, 2010. Series C No.
+218, para. 248; Case of Nadege Dorzema et al. v. Dominican Republic. Merits, reparations and costs. Judgment
+of October 24, 2012. Series C No. 251, para. 225.
+39
+Thus, “all the norms of jus cogens necessarily generate obligations erga omnes. While jus cogens is a
+concept of material law, obligations erga omnes refer to the structure of their fulfillment by all the entities and
+all the individuals bound by them.” Cf. Juridical Condition and Rights of Undocumented Migrants, Advisory Opinion
+OC-18/03, September 17, 2003. Series A No. 18. Opinion of Judge Cançado Trindade, para. 80.
+40
+Cf. Juridical Condition and Rights of Undocumented Migrants, Advisory Opinion OC-18/03, September 17,
+2003. Series A No. 18, para. 84.
+41
+Cf. Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits, reparations and costs. Judgment
+of October 18, 2022. Series C No. 469. Separate opinion of Judge Nancy Hernández López and Judge Rodrigo
+Mudrovitsch, para. 39.
+42
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 240.
+43
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 240.
+
+8
+a suspect reason 44 for differentiation because it is explicitly included on the non-exhaustive
+list contained in Article 1(1) of the Convention (“national origin”). Similarly, the Inter-
+American Convention against All Forms of Discrimination and Intolerance also underscores
+discrimination based on nationality or migratory status. 45
+
+34. The Inter-American Court’s case law includes numerous cases in which a distinction
+based on nationality, made without suitable, necessary and proportionate justification, has
+been declared discriminatory. In the Yean and Bosico Girls v. Dominican Republic (2005),
+for example, the fact that the State impeded the late registration of children of Haitian
+migrants led the Court to recognize the violation of the duty to provide each individual
+with equal and effective legal protection, without discrimination based on nationality or
+non-national status. 46 In Vélez Loor v. Panama (2010), the Court also verified a violation
+of the right to equality and non-discrimination based on nationality when examining the
+detention of an undocumented migrant 47 and reiterated that States may only accord a
+differentiated treatment between migrants and nationals if that treatment is reasonable,
+objective and proportionate, and does not harm human rights. 48
+
+35. In Nadege Dorzema et al v. Dominican Republic (2012), the Court again referred
+to discriminatory practices against migrants in Dominican Republic when examining the
+use of force by Dominican state agents against a group of Haitians, and indicated that
+police actions based on parameters of nationality and non-nationality constituted
+discrimination. 49 In Expelled Dominicans and Haitians v. Dominican Republic (2014), the
+Court assessed the violations committed in the context of mass expulsions of migrants
+and of violence against families of Haitian origin, and consolidated the case law standards
+developed previously. 50
+
+36. The review of this relevant chain of precedents establishing the State’s duty to
+guarantee equal treatment to both national and non-nationals reinforces the criterion
+asserted by Judge Cançado Trindade in his separate opinion to Advisory Opinion OC-18/03,
+
+44
+Here, a parallelism is established with the concept of “suspect” or “more sensitive” categories adopted by
+the European Court when analyzing differentiating criteria adopted in State measures. If the categories are
+sensitive or suspect, only “very weighty reasons” may make the State’s justification objective and reasonable,
+thus increasing the burden of proof. The justification provided by that court was “that such groups were
+historically subject to prejudice with lasting consequences, resulting in their social exclusion.” Cf. ECHR. Kiyutin
+v. Russia, no. 2700/10, § 63, 2011, and D.H. and Others v. the Czech Republic [GC], no. 57325/00, § 182. In
+cases such as ECHR. Andrejeva v. Latvia, the European Court specifically considered nationality as a suspect
+category. Cf. ECHR. Andrejeva v. Latvia [GC], no. 55707/00, § 87, 2009. Cf. also ARNARDÓTTIR, O. M. Non-
+Discrimination Under Article 14 ECHR – The Burden of Proof. Scandinavian Studies in Law, v. 51, p. 13-39, 2007.
+45
+“Article 1(1). Discrimination shall mean any distinction, exclusion, restriction, or preference, in any area of
+public or private life, the purpose or effect of which is to nullify or curtail the equal recognition, enjoyment, or
+exercise of one or more human rights and fundamental freedoms enshrined in the international instruments
+applicable to the States Parties. Discrimination may be based on nationality; age; sex; sexual orientation; gender
+identity and expression; language; religion; cultural identity; political opinions or opinions of any kind; social
+origin; socioeconomic status; educational level; migrant, refugee, repatriate, stateless or internally displaced
+status; disability; genetic trait; mental or physical health condition, including infectious-contagious condition and
+debilitating psychological condition; or any other condition.”
+46
+Cf. Case of the Yean and Bosico Girls v. Dominican Republic. Judgment of September 8, 2005. Series C No.
+130, para. 140.
+47
+Cf. Juridical Condition and Rights of Undocumented Migrants, Advisory Opinion OC-18/03, September 17,
+2003. Series A No. 18, para. 119; Case of Vélez Loor v. Panama. Preliminary objections, merits, reparations and
+costs. Judgment of November 23, 2010. Series C No. 218, para. 248.
+48
+Cf. Juridical Condition and Rights of Undocumented Migrants, Advisory Opinion OC-18/03, September 17,
+2003. Series A No. 18, para. 119; Case of Vélez Loor v. Panama. Preliminary objections, merits, reparations and
+costs. Judgment of November 23, 2010. Series C No. 218, para. 248.
+49
+Cf. Case of Nadege Dorzema et al. v. Dominican Republic. Merits, reparations and costs. Judgment of
+October 24, 2012. Series C No. 251, para. 233.
+50
+Cf. Case of Expelled Dominicans and Haitians v. Dominican Republic. Preliminary objections, merits,
+reparations and costs. Judgment of August 28, 2014. Series C No. 282, paras. 264 and 402.
+
+9
+emphasizing that the principle of equality and non-discrimination acquired special
+importance for the protection of the rights of migrants. 51
+
+37. In addition to the standards concerning discrimination based on nationality, the
+Court has examined the principle of equality from the point of view of treatment based on
+stereotyping. This perspective is pertinent in the instant case, insofar as the State’s
+justification for impeding non-nationals from exercising the notarial profession in the
+country is based on presumptions relating to the suitability (or alleged lack of suitability)
+of immigrants to respond for fraudulent acts in cases relating to the application of legal
+responsibility. Therefore, designation as a notary was conditioned to the acquisition of
+Guatemalan nationality in order to incorporate non-nationals into Guatemalan society.
+Consequently, the professional impediment for non-nationals is based on the occurrence
+of two scenarios: the deficient performance of notarial functions, and the impossibility of
+legal responsibilities being assumed outside Guatemalan territory. Thus, the State argued
+that, if the said circumstances occurred, non-nationals would be more susceptible of
+remaining unpunished owing to their lack of ties to Guatemala.
+
+38. In Hendrix v. Guatemala, it can be seen that the State replicates the feeling of
+distrust in relation to the credibility of the acts to be conducted by the stereotyped person
+– in this case, the non-national. As the Court indicated in Advisory Opinion OC-24/17,
+possible differences of opinion in relation to certain social groups cannot be used to justify
+discriminatory actions, especially when they reproduce structural and historical stigmas. 52
+In Gonzales Lluy et al. v. Ecuador (2015), the Court examined the restriction of the right
+to education of the victim, Talia Gonzales Lluy, infected by the HIV virus during a blood
+transfusion, in relation to the interests of the children who studied with her. At that time,
+the Court concluded that the risk to her companions’ health was minimal and that the
+decision to separate her from the school was based on subjective and stereotypical
+arguments. 53 The Court considered that the State had not proved that the measure was
+necessary and the least harmful, and concluded that the restriction imposed was
+disproportionate. Moreover, there was evidence that there were alternative biosafety
+measures capable of preventing the transmission of diseases. From a comparative
+perspective, mutatis mutandis, the instant case relates to the nationality requirement to
+guarantee the suitability of notaries. The content of the right to equality and non-
+discrimination does not allow the incorporation into domestic law of speculations,
+presumptions, stereotypes or generalized considerations as legitimate justifications for
+specific restrictions of rights. 54
+
+39. Recapitulation of the Court’s precedents concerning discriminatory treatment based
+on nationality reveal inter-American case law’s strong commitment to according the
+greatest scope possible to the principle of equality and non-discrimination. In addition, it
+proclaims the obligation of States to eliminate any provision that establishes restrictions
+of rights between nationals and non-nationals that are not reasonable and based on
+objective criteria.
+
+40. Consequently, it is necessary to evaluate whether the restriction of Mr. Hendrix’s
+rights owing to his condition of non-national is compatible with the Court’s traditional case
+
+51
+Cf. Juridical Condition and Rights of Undocumented Migrants, Advisory Opinion OC-18/03, September 17,
+2003. Series A No. 18. Separate opinion of Judge Antônio Augusto Cançado Trindade, para. 33.
+52
+Cf. Mutatis mutandis, Gender Identity, and Equality and Non-Discrimination with regard to Same-Sex
+Couples. State Obligations in relation to Change of Name, Gender Identity, and Rights deriving from a relationship
+between Same-Sex Couples (Interpretation and scope of Articles 1(1), 3, 7, 11(2), 13, 17, 18 and 24, in relation
+to Article 1, of the American Convention on Human Rights). Advisory Opinion OC-24/17 of November 24, 2017.
+Series A No. 24, para. 83.
+53
+Cf. Case of Gonzales Lluy et al. v. Ecuador. Preliminary objections, merits, reparations and costs. Judgment
+of September 1, 2015. Series C No. 298, para. 274.
+54
+Cf. Mutatis mutandis, Case of Gonzales Lluy et al. v. Ecuador. Preliminary objections, merits, reparations
+and costs. Judgment of September 1, 2015. Series C No. 298, para. 258.
+
+10
+law in this area or whether it violated the petitioner’s right to equality and non-
+discrimination. To this end, I will now examine the substantive justification of the State’s
+conduct based on the proportionality test. The Court has used this test extensively and
+signified that, once the sphere of protection of a specific right has been breached, the
+intervention can only be considered proportionate if it satisfies the criteria of strict
+appropriateness (or suitability), necessity and proportionality. 55
+
+(ii) Discriminatory nature of the professional restriction based on
+nationality
+
+41. Any restriction of the rights recognized in the American Convention should comply
+with the basic requirements of Article 30, and may only be applied pursuant to a law
+enacted for reasons of general interest, and for the purpose for which it was established.
+Thus, before applying the proportionality test to the measure, it is necessary to verify: (i)
+whether the restrictive measure was previously established by law, and (ii) whether it had
+a legitimate objective.
+
+42. Regarding the requirement of legality, inter-American case law is categorical in
+noting that any restriction of rights must be expressly established in a prior law, as a way
+of guaranteeing that such restrictions are not left to the discretion of the public authorities.
+In this regard, I can confirm that the requirement of Guatemalan nationality by birth or
+naturalization for membership in the professional association is established in article 2(1)
+of the Notarial Code. Also, the legal provision requiring renunciation of the nationality of
+origin in order to acquire Guatemalan nationality is contained in article 37 of the Nationality
+Law, which should be interpreted in light of article 146 of the Constitution of the Republic.
+Those norms were issued pursuant to the procedures required by Guatemalan law and
+adopted by the Legislature. I therefore consider that this requirement is met.
+
+43. Regarding the existence of a legitimate objective for the restriction of the
+exercise of the notarial profession based on the criterion of nationality, I consider it
+important to point out that, here, I will only examine whether the objective alleged by the
+State may be considered legitimate. 56 Recognizing the existence of a legitimate objective
+or purpose does not signify admitting that the measure adopted can contribute to
+achieving the said objective – an analysis made in relation to the standard of suitability
+under the proportionality test. 57 As the Court has emphasized previously, the legitimacy
+of the purpose “does not necessarily mean that the restriction in question has been legal
+[...], using the most suitable, necessary or proportionate means.” 58
+
+44. Contrary to other provisions of the Convention, for example, Articles 13(2) and 16,
+the content of which provide a textual basis for delimiting an important aspect of a State’s
+laws and regulations; namely, the legitimate purposes of restrictions, Articles 1(1) and 24
+
+55
+Cf. Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits, reparations and costs. Judgment
+of October 18, 2022. Series C No. 469. Separate opinion of Judge Nancy Hernández López and Judge Rodrigo
+Mudrovitsch, para. 43.
+56
+A similar analysis was made, for example in Usón Ramírez v. Venezuela: “To that end, the Court reiterates
+that when analyzing the legitimacy of the objective in this case (the protection of the right to honor of the Armed
+Forces) the idea is not to determine whether the Armed Forces have an effective “right” to honor or reputation;
+the analysis is to determine whether such objective would be legitimate for the purpose of restricting the right
+to freedom of expression of Mr. Usón Ramírez.” Cf. Case of Usón Ramírez v. Venezuela. Preliminary objection,
+merits, reparations and costs. Judgment of November 20, 2009. Series C No. 207, para. 63.
+57
+Despite the different focuses of the criteria, even in cases in which the existence of a legitimate objective
+and the suitability of the measure are examined together, these are two clearly differentiated stages. Thus, “the
+Court must determine whether the protection of the reputation of the Armed Forces serves a lawful purpose that
+justifies a restriction of freedom of expression and, as the case may be, whether a criminal sanction is suitable
+to achieve such purpose.” Cf. Case of Usón Ramírez v. Venezuela. Preliminary objection, merits, reparations and
+costs. Judgment of November 20, 2009. Series C No. 207, para. 62.
+58
+Cf. Case of Usón Ramírez v. Venezuela. Preliminary objection, merits, reparations and costs. Judgment of
+November 20, 2009. Series C No. 207, para. 66
+
+11
+do not indicate what the legitimate purposes or objectives of an intervention in their
+respective spheres of protection would be, not even as a guiding principle. 59. In Advisory
+Opinion OC-04/84, which assesses a proposed amendment to the Constitution of Costa
+Rica related to naturalization, the Court indicated that differences in treatment “may not
+be unjust or unreasonable; that is, they may not be arbitrary, capricious, despotic or in
+conflict with the essential oneness and dignity of humankind.” 60
+
+45. On this basis, I have therefore verified that the objectives sought by the
+professional restriction based on national origin are the following: (i) protection of State
+sovereignty; (ii) promotion of legal certainty and security, and (iii) protection of human
+rights. Such objectives are characterized, in the abstract, as legitimate, so that this second
+requirement is also met. 61
+
+46. The principle of proportionality 62 signifies that, once the sphere of protection of a
+specific right has been breached, the intervention can only be considered proportionate if
+it satisfies the criteria of strict appropriateness (or suitability), necessity and
+proportionality. 63 The first requirement calls for the analysis of whether the differentiating
+measure is suitable: that is, whether it pursues a legitimate and essential objective
+pursuant to the Convention. 64 The second requirement calls for the measure to be
+necessary to achieve that objective; that is, it cannot be substituted by a less harmful
+measure, 65 in other words by a restrictive measure that is less harmful for the holder of
+the rights, but one that is able to achieve the objective pursued by the legislator. The idea
+that underlies necessity or enforceability is that freedoms are the rule; therefore, they
+should only be restricted insofar as essential to protect other human rights or as strictly
+required to promote an objective of general interest. Lastly, we have the proportionality
+test, stricto sensu, according to which the benefits of the adoption of the measure analyzed
+must clearly exceed the sacrifices imposed by the restriction of the treaty-based rights
+concerned. 66 In this section, I will address the criteria sequentially. 67
+
+1. Suitability
+
+59
+Cf. MÜLLER, Friedrich. Discours de la Méthode Juridique. Trad. Olivier Jouanjan. Paris: Presses Universitaires
+de France, 1996, p. 372 and ff.
+60
+Cf. Proposed Amendments to the Naturalization Provisions of the Constitution of Costa Rica, Advisory
+Opinion OC-4/84, January 19, 1984. Series A No. 4, para. 57; Juridical Status and Human Rights of the Child,
+Advisory Opinion OC-17/02, August 28, 2002. Series A No. 17, para. 57.
+61
+Cf. Answering brief of June 14, 2021, para. 227.
+62
+Cf. Case of Álvarez Ramos v. Venezuela. Preliminary objection, merits, reparations and costs. Judgment of
+August 30, 2019. Series C No. 380, para. 104-110; Case of Palamara Iribarne v. Chile. Merits, reparations and
+costs. Judgment of November 22, 2005. Series C No. 135, para. 79; Case of Lagos del Campo v. Peru. Preliminary
+objections, merits, reparations and costs. Judgment of August 31, 2017. Series C No. 340, para. 102.
+63
+Cf. Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits, reparations and costs. Judgment
+of October 18, 2022. Series C No. 469. Separate opinion of Judge Nancy Hernández López and Judge Rodrigo
+Mudrovitsch, para. 43.
+64
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 241; Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits,
+reparations and costs. Judgment of October 18, 2022. Series C No. 469. Separate opinion of Judge Nancy
+Hernández López and Judge Rodrigo Mudrovitsch, para. 43.
+65
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 241; Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits,
+reparations and costs. Judgment of October 18, 2022. Series C No. 469. Separate opinion of Judge Nancy
+Hernández López and Judge Rodrigo Mudrovitsch, para. 43.
+66
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 241; Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits,
+reparations and costs. Judgment of October 18, 2022. Series C No. 469. Separate opinion of Judge Nancy
+Hernández López and Judge Rodrigo Mudrovitsch, para. 43.
+67
+Regarding the criteria examined, I note that there are differences in the terminology used in the Court’s
+case law, in the application of these standards by other international courts, and in legal doctrine. Consequently,
+I find it essential to examine them based on the substance of each matter, over and above questions of
+nomenclature.
+
+12
+47. The determination of suitability tries to verify whether it is reasonable to use the
+State act analyzed to promote the legitimate objectives sought. 68 What is required is a
+“reasonable connection” between the restrictive measure and the objective sought. 69 In
+other words, the measure should be instrumental to achieve the objective sought or,
+at least, promote it substantially. According to the Court’s case law, to evaluate the
+proportionality of a difference in treatment, it is necessary to verify whether there is a
+well-founded connection between this difference and the objectives of the norm that
+establishes such distinction, 70 and to examine whether the measure pursues an objective
+that is legitimate 71 and essential according to the Convention. 72
+
+48. Since it refers to the relationship between the means and the ends, the examination
+of the suitability – and of the ensuing necessity – cannot be performed in abstract, without
+empirical information regarding the measures considered and the scope of their effects.
+Thus, the examination of the suitability of the measures imposed on Mr. Hendrix first
+requires clarifying the nature of the notarial function as such and the way in which it is
+exercised in the State of Guatemala.
+
+49. The Latin notary, as Jorge Luis Hellig explains, is an impartial professional with a
+law degree, a guardian of legality, who enjoys autonomy in his decisions and is
+independent from the public sector, exercising the following activities: “(a) he advises the
+parties; (b) interprets the parties’ intentions; (c) drafts, reads and explains the
+instrument; (d) validates the instrument, thereby granting it recognition by the State; (e)
+conserves the instrument; (f) replicates the instrument, and (g) occupies his functions for
+an indefinite period.” 73
+
+50. Under the Anglo-Saxon system, for example, the United States of America (with
+the exception of the state of Luisiana), notaries are appointed as notary public and do not
+need a law degree because they act exclusively to authenticate and formally validate
+instruments. Therefore, under the Anglo-Saxon system, notaries do not exercise a public
+function because they do not intervene in the drafting of the document, or ensure the
+legality of its content. 74 As argued by the International Union of Notaries (UINL), “the
+intervention of the notary public does not accord legal security because he does not ensure
+
+68
+Cf. Case of Norín Catrimán et al. (Leaders, Members and Activist of the Mapuche Indigenous People v. Chile.
+Merits, reparations and costs. Judgment of May 29, 2014. Series C No. 279, para. 200; Case of Espinoza Gonzáles
+v. Peru. Preliminary objections, merits, reparations and costs. Judgment of November 20, 2014. Series C No.
+289, para. 219; Gender Identity, and Equality and Non-Discrimination with regard to Same-Sex Couples. State
+Obligations in relation to Change of Name, Gender Identity, and Rights deriving from a relationship between
+Same-Sex Couples (Interpretation and scope of Articles 1(1), 3, 7, 11(2), 13, 17, 18 and 24, in relation to Article
+1, of the American Convention on Human Rights). Advisory Opinion OC-24/17 of November 24, 2017. Series A
+No. 24, para. 81.
+69
+Cf. BARAK, Aharon. Proportionality: constitutional rights and their limitations. Cambridge: Cambridge
+University Press, 2012, p. 303.
+70
+Cf. Proposed Amendments to the Naturalization Provisions of the Constitution of Costa Rica, Advisory
+Opinion OC-4/84, January 19, 1984. Series A No. 4, para. 57; Juridical Status and Human Rights of the Child,
+Advisory Opinion OC-17/02, August 28, 2002. Series A No. 17, para. 47.
+71
+Cf. Case of Espinoza Gonzáles v. Peru. Preliminary objections, merits, reparations and costs. Judgment of
+November 20, 2014. Series C No. 289, para. 219; Case of Guevara Díaz v. Costa Rica. Merits, reparations and
+costs. Judgment of June 22, 2022. Series C No. 453, para. 47; Case of the Maya Kaqchikel Indigenous Peoples
+of Sumpango et al. v. Guatemala. Merits, reparations and costs. Judgment of October 6, 2021. Series C No. 440,
+para. 132.
+72
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 241; Case of Pavez Pavez v. Chile. Merits, reparations and costs. Judgment of
+February 4, 2022. Series C No. 449, para. 69.
+73
+Cf. HELLIG, Jorge Ríos. La práctica del derecho notarial. 8. ed. Ciudad de México: McGraw-Hill, 2012, p.
+29.
+74
+Cf. Answering brief of June 14, 2021, para. 36; Amicus curiae brief of the International Union of Notaries
+(UINL), p. 6.
+
+13
+adherence to the law and authenticity and because he belongs to a system based on
+reparatory rather than preventive law.” 75
+51. Regarding their status, in Guatemala, notaries are considered liberal professionals
+of a hybrid nature, who exercise a public function with personal civil, criminal and
+administrative responsibility, 76 but who are free to negotiate their fees with the private
+individuals to whom they provide services. In the words of the State, the notary is “a law
+professional who possesses the legal authority to attest documents delegated by the
+sovereign State and by law, which means that he exercises a public function, acts on
+behalf of the State, and his activity is of public interest because he provides legal certainty
+and protects human rights.” 77
+
+52. Regarding their activities, according to the State, notaries “give shape to the
+intention of the parties in order to give this intention legal form, adapting it to the legal
+requirements of form and substance, and also […] attest to facts and acts that take place
+in their presence, which gives these authenticity and is considered conclusive proof.” 78
+Guatemalan law allows notaries to validate instruments, authenticate signatures, draw up
+notarial instruments, and act as auxiliaries of justice in cases of voluntary jurisdiction. 79
+Notaries also have attestation authority to confer legal certainty on the relations between
+private individuals 80 through public instruments authenticated in the course of their
+notarial activities. 81 The concept of attestation authority is, therefore, a central element of
+a notary’s identity. 82
+
+53. Regarding the selection of notaries, the notarial system in each State must be
+verified. In the countries that have adopted the Latin notarial system there are three ways
+to access the notarial function: appointment, a competitive competition, and a professional
+degree. 83 Guatemala has adopted the model of the professional degree. After obtaining a
+notarial degree, the interested party must register with the respective professional
+association. As the UINL indicated: “the award of a notary degree does not result in the
+automatic authorization to exercise the notarial profession in the Republic of Guatemala.” 84
+The foregoing is derived from the nature of the profession under the Latin notarial system
+adopted by Guatemala and other countries of the Americas. 85
+
+54. Bearing in mind this description of the notarial function, I will now examine the
+suitability of nationality as a criterion for the admission of new notaries in Guatemala. The
+State argued the protection of state sovereignty, the promotion of legal certainty and
+security, and the protection of human rights as objectives when imposing the restriction
+of the nationality of the candidate for entry into the notarial profession. 86 Therefore, it is
+
+75
+Cf. Amicus curiae brief of the International Union of Notaries (UINL), p. 6.
+76
+Cf. Answering brief of June 14, 2021, para. 30.
+77
+Cf. Answering brief of June 14, 2021, para. 8.
+78
+Cf. Answering brief of June 14, 2021, para. 31.
+79
+Cf. Articles 54 and 60 of the Guatemalan Notarial Code; Merits Report (IACHR), paras. 25 to 30.
+80
+Cf. Answering brief of June 14, 2021, paras. 81 and 225.
+81
+Guatemalan Notarial Code. Article 1. “The Notary has the legal authority to attest and authenticate the legal
+documents in which he intervenes pursuant to the law or at the request of a party.”
+82
+As pointed out by the State, the legal authority to attest documents or attestation authority creates an
+official truth and provides legal certainty and security in social relationships. The public instruments produced
+possess the characteristic of full proof and, consequently, contribute to legal certainty and security. Cf. Answering
+brief of June 14, 2021, para. 76 and 77; Code of Civil and Commercial Procedure of Guatemala. Article 186.
+“Documents authorized by a notary or by a public official or employee in exercise of their functions, are
+considered authentic and constitute conclusive proof, save for the right of the parties to contest them alleging
+invalidity or falsity. […].”
+83
+Cf. The State’s brief with final arguments of April 28, 2022, para. 49.
+84
+Cf. Amicus curiae brief of the International Union of Notaries (UINL), p. 3.
+85
+Cf. Judgment, paras. 54 and 55.
+86
+Cf. Answering brief of June 14, 2021, para. 227.
+
+14
+necessary to examine the suitability of this restriction in relation to each of these
+objectives.
+
+55. First, despite the State’s arguments, there continues to be a high degree of
+uncertainty as regards the possible causal relationship between the said measure and the
+protection of State sovereignty. In addition to the fact that “sovereignty” is distinguished
+by its capacity to convey competing claims 87 – and its composition is clearly paradoxical 88
+– the way in which the State cited this concept was even more imprecise. The arguments
+made in the answering brief fluctuate between two different arguments. The first appears
+to suggest that notarial acts, as such, protect the State’s sovereignty – by means of the
+attestation authority; therefore, the protection of sovereignty would be reinforced by the
+exclusive practice of such acts by the country’s nationals. 89 However, the causal
+relationship is unclear because, in Guatemala, the notary’s function is, above all, dedicated
+to attributing certainty and truth to the intentions expressed by private individuals, 90 an
+activity that, if it is exercised exclusively by the country’s nationals, does not appear to
+increase the protection of the State’s supreme authority in its territory
+perceptibly, or to reinforce its independence in relation to other States – the
+domain in which the concept of “sovereignty” usually operates, 91 since the Peace of
+Westphalia. 92
+
+56. The second argument, which is more indirect, indicates that the possible admission
+of non-nationals into the body of notaries would impair the sovereignty of Guatemala
+because it is the State that, in exercise of its sovereignty, vests attestation authority in
+the notary by law, and that the State is the ultimate authority to establish the criteria for
+the exercise of the notarial function. 93 However, invoking sovereignty in this way would
+be trying to evade the impact of international law, because what is being examined in this
+case is precisely the proportionality of the restrictive criteria chosen by the State in relation
+to the human rights established in the Convention. 94 This appeal to sovereignty is in total
+contradiction to the idea that this attribute is conditioned by international law, 95 either in
+the domain of the law of treaties, 96 or in that of the protection of human rights. 97 In both
+
+87
+Cf. GRIMM, Dieter. Sovereignty: the origin and future of a political and legal concept. Trad. Belinda Cooper.
+New York: Columbia University Press, 2015, pp. 92 and ff.., which rightly indicates that the advent of a multi-
+level system in the European context has reactivated “sovereignty” by giving voice to positions concerning a
+political order that is referred to as a post-sovereign era.
+88
+This is because “sovereignty” functions as an external reference for two social system that, since they are
+self-founded, lack external references, as indicated by NEUENSCHWANDER MAGALHÃES, Juliana. Formação do
+conceito de soberania: história de um paradoxo. São Paulo: Saraiva, 2016, p. 238.
+89
+Cf. Answering brief of June 14, 2021, para. 180(f): “Sovereignty is protected by this means (the attestation
+authority/fe pública) […].”
+90
+Cf. Answering brief of June 14, 2021, para. 225.
+91
+Cf. BESSON, Samantha. Sovereignty. In: Max Planck Encyclopedias of International Law. Oxford: Oxford
+University Press, 2011. Available at: https://opil.ouplaw.com/display/10.1093/law:epil/9780199231690/law-
+9780199231690-e1472. Accessed on March 14, 2023.
+92
+Cf. DIHN, Nguyen Quoc. DAILLER, Patrick. PELLET, Alain. Direito Internacional Público. 2ª ed. Lisboa:
+Fundação Calouste Gulbenkian, 2003, p. 53.
+93
+Cf. Answering brief of June 14, 2021, para. 82.
+94
+Cf. CANÇADO TRINDADE, Antônio Augusto. Tratado de direito internacional de direitos humanos. 2. ed.
+Porto Alegre: Sergio Antonio Fabris, 2003. v. 2, p. 29: “Once assumed [treaty-based human rights obligations],
+States may no longer invoke sovereignty – in any case inadequate, in its absolute sense, at the level of
+international relations – as an element for interpreting treaties to which they are parties.”
+95
+Article 14, Draft Declaration on the Rights and Duties of States ([1949] I.L.C. Yearbook 286): “Every State
+has the duty to conduct its relations with other States in accordance with international law and with the principle
+that the sovereignty of each State is subject to the supremacy of international law.”
+96
+In this regard, Article 27 of the Vienna Convention on the Law of Treaties: “A party may not invoke the
+provisions of its internal law as justification for its failure to perform a treaty. This rule is without prejudice to
+article 46.”
+97
+Cf. JACKSON, Robert. Sovereignty: Evolution of an idea. Cambridge: Polity Press, 2007, p. 124:
+“International human rights law is a law of sovereign states that is fundamentally concerned with the safety,
+freedom, and dignity of individual human beings and with the obligations of states in that regard.”
+
+15
+lines of arguments, the State has not provided sufficient evidence to establish the causal
+nexus between the measure adopted and the suitable objective. Therefore, it did not
+prove satisfactorily the instrumentality of the measure in relation to the
+objective.
+
+57. I emphasize this point because, in theory, in a different situation and based on the
+distinctive criterion of nationality, the State could prove that a causal nexus existed
+between the measure of disqualification and the legitimate objective of protecting
+sovereignty, as occurs, for example, in the context of public functions that, owing to their
+purpose, require a special concept of national or community loyalty. This is the case, for
+example, of the nationality requirement to form part of the diplomatic corps or to exercise
+military command functions. Therefore, as the State has not complied adequately with its
+duty to provide specific arguments, I agree with the understanding of the Inter-American
+Commission on Human Rights 98 that the absence of arguments that explain the
+relationship between the protection of State sovereignty and the prohibition of notaries in
+Guatemalan having a foreign nationality precludes a precise understanding of the objective
+sought by the State using the means at its disposal, 99 which results in non-compliance
+with the requirement.
+
+58. I note that, at times, the State’s arguments concerning sovereignty are similar to
+the argument concerning another objective: the protection of national security. Evidently,
+restricting the nationality of notaries is not suitable for that purpose because the exercise
+of the notarial profession is not an appropriate means to respond to such threats. Possible
+failures by notaries to exercise their functions satisfactorily represent, at most, isolated or
+local offenses against law and order. Moreover, it is always necessary to take great care
+not to abuse this line of arguments which, in this case, could lead to a stereotyped
+characterization of the immigrant as, per se, a threat to national sovereignty and security.
+
+59. Therefore, non-nationality cannot result in an individual being suspected of, or
+labelled as having presumed hostility towards a specific national community, even though
+this stereotype is established in a legal measure. Ultimately, the principle of equality
+requires that, faced with the universality of human rights, there is an authentic right to be
+different, especially in relation to those traits that make up an individual’s identity and
+personality. The State’s reasons – construed from a style that emulates the former raison
+d’état 100 – should, in this regard, be subject to strict and severe scrutiny in relation to the
+treaty-based principle of equality, always exercised on an empirical basis, as I have
+mentioned in another part of this opinion.
+
+60. Second, it is necessary to examine whether nationality as a condition for access to
+the notarial profession is suitable to guarantee legal security, which refers to the
+requirement of rootedness. The State argued that a person’s nationality is an indicator of
+his roots in and attachment to the country, and this would facilitate accountability in his
+notarial activities and possible legal responsibility for his acts in case of improper exercise
+of his functions or bad faith. 101 The State argued that the requirement of Guatemalan
+nationality eliminated the risk of a non-national notary committing an offense by making
+unlawful use of good faith and fleeing to his country of origin, making it almost impossible
+to request his extradition and culminating in impunity. 102
+
+98
+Cf. IACHR. Merits Report 194/20, paras. 51 and 52.
+99
+Cf. Case of Expelled Dominicans and Haitians v. Dominican Republic. Preliminary objections, merits,
+reparations and costs. Judgment of August 28, 2014. Series C No. 282, para. 317.
+100
+Cf. STOLLEIS, Michael. “La Idea del Estado Soberano.” In: La textura histórica de las formas políticas.
+Madrid: Marcial Pons, 2011, p. 32.
+101
+Cf. The State’s brief with final arguments of April 28, 2022, para. 166.
+102
+“If a notary should commit an offense owing to the unlawful use of his attestation authority, the State of
+Guatemala can guarantee that the professional in question responds personally before the courts and makes
+integral reparation to the victims.” Cf. The State’s brief with final arguments of April 28, 2022, para. 167.
+
+16
+61. According to the State’s argument, the protection of human rights would also
+be an objective of the restriction based on nationality. In other words, such restriction
+would be the measure used to seek an increase in legal security which, in turn, would
+promote the protection of human rights. Under the democratic rule of law, the relationship
+between legal security and the protection of human rights is undisputed. Moreover, I
+recognize that the notarial activity contributes to the administration of justice and to the
+formalization of relations between private individuals, contributing to the cohesion of legal
+ties and the production of evidence within and outside the judicial sphere.
+
+62. However, I note that, despite demonstrating the link between legal security and
+the protection of human rights, the State’s argument does not go to the heart of the
+analysis of suitability, which is the connection between the requirement of Guatemalan
+nationality and the protection of human rights. Here, it is necessary to recall Barak’s
+reflection that a society that strives to protect human rights should not permit the use of
+any general consideration of supposed public interest to justify the limitation of a right. 103
+On this basis, I understand that the mention of the protection of human rights as the
+objective of the restrictive measure does not offer convincing elements for the analysis of
+suitability, because it does not justify how the limitation of the constitutional – and
+conventional – right to equality and non-discrimination would promote the other rights
+cited by the State. 104
+
+2. Necessity
+
+63. On several occasions, the Inter-American Court has established that it is necessary
+“to examine the alternatives that exist to achieve the legitimate objective sought and to
+identify their greater or lesser harmfulness.” 105 The assessment of necessity is, thus,
+eminently comparative. 106 Between two measures that are equally suitable to achieve or
+promote the legitimate objective pursued, it is necessary to determine which of them will
+have less effect, or no effect whatsoever, on the achievement of other legitimate
+objectives. 107
+
+64. Thus, at this stage of the reasoning proposed by the proportionality test, it is
+necessary to verify the existence of alternative measures to the criterion of nationality
+that are suitable to ensure the objective pursued and to preserve the right to equality and
+non-discrimination. As I will explain below, Guatemala already has suitable alternative
+measures that do not violate the right to equality to achieve the general objective cited in
+its defense, namely: (i) the requirement of domicile, (ii) legal responsibility, and
+(iii) the obligation of notaries to hand in their protocol when leaving the country.
+
+103
+Cf. BARAK, Aharon. Proportionality: constitutional rights and their limitations. Cambridge: Cambridge
+University Press, 2012, p. 265.
+104
+Cf. Answering brief of June 14, 2021, para. 84 and ff.
+105
+Cf. Case of Usón Ramírez v. Venezuela. Preliminary objection, merits, reparations and costs. Judgment of
+November 20, 2009. Series C No. 207, para. 72; Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador.
+Preliminary objections, merits, reparations and costs. Judgment of November 21, 2007. Series C No. 170, para.
+93; Case of Castañeda Gutman v. Mexico. Preliminary objections, merits, reparations and costs. Judgment of
+August 6, 2008. Series C No. 184, para. 196, and Case of Kimel v. Argentina. Merits, reparations and costs.
+Judgment of May 2, 2008. Series C No. 177, para. 74.
+106
+Cf. Case of I.V. v. Bolivia. Preliminary objections, merits, reparations and costs. Judgment of November 30,
+2016. Series C No. 329, para. 241; Case of Pavez Pavez v. Chile. Merits, reparations and costs. Judgment of
+February 4, 2022. Series C No. 449, para. 69; Gender Identity, and Equality and Non-Discrimination with regard
+to Same-Sex Couples. State Obligations in relation to Change of Name, Gender Identity, and Rights deriving
+from a relationship between Same-Sex Couples (Interpretation and scope of Articles 1(1), 3, 7, 11(2), 13, 17,
+18 and 24, in relation to Article 1, of the American Convention on Human Rights). Advisory Opinion OC-24/17 of
+November 24, 2017. Series A No. 24, para. 81, and Case of Flor Freire v. Ecuador. Preliminary objection, merits,
+reparations and costs. Judgment of August 31, 2016. Series C No. 315, para. 126.
+107
+Cf. ALEXY, Robert. Teoría de los derechos fundamentales. Madrid: Centro de Estudios Constitucionales,
+1993, p. 113.
+
+17
+65. As argued extensively by the State, the expert witness who testified during the
+hearing, and the Guatemalan Institute of Notarial Law, the attachment between the person
+exercising the notarial function in Guatemala and the Guatemalan State represented by
+rootedness is composed of two elements: domicile and nationality. 108 However, it is
+unclear what additional guarantees nationality alone would provide; in other words, what
+aspects of the achievement of the objectives sought are not sufficient protected by the
+criterion of domicile, per se. This question is relevant insofar as the requirement of
+domicile is an adequate alternative means of achieving the alleged objectives and does
+not impair the principle of equality between nationals and non-nationals protected by the
+Convention.
+
+66. The domicile is defined by the Guatemalan Civil Code as the voluntary
+establishment of residence with the intention of permanence and the place recognized by
+the law for the exercise of rights and fulfillment of obligations. 109 By establishing his
+domicile, the individual – irrespective of his nationality – creates an attachment to the
+State, which facilitates monitoring his actions and holding him accountable for them.
+
+67. In view of the fact that one of the main concerns expressed by the State focused
+on the risk that the notary would improperly abandon the country without handing in his
+protocol to the competent authorities, and that his misconduct would go unpunished, it is
+worth pointing out that article 262 of the Guatemalan Code of Criminal Procedure 110
+establishes the circumstances that should be considered to assess the risk of
+flight. Among such circumstances, the following are expressly listed: roots and domicile
+in the country and also family ties, and business and work relations. However, it does not
+expressly mention nationality, which leads us to conclude that the requirement of domicile
+responds satisfactorily to the needs for State control of migratory movements and efforts
+to prevent flight.
+
+68. If neutral measures exist in relation to the discrimination criterion in question, it is
+not justified to use others based on nationality. Indeed, if it were plausible that the
+nationality of a Guatemalan notary in some way guaranteed the State’s control of his
+activity and, therefore, the achievement of the objective of legal certainty and security,
+based on a strict scrutiny, the State would have to prove that it is the only instrument that
+is specifically useful for overseeing the actions of notaries effectively. The verification of
+domicile, for example, would appear to be sufficient to guarantee the legal security sought,
+as well as to ensure the localization of the notary in the case of civil or criminal
+responsibility. However, in cases in which a suspect distinction is cited, it is for the State
+to make an analytical comparison of the different measures to achieve the objective
+sought. It is this action that reveals and translates the essence of the assessment of
+necessity made at the second stage of the proportionality test.
+
+69. In addition, expanding the analysis from the Guatemalan national sphere to the
+international standards for the function established in the Fundamental Principles of the
+Latin-type Notarial System of the International Union of Notaries (UINL), it can be seen
+that the most recent version, adopted in 2005, does not establish nationality as a
+requirement for the exercise of notarial activities. In order to oversee the technical and
+ethical quality of the notarial activity, the Union establishes the requirement of obtaining
+
+108
+Cf. Judgment, paras. 48-52.
+109
+Cf. Civil Code of Guatemala. Article 32. “The domicile is constituted voluntarily by residence in a place with
+the intention of remaining there.”
+110
+Cf. Code of Criminal Procedure of Guatemala, Article 262. (Risk of flight). “To decide whether there is a risk
+of flight, special consideration shall be given to the following circumstances: (i) Rootedness or attachment to the
+country determined by domicile, usual residence, seat of the family, business or work, and facilities to abandon
+the country definitively or to remain hidden […].”
+
+18
+a law degree, 111 the constant scrutiny of the authorities and the collegiate bodies, 112 and
+respect for the ethical rules that guide the exercise of the profession at the national and
+international levels. 113 Additionally, in the document: “Deontology and Rules of
+Organization for Notariats,” the UINL establishes that it is compulsory for notaries to be
+members of the national professional association responsible for the scrutiny of the
+notarial activity, 114 as well as the power of the State to scrutinize, check, inspect and
+sanction notarial activities, either directly or through the notarial association. 115
+
+70. The requirements indicated by the UINL are suitable means to control the notarial
+function, are able to support the objectives sought by the Guatemalan State, and do not
+impose any distinction between nationals and non-nationals for the exercise of the notarial
+profession. Guatemala already possesses mechanisms that meet the standards of the
+International Union of Notaries for preventive oversight of the notarial activity by requiring
+a university degree (art. 2 of the Notarial Code) and compulsory membership in the
+Guatemalan Lawyers and Notaries Professional Association pursuant to Decree 72-2001.
+
+71. Should the notary act improperly, the laws of Guatemala also establish repressive
+monitoring mechanisms and the establishment of legal responsibility. And, despite the
+presumption of the authenticity of the documents produced by notaries, pursuant to the
+Guatemalan Code of Civil and Commercial Procedure, the parties may allege their nullity
+or falsity. 116 If such irregularities are proved, the notary may be held responsible in the
+disciplinary, administrative, civil or criminal sphere. 117
+
+72. If, by act or omission, the notary fails to comply with a legal duty or acts with
+malice, unjustifiable ignorance, negligence or fault, he must compensate the person
+prejudiced, 118 pursuant to article 1645 of the Guatemalan Civil Code 119 Also, article 5 of
+
+111
+Cf. Fundamental principles of the International Union of Latin Notaries. Principle 13. “The law in each State
+determines the conditions governing access to the profession of Notary and the holding of public office as a
+Notary. It establishes what examinations and qualifications are to be considered necessary and demands that
+candidates should always have a law degree and the highest legal qualification.”
+112
+Cf. Fundamental principles of the International Union of Latin Notaries. Principle 14. “The law of each State
+determines the disciplinary code that applies to Notaries, who are to be under the constant supervision of their
+public authorities and collegiate bodies.”
+113
+Cf. Fundamental principles of the International Union of Latin Notaries. Principle 19. “Notaries are obliged
+to respect the deontological rules of their profession at both the national and the international level.”
+114
+Cf. Article 21, Deontology and Rules of Organization for Notariats. Available at:
+https://www.uinl.org/organizacion-de-la-funcion. Consulted on May 4, 2023.
+115
+Cf. Article 26. Deontology and Rules of Organization for Notariats. Available at:
+https://www.uinl.org/organizacion-de-la-funcion. Consulted on May 4, 2023.
+116
+Cf. Code of Civil and Commercial Procedure of Guatemala. Article 186. “Authenticity of documents.
+Documents authorized by notary or by public official or employee in the exercise of their functions, shall be
+considered authentic and constitute conclusive proof, subject to the right of the parties to contest them alleging
+nullity or falsity. The other documents referred to in articles 177 and 178, as well as private documents that are
+duly signed by the parties, shall be considered authentic in the absence of evidence to the contrary. The
+contestation by the opposite party shall be made within ten days of notification of the resolution admitting the
+evidence. However, private documents shall only have effects vis-à-vis third parties as of the date on which they
+have been recognized before a competent judge or legalized by a notary.”
+117
+Cf. Code of Civil and Commercial Procedure of Guatemala. Article 187. “Contestation of documents. The
+party who contests a private or public document presented by the opposite party, shall specify in his brief the
+reasons for the contestation with the greatest possible precision. This brief will form a separate file, to be
+processed according to the procedure for incidental matters, and the decision issued may be appealed. If the
+contestation of the document has not been decided when the time limit for presenting evidence expires, the
+judge may suspend the main proceedings until the incidental matter has been decided, if he considers that this
+is essential for the judgment. If, when the incidental matter relating to the contestation is decided, it is declared
+that the document is partially or totally false, the original file or a certification by the pertinent party, shall be
+forwarded to the respective criminal judge. The criminal proceedings for falsity do not detain or modify the
+conclusions of the civil proceedings.”
+118
+Cf. Answering brief of June 14, 2021, paras. 63 and 64.
+119
+Cf. Civil Code of Guatemala. Article 1645. “Anyone who causes harm or prejudice to another person, either
+intentionally, or due to negligence or imprudence, is obliged to redress this, except if he proves that the harm
+or prejudice occurred due to the inexcusable negligence or fault of the victim.”
+
+19
+the Notarial Code establishes the civil responsibility of the notary in cases of the nullity of
+the public instrument. 120
+
+73. Regarding criminal responsibility, if the notary commits any of the offenses
+established in the Criminal Code, 121 he can be disqualified from the exercise of the notarial
+profession pursuant to article 58 of the code. 122 Notaries who refuse to hand over their
+protocol when requested may also be held criminally responsible. 123
+
+74. In the case of administrative responsibility, in its final arguments, the Guatemalan
+State clarified that when there is an impediment to the exercise of the profession, a
+complaint may be filed before the Supreme Court of Justice, which may act, ex officio, if
+it is aware of any cause for disqualification in relation to any specific notary. 124 In addition,
+the General Archive of Protocols of the President of the Judiciary may inspect and review
+notarial protocols. Lastly, regarding disciplinary responsibility, the notary must maintain
+professional discipline and, if he does not, offenses are examined by the Honor Court of
+the Guatemalan Lawyers and Notaries Professional Association. 125
+
+75. Thus, it can be seen that the laws of Guatemala appear to establish a strong range
+of suitable mechanisms to oversee the notarial function and to sanction professionals who
+act irregularly. Such mechanisms efficiently promote the guarantee of the proper exercise
+of the attestation authority by notaries and do not impair the right to equality and non-
+discrimination.
+
+76. Ultimately, owing to the concern related to the scenario that a non-national notary
+may leave the country taking with him his notarial protocols, it is important to underline
+the existence of a suitable mechanism that anticipates this scenario, and this is the
+obligation to hand in the protocol before leaving the country. According to article 8
+of the Guatemalan Notarial Code, the protocol consists of the “ordered collection of original
+documents signed by the parties, official deeds, reasons for the certification of signatures,
+and documents registered by the notary pursuant to this law.” The Notarial Code
+establishes two scenarios in which the notary must hand in his protocol to the General
+Archive of Protocols: the first, when the professional is disqualified from the exercise of
+the notarial profession (art. 26), and the second, if the notary will be absent from the
+country for more than one year (art. 27). If the notary will be absent from the country for
+less than a year, the Notarial Code establishes that: “he shall deposit it with another
+authorized notary, and must give written notice, signed and sealed by both notaries, to
+the Director of the General Archive of Protocols in the capital, or to a judge of first instance
+of the notary’s domicile.” 126
+
+120
+Cf. Guatemalan Notarial Code. Article 35. “In order for civil responsibility for damage to proceed against
+the notary due to the nullity of the instrument, it is necessary that he has been summonsed and heard in the
+respective trial concerning the cause of nullity.”
+121
+Cf. The following articles of the Criminal Code of Guatemala: article 222. Undue publicity; article 223.
+Revelation of professional secrets; article 264. Special cases of fraud; article 321. Falsification; article 322.
+Misrepresentation of the facts; article 327. Suppression, concealment or destruction of documents; article 437.
+Liability; article 438. Non-compliance with formalities.
+122
+Cf. Criminal Code of Guatemala. Article 58. Application of special disqualification: li. “Together with the
+main sanction, special disqualification shall be imposed, when the offense is committed with abuse in the exercise
+of, or with violation of the duties inherent in, a profession or activity. In offenses against the public administration
+and the administration of justice, together with the main sanction, special or absolute disqualification shall be
+imposed, which may not be less than four years.”
+123
+Cf. The State’s brief with final arguments of April 28, 2022, para. 83.
+124
+Cf. The State’s brief with final arguments of April 28, 2022, para. 80.
+125
+Cf. Answering brief of June 14, 2021, para. 72.
+126
+Cf. Guatemalan Notarial Code. Article 27. “The notary who must be absent from the Republic for more than
+one year shall hand in his protocol to the General Archive of Protocols in the capital and, in the departments, to
+the judge of first instance, who will forward it to the said archive. If the notary will be absent for less time, he
+shall deposit it with another authorized notary, and must give written notice, signed and sealed by both notaries,
+to the Director of the General Archive of Protocols in the capital, or to a judge of first instance of the domicile of
+
+20
+77. Considering all these elements, it is evident that the guarantee of the proper
+exercise of the notarial profession does not depend on the national origin of the
+professional and is not increased by this. As expert witness Roberto P. Saba argued: “it is
+possible that Guatemalan nationals do not have roots, ties or domicile in Guatemala, or
+are unable to perform their function, or their performance is not satisfactory, and that
+Guatemalan non-nationals have roots, ties or domicile in Guatemala, exercise their
+functions excellently, and their performance is faultless.” 127
+
+78. Considering that the laws of Guatemala establish suitable alternative mechanisms
+to ensure the proper exercise of the notarial function that uphold the objectives of
+protection of sovereignty and legal certainty and security without requiring a distinction
+between nationals and non-nationals who aspire to exercise the notary profession, it
+should be concluded that the requirement of Guatemalan nationality does not meet the
+criterion of necessity and, therefore, violates the right to equality and non-discrimination.
+However, I will now examine the last category of the proportionality test, in order to
+exhaust the aspects that make the nationality requirement disproportionate.
+
+3. Strict proportionality
+
+79. Regarding this last category of the test, the Court has alleged that “[a]t this stage
+of the analysis, whether the restriction is strictly proportionate must be considered so that
+the sacrifice inherent in such restriction is not exaggerated or disproportionate to the
+advantages obtained through such limitation,” 128 and that “[t]o weigh this up, it is
+necessary to analyze: (i) the level of impact on one of the rights in question, determining
+whether the intensity of this impact was serious, intermediate, or moderate; (ii) the
+importance of satisfying the opposing right, and (iii) whether the satisfaction of that right
+justified the restriction of the other one.” 129
+
+80. In this regard, I propose a hypothetical abstraction of non-compliance with the two
+previous stages of the test in order to evaluate, in greater detail, the strict proportionality
+in relation to the first criterion mentioned in the precedent cited in the preceding
+paragraph; that is, the level of impact on the right to equality and non-discrimination.
+
+81. According to the arguments submitted by the State, there is no absolute
+impediment to the exercise of the notarial function by non-nationals, insofar as the law
+allows them to become naturalized, and naturalized Guatemalans meet the nationality
+requirement stipulated in article 2 of the Notarial Code. In Guatemala, as a general rule,
+the acquisition of Guatemalan nationality requires renouncing the original nationality,
+according to article 146 of the Constitution and article 37 of the Nationality Law. Let me
+recall that the right to equality and non-discrimination is essential for the guarantee of
+other human rights and that there is an inextricable relationship between an individual’s
+nationality and identity. Therefore, to condition the exercise of a profession to the
+renunciation of the nationality of origin constitutes a significant sacrifice not only of the
+right to equality and non-discrimination, but also of the right to identity.
+
+the notary, when he is not domiciled in the department of Guatemala, and the latter shall forward it to the
+General Archive of Protocols within eight days. The written notice shall indicate the name and address of the
+notary with whom the protocol has been deposited.”
+127
+Cf. Expert opinion of Roberto P. Saba of March 21, 2022, p. 20.
+128
+Cf. Case of Usón Ramírez v. Venezuela. Preliminary objection, merits, reparations and costs. Judgment of
+November 20, 2009. Series C No. 207, para. 79; Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador.
+Preliminary objections, merits, reparations and costs. Judgment of November 21, 2007. Series C No. 170, para.
+93; Case of Kimel v. Argentina. Merits, reparations and costs. Judgment of May 2, 2008. Series C No. 177, para.
+83, and Case of Yvon Neptune v. Haiti. Merits, reparations and costs. Judgment of May 6, 2008. Series C No.
+180, para. 98. See also, Case of the “Juvenile Re-education Institute “ v. Paraguay. Preliminary objections,
+merits, reparations and costs. Judgment of September 2, 2004. Series C No. 112, para. 228.
+129
+Cf. Case of Usón Ramírez v. Venezuela. Preliminary objection, merits, reparations and costs. Judgment of
+November 20, 2009. Series C No. 207, para. 80.
+
+21
+82. The State justified the renunciation of the nationality of origin owing to the
+prohibition to invoke foreign sovereignty against Guatemala. 130 However, the law
+establishes exceptions to the nationality of origin that undermine this line of argument
+concerning the invocation of foreign sovereignty and, also, emphasize the unreasonable
+nature of the criterion of nationality to perform the notarial function, because it stipulates
+differences in treatment not only between Guatemalan nationals and non-nationals, but
+also between different categories of non-nationals.
+
+83. In Guatemala there are two hypotheses of double nationality in which non-
+nationals may exercise the notarial function without having to renounce their nationality
+of origin. The first, in article 145 of the Guatemalan Constitution, establishes that nationals
+by birth of member countries of the Central American Federation - Costa Rica, El Salvador,
+Guatemala, Nicaragua and Honduras – may also be considered Guatemalan without losing
+their nationality of origin, following a statement of interest. Under the second scenario,
+the 1961 Agreement on nationality between Spain and Guatemala 131 allows Guatemalans
+or Spaniards by birth to acquire the nationality of the other State by establishing residence
+in its territory. 132 Moreover, I would like to point out that article 7 of this instrument
+establishes that nationals who benefit from double nationality shall not “be subject
+simultaneously to the laws of both parties.” The criterion to determine the applicable laws
+is, precisely, the individual’s domicile.
+
+84. If the distinction between nationals and non-nationals for the exercise of the
+notarial profession is based, according to the State, on preventing a possible invoking of
+foreign sovereignty against Guatemala and, ultimately, on preventing the impunity of the
+notary who commits irregularities in Guatemalan territory and then flees to his country of
+origin and cannot be extradited because he is a national of that other country, it should
+be noted that, under the laws currently in force in Guatemala, such hypotheses are already
+possible in relation to those who enjoy the benefit of double nationality. According to the
+Inter-American Convention on Extradition, 133 “[w]hen the person whose extradition is
+sought is a citizen of the country to which the requisition is addressed, his delivery may
+or may not be made, as the legislation or circumstances of the case may, in the judgment
+of the surrendering State, determine.”
+
+85. Thus, there are no effective guarantees that it will be possible to extradite
+individuals with double nationality if they flee to the other country. The existence of these
+exceptions reinforces the notion that the ordinary exercise of the notarial function, as well
+as its inspection, oversight, and sanction in cases when irregularities are committed, does
+not depend on the requirement of Guatemalan nationality. Therefore, in an analysis of
+strict proportionality, the weight of the supposed benefits of the restriction do not appear
+substantial enough to justify the consequences.
+
+86. Furthermore, as they stand at present, the rules on access to the notarial profession
+are flagrantly disproportionate because, in addition to differentiating nationals and non-
+nationals, they even impose a more severe restriction on non-nationals who enjoy the
+benefit of double nationality, requiring them to renounce their nationality of origin. It
+should be underlined that this observation is not a criticism of the double nationality
+
+130
+Cf. Answering brief of June 14, 2021, para. 167.
+131
+Cf. Spain and Guatemala. Agreement on Nationality, 1961. Available at: https://treaties.un.org/doc/
+Publication/UNTS/Volume%201971/volume-1971-I-33704-English.pdf. Consulted on May 4, 2023.
+132
+Cf. Answering brief of June 14, 2021, para. 252. According to the information provided by the General
+Archive of Protocols, “currently there are: (i) 10 naturalized Guatemalans who have been registered and
+authorized to exercise notarial functions in Guatemala, placing them on an equal footing to Guatemalans by
+birth; (ii) 4 notaries who are Spanish nationals and who have obtained the condition of naturalized Guatemalans;
+(iii) 105 notaries of different nationalities who are Guatemalans by birth by being children of a Guatemalan father
+or mother, and (iv) 120 notaries who are Guatemalan by birth or because they are nationals by birth of the
+Republics that constitute the Central American Federation.”
+133
+Cf. Inter-American Convention on Extradition, 1933. Available at: https://www.oas.org/juridico/spanish/
+tratados/a-35.html. Consulted on May 4, 2023.
+
+22
+agreements signed by the State, but merely a demonstration that the nationality
+requirement for notaries lacks a reasonable basis and is relativized by domestic law itself.
+
+87. Therefore, the restriction suffered by the victim in this case is even more unequal,
+assuming – regardless of the intention of the legislator – a casuistic character. It is the
+objective dimension of equality between immigrants that is jeopardized when the legislator
+allows himself this type of incoherence. Also, it should be pointed out that, in general,
+immigrants do not have political rights and, in the practice, this deprives them of the
+valuable instruments for collective mobilization and pressure inherent in representative
+democracy to obtain, by the efforts of their specific group, the repeal of the legislation,
+not of isonomy. Therefore, there is a special need for vigilance on the part of the
+international jurisdiction with regard to the human rights of non-nationals who, owing to
+the distinction related to political rights, are especially vulnerable to discriminatory actions
+based on their origin.
+
+88. In the absence of individualization and the inexistence of a legitimate suspicion or
+an activity that has been verified to prejudice State security, the restriction of the exercise
+of the notarial profession by non-nationals becomes a generalized and disproportionate
+measure, given the lack of objective reasons that justify the restriction. If there is a conflict
+between the right to equality and non-discrimination and other fundamental guarantees,
+the proportionality of any nationality-based difference for the exercise of the profession
+should be assessed on a case-by-case basis, as an exceptional measure, and the
+State should provide a detailed explanation of the grounds for the application of this
+distinction.
+
+(iii) Conclusion on the proportionality test
+
+89. Based on the foregoing, despite the importance of the objectives alleged by the
+State, the restriction on non-nationals registering as notaries is not compatible with the
+Convention. The measure is not suitable owing to the absence of a rational connection
+between the restrictive measure that prevented Mr. Hendrix from exercising the profession
+of notary and the objectives of the protection of sovereignty and human rights alleged by
+the State to justify this restriction. Moreover, it is not necessary because the objective
+sought may be achieved by less harmful means that already exist in the laws of
+Guatemala, such as the use of the criterion of domicile, the system of legal responsibility,
+and the obligation to hand in the protocol when leaving the country. Lastly, it is
+disproportionate, strictly speaking, because when weighing the severity of the restriction
+imposed on the right to equality and non-discrimination against the satisfaction of the
+objectives supposedly guaranteed by this restriction, the sacrifice of the said right is
+flagrant without an imperative of the same magnitude being satisfied on the other side of
+the scales.
+
+90. The conclusion that the measure imposed was disproportionate is, therefore,
+inevitable. The solution adopted by the State in relation to the claims made by Mr. Hendrix
+deviates from the chain of precedents of the Court, and constitutes not a mere
+distinction, but rather real discriminatory treatment with regard to non-nationals who wish
+to exercise the profession of notary in Guatemala.
+
+91. Based on these conclusions, I will now set out my assessment of the right to judicial
+protection and to work.
+
+IV. Violation of Article 25 of the Convention: Judicial Protection
+
+92. Article 25 of the Convention establishes the obligation of States to guarantee a
+simple, prompt and effective judicial remedy before a competent judge or court against
+
+23
+possible human rights violations. 134 This judicial protection must be available to all persons
+subject to the jurisdiction of the country, regardless of whether or not they are nationals.
+The effectiveness of the remedy must be evaluated on a case-by-case basis, to determine
+whether domestic mechanisms exist that guarantee true access to justice. 135
+
+93. In Workers of the Fireworks Factory of Santo Antônio de Jesus and their family
+members v. Brazil (2020), the Court declared that the guarantee of the right to take steps
+to discover the truth about what happened to the alleged victims and their family
+members, to obtain answers to the claims and requests submitted to the
+authorities, and to punish those responsible within a reasonable time were ways of
+realizing access to justice. 136
+
+94. Therefore, the remedies should not be limited to their formal existence. Judicial
+protection should provide results and responses to the any alleged human rights violations.
+On previous occasions, the Court has indicated that “[t]he analysis by the competent
+authority of a judicial remedy that contests the lawfulness of the deprivation of liberty
+cannot be reduced to a mere formality; rather, it is necessary to examine the reasons
+cited by the plaintiff and rule expressly on them.” 137
+
+95. In this regard, the case law of the Inter-American Court establishes two State
+obligations in relation to the effectiveness of access to justice: the first relates to the fact
+that the remedy is established by law and to the real possibility of filing effective remedies
+before the competent authorities, and the second relates to the guarantee of the means
+to ensure execution of the judicial decisions or judgment for the effective protection of
+human rights. 138 Therefore, there is no obligation to take a favorable decision, provided
+the factual and legal situation is decided, rectified and, if appropriate, repaired. 139
+
+96. In addition, in Cuscul Pivaral et al. v. Guatemala (2018) and Zegarra Marín v. Peru
+(2017), 140 the Court indicated that the obligation to provide the reasoning for a decision
+is one of the guarantees included in Article 8(1) of the Convention to ensure the right to
+due process. This obligation corresponds to the right of citizens to be tried for legitimate
+reasons, so that a decision that is not duly substantiated is an arbitrary decision. 141
+
+134
+Cf. Case of Habbal et al. v. Argentina. Preliminary objections and merits. Judgment of August 31, 2022.
+Series C No. 463, para. 108; Case of Pavez Pavez v. Chile. Merits, reparations and costs. Judgment of February
+4, 2022. Series C No. 449, para. 155; Case of the Former Judicial Employees v. Guatemala. Preliminary
+objections, merits and reparations. Judgment of November 17, 2021. Series C No. 445, para. 77.
+135
+Cf. Case of Goiburú et al. v. Paraguay. Merits, reparations and costs. Judgment of September 22, 2006.
+Series C No. 153, para. 120.
+136
+Cf. Case of the Workers of the Fireworks Factory of Santo Antônio de Jesus and their family members v.
+Brazil. Preliminary objections, merits, reparations and costs. Judgment of July 15, 2020. Series C No. 407, paras.
+217-218.
+137
+Cf. Case of Habbal et al. v. Argentina. Preliminary objects and merits. Judgment of August 31, 2022. Series
+C No. 463, para. 108; Case of Cuscul Pivaral et al. v. Guatemala. Preliminary objection, merits, reparations and
+costs. Judgment of August 23, 2018. Series C No. 359, para. 169. Case of López Álvarez v. Honduras. Merits,
+reparations and costs. Judgment of February 1, 2006. Series C No. 141, para. 96.
+138
+Cf. Case of Former Judicial Employees v. Guatemala. Preliminary objections, merits and reparations.
+Judgment of November 17, 2021. Series C No. 445, para. 79; Case of the “Street Children” (Villagrán Morales
+et al.) v. Guatemala. Merits. Judgment of November 19, 1999. Series C No. 63, para. 237; Case of Ríos Avalos
+et al. v. Paraguay. Merits, reparations and costs. Judgment of August 19, 2021. Series C No. 429, para. 148.
+139
+Cf. Case of Romero Feris v. Argentina. Merits, reparations and costs. Judgment of October 15, 2019. Series
+C No. 391, para. 147.
+140
+Cf. Case of Zegarra Marín v. Peru. Preliminary objections, merits, reparations and costs. Judgment of
+February 15, 2017. Series C No. 331, para. 146.
+141
+Cf. Case of Cuscul Pivaral et al. v. Guatemala. Preliminary objection, merits, reparations and costs.
+Judgment of August 23, 2018. Series C No. 359, para. 171. In this regard: The reasoning is the exteriorization
+of the justification allowing a conclusion to be reached. The obligation to provide the reasons for a ruling is a
+guarantee related to the proper administration of justice that ensures to citizens their right to be tried for the
+reasons established by law, while providing credibility to judicial decisions in a democratic society. Based on the
+foregoing, the rulings adopted by the States’ domestic courts that may affect human rights must be reasoned;
+to the contrary, they would be arbitrary. The reasoning of a ruling should provide information on the facts,
+
+24
+97. In the instant case, the Board of the Guatemalan Lawyers and Notaries Professional
+Association decided to reject the request to register him as a notary filed by Mr. Hendrix,
+a United States citizen, who had been awarded a notary degree by the Universidad de San
+Carlos de Guatemala, as follows:
+IT IS AGREED: (a) to request the School of Legal and Social Sciences at the Universidad de
+San Carlos de Guatemala to provide a report on the incorporation of Steven Edward Hendrix
+and whether it is legally authorized to award him the degree of notary, a profession that,
+pursuant to our current laws can be exercised exclusively by Guatemalans by birth, so that the
+Guatemalan Lawyers and Notaries Professional Association is unable to authorize the
+applicant to exercise this profession, rather only that of the law. 142
+
+98. As a result of the impossibility of registering as a notary, Mr. Hendrix filed three
+remedies, one administrative against the decision of the Board before the Assembly of
+Professional Associations of Guatemala, and two judicial. The administrative decision
+merely cited Guatemalan law to ratify the negation:
+This Assembly of Presidents of Professional Associations, on examining this appeal, finds that the
+Guatemalan Lawyers and Notaries Professional Association acted in accordance with our laws and
+that, at no time, were constitutional or conventional principles violated; therefore, it is in order to
+declare this appeal inadmissible and, as a result, the resolution appealed is confirmed. 143
+
+99. After exhausting the administrative mechanisms, Mr. Hendrix resorted to the courts
+by means of an application for amparo filed by before the Third Chamber of the Appellate
+Court. The main justification for rejecting the alleged victim’s application was that the
+authorities challenged had not expropriated or confiscated Mr. Hendrix’s notary degree:
+[...] the said resolution, which is contested, did not harm the applicant for amparo, because a reading
+of the resolution does not lead to the conclusion that the awarding of a degree was denied; rather,
+it was the authorization for the applicant, Steven Edward Hendrix, to exercise the notarial function
+that was denied because he does not comply with the requirement of being Guatemalan by birth,
+and for this reason the amparo is plainly inadmissible. 144
+
+100. The alleged victim appealed this decision before the Guatemalan Constitutional
+Court. Mr. Hendrix argued that the aforementioned decisions were unconstitutional
+because: (i) a difference was made based on nationality, without reasonable justification;
+(ii) the decisions violated his right to freedom of activity by refusing to register him as a
+notary; (iii) they violated his right of action because he was not heard by a competent
+court; (iv) they did not respect the undertaking made with the World Trade Organization
+in relation to the promotion of a policy of inclusion and non-discrimination based on
+national origin and, lastly, (v) they violated the right to recognition of the notary degree. 145
+However, the Constitutional Court reasoned that the arguments could not be admitted
+because Guatemala had adopted the Latin notarial system:
+
+It is concluded that this court is unable to admit the applicant’s thesis supported by the case law
+precedents he cites, and the international treaties [signed by Guatemala on issues related to world
+trade] that he lists because the Guatemalan notarial system – of the tendency known as the “Latin
+notarial system” – differs from the notarial system in his country [United States of America]. 146
+
+grounds and laws on which the court has based itself to take its decision, so that any indication of arbitrariness
+can be dismissed, while demonstrating to the parties that they have been heard during the proceedings. Also, it
+should show that the arguments of the parties have been duly taken into account and that all the evidence has
+been analyzed.
+142
+Cf. Transcript of Resolution 3-2001 of February 6, 2001, of the Guatemalan Lawyers and Notaries
+Professional Association recorded in a note of January 16, 2002, of the Board’s Secretary.
+143
+Cf. Resolution No. 1151-12-02-02 of April 22, 2002, issued by the Assembly of Presidents of Professional
+Associations of Guatemala.
+144
+Cf. Judgment of the Third Chamber of the Appellate Court of June 25, 2002.
+145
+Cf. Judgment of the Constitutional Court of April 21, 2004, page 7.
+146
+Cf. Judgment of the Constitutional Court of April 21, 2004, page 11.
+
+25
+101. In addition, the constitutional dispute examined by the Guatemalan Constitutional
+Court was, on the one hand, between the right acquired by a title (article 81 of the
+Guatemalan Constitution), which includes a university degree and, on the other hand, with
+regard to the nationality requirement for professional registration as a notary in Guatemala
+(article 2(1) of the Notarial Code). 147 Therefore, the court decided to condition his
+registration as a notary to the acquisition of Guatemalan nationality.
+In the opinion of this court, the conflict that arose can be resolved by applying the provisions of
+article 146 of the Constitution of the Republic which stipulates: “Those who obtain their naturalization
+pursuant to the law are Guatemalan,” and “Naturalized Guatemalans have the same rights as
+Guatemalan nationals, subject to the limitations established in this Constitution,” which does not
+include any related to the exercise of the notarial profession. 148
+
+102. To determine whether or not there was a violation of Article 25 of the Convention,
+it is necessary to verify whether the remedies met the requirements of suitability and
+effectiveness. 149 These requirements are met when the competent authority examines the
+reasons cited by the plaintiff, rules expressly on them, and monitors compliance with its
+decisions. Therefore, the duty to substantiate the decisions is an obligation of means or
+conduct, without an obligation to decide in favor of the alleged victim. 150 Therefore, I will
+examine whether the judicial decisions conducted a sufficient judicial review 151 as
+regards a complete analysis of all the elements involved in Mr. Hendrix’s case.
+
+103. In the previously mentioned case of Cuscul Pivaral et al. v. Guatemala (2018), the
+representatives in the domestic proceedings filed an application for amparo asking the
+Guatemalan Constitutional Court to recognize the State obligation to acquire and distribute
+medicines to persons with HIV. However, after a conciliation agreement on October 30,
+2002, the Constitutional Court declared the application without grounds understanding
+that the contested act had ceased. Nevertheless, the Inter-American Court noted that the
+reason indicated by the domestic court was insufficient because it had not ruled on the
+risk to the applicants’ rights to health and to life, and concluded that the analysis of the
+judicial remedy should have examined the arguments submitted by the parties and ruled
+on them expressly in light of the standards derived from the Convention. 152
+
+104. In light of these criteria, I note that the Guatemalan Constitutional Court should
+have examined whether the measure was effective to guarantee the rights analyzed and
+to permit Mr. Hendrix to exercise them, ruling on the central aspect underlying the filing
+of the remedies; that is, the restriction of the right to equality and non-discrimination.
+However, in the instant case, all the domestic decisions, both administrative and judicial,
+merely cited and applied the legal provisions without providing the due statement of
+reasons. 153
+
+105. Costa Rica, for example, had similar legislation to that of Guatemala and decided
+to annul the nationality requirement to register as a notary considering that this was a
+discriminatory and unconstitutional criterion. 154 On another occasion, the same
+
+147
+Cf. Judgment of the Constitutional Court of April 21, 2004, pages 11-12.
+148
+Cf. Judgment of the Constitutional Court of April 21, 2004, page 12.
+149
+Cf. Case of Cuscul Pivaral et al. v. Guatemala. Preliminary objection, merits, reparations and costs.
+Judgment of August 23, 2018. Series C No. 359, para. 175.
+150
+Cf. Case of Cuscul Pivaral et al. v. Guatemala. Preliminary objection, merits, reparations and costs.
+Judgment of August 23, 2018. Series C No. 359, para. 176.
+151
+Cf. Case of the Dismissed Workers of PetroPeru et al. v. Peru. Preliminary objections, merits, reparations
+and costs. Judgment of November 23, 2017. Series C No. 344, para. 178; Case of Barbani Duarte et al. v.
+Uruguay. Merits, reparations and costs. Judgment of October 13, 2011. Series C No. 234, para. 204.
+152
+Cf. Case of Cuscul Pivaral et al. v. Guatemala. Preliminary objection, merits, reparations and costs.
+Judgment of August 23, 2018. Series C No. 359, para. 177.
+153
+Cf. Case of Cuscul Pivaral et al. v. Guatemala. Preliminary objection, merits, reparations and costs.
+Judgment of August 23, 2018. Series C No. 359, para. 187.
+154
+Cf. Constitutional Chamber, Costa Rica. Resolution No. 02093-1993.
+
+26
+Constitutional Chamber understood that “suitability, and moral and ethical character –
+rather than nationality – should therefore be some of the valid parameters that a
+professional association can take into account when incorporating professionals.” 155 Thus,
+the Costa Rican Supreme Court of Justice concluded that:
+The law may establish it in this way, but the reasons to proceed thus should be plainly logical and
+reasonable: it cannot simply be founded on the fact that this is what the law requires. In
+other words, the nature of the function – public or private – does not constitute, alone and
+a priori, sufficient reason to regulate a different legal treatment, especially when it is possible
+to observe, as in the case of notaries, that for the exercise of this function, which is highly technical,
+all that can reasonably be required is technical or professional competence – which is assumed by
+the requirement that the notary must be a lawyer, a condition that is not excluded to a foreign
+national – and ethical and moral suitability – qualities that are not satisfied only by those
+who have a specific nationality. If the foreign national who is a lawyer incorporated in the
+respective professional association is able to exercise his profession in Costa Rica, there is evidently
+insufficient reason to explain why he cannot exercise the notarial function.
+
+106. Thus, I note that the domestic courts did not examine the restrictive measure using
+the proportionality test. As argued in the preceding point, this test, established by several
+national constitutional courts, and by the international courts of human rights, reveals
+itself to be an effective analytical parameter to combat arbitrary restrictions of rights. 156
+By failing to provide comprehensive arguments regarding the proportionality of the
+requirement of Guatemalan nationality for professional registration – as provided by the
+Costa Rican court – the judicial review conducted by the Guatemalan Constitutional Court
+failed to address, even minimally, the impact of the severe restriction imposed on the right
+to equality and non-discrimination in this case, culminating in a violation of Article 25 of
+the Convention.
+
+V. Violation of Article 26 of the Convention: Right to work
+
+107. The structure of the Inter-American Court’s case law on the content of the right to
+work is closely related to the guarantees of equality and non-discrimination in all domains:
+from access to and permanence in employment to the enjoyment of decent and equal
+working conditions. As the Court has stated and reiterated in its most recent precedents,
+States have the duty to protect the individual against arbitrary or unlawful interference in
+the enjoyment of his work-related guarantees. 157 In its judgments, the Court has also
+recalled that labor protection additionally includes the right of individuals to exercise the
+functions that they freely choose. 158
+
+108. Thus, in Pavez Pavez v. Chile (2022), the Court addressed the specific
+repercussions of discriminatory treatment with regard to the right to work, emphasizing
+that States are responsible for guaranteeing its realization without discrimination and with
+equal opportunities. 159 More recently, in Guevara Díaz v. Costa Rica (2022), the Court
+underlined that any measure based on discriminatory motives that prevented access to
+the labor market violated this right. 160 On that occasion, when examining the specific
+implications of the right to work, the Inter-American Court considered that the act of direct
+
+155
+Constitutional Chamber, Costa Rica. Resolution No. 03300-2004.
+156
+Cf. NEWTON, Michael; MAY, Larry. Proportionality in International Law. Oxford: Oxford University Press,
+2014, p. 216 and ss.
+157
+Cf. Case of Lagos del Campo v. Peru. Preliminary objections, merits, reparations and costs. Judgment of
+August 31, 2017. Series C No. 340, para. 130. Similarly, and more recently, Mina Cuero 132-134, Benites 112-
+114, Nissen 102 -103, and Aguinaga 99.
+158
+For example, Mina Cuero, 131, Benites 135, Aguinaga 98.
+159
+Cf. Case of Pavez Pavez v. Chile. Merits, reparations and costs. Judgment of February 4, 2022. Series C No.
+449, paras. 89, 90 and 136.
+160
+Cf. Case of Guevara Díaz v. Costa Rica. Merits, reparations and costs. Judgment of June 22, 2022. Series
+C No. 453, para. 60.
+
+27
+discrimination in access to employment by the State constituted a violation of the right to
+work. 161
+
+109. Therefore, the sphere of protection of Article 26 of the Convention, as it has been
+interpreted by the Inter-American Court, protects the individual not only against arbitrary
+removal (job stability), but also against the denial of access to a job based on
+discriminatory barriers.
+
+110. In the preceding sections, it has been demonstrated not only that (i) Mr. Hendrix
+was deprived of obtaining the job he sought owing to the application of a discriminatory
+condition, but also (ii) he did not enjoy adequate judicial protection to redress the harm
+to his rights. Thes two circumstances analyzed based on the Inter-American Court’s
+standards lead, per se, to the conclusion that the petitioner was arbitrarily prevented from
+enjoying his right to work based on discriminatory reasons in violation of Article 26 of the
+Convention.
+
+111. Thus, in the instant case, it can be seen that the foreign nationality of Mr. Hendrix
+placed him at a disadvantage. Access to a career is an advantage because jobs are
+opportunities not only to obtain an income, but also for self-fulfillment, which, in turn, is
+an evident component of the notion of a decent life. However, as it is regulated in
+Guatemala, not everyone can exercise the notarial career. In this context, guaranteeing
+equal opportunities of access to employment is a necessary condition to avoid
+discriminatory treatment. 162
+
+112. According to the opinion provided by expert witness Gabriel Orellana Rojas during
+the public hearing, in Guatemala most lawyers are also notaries and, therefore, those who
+do not exercise notarial activities are at a clear disadvantage in relation to the others. 163
+In this case, one of the problems encountered refers to whether or not non-arbitrary
+reasons existed to support the validity of the nationality requirement in the procedure for
+access to the notarial career in Guatemala.
+
+113. In its final arguments, Guatemala asserted that the “nationality” requirement for
+the notarial practice was common among Latin American countries. It added that this
+requirement was not exclusive to Guatemala, but had been adopted by several countries
+of the Americas. 164 Accordingly, it indicated that there was “a general, uniform and
+harmonious practice that has existed over time in relation to the nationality requirement
+for the exercise of the notarial function and, therefore, it complied with one of the elements
+for recognition of an international custom.” 165
+
+114. However, exercise of the functions of notary and lawyer is incompatible in many
+Latin American countries that also establish nationality as an essential requirement for the
+exercise of the notarial profession. This is a sign that, in those countries, the objectives of
+the notarial profession and the law are more significantly different that in Guatemala:
+while the former seeks to be fully impartial in the name of legal security and the interests
+of the State (although in weak sense), the latter seeks to harmonize the interests of society
+with private interests.
+
+115. Thus, the references to comparative law are, more than sources of inspiration, an
+interpretive necessity. However, comparative analyses must be aware of certain
+methodological risks; especially that of the irrelevance of suggested relationships and the
+
+161
+Cf. Case of Guevara Díaz v. Costa Rica. Merits, reparations and costs. Judgment of June 22, 2022. Series
+C No. 453, para. 79.
+162
+For a more direct defense of the relationship between non-discrimination and equal opportunities, cf.
+SEGALL, Shlomi, ¿What’s so Bad about Discrimination? Utilitas, v. 24, n. 1, p. 82-100, 2012.
+163
+Cf. Expert opinion provided by Gabriel Orellana Rojas during the public hearing held on March 28, 2022.
+164
+Cf. The State’s brief with final arguments of April 28, 2022, para. 112.
+165
+Cf. The State’s brief with final arguments of April 28, 2022, para. 127.
+
+28
+deliberate search for inexistent patterns. 166 Such risks are increased, particularly due to
+the abundant presence of false cognates, as is the case of the concept of the “notary” in
+the domestic sphere. Thus, when developing arguments, comparative law should be used
+with great care and methodological rigor, paying attention to the contextual and legal
+characteristics of what is being compared.
+
+116. Regarding the legal nature of the Guatemalan notary, as the State argued in its
+answering brief, the notary is not considered to be a public servant or official. 167 In
+Guatemala, the notarial function is exercised as a liberal profession, which is not subject
+to direct, immediate and continuing dependence on the public administration. As the
+Commission noted with regard to notaries: (i) they do not function as public officials or
+servants in the traditional sense; (ii) they do not perform functions that “go to the heart
+of representative government”; (iii) they do not have any role in formulating or executing
+public policies, and (iv) they do not have coercive or sanctioning authority.” 168
+
+117. Thus, the mere citing of the Latin notarial system is not sufficient to substantiate
+the argument of professional impediment. Even though the system may be the same, in
+different countries the notarial practice is incompatible with the exercise of other
+liberal professions, especially that of law. Therefore, in my opinion, the argument of
+comparative law presented by the State, in the sense that the nationality requirement to
+exercise the notarial function is a characteristic common to numerous countries under this
+system, is not the most adequate in this case.
+
+118. It is inherent in the procedural notion of equal opportunities that the skills required
+in a selection process have a rational connection with the performance of the activities for
+which the person is selected. Therefore, the first step in an analysis of comparative law is
+to examine whether the objectives of the activities in each country are similar. It is worth
+indicating, however, that in many of those States the exercise of the notary profession is
+incompatible with the exercise of the law – not only in the same cases in which they
+participate, but in general – contrary to the system in Guatemala, where such occupations
+are compatible.
+
+Argentina 169
+
+ARTICLE 7. The exercise of the notarial function is incompatible:
+
+d) With the exercise of law, prosecution, or any other liberal profession.
+
+Bolivia 170
+
+ARTICLE 13. (Incompatibilities). The exercise of the notarial function by notaries
+vested with the legal authority to attest documents is incompatible with the
+exercise of law or of any public post or private occupation, with the exception of
+university teaching, provided there is no incompatibility in the timetable.
+
+Brazil 171
+
+166
+Cf. WATSON, Alan. Legal transplants: an approach to comparative law. 2nd ed. Athens: University of
+Georgia Press, 1993, p. 10-12.
+167
+Cf. Answering brief of June 14, 2021, para. 55.
+168
+Cf. Merits Report (IACHR), para. 68.
+169
+Cf. Law 12,990 (Argentina). Available at: http://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-
+49999/45260/texact.htm. Consulted, May 4, 2023.
+170
+Cf. Law No. 483 (Bolivia). Available at: https://sistemas.mre.gov.br/kitweb/datafiles/SantaCruz/pt-br/file/
+lei%20483%20de%2025%20de%20janeiro%20de%202014%20-%20lei%20do%20notoriado%20plurinacional
+.pdf. Consulted, May 4, 2023.
+171
+Cf. Law No. 8,935 of November 28, 1994 (Brazil). Available at: http://www.planalto.gov.br/ccivil_03/leis/
+l8935.htm. Consulted, May 4, 2023.
+
+29
+ Art. 25. The exercise of notarial and recording functions is incompatible with the
+exercise of law, the intermediation of such services or any other position, employment
+or public function, even though it be by commission.
+
+Colombia 172
+
+ARTICLE 10. The exercise of the notarial function is incompatible with that of any
+public post or employment; with the private or official management of other business;
+with the exercise of law; with that of political representation functions; with the
+condition of minister of any religion; with that of the functions of executor, guardian,
+auxiliary of justice; with intervention in politics, other than exercising the vote and, in
+general, with any activity that could prejudice the exercise of the function.
+
+Ecuador 173
+
+Art. 38. Composition of the judiciary. The following are members of the judiciary and, in
+general, are referred to as servants of the judiciary:
+
+5. Notaries and other servants of the judiciary who provide their services in the auxiliary
+organs of the judiciary.
+
+Art. 103. Prohibitions. Servants of the judiciary are prohibited from:
+
+12. Exercising the liberal profession of lawyer directly or through an
+intermediary.
+
+Panama 174
+
+Art. 2121. The function of notary is incompatible with any other function of the
+administrative or judicial branch, and with the exercise of law.
+
+Paraguay 175
+
+Art. 97. The exercise of the profession of lawyer or prosecutor is incompatible with the
+post of public official attached to the Executive or to the Judiciary, or as a member of the
+Police or Armed Forces in active service. […]
+
+Thos who exercise the profession of notary or notary public may not register as
+a lawyer.
+
+119. I note, therefore, that the analysis would be methodologically more appropriate if
+it took into consideration the countries that accept the concomitant exercise of the
+functions of both notary and lawyer. In my opinion, the countries located principally in
+Central America can provided a more fertile terrain for the use of comparative law in
+relation to Guatemala. For example:
+
+El Salvador 176
+
+172
+Cf. Decree 960 of 1970 (Colombia). Available at: https://www.funcionpublica.gov.co/eva/gestornormativo/
+norma.php?i=149249#:~:text=Notariado%20y%20Registro-,Expide%20el%20estatuto%20del%20Notariado.,
+Superintendencia%20de%20Notariado%20y%20Registro. Consulted on May 4, 2023.
+173
+Cf. Organic Code of the Judicial Function (Ecuador). Available at: https://www.Funcion
+judicial.gob.ec/www/pdf/ normativa/codigo_organico_fj.pdf. Consulted on May 4, 2023.
+174
+Cf. Administrative Code (Panama). Available at: https://vlex.com.pa/vid/codigo-administrativo-41025245.
+Consulted on May 4, 2023.
+175
+Cf. Code of Judicial Organization, Law 879 (Paraguay). Available at: https://www.bacn.gov.py/leyes-
+paraguayas/2321/ley-n-879-codigo-de-organizacionjudicial#:~:text=Art.,IX%20de%20la%20Constituci%C3%
+B3n %20Nacional. Consulted on May 4, 2023.
+176
+Cf. Decree 296 of 1992 (El Salvador). Available at: http://www.oas.org/juridico/spanish/mesicic3_slv_
+transferencia.pdf. Consulted on May 4, 2023.
+
+30
+ Article 17. For tax-related purposes, the provision of services consists in all those
+taxable operations that do not consist in the transfer of the ownership or movable
+tangible property, indicating among them the following: […]
+
+(n) The services provided by the free exercise of university professions and of public
+accounting or independent, non-subordinate services provided by those who personally
+exercise professions or occupations that may or may not require a degree or license
+to exercise them, either natural persons or companies legally constituted by them. For
+the effects of this law, the notarial function shall be considered a liberal profession.
+
+Honduras 177
+
+ARTICLE 53. Non-contentious acts established in the Code of Civil Procedure and
+other laws may be examined, processed and resolved by notaries following the express
+and unanimous consent of the interested parties.
+
+The notary is prohibited from intervening in non-contentious matters when he has
+taken part in these as a lawyer or has participated in the authorization of the act or
+contract in question.
+
+ARTICLE 92. It shall correspond solely to the interested parties to appoint the notary
+when they have to pay the fees for the notarial acts. No natural or legal person may
+establish the exclusivity of a notary or special rates for fees.
+
+120. In my opinion, this case constitutes a violation of Mr. Hendrix’s right to work owing
+to the specificities of the notarial function in Guatemala. Based on the proportionality test,
+I consider that the impediment to the exercise of the profession owing to national origin
+prevented the alleged victim from being able to exercise the notarial function in a
+discriminatory context in relation to opportunities. Excluding the participation of non-
+nationals in private or public functions should only be justified as an exceptional
+mechanism. Consequently, I consider that the implementation of article 2(1) of the
+Notarial Code, which prevents non-nationals from exercising the profession of notary, is
+incompatible with the American Convention.
+
+VI. Conclusion and final considerations
+
+121. The judgment delivered by the Inter-American Court in this case finds that the
+State was not responsible for the violation of the right to equality established in Article 24
+of the Convention, in relation to its Articles 1(1) and 2. 178 Neither does it consider the
+State responsible for violating the right to judicial protection recognized in Article 25(1) in
+light of Article 1(1) of the Convention. 179 In addition, the judgment does not address the
+possibility that the right to work guaranteed by Article 26 of the Convention may have
+been violated. For the reasons described throughout this opinion, I disagree with the
+majority position on these three issues.
+
+122. As I have tried to point out, when applying the criterion of domicile to the detriment
+of the analysis of the standard applied by the State – nationality – the Court not only
+strayed from the factual framework delimited for the case, but also failed to examine the
+nationality requirement in light of the Convention, to reaffirm the exceptional nature of its
+adoption and, consequently, to determine a measure of reparation leading to the
+amendment of article 2(1) of the Notarial Code.
+
+123. Finally, I recall that the effects of the Court’s judgments exceed the force of res
+judicata between the parties established in Article 68(1) of the Convention. The control of
+
+177
+Cf. Decree 353/2005 (Honduras). Available at: https://www.notarioshonduras.org/wp-content/uploads/
+2017/01/Codigo-del-Notariado.pdf. Accessed: May 4, 2023.
+178
+Cf. Judgment, first operative paragraph.
+179
+Cf. Judgment, second operative paragraph.
+
+31
+conventionality entails the obligation of national judges to consider in their decisions 180
+both the instruments of the inter-American system and the case law of the Court, an
+obligation that extends to other domestic authorities. 181 In this specific case, this entails
+the Inter-American Court’s duty to contemplate the implications of its judgment for the
+establishment of its standards in order to ensure the soundness of its precedents. In
+Hendrix v. Guatemala, the discrepancy that I respectfully perceived in relation to the path
+followed by the Court on the issue of equality and non-discrimination has led me to record
+this discrepancy.
+
+Rodrigo Mudrovitsch
+Judge
+
+Pablo Saavedra Alessandri
+Registrar
+
+180
+Cf. Case of Almonacid Arellano et al. v. Chile. Preliminary objections, merits, reparations and costs.
+Judgment of September 26, 2006. Series C No. 154, para. 124.
+181
+Cf. Case of Gelman v. Uruguay. Order on monitoring compliance with judgment of March 20, 2013, para.
+193.
+
+32

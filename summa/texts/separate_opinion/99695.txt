@@ -1,0 +1,709 @@
+source: https://summa.cejil.org/api/files/99695.pdf
+record: https://summa.cejil.org/en/entity/b7uq8vhkpdn53ik9
+original_name: López Alvarez. Fondo, Reparaciones y Costas. Sentencia de 1 de febrero de 2006. Voto García Ramírez.pdf
+language: spa
+pages: 14
+---
+VOTO RAZONADO DEL JUEZ SERGIO GARCÍA RAMÍREZ
+A LA SENTENCIA DE LA CORTE INTERAMERICANA
+DE DERECHOS HUMANOS
+SOBRE EL CASO LÓPEZ ÁLVAREZ VS. HONDURAS,
+DEL 1 DE FEBRERO DE 2006
+
+I. EL DEBIDO PROCESO
+
+1. El debido proceso constituye una garantía instrumental y secundaria que llega
+a ser, en rigor, material y primaria, como “clave de acceso” a la tutela nacional e
+internacional de los derechos y a la reclamación sobre los deberes. Su relevancia ha
+sido constantemente destacada. Lo ha hecho la jurisprudencia de la Corte
+Interamericana y lo han subrayado diversos integrantes de este Tribunal. El juez
+Alirio Abreu Burelli observa que “el debido proceso, garantía fundamental de la
+persona humana, es, además, una garantía de respeto a los demás derechos”
+(“Responsabilidad del juez y derechos humanos”, en Revista de Derecho. Tribunal
+Supremo de Justicia, No. 19, Caracas, Venezuela, 2005, p. 44), y la jueza Cecilia
+Medina Quiroga destaca que “el debido proceso es una piedra angular del sistema de
+protección de los derechos humanos; es, por excelencia, la garantía de todos los
+derechos humanos y un requisito sine qua non para la existencia de un Estado de
+derecho” (La Convención Americana: teoría y jurisprudencia. Vida, integridad
+personal, libertad personal, debido proceso y recurso judicial, Universidad de Chile,
+Facultad de Derecho, Centro de Derechos Humanos, San José, Costa Rica, 2003, p.
+267).
+
+2. Los temas del debido proceso siguen figurando de manera significativa en el
+quehacer jurisdiccional de la Corte Interamericana de Derechos Humanos:
+significativa en una doble dimensión; por una parte, en lo que respecta al número de
+casos en que se ventilan cuestiones de debido proceso; por la otra, en lo que
+concierne a la materia de los litigios --e inclusive de las opiniones consultivas--, que
+concurre a integrar un buen sector de la jurisprudencia interamericana, con notable
+repercusión --creciente y evidente, en los últimos años-- en los pronunciamientos de
+muchos tribunales nacionales.
+
+3. En diversos Votos concurrentes y razonados me he ocupado en estas
+cuestiones. Lo he hecho, asimismo, en algunas exposiciones recientes en nombre de
+la Corte Interamericana o en relación con las tareas de ésta: así, el XII Encuentro de
+Presidentes y Magistrados de los Tribunales Constitucionales y Salas Constitucionales
+de América Latina “Las garantías constitucionales del debido proceso penal”,
+convocado por la Corte Suprema de Uruguay y la Fundación Konrad Adenauer (Punta
+del Este, Uruguay, 10-14 de octubre de 2005), y el “Curso Internacional de
+Capacitación en Reformas al Sistema de Justicia Penal en América Latina”,
+organizado por el Instituto Latinoamericano de las Naciones Unidas para la
+Prevención del Delito y el Tratamiento del Delincuente, Instituto de las Naciones
+Unidas para Asia y el Lejano Oriente para la Prevención del Delito y Tratamiento del
+ 2
+
+Delincuente y la Agencia de Cooperación Internacional del Japón (San José, Costa
+Rica, 27 de julio de 2005).
+
+4. En esas oportunidades, entre otras, he mencionado el peso cuantitativo de
+esta materia en la jurisprudencia de la CorteIDH. La estadística reunida por ésta --
+que ahora se recoge en el volumen La Corte Interamericana de Derechos Humanos.
+Un cuarto de siglo. 1979-2004 (San José, Costa Rica, 2006), deja constancia de que
+el Tribunal ha declarado la existencia de violación al artículo 8 (“Garantías
+judiciales”) de la Convención Americana sobre Derechos Humanos en 43 casos, que
+son la gran mayoría del conjunto sobre el que se ha pronunciado, así como la
+presencia de violaciones al artículo 25 (“Protección judicial”) en 40 casos. En mi
+concepto, unas y otras entrañan vulneración del debido proceso --en amplio y
+adecuado sentido: el que más conviene a la tutela judicial del ser humano--, aunque
+pueden y deben analizarse separadamente. Por otra parte, es necesario recordar que
+otros preceptos de la Convención acogen temas que pueden ser clasificados en el
+ámbito del debido proceso: por ejemplo, vulneración del derecho a la vida (artículo
+4, en lo concerniente al medio extraordinario para impugnar la pena de muerte), del
+derecho a la integridad (artículo 5, en lo que atañe a la coacción ilícita sobre
+individuos detenidos) y del derecho a la libertad (7, en lo atingente a las reglas de la
+detención y al control judicial sobre ésta).
+
+5. Conviene mencionar que en ese mismo sentido corre la experiencia de otras
+jurisdicciones, nacionales e internacionales, como han puesto en relieve los
+estudiosos de la materia. En la Corte Europea hay abundante presencia de
+cuestiones vinculadas con el debido proceso, con gran acento en la vertiente penal.
+Oscar Schiappa-Pietra observa que el artículo 6º de la Convención Europea de
+Derechos Humanos (CEDH)-- precepto que establece las normas primordiales del
+debido proceso-- “es el que ha merecido mayor número de casos (ante el sistema
+europeo de protección de los derechos humanos), en comparación con todos los
+demás derechos reconocidos por la CEDH” (“Notas sobre el debido proceso en el
+marco del sistema regional europeo para la protección de los derechos humanos”, en
+Novak, Fabián, y Mantilla, Julissa, Las garantías del debido proceso. Materiales de
+enseñanza, Pontificia Universidad Católica del Perú, Centro de Estudios
+Internacionales/Embajada Real de los Países Bajos, Lima, 1996, p. 145).
+
+6. Algunos analistas nacionales destacan la frecuencia de casos planteados ante
+la Corte Europea sobre puntos del enjuiciamiento, como también la de asuntos
+conocidos por la jurisdicción nacional a partir del artículo 6º de la Convención de
+1950, relativo a la materia que ahora nos ocupa (Cfr., sólo por vía de ejemplo,
+Dupré, Catherine, “France”, en Blackburn & Polakiewicz, Fundamental Rights in
+Europe. The ECHR and its Member States, 1950-2000. Oxford University Press, Great
+Britain, 2001, p. 325, y en lo que respecta a Italia, con énfasis en los problemas del
+“plazo razonable”, Meriggiola, Enzo, “Italy”, en idem, pp. 487-488 y 501. Acerca de
+España, Guillermo Escobar Roca observa que el artículo 6 es el precepto de la
+Convención más frecuentemente invocado ante la Corte Constitucional de este país.
+Cfr. “Spain”, en idem, p. 817. Las violaciones del plazo razonable y del derecho de
+defensa son constantemente invocadas, en materia procesal penal, ante la Corte
+Europea, así como los problemas que suscita el derecho a un tribunal independiente
+e imparcial. Cfr. Delmas-Marty, Mireille, “Introducción”, en Delmas-Marty (dir.),
+Procesos penales de Europa (Alemania, Inglaterra y País de Gales, Bélgica, Francia,
+Italia), trad. Pablo Morenilla Allard, Ed. Eijus, Zaragoza (España), 2000, p. 33).
+
+7. En lo que respecta a los extremos del debido proceso --en sentido amplio,
+ 3
+
+como he dicho-- abarcados por la jurisprudencia de la Corte, es necesario mencionar
+que ésta ya ha elaborado una útil doctrina jurisprudencial acerca de puntos tales
+como: tribunal independiente e imparcial, tribunal competente (temas, ambos, que
+pueden ser atraídos como elementos o, quizás mejor, como presupuestos del debido
+proceso), jurisdicción militar (capítulo relevante de los temas anteriores), presunción
+de inocencia, igualdad ante la ley, defensa, principio de contradicción, publicidad,
+detención, prisión preventiva (condiciones y características), investigación,
+admisibilidad y valoración de la prueba, plazo razonable (para la prisión preventiva y
+para el proceso), recursos, nuevo proceso (cosa juzgada y ne bis in idem), ejecución
+de sentencia, aspectos específicos del enjuiciamiento de menores de edad que
+incurren en conductas penalmente típicas, etcétera.
+
+II. COMUNICACIÓN DEL MOTIVO DE LA DETENCIÓN
+
+8. La sentencia dictada por la Corte en el Caso López Alvarez vs. Honduras (1 de
+febrero de 2006) se concentra en puntos del debido proceso, aun cuando también
+trae a cuentas algunos temas novedosos que anteriormente no había abordado la
+Corte Interamericana, como ocurre con la violación de la libertad de (pensamiento y)
+expresión a propósito del uso de la lengua garífuna por la víctima mientras
+permaneció en prisión, punto que posee entidad propia y autónoma, y también
+reviste interés específico en la circunstancia de la aplicación de medidas privativas de
+libertad, como infra mencionaré.
+
+9. La fijación del tema del procedimiento --deliberadamente utilizo esta
+expresión; adelante me referiré al proceso, propiamente--, es decir, la precisión y el
+razonable acreditamiento de los elementos que explican y legitiman una actuación
+del Estado que incide profundamente en los derechos y las libertades de una
+persona, constituye una cuestión central en esta materia. No sólo justifica
+intervenciones que de otra manera serían absolutamente ilegítimas (p.
+ej.,injerencias en la libertad, la seguridad, la propiedad), y establece la frontera
+entre el derecho y sus limitaciones indispensables (bajo los términos
+tradicionalmente reconocidos y enérgicamente acotados que aportan, entre otros
+instrumentos, la Declaración Americana de los Derechos y Deberes del Hombre –
+artículo XXVIII-- y la Convención Americana --artículos 27 y 29 a 32--), sino también
+plantea la base racional y necesaria (aunque no suficiente, por sí misma) para que el
+individuo (a título de indiciado o inculpado, en su hora) pueda enfrentar esas
+intervenciones, que se producen en diferentes etapas, bajo distintas denominaciones
+y con diversas consecuencias, invariablemente restrictivas del ejercicio de derechos y
+libertades.
+
+10. Es inexcusable que quien se ve afectado por la actividad persecutoria del
+Estado conozca oportunamente el motivo (y el significado, con sus posibles
+repercusiones) de ésta, para que la enfrente adecuadamente a través de actos de
+defensa, normalmente orientados en el sentido que derive del conocimiento de ese
+motivo. Utilizo esta última palabra, que no emplea la Convención Americana, para
+fijar el alcance que, en mi concepto, poseen las expresiones “razones de su
+detención” y “cargo o cargos formulados”, que utiliza el artículo 7.4 del Pacto de San
+José.
+
+11. En esencia, la norma internacional se refiere a información bastante para
+acreditar la legitimidad de la actuación estatal (administrativa o judicial, en sus
+momentos) y brindar la posibilidad de defensa oportuna y adecuada. No debiera
+ 4
+
+entenderse que este deber del Estado y este derecho del individuo se satisfacen con
+la referencia a disposiciones de ordenamientos penales, que pudieran ser
+insuficientes o ininteligibles para el sujeto. Es preciso que éste reciba información
+sobre los hechos que se le atribuyen (a título de motivos de la actuación estatal). En
+cierto modo, esta exigencia del Derecho (nacional e internacional) de los derechos
+humanos, acude a corregir la hipótesis --irreal e inequitativa-- que supone, a través
+de una antigua y combatida presunción, que todas las personas conocen la ley y se
+hallan inmediatamente al tanto de que la han observado o infringido.
+
+12. La Sentencia que ahora comento distingue como es debido hacerlo, con apoyo
+en la Convención Americana, entre la detención que se presenta en cumplimiento de
+orden judicial --que supone previos actos del procedimiento-- y la que ocurre en
+situación de flagrancia. Ambos extremos son admisibles, aunque cada uno se halle
+gobernado por reglas propias. Conforme a su significado gramatical, la flagrancia
+genera un estado de notoriedad o evidencia que parece ahorrar el cumplimiento de
+otros deberes: entre ellos, la información sobre los motivos de la intervención del
+Estado en la libertad del individuo. Me parece que esta conclusión es errónea. El
+objetivo garantista de la norma contenida en el artículo 7.4 (justificación para la
+conducta del Estado y defensa para el individuo) se atiende mejor si se cumple la
+obligación de informar sin someterla a distinciones o deliberaciones que no tienen
+fundamento en el precepto ni se hallan necesariamente soportadas por la realidad.
+
+13. La flagrancia --concepto que, por lo demás, no tiene alcance uniforme en
+todas las legislaciones ni caracterización única y pacífica en la doctrina y la
+jurisprudencia-- que se presenta en un caso puede bastar a criterio de quien practica
+la detención, pero resultar insuficiente para quien la sufre. El intérprete de la norma,
+que procura hallar su mejor --y siempre juicioso-- alcance, ponderando las
+repercusiones y aplicaciones de cada posible interpretación, debe dar a aquélla el
+significado que permita alcanzar, en la totalidad o por lo menos en la gran mayoría
+de los casos, habida cuenta de las condiciones de la realidad, el fin que se persigue.
+Piénsese, además, que la información sobre el motivo de la detención no solamente
+da noticia de que el agente del Estado considera que se han presentado
+determinados hechos, sino también manifiesta implícitamente que éstos son ilícitos o
+reprochables, consideraciones, todas ellas, que atañen a la justificación del Estado y
+a la defensa del individuo.
+
+14. Esta decisión de la Corte significa un cambio de criterio con respecto al
+sustentado en la Sentencia del Caso Acosta Calderón (Sentencia del 24 de junio de
+2005, Serie C, No. 129, párr. 73), en la que este Tribunal sostuvo que cuando hay
+flagrancia no es necesario informar al detenido sobre las razones de su detención.
+Celebro este cambio de criterio por parte de la Corte. Lo celebro por partida doble:
+porque estimo que un tribunal debe ser sensible a la necesidad de modificar sus
+opiniones cuando considera que existe fundamento para ello, y porque en la especie
+creo plenamente justificada esa modificación. Por lo demás, en este caso no se
+planteó siquiera --que sería un planteamiento válido, para motivar la reflexión-- que
+hubiese razones extraordinarias para que los agentes que practicaron la detención se
+abstuvieran de dar al detenido la información que ordena el artículo 7.4 del Pacto.
+
+III. LA MATERIA DEL PROCEDIMIENTO
+
+15. La Sentencia del Caso López Álvarez también se ha ocupado en la materia
+ 5
+
+del procedimiento --y, en su momento, del proceso, como se ve en este caso--, que
+constituye la razón de fondo para que el Estado haga lo que está haciendo: restringir
+derechos y libertades y actuar, a través de sus autoridades, en forma que pudiera
+desembocar en mayores restricciones o privaciones, cuya justificación debe hallarse
+siempre claramente establecida. Esta consideración obliga a precisar con adecuados
+medios de prueba --esto es, admisibles, suficientes y persuasivos-- la existencia del
+cuerpo del delito, conforme a los ordenamientos que así lo mencionen, o de los
+elementos contenidos en el tipo penal, de cuya comprobación depende, primero, el
+enjuiciamiento mismo (aunque en ese momento no se exija comprobación plena), y
+luego, la sentencia (que se instala sobre una prueba convincente, por encima de la
+duda razonable).
+
+16. La determinación sobre la naturaleza de la sustancia cuya posesión se
+atribuyó al inculpado constituye el eje de la persecución penal, conforme al tipo
+utilizado para la incriminación y el desarrollo del proceso, que sustentaría, en su
+hora, una sentencia de condena. Consecuentemente, el mayor peso probatorio debe
+dirigirse hacia ese punto desde el primer momento. Y el Estado, que ha de justificar
+paso a paso la legitimidad de su intervención penal, debe contar con elementos de
+juicio suficientes y constantes para este fin y mantenerse alerta al posible
+desvanecimiento de esos datos, que determinaría la cesación del procedimiento. Es
+notorio que esto no ocurrió en la especie, como lo es que se planteó una situación de
+duda grave –más allá de la incertidumbre que pudiera ser natural en el curso del
+enjuiciamiento, destinado a disiparla-- y que la autoridad que debió enfrentarla y
+resolverla no lo hizo de manera inmediata y suficiente.
+
+17. Bien que la detención se funde en un buen motivo aparente, según se
+observan los hechos en el momento en el que aquélla ocurre, e inclusive cuando se
+inicia el proceso, pero no que la privación de libertad se prolongue cuando el buen
+motivo aparente ha cesado y tal circunstancia queda a la vista de la autoridad
+llamada a resolver en definitiva. Es indispensable que exista y opere un medio
+jurisdiccional para que cese una situación que ya no tiene sustento y, por lo tanto,
+legitimidad. Nada justifica prolongar una detención, así como el proceso mismo,
+cuando han dejado de existir los datos que explican una y otro a la luz del tipo penal.
+Con ello queda mal parada la presunción de inocencia, e inclusive la legalidad misma
+del enjuiciamiento. Por supuesto, el Tribunal internacional no puede relevar al
+nacional en la valoración de la prueba, pero tampoco puede ver con indiferencia la
+falta absoluta y prolongada de prueba suficiente y la ausencia de valoración oportuna
+sobre este hecho, cuyas características fueron reconocida por la propia jurisdicción
+interna.
+
+IV. PRISIÓN PREVENTIVA
+
+18. Una vez más nos hallamos ante el problema de la prisión preventiva, es
+decir, de la más severa de las medidas cautelares que hasta hoy conserva el
+enjuiciamiento penal, en tanto entraña una restricción profunda de la libertad, con
+muy importantes consecuencias. Solemos afirmar que la prisión preventiva no es una
+verdadera sanción; no constituye una medida punitiva, sino apenas precautoria y
+efímera. Técnicamente, es cierto. Sin embargo, considerado este fenómeno de cara a
+la realidad --aunque ésta tropiece con el tecnicismo-- la prisión preventiva no difiere
+en nada, salvo en el nombre, de la prisión punitiva: ambas son privación de libertad,
+se desarrollan (a menudo) en pésimas condiciones, causan al sujeto y a quienes le
+rodean un severo gravamen material y psíquico, y traen consigo repercusiones de
+ 6
+
+largo alcance, a veces devastadoras. Inclusive, en no pocas ocasiones --el Caso
+López Álvarez es muestra de ello, ciertamente no única-- la reclusión preventiva se
+prolonga tanto o más que una reclusión punitiva. Por ello, entre otras cosas, es
+preciso ponderar seriamente la justificación, las características, la duración y las
+alternativas de la prisión preventiva.
+
+19. En mi concepto --arraigado en una tradición de opiniones altamente
+desfavorable, o en todo caso fuertemente crítica de la prisión preventiva-- la
+privación cautelar de la libertad --“privar de la libertad para averiguar si se puede
+privar de la libertad”-- debe reducirse en la mayor medida posible. Así lo ha
+reconocido de manera reiterada y uniforme la jurisprudencia de la Corte
+Interamericana, con explícita adhesión a la idea de que la intervención penal del
+Estado debe reducirse a lo estrictamente indispensable y sustentarse en
+consideraciones que prueben su pertinencia y legitimidad. Obviamente, no se trata
+de auspiciar el delito, sino de preservar los derechos de los ciudadanos,
+particularmente de quienes se ven privados de libertad sin haber incurrido en ilícito
+alguno. Esto trae consigo la exigencia de que se halle bien establecido el sustento de
+la prisión preventiva, las condiciones que la hacen admisible, por ahora, esto es, la
+necesidad de preservar el proceso y la seguridad de quienes en él intervienen,
+echando mano de la privación de la libertad cuando no existe otro medio para
+alcanzar esos objetivos.
+
+20. Así las cosas, es indispensable acreditar que en los casos en que se propone y
+dispone la privación cautelar de la libertad, ésta resulta verdaderamente necesaria.
+Para ello cabe invocar diversas referencias, a título de elementos de juicio sujetos a
+apreciación casuística, puesto que se trata de acreditar que en el caso concreto --y
+no en abstracto, en hipótesis general-- es necesario privar de libertad a un individuo.
+Fundar la privación en consideraciones generales, sin tomar en cuenta los datos del
+caso particular, abriría la puerta, en buena lógica --que en realidad sería mala lógica-
+-, a someter a las personas a restricciones y privaciones de todo género y de manera
+automática, sin acreditar que son pertinentes en el supuesto particular que se halla a
+consideración de la autoridad.
+
+21. De ahí la impertinencia, en mi concepto, de exclusiones absolutas,
+mecánicas, como también de inclusiones de la misma naturaleza. Es preciso valorar
+cada caso, a partir de un concepto rector: la prisión preventiva, que claramente
+milita contra la presunción de inocencia, debe revestir carácter excepcional y hallarse
+estrictamente supeditada a la obtención de los fines procesales y asegurativos que
+anteriormente mencioné. Por lo mismo, se debe reducir al mínimo de casos, a la más
+corta duración, a las menores privaciones conexas al encarcelamiento, a una regla
+de sistemática revisión de sus fundamentos con el propósito de determinar si
+subsisten los motivos que anteriormente explicaron la privación de libertad.
+Asimismo, es preciso que se tome en cuenta la prueba reunida sobre los hechos y la
+culpabilidad cuando llegue el momento de aplicarla. Si la suficiencia y confiabilidad
+de la prueba vienen al caso para abrir el proceso, lo mismo debiera ocurrir a
+propósito de la imposición de medidas cautelares.
+
+22. Fundar la prisión preventiva exclusivamente en la gravedad del delito (que se
+dice) cometido, en el reproche que (eventualmente) merece el (supuesto) autor y en
+la pena (que sería) aplicable, sin considerar --porque la propia ley elimina la
+posibilidad de hacerlo-- otros datos que permitan valorar su procedencia en
+concreto, para el debido amparo, también en concreto, de los fines que la legitiman,
+contraviene flagrantemente la presunción de inocencia, implica un (pre)juicio
+ 7
+
+anticipado a la sentencia (a la que se confiere, mucho antes de que se pronuncie,
+carácter condenatorio) y adelanta manifiestamente la imposición de la pena. Con ello
+deviene arbitraria, aunque sea legal.
+
+23. En la operación de la prisión preventiva, como de otras medidas cautelares,
+entran en juego dos principios contrapuestos, que es posible denominar “prejuicio
+legal”, en un extremo, y “responsabilidad judicial”, en el otro. Hablo de prejuicio
+legal en el sentido de juicio genérico y abstracto, pero vinculante, previo al juicio
+específico y concreto sobre el problema sujeto a consideración judicial, que así
+resulta vinculado o excluido. Aquello es lo que sucede cuando la ley impide de plano
+la libertad procesal del inculpado mientras se realiza el proceso, sustrayendo
+inexorablemente este juicio a la potestad del magistrado.
+
+24. Es obvio que no se trata aquí de relevar el régimen de legalidad por uno de
+discrecionalidad, como ocurriría si decayera la fórmula nulla poena sine lege en aras
+del arbitrio judicial. En este supuesto, la punibilidad se halla legalmente prevista y
+corresponde al juez, con fundamento en los resultados del proceso, disponer que se
+aplique. En el caso de las medidas cautelares --a la cabeza, la prisión preventiva--,
+también compete a la ley, no al juzgador, prever la existencia de la medida, pero
+sólo debiera corresponder al segundo, amparado en el acervo de datos que tiene a la
+mano y considerando los fines que se pretende alcanzar con la medida --y que, por
+ende, legitiman su aplicación--, aplicar ésta.
+
+V. DECLARACIÓN DEL INCULPADO
+
+25. También se ha considerado en la Sentencia del Caso López Álvarez un tema
+procesal examinado anteriormente y acerca del cual existe pronunciamiento de la
+Corte: las garantías para la emisión de la primera declaración del inculpado --que
+pueden suscitarse en posteriores declaraciones, pero poseen especial importancia en
+esa oportunidad--, habida cuenta de que ésta puede resultar decisiva, más allá de
+suposiciones o --nuevamente-- tecnicismos para el destino del proceso y la suerte
+del inculpado. La construcción del sistema de garantías que vienen al caso en este
+punto corresponde a una revisión de la situación y el papel del inculpado en el
+procedimiento penal --antes, pues, que en el proceso--, en contraste con la situación
+y el papel de las autoridades que intervienen en éste.
+
+26. Es posible que el inculpado guarde silencio, se abstenga de declarar,
+manifieste sólo una parte de lo que sabe, y es debido que antes de rendir declaración
+se halle al tanto de los motivos del procedimiento y tenga oportunidad de designar
+persona que lo defienda, así como que se pronuncie sin juramento, promesa o
+protesta de decir verdad. Todo esto adquiere eficacia cuando, llegado el acto de la
+declaración, el inculpado cuenta con abogado que lo asista --por supuesto, no que lo
+sustituya en la declaración o altere ésta-- y su asesor está presente en el acto de la
+declaración, de manera que pueda intervenir eficazmente en la protección de los
+derechos del inculpado, a partir de los primeros que aquí aparecen: saber de qué se
+trata y guardar silencio. La Corte ha sido explícita al respecto --inclusive cuando se
+trata de detenidos extranjeros y viene al caso la asistencia consular-- y vuelve a
+serlo en este caso: se vulnera el debido proceso cuando la declaración ocurre sin que
+el sujeto cuente --o pueda contar, agregaré-- con asistencia de defensor. De lo
+contrario, quedaría profundamente comprometida la defensa del inculpado
+precisamente cuando es necesario que se ejerza con mayor reflexión, cautela,
+garantía.
+ 8
+
+VI. PLAZO RAZONABLE
+
+27. El plazo razonable --referencia temporal de enorme importancia para los
+actos del proceso y para éste en su conjunto--, que interesa constantemente a la
+jurisprudencia sobre derechos humanos --europea y americana--, volvió a la
+consideración de la Corte, como antes ha sucedido con frecuencia, en el caso al que
+se refiere esta Sentencia. En la Convención Americana hay por lo menos tres
+menciones imperiosas y explícitas a este respecto, con supuestos y expresiones
+propios: primero, toda persona detenida o retenida “tendrá derecho a ser juzgada
+dentro de un plazo razonable o a ser puesta en libertad, sin perjuicio de que continúe
+el proceso” (artículo 7.5, que se refiere al supuesto de detención y/o prisión
+preventiva, bajo el rubro genérico “Derecho a la libertad personal”); segundo, toda
+persona “tiene derecho a ser oída, con las debidas garantías y dentro de un plazo
+razonable”, por el tribunal correspondiente “en la sustanciación de cualquier
+acusación penal formulada contra ella” o para la determinación de sus derechos y
+obligaciones en otros órdenes (artículo 8.1, que alude al proceso total, hasta que se
+emite sentencia de fondo, bajo el epígrafe “Garantías judiciales”); y tercero, “toda
+persona tiene derecho a un recurso sencillo y rápido” que la ampare contra actos que
+violen sus derechos fundamentales (artículo 25.1, relativo a “Protección judicial”).
+
+28. No obstante la diversidad de las situaciones contempladas en cada caso,
+diversidad que no pretendo discutir en este momento, las tres disposiciones de la
+Convención obedecen a un mismo proyecto defensor de los derechos del individuo:
+oportunidad de la tutela, que corre el riesgo de ser inútil, ineficaz, ilusoria, si no llega
+a tiempo, en la inteligencia de que “llegar a tiempo” significa operar con máxima
+eficacia en la protección y mínima afectación de los derechos del individuo, prontitud
+que no es atropellamiento, irreflexión, ligereza. Esas estipulaciones acogen la
+preocupación que preside el aforismo “justicia retardada es justicia denegada”.
+
+29. Los hechos examinados en la Sentencia que ahora comento encierran
+transgresiones al plazo razonable en la detención (que conciernen al artículo 7.5) y
+en el desarrollo del proceso (que atañen al artículo 8.1). Por lo que toca a este
+último asunto, la Corte ha traído a colación, una vez más, el criterio que acogió
+desde hace tiempo, tomado de la jurisprudencia de la Corte Europea de Derechos
+Humanos, para el examen sobre la razonabilidad del plazo --complejidad del asunto,
+actividad procesal del interesado y conducta de las autoridades judiciales--, sin
+perder de vista que no es posible desconocer las particularidades que cada caso
+puede ofrecer ni fijar “calendarios” terminantes para la solución universal de todos.
+Acaso sería posible y aconsejable explorar un cuarto elemento, como lo inicio infra, a
+partir de la afectación actual que el procedimiento implica para los derechos y
+deberes --es decir, la situación jurídica-- del individuo. También se planteó el
+Tribunal el dies a quo del plazo razonable en función del acto a partir del cual debe
+apreciarse el tiempo transcurrido, que no es propiamente un plazo, porque éste
+supone ordinariamente la determinación de un tiempo cierto y/o la fijación de
+períodos --con punto de partida y punto de llegada-- para la realización de
+determinada diligencia o el cambio de una situación.
+
+30. Al analizar la complejidad del asunto, la Corte que verifica la compatibilidad
+entre la conducta del Estado y las disposiciones de la Convención --es decir, el
+órgano que practica el “control de convencionalidad”-- debe explorar las
+circunstancias de jure y de facto del caso. Es posible que el análisis jurídico sea
+ 9
+
+relativamente sencillo, una vez establecidos los hechos acerca de los cuales se ha
+producido el litigio, pero éstos pueden ser extraordinariamente complejos y hallarse
+sujetos a pruebas difíciles, necesariamente prolongadas o de complicada, costosa,
+azarosa o tardía recaudación. También puede suceder lo contrario: relativa claridad y
+sencillez de los hechos, en contraste con problemas severos en la apreciación jurídica
+o en la calificación de aquéllos: pareceres encontrados, jurisprudencia cambiante,
+legislación incierta, razones atendibles en sentidos diferentes o discrepantes.
+
+31. Asimismo, será preciso considerar el número de relaciones que concurren en
+el litigio: a menudo no se trata de una sola, sino de múltiples relaciones que acuden
+a la controversia y que es preciso explorar, desentrañar. Igualmente es preciso
+tomar en cuenta el número de participantes en las relaciones materiales y en la
+tramitación procesal, con sus respectivas posiciones, sus derechos, sus intereses
+llevados a juicio, sus razonamientos y expectativas. Y habrá que considerar las
+condiciones en las que se analiza la causa, que pueden hallarse bajo presión de
+contingencias de diverso género, desde naturales hasta sociales.
+
+32. La actividad del interesado puede ser determinante de la pronta o demorada
+atención del conflicto. Me refiero a la actividad en el procedimiento, y en este
+sentido, a una actividad procesal, pero también habría que considerar la actividad --
+o mejor todavía, la conducta: activa u omisiva-- en otros campos, si trasciende al
+proceso o influye en éste. Puede suceder que el individuo, en aras de defender sus
+derechos, haga uso de un amplio conjunto de instrumentos y oportunidades que la
+ley pone a su disposición, bajo forma de recursos o de otras figuras, que alejan el
+momento de la resolución de fondo. Es preciso estar en guardia frente a la
+pretensión de que el individuo prescinda de actos de defensa en bien de la celeridad
+o conforme a criterios de supuesta racionalidad, a juicio de observadores distantes o
+comprometidos. El tribunal habrá de distinguir con prudencia entre las acciones y las
+omisiones del litigante que tienen como objetivo la defensa --bien o mal informada--
+y aquellas otras que sólo sirven a la demora.
+
+33. En cuanto al comportamiento del tribunal --pero sería mejor hablar,
+genéricamente, del comportamiento de las autoridades, porque no sólo aquél opera
+en nombre del Estado--, es necesario deslindar entre la actividad ejercida con
+reflexión y cautela justificables, y la desempeñada con excesiva parsimonia,
+exasperante lentitud, exceso ritual. ¿Cuáles son el posible desempeño y el
+rendimiento de un tribunal (o, más ampliamente, de una autoridad) aplicado
+seriamente a la solución de los conflictos que se le someten, y el de uno que distrae
+su energía mientras los justiciables aguardan pronunciamientos que no llegan?
+
+34. En este campo vienen a cuentas la insuficiencia de los tribunales, la
+complejidad del régimen procedimental envejecido, la abrumadora carga de trabajo,
+incluso con respecto a tribunales que realizan un serio esfuerzo de productividad. Es
+necesario conocer estos datos de la realidad, pero ninguno de ellos debiera gravitar
+sobre los derechos del individuo y ponerse en la cuenta desfavorable de éste. El
+exceso de trabajo no puede justificar la inobservancia del plazo razonable, que no es
+una ecuación nacional entre volumen de litigios y número de tribunales, sino una
+referencia individual para el caso concreto. Todas aquellas carencias se traducen en
+obstáculos, desde severos hasta irremontables, para el acceso a la justicia. ¿Dejará
+de ser violatoria de derechos la imposibilidad de acceder a la justicia porque los
+tribunales se hallan saturados de asuntos o menudean los asuetos judiciales?
+
+35. Ahora bien, parece posible que la complejidad del tema que motiva el
+ 10
+
+procedimiento, la conducta del interesado --en la especie, el inculpado-- y la
+actuación de la autoridad no basten para proveer una conclusión convincente sobre
+la indebida demora, que vulnera o pone en grave peligro el bien jurídico del sujeto.
+De ahí la pertinencia, a mi juicio, de explorar otros elementos que complementen, no
+sustituyan, a aquéllos para la determinación de un hecho --la violación del plazo
+razonable-- acerca del cual no existen acotaciones cuantitativas universalmente
+aplicables.
+
+36. Me referí, como posible cuarto elemento a considerar para la estimación del
+plazo razonable, a lo que denominé “afectación actual que el procedimiento implica
+para los derechos y deberes --es decir, la situación jurídica-- del individuo”. Es
+posible que aquél incida de manera poco relevante sobre esa situación; si no es así,
+es decir, si la incidencia crece, hasta ser intensa, resultará necesario, en bien de la
+justicia y la seguridad seriamente comprometidas, que el procedimiento corra con
+más diligencia a fin de que en breve tiempo --“plazo razonable”-- se resuelva la
+situación del sujeto, que ha comenzado a gravitar severamente sobre la vida de
+éste. La afectación debe ser actual, no meramente posible o probable, eventual o
+remota.
+
+37. Me percato de que estos conceptos no tienen la precisión que se quisiera,
+como tampoco la tienen los otros aportados para el análisis de la razonabilidad del
+plazo: complejidad del asunto, comportamiento del interesado, conducta del
+juzgador. Ciertamente se trata de datos sujetos a examen razonado; referencias que
+han de valorarse en conjunto, dentro de determinada circunstancia, que no es la
+misma para todos los casos. De ese conjunto se desprenderá la razonabilidad del
+plazo y en él se apoyará la apreciación del Tribunal, por fuerza casuística, sobre el
+exceso en que se ha incurrido y la violación que se ha cometido.
+
+38. ¿A partir de qué acto corre el plazo y se analiza, por lo tanto, la razonabilidad
+del tiempo que transcurre para resolver sobre una detención o decidir una
+controversia? La precisión a este respecto es indispensable cuando nos encontramos
+a la vista de regímenes jurídicos diferentes, con estructuras judiciales y procesales
+distintas, que se hallan igualmente sujetas a las disposiciones convencionales y
+deben aplicar el criterio del plazo razonable. En mi concepto, lo que pretende el
+orden internacional de los derechos humanos es que la afectación de los derechos de
+la persona, por acción o abstención del Estado, no se prolongue injustificadamente
+hasta generar condiciones de injusticia, inequidad o inseguridad jurídica. La solución
+de este problema reclama precisiones que debe suministrar la jurisprudencia y que
+resulten aprovechables en diversos sistemas procesales.
+
+39. No ofrece problemas mayores la determinación del acto --y por lo tanto del
+momento para iniciar la apreciación del plazo-- cuando se trata del período de
+detención. Evidentemente, la cuenta comienza cuando principia la detención, a raíz
+de la captura del individuo; una captura legítima, se entiende, conforme a las reglas
+de la flagrancia o al amparo de la orden judicial de aprehensión, porque en el caso
+de la captura ilegal o arbitraria no se puede plantear siquiera la cuestión del plazo
+razonable. En el asunto sub judice, el momento de detención de la víctima establece
+el dies a quo. Los problemas pueden aparecer, en cambio, cuando se quiere precisar
+--exista o no privación de libertad-- el acto a partir del cual debe apreciarse el
+transcurso del tiempo para la conclusión del proceso en los términos del artículo 8.1
+de la Convención. Tampoco aquí hubo cuestión por lo que respecta al Caso López
+Álvarez: dado que se detuvo a éste en situación de flagrancia, no había --o no se
+contó con prueba de que hubiera-- afectación o riesgo de afectación previa de sus
+ 11
+
+derechos, que ya constituyera injerencia del Estado en el ámbito de éstos.
+
+40. Se ha dicho que el plazo razonable para fines del proceso corre a partir de la
+detención del sujeto. Esta afirmación es inaplicable a los casos, que no son pocos, en
+que la detención ocurre al cabo de mucho tiempo dedicado y muchas diligencias
+realizadas en averiguación de delitos y en contra del sujeto al que luego se detendrá.
+También se afirma que ese plazo inicia cuando el juez se hace cargo de la
+investigación. Esta regla, que pudiera bastar en sistemas que encomiendan la
+instrucción al juzgador, no es adecuada para aquellos en que la investigación queda
+en manos del Ministerio Público y sólo llega al tribunal mucho tiempo después. Se
+manifiesta, por otra parte, que el plazo puede correr desde el acto de acusación
+formal por parte del Ministerio Público. Es obvio que esto tiene diverso sentido y
+distinto alcance en los diferentes sistemas procesales: en uno, la acusación (o un
+acto al que es posible asignar, por sus características materiales, ese carácter y
+contenido) se presenta casi inmediatamente; en otro, puede presentarse cuando ha
+avanzado la actividad persecutoria del Estado. Igualmente se ha señalado que el
+multicitado plazo comienza cuando se emite auto de procesamiento (con las diversas
+denominaciones que se otorgan a la resolución que declara la apertura del proceso,
+una vez cumplidos ciertos supuestos persecutorios). Es claro que al no existir
+unanimidad de regímenes en torno a esta materia, tampoco podría quedar sujeto el
+plazo razonable a una referencia que no tiene características uniformes e invariables.
+
+41. La Corte Interamericana ha sostenido anteriormente que el plazo comienza,
+en materia penal, en la fecha de aprehensión del individuo (cfr. Caso Suárez Rosero.
+Sentencia de 2 de noviembre de 1997. Serie C, No. 35, párr. 70; Caso Tibi.
+Sentencia de 7 de septiembre de 2004. Serie C, No. 114, párr. 168, y Caso Acosta
+Calderón. Sentencia de 24 de junio de 2005, Serie C, No. 129, párr. 104), y que
+cuando no es aplicable esta medida, pero se halla en marcha un procedimiento
+penal, se debe contar el plazo a partir del momento en que la autoridad judicial toma
+conocimiento del asunto (Caso Tibi, cit., párr. 168).
+
+42. En la Sentencia a la que agrego este Voto, la Corte avanza en la
+consideración del tema. El avance implica, a mi juicio, un reconocimiento de que las
+soluciones anteriores debían ser desarrolladas de manera que atendiera los
+problemas que pueden presentarse en este campo y tomaran en cuenta los diversos
+sistemas procesales. Así, el Tribunal consideró que “el plazo razonable al que se
+refiere el artículo 8.1 de la Convención se debe apreciar en relación con la duración
+total del procedimiento penal que se desarrolla en contra de cierto imputado, hasta
+que se dicta sentencia definitiva. En materia penal este plazo comienza cuando se
+presenta el primer acto de procedimiento dirigido en contra de determinada persona
+como probable responsable de cierto delito” (párr. 129), que tiene relevancia o
+reviste intensidad en la afectación de derechos del sujeto, sea porque los limite o
+comprometa activamente (como sucede en el caso del inculpado), sea porque los
+ignore o difiera de manera inaceptable (como ocurre en el supuesto del ofendido).
+Por supuesto, la valoración de estos extremos debe realizarse en la circunstancia del
+caso concreto, con análisis y razonamiento adecuados.
+
+43. Existe aquí, pues, una expansión apreciable sobre el inicio del tiempo a
+considerar para apreciar la razonabilidad del plazo: no la aprehensión, que ni
+siquiera es aplicable en todos los casos; tampoco la acusación del Ministerio Público
+o la resolución judicial de procesamiento, que pueden ocurrir bien avanzada la
+persecución; ni la apertura formal del proceso (plenario), que igualmente llega
+cuando se han realizado, acaso por mucho tiempo, actos que inciden en el ámbito de
+ 12
+
+los derechos individuales. Lo que es preciso considerar, en suma, es aquel acto
+dentro de la actuación persecutoria del Estado --que tiene diversas manifestaciones
+y radicaciones antes de llegar, si llega, al formal proceso-- ya dirigido en contra de
+determinado sujeto, conforme a las prevenciones del Derecho interno, que por ello
+significa afectación de los derechos de éste: afectación que no debe prolongarse
+excesivamente en el itinerario que conduce a la decisión correspondiente: la
+sentencia firme --como también se indica en este caso-- que pone término al proceso
+y resuelve, irrevocablemente, la situación del imputado. Esto último no estorba, sin
+embargo, la operación de recursos extraordinarios para beneficio del imputado.
+
+44. Como se advierte, el acto de referencia para establecer el dies a quo del plazo
+razonable --o, más bien, del tiempo razonable-- no se halla necesariamente recogido
+en un proceso penal, que acaso no ha comenzado cuando la afectación se presenta.
+De ahí que la Corte optara por hablar, más extensamente, de procedimiento, sin
+ingresar en la distinción entre proceso y procedimiento, cuestión interesante desde la
+perspectiva técnica, que no debiera interferir la tutela eficaz de los derechos
+humanos. Los términos empleados por la Corte, que ciertamente podrá volver sobre
+ellos si fuese necesario incluir mayores precisiones, permiten al observador, al
+intérprete, al agente de la ley, al defensor de los derechos, saber cuál es el alcance
+del artículo 8.1 de la Convención en cuanto a la garantía de plazo razonable.
+
+VII. LIBERTAD DE EXPRESIÓN
+
+45. En el inicio de este Voto mencioné también un tema de la Sentencia que no se
+refiere directamente al debido proceso: libertad de (pensamiento y) expresión,
+conforme al artículo 13, afectada en el presente caso porque se prohibió a la víctima
+el empleo de la lengua del grupo social al que pertenece, el garífuna, mientras
+estuvo en prisión. Esta violación, en concepto de la Corte, toca igualmente el artículo
+24 de la Convención --“Igualdad ante la ley”-- en conexión con el artículo 1.1, es
+decir, entraña un acto de discriminación que transgrede esos preceptos del Pacto de
+San José o que concurre a caracterizar la violación declarada con respecto al artículo
+13.
+
+46. En este extremo, el empleo de una lengua tiene múltiple alcance: por una
+parte, aquélla es el medio por el cual se ejerce el derecho a la expresión del
+pensamiento, instrumento indispensable de éste, por diversas vías; por la otra,
+constituye un dato específico de la identidad cultural de la víctima, tomando en
+cuenta que se trata de la lengua correspondiente al grupo al que aquélla pertenece,
+que constituye una minoría, con presencia cultural propia, en la sociedad nacional
+hondureña; y finalmente, la prohibición ocurre en el interior de una prisión y afecta a
+un número más o menos amplio de detenidos --y desde luego a la víctima en este
+caso--, que se hallan en situación especial de vulnerabilidad y con respecto a los
+cuales se debe ejercer el papel especial de garante que incumbe al Estado, dada la
+relación característica de éste con las personas que se hallan sujetas de jure y de
+facto, en forma sumamente amplia, a su poder de control.
+
+47. La libertad de expresión garantizada por el artículo 13 de la Convención tiene
+ciertos límites, que el mismo Pacto autoriza (párrafos 2 a 5); ninguno de ellos se vio
+alcanzado por la conducta del detenido al que se prohibió el empleo de su idioma en
+ 13
+
+prisión. Tampoco vinieron al caso las restricciones o los límites derivados del artículo
+32 de la Convención. Si se hubiese presentado alguna hipótesis que justificara,
+aparentemente, la prohibición impuesta, habría correspondido al Estado acreditar en
+qué forma el empleo del garífuna en el interior del reclusorio podía entrañar
+problemas de seguridad nacional, orden público, salud, moral, derechos de terceros
+o bien común. El mero enunciado de estos conceptos pone de manifiesto la
+improcedencia de la prohibición establecida. Sobra decir, pero lo mencionaré, que
+estamos aludiendo a un idioma establecido en un grupo social, no a una clave de
+voces empleada por infractores de la ley para engañar o distraer a los agentes del
+Estado.
+
+48. Además, el garífuna constituye un dato de identidad personal y colectiva. Es
+un elemento de la cultura característica de cierto grupo dentro de la sociedad
+hondureña. Los integrantes de aquél tienen derecho a su propia identidad, que
+informa sus valores individuales y colectivos, orienta su trayectoria vital, sus
+opciones personales y sociales. Es obligación del Estado reconocer esta singularidad -
+-que deviene intocable, dentro de la generalidad nacional-- y ofrecerle medidas de
+respeto y garantía. El principio de igualdad y no discriminación, consagrado por el
+artículo 1.1, y la igualdad ante la ley, prevista por el artículo 24, implican que todas
+las personas sujetas a la jurisdicción de cierto Estado puedan disfrutar de la
+protección que requieren para el goce y ejercicio efectivos de sus derechos. Esto
+entraña diversas opciones personales válidas, que no se hallan sujetas a la
+valoración o discreción de los agentes del Estado, en tanto no se presenten los
+factores de restricción o limitación a los que antes me referí.
+
+49. Es posible que el conocedor de esta lengua --como de otras, en diversos
+medios-- sea también poseedor de idiomas diferentes o se halle en condiciones de
+aprenderlos. Sin embargo, de aquí no se deduce que los agentes del Estado estén
+facultados para imponer el uso de un idioma distinto del que desea emplear el
+individuo en su comunicación con otros sujetos. Otra cosa es que se trate de realizar
+actos jurídicos que es preciso recoger en el idioma oficialmente aceptado para estos
+efectos (supuesto en el que también puede proveerse la intervención de intérprete o
+traductor), pero en el caso sub judice no se planteó esta cuestión en ningún
+momento.
+
+50. Además, el régimen de detención pone en movimiento relaciones específicas
+entre el Estado, que se encuentra a cargo de los detenidos, y éstos, que están
+subordinados al poder público en condiciones particularmente intensas y extensas.
+De ahí que en la jurisprudencia de la Corte Interamericana se haya ponderado la
+situación de garante --con rasgos especiales-- que corresponde al Estado como
+custodio de detenidos o ejecutor de penas privativas de la libertad y, en general,
+como controlador de la conducta de quienes están sujetos inmediata y
+constantemente a su autoridad y supervisión, y no pueden tomar y ejecutar por sí
+mismos numerosas decisiones, que serían comunes en circunstancias ordinarias.
+
+51. La privación cautelar o penal de la libertad personal trae consigo restricciones
+severas, inherentes a la detención misma, que deben limitarse a su mínima
+expresión inevitable, y no deben acarrear la reducción o supresión de otros
+ 14
+
+derechos, cuya restricción no es consecuencia necesaria de la privación de libertad.
+Tal es el caso del empleo del idioma propio, conforme a la selección que a este
+respecto haga el titular del derecho de expresión. La condición de garante que
+ostenta el Estado supone, desde una perspectiva, que existe el poder de ordenar,
+supervisar, controlar; y desde otra, que existe la obligación de asegurar el buen
+curso de los derechos que no se hallan sujetos a restricción o condición.
+
+Sergio García Ramírez
+Juez
+
+Pablo Saavedra Alessandri
+Secretario
