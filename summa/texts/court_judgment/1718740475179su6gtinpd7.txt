@@ -1,0 +1,2639 @@
+source: https://summa.cejil.org/api/files/1718740475179su6gtinpd7.pdf
+record: https://summa.cejil.org/en/entity/szdkrfnax
+original_name: Lopez Sosa. Judgment. May 17, 2024.pdf
+language: eng
+pages: 45
+---
+CASE OF LÓPEZ SOSA V. PARAGUAY
+
+JUDGMENT OF MAY 17, 2023
+
+(Merits, reparations and costs)
+
+In the case of López Sosa v. Paraguay,
+
+the Inter-American Court of Human Rights (hereinafter “the Inter-American Court” or
+“the Court”), composed of the following judges:
+
+Ricardo C. Pérez Manrique, President
+Eduardo Ferrer Mac-Gregor Poisot, Vice President
+Humberto Antonio Sierra Porto
+Nancy Hernández López
+Verónica Gómez
+Patricia Pérez Goldberg
+Rodrigo Mudrovitsch,
+
+also present,
+
+Pablo Saavedra Alessandri, Registrar
+Romina I. Sijniensky, Deputy Registrar,
+
+pursuant to Articles 62(3) and 63(1) of the American Convention on Human Rights
+(hereinafter “the American Convention” or “the Convention”) and Articles 31, 32, 62, 65
+and 67 of the Rules of Procedure of the Court (hereinafter “the Rules of Procedure”),
+delivers this judgment, structured as follows:
+
+1
+ TABLE OF CONTENTS
+
+I INTRODUCTION OF THE CASE AND CAUSE OF ACTION ................................. 4
+II PROCEEDINGS BEFORE THE COURT ............................................................ 5
+III JURISDICTION .......................................................................................... 6
+IV EVIDENCE .................................................................................................. 6
+A. Admissibility of documentary evidence ............................................................ 6
+B. Admissibility of testimonial evidence ............................................................... 7
+V FACTS ........................................................................................................... 7
+A. Attempted coup d’état and subsequent declaration of a state of emergency in 2000
+7
+B. Detention of Jorge Luis López Sosa ................................................................ 8
+C. Domestic administrative and judicial proceedings .......................................... 11
+C.1 The criminal and police disciplinary proceedings brought against Jorge Luis
+López Sosa ................................................................................................ 11
+C.2 The complaint filed by Mr. López Sosa for physical coercion and torture ...... 13
+D. Relevant regulatory framework ................................................................... 18
+VI MERITS .................................................................................................... 20
+VI-1 ............................................................................................................... 20
+RIGHT TO PERSONAL LIBERTY ...................................................................... 20
+A. Arguments of the parties and the Commission ............................................... 20
+B. Considerations of the Court ......................................................................... 21
+B.1 General considerations with regard to the right to personal liberty .............. 21
+B.2 Application of the standards to the specific case ....................................... 23
+VI-2 ............................................................................................................... 27
+RIGHT TO PERSONAL INTEGRITY IN RELATION TO ....................................... 27
+THE OBLIGATION TO RESPECT RIGHTS ......................................................... 27
+A. Arguments of the parties and the Commission ............................................... 27
+B. Considerations of the Court ......................................................................... 28
+B.1 General considerations on the right to personal integrity and, in particular, to
+the right of every person not to be subjected to torture .................................. 28
+B.2 Application of the standards to the specific case ....................................... 29
+VI-3 ............................................................................................................... 31
+RIGHTS TO JUDICIAL GUARANTEES AND JUDICIAL PROTECTION ................. 31
+A. Arguments of the parties and the Commission ............................................... 31
+B. Considerations of the Court ......................................................................... 33
+B.1 General considerations on due diligence in investigations of acts of torture .. 33
+B.2 General considerations regarding “within a reasonable time” ...................... 34
+B.3 Application of the standards to the specific case ....................................... 35
+VII REPARATIONS ........................................................................................ 37
+A. Injured party ............................................................................................ 38
+
+2
+ B. Duty to investigate .................................................................................... 38
+C. Measures of satisfaction requested .............................................................. 39
+D. Guarantees of non-repetition ...................................................................... 39
+E. Other measures requested: measure of rehabilitation..................................... 40
+F. Compensation ........................................................................................... 41
+G. Costs and expenses ................................................................................... 42
+H. Method of compliance with the payments ordered ......................................... 43
+VIII OPERATIVE PARAGRAPHS ..................................................................... 43
+
+3
+ I
+INTRODUCTION OF THE CASE AND CAUSE OF ACTION
+
+1. The case submitted to the Court. On November 20, 2021, the Inter-American
+Commission on Human Rights (hereinafter “the Inter-American Commission” or “the
+Commission”) submitted to the jurisdiction of the Court the case of “José [sic 1] López
+Sosa v. the Republic of Paraguay” (hereinafter “the State” or “Paraguay”). The
+Commission explained that the case concerned the alleged illegal detention, torture and
+violation of judicial guarantees and judicial protection of the alleged victim, Jorge Luis
+López Sosa, who at the time of the events was working as a police officer.
+
+2. Proceedings before the Commission. The proceedings before the Commission were
+as follows:
+
+a) Petition. – On December 11, 2000, the Commission received the initial petition,
+presented by Mr. Jorge Luis López Sosa.
+
+b) Admissibility Report. On March 20, 2013, the Commission approved Admissibility
+Report No. 27/13, in which it concluded that the petition was admissible. 2
+
+c) Report on the Merits. On December 15, 2020, the Commission approved Merits
+Report No. 376/20 (hereinafter “the Merits Report” or “Report No. 376/20”),
+pursuant to Article 50 of the Convention, in which it reached a series of
+conclusions and made several recommendations to the State.
+
+d) Notification to the State. On May 20, 2021, the Commission notified the State of
+the Merits Report and granted it two months to provide information about
+compliance with the Commission’s recommendations. Having been granted an
+extension, the State presented its second report on November 5, 2021, in which
+it informed the Commission that it could not accept the recommendations made
+in the Merits Report, since the internal investigation regarding the events involved
+in the instant case was still pending. The State did not request a further
+extension.
+
+3. Submission to the Court. On November 20, 2021, the Commission submitted to
+the Court all the facts and human rights violations of the case 3 in view of “the need to
+secure justice and redress for the [alleged] victim.”
+
+4. Requests of the Commission. The Commission asked the Court to determine and
+declare Paraguay’s international responsibility for violating the rights established in
+Articles 5(1), 5(2), 7(1), 7(2), 7(4), 7(5), 8(1) and 25(1) of the American Convention
+on Human Rights, read in conjunction with Articles 1(1) and 2 thereof, and Articles 1, 6
+and 8 of the Inter-American Convention to Prevent and Punish Torture, to the detriment
+of Jorge López Sosa. The Commission further asked the Court to order the State to adopt
+measures of reparation, which are detailed and analyzed in Chapter VII of this judgment.
+
+1
+According to the representative, but, as can be seen from the body of evidence, the name of the
+alleged victim is Jorge Luis López Sosa. Cf. among other things, the pleadings, motions and evidence brief, p.
+1, or the accused’s statement of December 12, 2000.
+2
+On April 1, 2013, the Commission notified the parties that the Admissibility Report had been adopted.
+3
+The Commission appointed Commissioner Edgar Stuardo Ralón Orellana and Executive Secretary
+Tania Reneaum Panszi as its delegates to the Court. It also assigned the then Deputy Executive Secretary,
+Marisol Blanchard Vera, and Jorge Humberto Meza Flores and Carla Leiva García as legal advisors.
+
+4
+The Court notes with concern that more than 20 years elapsed between the lodging of
+the initial petition before the Commission and the submission of the case to the Court.
+
+II
+PROCEEDINGS BEFORE THE COURT
+
+5. Notification to the State and the representative. On January 12, 2022, the Court
+notified the State and the representative that the case had been submitted. 4
+
+6. Brief with pleadings, motions and evidence. On March 11, 2022, the representative
+submitted his pleadings, motions and evidence brief (hereinafter “pleadings and motions
+brief”), pursuant to Articles 25 and 40 of the Rules of Procedures. The representative
+largely agreed with the Commission’s arguments and asked the Court to declare the
+State’s international responsibility for the violation of the same articles mentioned by
+the Commission and, in addition, for the violation of Article 5(3) of the American
+Convention.
+
+7. Answering brief. On June 20, 2022, the State presented its answering brief in
+response to the Commission’s submission of the case and the Merits Report, and also to
+the pleadings and motions brief (hereinafter “the answering brief”), pursuant to Article
+41 of the Court’s Rules of Procedure. 5 In its brief, the State contested the alleged
+violations and the reparations requested by the Commission and the representative.
+
+8. Public hearing. On December 14, 2022, 6 the President of the Court issued an order
+calling the parties and the Commission to a public hearing to receive their final oral
+arguments and observations, respectively, on the merits and possible reparations and
+costs, as well as to receive the testimony of the alleged victim. A virtual public hearing
+took place on January 27, 2023, during the Court’s 155th regular session. 7
+
+9. Final written arguments and observations. On February 25, 2023, the
+representative presented his final written arguments along with several annexes. On
+March 1, 2023, the State and the Commission submitted their final written arguments
+and observations, respectively. The State attached several annexes to its final written
+arguments.
+
+10. Observations on the annexes to the final arguments. On March 14 and 17, 2023,
+respectively, the representative and the Commission submitted their written
+observations on the annexes to the State’s final written arguments. On March 17, 2023,
+
+4
+Lawyer Carlos Francisco Álvarez Jara represented the alleged victim in the proceedings before the Court.
+5
+The State designated Juan Rafael Caballero González, Jorge Francisco Brizuela Pérez and Rodolfo Andrés
+Barrios Duba as its agents in the case.
+6
+Cf. Case of López Sosa v. Paraguay. Call for hearing. Order of the President of the Inter-American Court
+of Human Rights of December 14, 2022. Available at:
+https://www.corteidh.or.cr/docs/asuntos/lopez_sosa_14_12_2022.pdf.
+7
+The following individuals appeared at the hearing: a) for the Inter-American Commission: Erick Acuña
+Pereda and Carla Leiva García, advisors to the Commission; b) for the representatives of the alleged victim:
+Carlos Francisco Álvarez Jara and Rolando Alum Rojas; c) and for the State of Paraguay: Rodolfo Barrios Duba,
+National Public Prosecutor; Andrea Arriola Ortega, from the Office of the National Public Prosecutor; Counselor
+Jorge Brizuela Pérez, General Director of Human Rights of the Ministry of Foreign Affairs; Ambassador José
+Félix Estigarribia; Counselor Miguel Candia Ibarra, Ministry of Foreign Affairs; First Secretary Mario Fabián
+Silva, Ministry of Foreign Affairs; Second Secretary Sergio Benítez Irala, Ministry of Foreign Affairs; Raquel
+Cáceres Noguera, from the Ministry of Foreign Affairs; Belén Diana Franco, from the Office of the National
+Public Prosecutor; and Jorge Bogarín Azuaga and Fernando Cabrera Méndez.
+
+5
+the State submitted its observations on the annexes to the representative’s final written
+arguments.
+
+11. Deliberation of the instant case. The Court deliberated on this judgment in a virtual
+session held on May 17, 2023.
+
+III
+JURISDICTION
+
+12. The Inter-American Court has jurisdiction to hear the instant case pursuant to
+Article 62(3) of the Convention, as Paraguay has been a State Party to the Convention
+since August 24, 1989, and accepted the contentious jurisdiction of the Court on March
+11, 1993. Furthermore, the State deposited the instrument of ratification of the Inter-
+American Convention to Prevent and Punish Torture on September 3, 1990.
+
+IV
+EVIDENCE
+
+A. Admissibility of documentary evidence
+
+13. The Court received various documents presented as evidence by the Commission,
+the representative and the State, which, as in other cases, are admitted on the
+understanding that they were submitted at the proper procedural opportunity (Article 57
+of the Rules of Procedure), 8 and their admissibility was neither contested nor opposed.
+
+14. The Court also received documents attached to the final written arguments of the
+representative 9 and the State. 10 In a letter from the Secretariat dated March 6, 2023,
+the parties and the Commission were set a deadline for making observations on the
+annexes submitted by the parties along with their final written arguments. In letters
+
+8
+Documentary evidence may be submitted, in general and pursuant to Article 57(2) of the Rules of
+Procedure, together with the first case documents submitted to the Court, or with the pleadings and motions
+or answering briefs, as appropriate. Evidence may not be submitted at other procedural moments, except in
+the special cases also established in Article 57(2) (i.e., force majeure or serious impediment), or if it refers to
+an event that occurred after the permitted points in the process. Cf. Case of Velásquez Rodríguez v. Honduras.
+Merits. Judgment of July 29, 1988. Series C No. 4, para. 140, and Case of Olivera Fuentes v. Peru. Preliminary
+objections, merits, reparations and costs. Judgment of February 4, 2023. Series C No. 484, para. 39.
+9
+Annex 1: Disciplinary Regulations of the National Police, 1995, Articles 53 to 59; and Annex 2:
+Organizational Law of the National Police 222/93.
+10
+Annex 1: Interoffice Memorandum No. 89 of May 20, 2000; Annex 2: Decision No. 263 of May 2,
+2000; Annex 3: Memorandum from the National Police of May 23, 2000; Annex 4: Decision No. 89 of May 23,
+2000, of the judge on duty of the Fourth Court of First Instance; Annex 5: Memorandum of May 23, 2000,
+from the judge on duty of the Fourth Court of First Instance; Annex 6: Order No. 91 of May 31, 2000, of the
+judge on duty of the Fourth Court of First Instance; Annex 7: Order of the judge on duty of the Fourth Court
+of First Instance of June 17, 2000; Annex 8.1: Order No. 95 of June 19, 2000, of the judge on duty of the
+Fourth Court of First Instance; Annex 8.2: Judgment No. 234 of June 19, 2000, of the Directorate of Police
+Justice; Annex 9: Decision of the Supreme Court of Justice of February 10, 2022; Annex 10: Organizational
+Law of the National Police 5,757, of December 7, 2016, which amends several articles of Law 222/93
+“Organizational Law of the National Police”; Annex 11: Decision No. 361 of April 25, 2020, approving the
+Disciplinary Regulations of the National Police; Annex 12: Decision No. 789 of October 16, 2020, establishing
+new regulations for the administrative investigation proceedings of the National Police; Annex 13: Decision
+No. 358 of May 3, 2022, amending Article 42 of the Regulations governing the administrative investigation
+proceedings of the National Police; Annex 14: Images of the cells of the Specialized Group and the
+“Cuadrilátero”; Annex 15: Organizational Law 222 of the National Police; and Annex 16: General Directorate
+of Human Talent, D.A.P. Memorandum 119/2023, of February 28, 2023.
+
+6
+dated March 14 and 17, 2023, the parties and the Commission made the observations
+they deemed pertinent.
+
+15. The Court recalls that, generally speaking and pursuant to Article 57(2) of the
+Rules of Procedures, the correct procedural moment for submitting documentary
+evidence is with the initial case documents and the pleadings and motions or answering
+briefs, as appropriate.
+
+16. The Court notes that the documents provided by the representative along with his
+final written arguments were submitted at the request of the judges at the public hearing
+held in the instant case. Therefore, these documents are admissible according to Article
+58(a) of the Rules of Procedure. The same applies in the case of Annexes 1 to 8, 10 to
+13 and 15 submitted by the State with its final written arguments, which are also
+declared admissible. Finally, the Court notes that it did not request the documents
+contained in Annexes 9, 14 and 16 submitted by the State, the date of the documents
+is before that of the answering brief and, furthermore, the State has not explained the
+reason why they should be admitted, bearing in mind Article 57(2) of the Court’s Rules
+of Procedure. Therefore, the documents in question are inadmissible because they were
+not submitted at the correct procedural moment.
+
+B. Admissibility of testimonial evidence
+
+17. This Court deems it pertinent to admit the testimony of the alleged victim given in
+the public hearing, 11 inasmuch as it is consistent with the object established in the order
+issued by the President, and with the object of the instant case. 12
+
+V
+FACTS
+
+18. The Court will present the facts of the case, based on the factual framework
+established in the Merits Report and the body of evidence contained in the case file. It
+will also include the facts presented by the parties that make it possible to explain, clarify
+or reject the factual framework. The information will be presented in the following order:
+(A) attempted coup d’état and subsequent declaration of a state of emergency in the
+year 2000; (B) the arrest of Jorge Luis López Sosa; (C) the domestic administrative and
+judicial proceedings; and (D) the relevant regulatory framework.
+
+A. Attempted coup d’état and subsequent declaration of a state of
+emergency in 2000
+
+19. On May 18, 2000, there was an attempted coup d’état in Paraguay, led by members
+of the Army’s First Corps and police working at National Police Headquarters and other
+police stations, which sought to depose the then President, Luis Ángel González Macchi. 13
+In the early hours of the next day, the President issued Decree 8,772, in which he
+11
+The alleged victim Jorge Luis López Sosa testified during the public hearing ordered by the Court.
+12
+The President of the Court set forth the reasons why the Court wished to receive testimony in the
+order issued on December 14, 2022. Cf. Case of López Sosa v. Paraguay. Order of the President of the Inter-
+American Court of Human Rights of December 14, 2022. Available at:
+www.corteidh.or.cr/docs/asuntos/lopez_sosa_14_12_2022.pdf.
+13
+Cf. IACHR, Third report on the situation of human rights in Paraguay, OEA/Ser./L/VII.110, March 9,
+2001 (evidence file, folio 1606). https://www.cidh.oas.org/countryrep/paraguay01eng/toc.htm.
+
+7
+declared a 30-day state of emergency, suspending rights and guarantees established in
+the Political Constitution throughout the national territory. 14
+
+20. On May 19, 2000, a Meeting of the Permanent Council of the Organization of
+American States (hereinafter “OAS”) was held in which Paraguay reported on the events
+that had occurred. The Permanent Council of the OAS issued Resolution 770 (1235/00)
+that same day, whose operative paragraphs read as follows:
+
+1. To express the full and unwavering support of the Organization of American States
+for the Government of the constitutional President of Paraguay, Luis Angel González
+Macchi.
+
+2. To condemn vehemently this assault on the democratic and constitutional order of
+Paraguay.
+
+3. To express its appreciation to the Secretary General of the Organization for his swift
+response in support of the Government of the constitutional President of Paraguay and
+the Paraguayan people, and for his valuable contribution to the preservation of
+democracy in that country; and to request the Secretary General to keep the
+Permanent Council informed on the matter. 15
+
+21. On May 23, 2000, Paraguay’s Permanent Mission to the OAS informed the States
+Parties to the American Convention of the state of emergency, following the procedure
+established in Article 27 of the treaty. 16 Finally, on May 31, 2000, the state of emergency
+was lifted by means of Decree 8,936. 17 On June 1, 2000, the Permanent Mission of
+Paraguay to the OAS notified the other States Parties to the American Convention,
+through the Secretary General of the OAS, that it had ended the state of emergency. 18
+
+B. Detention of Jorge Luis López Sosa
+
+22. On May 18, 2000, the day of the failed coup, Jorge Luis López Sosa, who at that
+time was a junior officer in the National Police, 19 was off duty when he received a call
+from Chief Inspector (Comisario Principal) A.C. ordering him to report for duty at
+National Police Headquarters in Asunción. 20 When he arrived, Chief Inspector A.C.
+informed Mr. López and the other people present that action was being taken “to take
+over the Government” and that, as “there were no superior officers present,” the Chief
+Inspector would be taking temporary command of the police. 21 At roughly 9:30 p.m.,
+the Chief Inspector ordered Mr. López Sosa to “make himself available” and accompany
+
+14
+Cf. Office of the President, Ministry of National Defense, Decree 8,772, of May 19, 2000, available at:
+https://paraguay.justia.com/nacionales/decretos/decreto-8772-may-19-2000/gdoc/.
+15
+Cf. Permanent Council of the Organization of American States, CP/RES. 770 (1235/00), of May 19,
+2000, available at: https://www.oas.org/36ag/english/doc_referencia/cpres770_00.pdf.
+16
+Cf. IACHR. Third report on the situation of human rights in Paraguay, OEA/Ser./L/VII.110, of March
+9, 2001 (evidence file, folio 1606).
+17
+Cf. IACHR. Third report on the situation of human rights in Paraguay, OEA/Ser./L/VII.110, of March
+9, 2001 (evidence file, folio 1607).
+18
+Cf. IACHR. Third report on the situation of human rights in Paraguay, OEA/Ser./L/VII.110, of March
+9, 2001 (evidence file, folio 1607).
+19
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folio 125).
+20
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 4).
+21
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 4).
+
+8
+other police officers in order to report “any suspicious movements there might be in the
+area.” 22
+
+23. At 10:50 p.m., Mr. López headed back to Headquarters after patrolling the area. 23
+Moments later, Mr. López witnessed the arrival of another officer, who informed him and
+the Chief Inspector that the General Director of Order and Security, General M.A.R., had
+arrived at the police station and had orders to arrest the Chief Inspector. 24
+
+24. After the Chief Inspector was arrested, a tank drove up to the entrance of
+Headquarters. The occupant ordered the police to open the gates, or he would open
+fire. 25 After opening the gates of Headquarters to speak with the tank’s occupant, Mr.
+López left and headed home. 26
+
+25. On the morning of May 19, 2000, Mr. López was getting ready to go to his place
+of work when he received a call from his superior, Chief Inspector (Comisario Principal)
+B.D., ordering him to report to Inspector (Comisario) J.B.P. at Metropolitan Police Station
+11. 27 Mr. López arrived there at 8:30 a.m., and was taken to Inspector J.B.P.’s office. 28
+
+26. Once inside the office, another officer proceeded to disarm him, “tie his hands
+behind his back with a piece of mattress lining,” and “blindfold him with white paper and
+packing tape,” and lay him on the ground, 29 after which they began asking him questions
+about “what he had done the night before,” 30 in the belief that Mr. López had been
+involved in some way in the failed coup. 31 One of the officers then took a knife from Mr.
+López’s his belt, 32 tore the uniform he was wearing, and hit him “several times on the
+soles of his feet” with a “broomstick,” as Mr. López heard another detainee being beaten
+
+22
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 5).
+23
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 6).
+24
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 6).
+25
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 6).
+26
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 6).
+27
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 6); Indictment and summons to trial from the Public
+Prosecution Service, of June 11, 2001, Case 01-01-02-00001-2000-2626 (evidence file, folio 12), and
+Testimony of Mr. López Sosa in the public hearing held during the 155th regular session.
+28
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, date unknown (evidence file, folio 6); and Testimony of Mr. López Sosa in the public hearing held
+during the 155th regular session.
+29
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folio 181).
+30
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folios 6 and 7); Indictment and summons to trial from the
+Public Prosecution Service, of June 11, 2001, Case 01-01-02-00001-2000-2626 (evidence file, folio 12); and
+Testimony of Mr. López Sosa in the public hearing held during the 155th regular session.
+31
+Cf. Indictment and summons to trial from the Public Prosecution Service, of June 11, 2001, Case 01-
+01-02—00001-2000-2626 (evidence file, folio 12).
+32
+Cf. Indictment and summons to trial from the Public Prosecution Service, of June 11, 2001, Case 01-
+01-02—00001-2000-2626 (evidence file, folio 14).
+
+9
+and complaining about the pain. 33 Other officers also hit him with a stick. 34 The alleged
+victim was subjected to further beatings throughout the morning. 35
+
+27. The same day, at around 3 p.m., Mr. López was transferred along with other
+detainees to the premises of the National Police’s Specialized Group, where they were
+taken to the “Cuadrilátero,” (literally, the “boxing ring”) 36 a place of confinement for
+police officers. Mr. López was kept there until next day, when he was transferred back
+to Metropolitan Police Station 11 and kept, according to Mr. López, handcuffed with his
+hands behind his back in a cell measuring two meters by three meters with other
+ordinary prisoners, where, according to his testimony, “there were not even any
+mattresses.” 37
+
+28. At noon on May 21, 2000, the handcuffs were removed and he was taken to the
+bathroom to clean himself up, after which he was handcuffed again. 38 That same day,
+he received a visit from his then wife, who was six months pregnant. 39 According to the
+alleged victim’s statement, the visit lasted 10 minutes, 40 after which he was taken back
+to his cell at Metropolitan Police Station 11. 41 That evening, Mr. López was transferred
+to the Marine Corps, where he was again blindfolded and interrogated about the
+attempted coup d’état and the role that Chief Inspector (Comisario Principal) A.C.
+allegedly played in it. 42 While Mr. López was being interrogated, the then Minister of the
+Interior, W.B., was at the Marine Corps facilities. 43
+
+33
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 7); Indictment and summons to trial from the Public
+Prosecution Service, of June 11, 2001, Case 01-01-02-00001-2000-2626 (evidence file, folios 12 to 14); and
+Testimony of Mr. López Sosa in the public hearing held during the 155th regular session.
+34
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folio 182).
+35
+Cf. Indictment and summons to trial from the Public Prosecution Service, of June 11, 2001, Case 01-
+01-02-00001-2000-2626 (evidence file, folio 14), and Final Judgment No. 1 of the Collegiate Trial Court of the
+Judicial District of Asunción, Case 01-01-02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily
+injury in the performance of public duties and others,” of December 30 of 2019 (evidence file, folio 125).
+36
+Cf. Indictment and summons to trial from the Public Prosecution Service, of June 11, 2001, Case 01-
+01-02-00001-2000-2626 (evidence file, folio 14).
+37
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folio 183); and Testimony of Mr. López Sosa in the public
+hearing held during the 155th regular session.
+38
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folio 183).
+39
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folio 183); and Testimony of Mr. López Sosa in the public
+hearing held during the 155th regular session.
+40
+Cf. Indictment and summons to trial from the Public Prosecution Service, of June 11, 2001, Case 01-
+01-02-00001-2000-2626 (evidence file, folio 183).
+41
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others” of December 30, 2019 (evidence file, folio 183).
+42
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others” of December 30, 2019 (evidence file, folios 184 and 185).
+43
+According to the Marine Corps guard log for May 21, Mr. López Sosa, six police officers, Minister W.B.
+and security personnel were in the establishment between 9:40 p.m. and 1:30 a.m. Cf. Final Judgment No. 1
+of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-02-01-2000-2606, “B.P., M.P.,
+O.V., W.P., for infliction of bodily injury in the performance of public duties and others” of December 30, 2019
+(evidence file, folio 185); and Testimony of Mr. López Sosa in the public hearing held during the 155th regular
+session.
+
+10
+29. On May 22, 2000, Mr. López was again taken to Metropolitan Police Station 11, 44
+where he was held until December 14 of that year.
+
+C. Domestic administrative and judicial proceedings
+
+C.1 The criminal and police disciplinary proceedings brought against Jorge Luis
+López Sosa
+
+30. Mr. López faced two types of legal proceedings for his alleged participation in the
+attempted coup d’état: police disciplinary proceedings (an administrative investigation)
+and criminal proceedings.
+
+a) Police disciplinary proceedings
+
+31. With regard to the police disciplinary proceedings, on May 19, 2000, the same day
+on which Mr. López Sosa was detained under disciplinary regulations, Inspector
+(Comisario) J.B.P. sent a memorandum to Metropolitan Police Headquarters reporting
+that Mr. López and six other officers had been arrested and detained due to their alleged
+participation in the “attempted attack on the residence of the Minister of the Interior,
+W.B.” 45 Mr. López’s detention was ordered as a security measure after the administrative
+investigation process got under way for his alleged participation in the attempted coup
+d’état.
+
+32. On May 23, 2000, the Court of First Instance, Fourth Rotation, ordered an
+investigative investigation against Mr. López and other officers for “punishable acts
+against the existence of the State and attempted coup d’état.” 46
+
+33. On June 7, 2000, the Court of First Instance, Fourth Rotation, held a session at the
+Headquarters of the Specialized Group, with the investigating judge, the attorney
+general of courts and the Deputy National Public Prosecutor in attendance, in order to
+take a statement from Mr. López in relation to the administrative investigation that had
+been ordered against him. During the session, he was informed of the constitutional
+guarantees established in subparagraphs 5 and 7 of Article 17 of the National
+Constitution, 47 as well as his right to appoint a defense attorney to assist him in the
+case, or to have a defender provided by the Office of Police Justice. 48 Mr. López
+
+44
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others” of December 30, 2019 (evidence file, folio 185).
+45
+Cf. Memorandum No. 62/00 from Inspector (Comisario) J.B.P. to Inspector (Comisario) J.D.O., of May
+19, 2000 (evidence file, folio 1614).
+46
+Cf. Court of First Instance, Fourth Rotation, Decision No. 89, of May 23, 2000 (evidence file, folios
+10691 and 10692).
+47
+These subparagraphs established that “[i]n criminal proceedings, or any other proceedings that may
+result in a penalty or a sanction, all persons have the right to:
+[…]
+5) defend themselves or be assisted by defense attorneys of their choice;
+6) have the State provide them with a defense attorney for free, if they do not have the financial
+resources to pay for one;
+[…]
+48
+Cf. Interlocutory Order 124 of the Court of First Instance, Fourth Rotation, of June 7, 2000 (evidence
+file, folios 458 to 463).
+
+11
+designated lawyer H.D.G. to handle his defense. 49 He also claimed to have been
+mistreated by state agents. 50
+
+34. In its decision of June 19, 2000, the Court of First Instance, Fourth Rotation,
+classified the “offense” committed by Mr. López as “serious” and ordered that he and
+other officers be discharged from the police force. 51 The decision was confirmed by a
+judgment of June 19, 2000. 52 After these proceedings were completed, on July 20, 2000,
+the President issued Decree 9,249 in which officer López was discharged from the police
+for “serious offenses committed in the performance of his duties.” 53
+
+b) Criminal proceedings
+
+35. As a result of the failed coup, the Public Prosecution Service opened criminal
+proceedings against “[M.C.], [H.R.S.] and others, for punishable acts committed against
+the existence of the State and the constitutional order,” in order to investigate the
+alleged punishable acts and determine the alleged perpetrators of the attempted coup. 54
+
+36. On May 26, 2000, seven days after Mr. López’s arrest, Paraguay’s Supreme Court
+of Justice ordered all judges of the first instance throughout the country, within the
+following 48 hours, to visit the places where people “indicted” under the state of
+emergency were located, in order to guarantee free communication, verify their
+detention, and carry out the pertinent medical examinations. 55 The next day, Mr. López
+appeared before the prosecutor to give an investigatory statement, at which time he
+was informed of the facts and the accusation regarding his alleged participation. 56 That
+same day, Mr. López was examined by a doctor for the first time. 57
+
+37. On May 27, 2000, the Public Prosecution Service issued an order for the arrest of
+Mr. López and five other people “indicted” for the crime of “punishable acts committed
+against the existence of the State and the constitutional order” under Articles 269(1)
+
+49
+Cf. Interlocutory Order 124 of the Court of First Instance, Fourth Rotation, of June 7, 2000 (evidence
+file, folios 458).
+50
+Cf. Statement of Jorge Luis López Sosa during the preliminary examination, dated June 7, 2000
+(evidence file, folio 460).
+51
+Cf. Court of First Instance, Fourth Rotation, Decision No. 95, of June 19, 2000 (evidence file, folio
+10728).
+52
+Cf. Office of Police Justice, Judgment No. 234, of June 19, 2000 (evidence file, folio 10740).
+53
+Cf. Presidential Decree 9,249 of July 20, 2000 (evidence file, folio 1615).
+54
+Cf. Criminal Court of Guarantees, Interlocutory Order 124 of March 31, 2000 (evidence file, folios
+1618 to 1623).
+55
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others” of December 30, 2019 (evidence file, folio 421).
+56
+Cf. Criminal Prosecutor’s Office, Decision No. 25, of May 27, 2000 (evidence file, folio 4453).
+57
+Cf. Statement of the witness Juan Carlos Paredes in Final Judgment No. 1 of the Collegiate Trial Court
+of the Judicial District of Asunción, Case 01-01-02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily
+injury in the performance of public duties and others” of December 30, 2019 (evidence file, folio 316).
+Furthermore, Mr. López Sosa stated that the first visit by a medical examiner took place “approximately 15
+days” after his arrest, which is roughly around the same date. Cf. Final Judgment No. 1 of the Collegiate Trial
+Court of the Judicial District of Asunción, Case 01-01-02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction
+of bodily injury in the performance of public duties and others” of December 30, 2019 (evidence file, folio
+186). Finally, the Commission and the State both affirm that the medical examiner’s visit took place on May
+27, 2000, as part of a delegation comprised of three judges, a medical examiner, and their respective
+assistants to the Specialized Group. Cf. Merits Report 376/20, Jorge Luis López Sosa regarding Paraguay,
+December 15, 2020, para. 86 (Merits file, folio 11), and para. 119 of the State’s answer of June 20, 2022
+(Merits file, folio 137).
+
+12
+and 273 of the Criminal Code, 58 as part of the case against “M.C. and others, for an
+attack against the existence of the State and the constitutional order.” 59
+
+38. On May 29, 2000, the Second Criminal Court of Guarantees of Asuncion ordered
+Mr. López Sosa to appear in court on May 30, 2000 to render a statement and take part
+in the hearing for the application of precautionary measures. 60 On May 31, 2000, the
+same court issued an interlocutory decision ordering that Mr. López and other officers
+be held in pretrial detention by the Specialized Group on the grounds that there was a
+risk of flight, 61 pursuant to Article 243 of the Code of Criminal Procedure. 62
+
+39. Mr. López Sosa was held in pretrial detention until December 14 that year, when
+the measure was changed to house arrest. 63
+
+40. On May 28, 2003, the Criminal Court of Asunción withdrew the criminal charges
+against Mr. López Sosa and dismissed the case. 64
+
+41. On December 12, 2003, Mr. López was reinstated as a National Police officer with
+the rank of sergeant (Oficial Inspector), the same rank he held before his discharge, by
+means of Presidential Decree 1,161. 65
+
+C.2 The complaint filed by Mr. López Sosa for physical coercion and torture
+
+42. Firstly, in the body of evidence it is stated that an administrative investigation was
+initiated against five police officers for “breach of police duties,” for allegedly having
+
+58
+These articles established the following:
+Article 269.- Attack against the existence of the State 1. Anyone who attempts to undermine or
+undermines, through force or threat of force, the existence of the Republic, or to alter the
+constitutional order, shall be punished with imprisonment of not less than ten years. 2. In less
+serious cases the custodial sentence shall be from one to ten years.
+[…]
+Article 273.- Attack against the constitutional order 1. Anyone who attempts to bring about or
+brings about changes to the constitutional order by means of procedures other than those provided
+for in the Constitution shall be punished with a custodial sentence of up to five years. […]
+59
+Cf. Public Prosecution Service, Order No. 25, of May 27, 2000 (evidence file, folios 4452 to 4453).
+60
+Cf. Judge of Second Criminal Court of Guarantees, Decision of May 29, 2000 (evidence file, folio
+4454).
+61
+Cf. Judge of Second Criminal Court of Guarantees, interlocutory order of May 31, 2000 (evidence file,
+folios 1618 to 1622).
+62
+This article established the following:
+Article 243.- Danger of flight. The following factors shall be taken into account to determine the
+danger of flight: 1) lack of roots in the country, as determined by the habitual residence, location
+of family, business activities or job, and ability to leave the country permanently or remain in
+hiding; 2) the sentence that could be imposed in the case; 3) the magnitude of the harm caused
+and the accused’s attitude regarding the matter; 4) the accused’s behavior during the proceedings
+or in previous cases, from which it is reasonable to infer that he is unlikely to submit to an
+investigation or criminal prosecution. These circumstances should be expressly mentioned in the
+judicial decision ordering pretrial detention.
+Cf. Interlocutory Order 124 of May 31, 2000 of the Second Criminal Court of Guarantees (evidence
+file, folios 1618 to 1623).
+63
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties
+and others” of December 30, 2019 (evidence file, folio 421).
+64
+Cf. Interlocutory Order 92 of the Criminal Court of Asunción of May 28, 2003 in the case of “H.R.S.
+and others, regarding punishable acts against the existence of the State and an attack on the constitutional
+order” (evidence file, folios 1638 and 1639).
+65
+Cf. Presidential Decree 1,161 of the Republic of December 12, 2003 (evidence file, folio 1617).
+
+13
+committed “physical abuse at Metropolitan Police Station 11.” 66 These proceedings were
+dismissed on December 12, 2000, by means of Decision 230. 67
+
+43. Secondly, on July 10, 2000, while Mr. López was being held in custody, three
+prosecutors visited the Specialized Group with the forensic doctor on duty to verify the
+health of the detainees. 68 Mr. López told the prosecutors that he had been subjected to
+torture during his time at Metropolitan Police Station 11. 69 As a result, the next day the
+prosecutors present at the medical assessment sent an official letter to criminal
+prosecutor J.R.A. asking him to designate a prosecutor in the case, considering that Mr.
+López’s complaint “warrant[ed] investigation by the Prosecutor’s Office.” 70
+
+44. On July 13, 2000, Mr. López repeated his complaint before the Public Prosecution
+Service, affirming that he and Mr. A.C. had been tortured by National Police officers. 71
+
+45. On July 19, 2000, criminal prosecutor A.A.B. was designated to act on behalf of
+the Public Prosecution Service in Case No. 2606/2000 “Unnamed Persons, for Infliction
+of Bodily Injury in the Performance of Public Duties.” 72
+
+46. On July 28, 2000, the prosecutor filed charges for “infliction of bodily injury in the
+performance of his duties” against Inspector (Comisario) J.B.P., Deputy Inspector
+(Subcomisario) M.P. and officer 2nd class (Oficial 2do) O.V. 73 On July 31, 2000, the
+judge of the Criminal Court of Guarantees having jurisdiction officially acknowledged
+that the charges had been filed, ordered the accused to attend a hearing on August 8,
+2000, and instructed the prosecutor to present her indictment on December 11, 2000. 74
+
+47. On February 8, 2001, the Public Prosecution Service indicted Mr. W.B. for the
+offenses established in Articles 307, 308 and 309 of the Criminal Code (infliction of bodily
+injury in the performance of his duties and torture). 75 Since W.B. was serving as Minister
+of the Interior at the time of the events, the Prosecution Service requested a waiver of
+immunity from the Chamber of Deputies. 76 As the victim, Mr. López Sosa gave a
+
+66
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 421).
+67
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 421).
+68
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties,” of
+December 30, 2019 (evidence file, folios 318 to 321), and Prosecution case file, “[J.B.P.] and others, for
+infliction of bodily injury in the performance of public duties” (evidence file, folio 1657).
+69
+Cf. Criminal Prosecutions Office, Prosecutions Unit 3, Record of visit of July 11, 2000, Prosecution
+case file, “[J.B.P.] and others, for infliction of bodily injury in the performance of public duties” (evidence file,
+folio 1651).
+70
+Cf. Criminal Prosecutions Office, Prosecutions Unit 3, Record of visit of July 11, 2000, Prosecution
+case file, “[J.B.P.] and others, for infliction of bodily injury in the performance of public duties” (evidence file,
+folio 1651).
+71
+Cf. National Public Prosecutor’s Office, Decision 596, of July 19, 2000, Prosecution case file, “[J.B.P.]
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 1769).
+72
+Cf. National Public Prosecutor’s Office, Decision 596, of July 19, 2000, Prosecution case file, “[J.B.P.]
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 1769).
+73
+Cf. Criminal Prosecutor, Indictment No. 7, of May 20, 2000, Criminal case file, “[J.B.P.] and others,
+for infliction of bodily injury in the performance of public duties” (evidence file, folios 4912 to 4915).
+74
+Cf. Judge of the Criminal Court of Guarantees, Decision of July 31, 2000, Criminal case file, “[J.B.P.]
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 4930).
+75
+Cf. Indictment No. 2 of February 8, 2001, Criminal case file, “[W.H.B.M.], for torture” (evidence file,
+folio 5273 to 5277).
+76
+Cf. Indictment No. 2 of February 8, 2001, Criminal case file, “[W.H.B.M.], for torture” (evidence file,
+folio 5273 to 5277).
+
+14
+statement to the prosecutor on February 26, 2001. 77 On April 10, 2001, the Chamber of
+Deputies agreed to lift Mr. W.B.’s immunity. 78
+
+48. On July 11, 2001, the Public Prosecution Service indicted Inspector J.B.P., Deputy
+Inspector M.P. and officer 2nd class O.V. for the offenses defined in Articles 307, 308
+and 309 of the Criminal Code (infliction of bodily injury in the performance of duties and
+torture), and requested an oral public trial. 79 On the same day, the prosecutor asked the
+Court to consolidate the cases “[J.B.P.] and others, for infliction of bodily injury in the
+performance of public duties” and “[W.B.], for torture.” 80 On July 24, 2001, by means of
+Interlocutory Order 752, the Criminal Court ordered that the cases be consolidated. 81
+
+49. On August 8 of the same year, two prosecutors presented an indictment against
+Mr. W.B. for the crime of torture and asked the court to order an oral public trial for the
+four defendants. 82 On the same day, Mr. López’s legal representative presented an
+auxiliary private prosecution against J.B.P., M.P., O.V., and W.B.. 83
+
+50. On October 30, 2001, a preliminary hearing was set for November 28, 2001,
+marking the end of the preparatory stage. 84 On November 13, 2001, the case was
+referred to the Court of Appeals, which then referred the case to the Supreme Court of
+Justice. 85 Mr. W.B.’s legal representatives presented an action for the protection of
+constitutional rights that was rejected by the Constitutional Chamber of the Supreme
+Court of Justice in a judgment issued on June 5, 2003. 86
+
+51. A new date was set for the preliminary hearing (July 22, 2003), although it was
+postponed after M.P.’s legal representatives presented a constitutional objection
+challenging the criminal court of guarantees’ jurisdiction to hear the intermediate stage
+of the case. 87 The objection was rejected, and the judge of the Criminal Court of
+Guarantees in charge of the intermediate stage set a new date for the public hearing
+(November 26, 2003). 88
+
+52. On September 8, 2003, anticipating that the case might possibly be affected by
+the statute of limitations, the Public Prosecution Service presented a constitutional
+
+77
+Cf. Statement of Jorge Luis López Sosa before the Public Prosecution Service on February 26, 2001,
+Criminal case file, “[J.B.P.] and others, for infliction of bodily injury in the performance of public duties”
+(evidence file, folios 5147 to 5167).
+78
+Cf. National Congress, Chamber of Deputies, Decision 610, of April 10, 2001, Criminal case file,
+“[W.H.B.M.], for torture” (evidence file, folios 5297).
+79
+Cf. Criminal case file, “[J.B.P.] and others, for infliction of bodily injury in the performance of public
+duties” (evidence file, folios 5147 to 5167).
+80
+Cf. Criminal case file, “[J.B.P.] and others, for infliction of bodily injury in the performance of public
+duties” (evidence file, folio 5175).
+81
+Cf. Criminal case file, “[J.B.P.] and others, for infliction of bodily injury in the performance of public
+duties” (evidence file, folio 5209).
+82
+Cf. Criminal Prosecutor, Brief of August 8, 2001, Criminal case file, “B.P., M.P., O.V., and others, for
+infliction of bodily injury in the performance of public duties” (evidence file, folios 5313 to 5226).
+83
+Cf. Brief of August 8, 2001, Criminal case file, “B.P., M.P., O.V., and others, for infliction of bodily
+injury in the performance of public duties” (evidence file, folios 5327 to 5331).
+84
+Cf. Criminal Court Judge, Order of October 30, 2001, Criminal case file, “B.P., M.P., O.V., and others,
+for infliction of bodily injury in the performance of public duties” (evidence file, folios 5361).
+85
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 472).
+86
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 472).
+87
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 472).
+88
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 473).
+
+15
+objection regarding certain articles of the Code of Criminal Procedure and the Code of
+Civil Procedure, asking the Supreme Court to declare the inapplicability of the statute of
+limitations to the case, a request endorsed by the alleged victim. 89 The Public Prosecution
+Service based its request on the fact that unless the Supreme Court did so, the provision
+establishing the inapplicability of the statute of limitations to the punishable act of torture
+(Article 5 of the Political Constitution) would be violated. 90 In 2006 and 2007, the
+Prosecutor’s Office presented up to four “urgent requests for a decision” to the Supreme
+Court. 91
+
+53. Between May and July 2007, four justices disqualified themselves from hearing the
+case. Then, on August 7, 2007, a justice agreed to sit on the Constitutional Chamber of
+the Supreme Court of Justice. 92 On May 5, 2008, the Supreme Court ruled on the
+constitutional objection, declaring the inapplicability of the statute of limitations to the
+criminal case. 93 After this ruling, the defense team of one of the accused presented a
+petition to have the Court clarify part of the judgment, 94 which was declared inadmissible
+through Decision and Judgment No. 205 of April 6, 2009. 95
+
+54. On May 13, 2009, the judge of the Criminal Court of Guarantees issued an order
+summoning the parties to a preliminary hearing on June 16, 2009. 96 The hearing was
+suspended after the lawyers of the accused W.B. filed motions. 97 The representatives of
+the accused W.B. filed an appeal against the ruling of May 13, which was rejected by the
+Court of Criminal Appeals through the interlocutory order of October 14, 2009. 98
+
+55. On June 8, 2012, the Criminal Court of Guarantees issued an order summoning
+the parties to a public hearing on July 24, 2012. 99 The hearing could not be held because
+defendants M.P. and J.B.P. had no defense attorney. 100 The hearing on August 29, 2012
+was also suspended because defendant J.B.P. had health issues. 101 On October 17 the
+same year, the defendants’ representatives filed a challenge against one of the
+
+89
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 473).
+90
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 473).
+91
+Cf. Report of the Public Prosecution Service regarding Case No. 2606/2000 - “Basilio Pavón and others,
+for infliction of bodily injury in the performance of public duties,” of August 19, 2008 (evidence file, folio 475).
+92
+Cf. Supreme Court of Justice of Paraguay, Judgment 195, of May 5, 2008 (evidence file, folios 478 to
+496).
+93
+Cf. Supreme Court of Justice of Paraguay, Judgment 195, of May 5, 2008 (evidence file, folios 478 to
+496).
+94
+Cf. Brief from the accused W.B., of May 13, 2008, Criminal case file, “B.P., M.P., O.V., and others, for
+infliction of bodily injury in the performance of public duties” (evidence file, folio 5983).
+95
+Cf. Supreme Court of Justice of Paraguay, Judgment 205, of April 6, 2009 (evidence file, folio 6030).
+96
+Cf. Criminal Judge J.L.A., Order of May 13, 2009, Criminal case file, “B.P., M.P., O.V., and others, for
+infliction of bodily injury in the performance of public duties” (evidence file, folio 6048).
+97
+Cf. Points of law raised by the accused W.B. on June 10 and 11, Criminal case file, “B.P., M.P., O.V.,
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folios 6052 and
+6076).
+98
+Cf. Criminal Appeals Court, Third Chamber, Interlocutory Order 276 of October 14, 2009, Criminal
+case file, “B.P., M.P., O.V., and others, for infliction of bodily injury in the performance of public duties”
+(evidence file, folio 6198).
+99
+Cf. Twelfth Criminal Court of Guarantees, Order of June 8, 2012, Criminal case file, “B.P., M.P., O.V.,
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 6238).
+100
+Cf. Twelfth Criminal Court of Guarantees, Order of July 24, 2012, Criminal case file, “B.P., M.P., O.V.,
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 6276).
+101
+Cf. Twelfth Criminal Court of Guarantees, Order of June 29, 2012, Criminal case file, “B.P., M.P., O.V.,
+and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 6300).
+
+16
+prosecutors in charge of the case, 102 which was rejected by the National Public
+Prosecutor’s Office in a decision issued on November 2, 2012. 103
+
+56. There were further delays that prevented the preliminary hearing from being held
+until June 26, 2018. 104 During the hearing, Mr. O.V.’s lawyer presented motions for the
+charges to be dropped, for dismissal of the case, and for dismissal with prejudice. 105 The
+hearing was suspended and resumed on June 29, 2018. 106 Mr. W.B.’s defense then
+challenged the evidence offered by the Public Prosecution Service and the consolidated
+complaints. 107 The hearing continued on July 9, 2018, when the parties were summoned
+for the presentation and reading out of the decision on July 12, 2018. 108 Through the
+Interlocutory Order of July 12, 2018, the Criminal Court judge decided to dismiss the
+charges against defendant J.B.P. because he had died, and admit the indictments against
+M.P., O.V. and W.B.. 109
+
+57. On August 20, 2019, the defendants’ oral public trial began. 110 Then, on December
+30, 2019, the Criminal Trial Court issued its judgment, in which it declared that the
+existence of the punishable act of torture had not been proven and, therefore, acquitted
+the accused by a split decision of two judges to one. 111 In its judgment, the Criminal
+Trial Court noted, inter alia, that because “there were conflicting, contradictory and
+ambiguous versions of events or testimonies,” none of the people who testified “had
+convinced the Court with positive certainty that the act of torture had occurred.” 112 In
+her opinion, the dissenting judge stated that, based on the “report on the forensic
+examination of the victim by the Victim Assistance Office of the Public Prosecution
+
+102
+Cf. Brief from the legal representatives of O.J.V. of October 17, 2012, Criminal case file, “B.P., M.P.,
+O.V., and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio 6330).
+103
+Cf. National Public Prosecutor’s Office, Decision 4812 of November 2, 2012, Criminal case file, “B.P.,
+M.P., O.V., and others, for infliction of bodily injury in the performance of public duties” (evidence file, folios
+6342 to 6347).
+104
+Between December 2012 and June 2018, the parties to the proceedings raised various points of law
+that delayed the holding of the public hearing, including: several appeals for reconsideration with a
+supplementary appeal regarding orders issued by the Twelfth Criminal Court of Guarantees, the fact that one
+of the accused had died, changes in the accused’s defense team, and a motion for annulment of proceedings
+submitted by one of the accused. Cf. Criminal case file, “B.P., M.P., O.V., and others, for infliction of bodily
+injury in the performance of public duties” (evidence file, folios 6380 to 7276).
+105
+Cf. Brief from the legal representatives of O.J.V. of October 17, 2018, Criminal case file, “B.P., M.P.,
+O.V., and others, for infliction of bodily injury in the performance of public duties” (evidence file, folios 7277
+to 7287).
+106
+Cf. Eighth Criminal Court of Guarantees, Record of Public Hearing held on June 29, 2018, Criminal
+case file, “B.P., M.P., O.V., and others, for infliction of bodily injury in the performance of public duties”
+(evidence file, folio 7335).
+107
+Cf. Eighth Criminal Court of Guarantees, Record of Public Hearing held on June 29, 2018, Criminal
+case file, “B.P., M.P., O.V., and others, for infliction of bodily injury in the performance of public duties”
+(evidence file, folio 7336).
+108
+Cf. Eighth Criminal Court of Guarantees, Interlocutory Order 503 of July 12, 2018, Criminal case file,
+“B.P., M.P., O.V., and others, for infliction of bodily injury in the performance of public duties” (evidence file,
+folios 7416 to 7518).
+109
+Cf. Eighth Criminal Court of Guarantees, Interlocutory Order 503 of July 12, 2018, Criminal case file,
+“B.P., M.P., O.V., and others, for infliction of bodily injury in the performance of public duties” (evidence file,
+folios 7416 to 7518).
+110
+Cf. Collegiate Trial Court, Record of Oral Public Trial of November 20, 2019, Criminal case file, “B.P.,
+M.P., O.V., and others, for infliction of bodily injury in the performance of public duties” (evidence file, folio
+9643).
+111
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folios 20 to 456).
+112
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 394).
+
+17
+Service,” it was possible to determine “with positive certainty that Jorge López and A.C.
+were indeed victims of the punishable act of torture.” 113
+
+58. On January 17 and 21, 2020, the joint complainant and the Public Prosecution
+Service appealed the Criminal Court’s judgment. 114 On April 27, 2021, the Court of
+Criminal Appeals decided to “declare the Special Appeals admissible” and “annul the
+ruling of December 30, 2019.” 115 The Court of Appeal noted that “[the] lower court failed
+to adhere to the rules of sound criticism when evaluating evidence of a decisive nature
+[and] issued a flawed judgment that was liable to be annulled.” 116 The case was sent
+back to the court whose decision was appealed so that it could coordinate the transfer
+of the case to a new court so a new trial could be held.” 117 Currently the case is waiting
+for the members of a new trial court to be assigned to carry out the oral public trial. 118
+As the parties also pointed out, one of the defendants has filed an action for the
+protection of constitutional rights with the Supreme Court of Justice challenging the
+decision of the Court of Appeal of April 27, 2021, annulling the judgment of December
+30, 2019. 119
+
+D. Relevant regulatory framework
+
+59. At the time of the events, Article 12 of the Constitution of Paraguay established
+the following with respect to detention and arrest:
+
+No one shall be detained or arrested without a written order from a competent authority,
+except in the case of a person caught in flagrant commission of a crime that warrants
+imprisonment. All detained persons have the right:
+
+1. To be informed, at the time of the event, of the reason, and of their right to remain
+silent and to be assisted by a defense attorney they trust. On arresting them, the
+authorities are obliged to show the written order ordering their detention;
+
+2. To have their arrest communicated immediately to their relatives or to the persons
+they indicate;
+
+3. To be able to communicate freely [with the outside world], unless, in exceptional
+cases, it is established in the arrest warrant issued by the competent judicial authority
+that they be held incommunicado. The incommunicado order shall not apply to their
+defense attorney, and shall in no case exceed the term prescribed by law;
+
+4. To have an interpreter, if necessary; and,
+
+113
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 449).
+114
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folios 10481 to 10485).
+115
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folios 10516 and 10517).
+116
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 10515).
+117
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folios 10515).
+118
+Cf. Final oral arguments of the State of Paraguay in public hearing held during the 155th regular
+session (minute 3:14:00 to 3:14:40).
+119
+Cf. Motions, pleadings and evidence brief, para. 8 (merits file, folio 81).
+
+18
+ 5. To be brought, within a period of no more than twenty-four hours, before the
+competent judge, who shall decide whatever is appropriate under the law.
+
+60. In addition, the Organizational Law of the National Police in force at the time
+provided that:
+
+Article 6.- The functions, obligations and powers of the National Police shall be to:
+
+[…]
+
+3. Investigate, at a court’s discretion, crimes committed anywhere in the national
+territory or in its territorial waters or airspace.
+
+[…]
+
+8. Summon or detain people in accordance with the Law and within the framework
+established by the National Constitution. Individuals shall be ordered to appear on
+working days and during normal working hours, and shall be received and have their
+case dealt with on the stated day and time. Any delay will be considered abuse of
+authority.
+
+9. Detain suspects and people caught in the commission of crimes in the manner and
+for the time established in the National Constitution and by law, informing them of the
+reason for their detention and their rights, bringing them before a competent judge.120
+
+[…]
+
+61. The same legal instrument provided that the disciplinary sanctions for "violations
+of the duties provided for in this Law and in the institutional regulations" were "a
+warning," "arrest" and "discharge from the police," 121 and that, in case of arrest, police
+officers were to be held “on National Police premises” under the supervision of “an officer
+of a higher rank” and “in free communication with their families.” 122
+
+62. Additionally, the Disciplinary Regulations of the National Police in force at the time
+of the events provided the following:
+
+Article 22.- Arrest consists of the deprivation of liberty of police personnel. It shall be
+carried out at the police station where the affected person is assigned or in a place to
+be determined, with or without prejudice to the service.
+
+Article 24.- The arrest warrant shall specify:
+
+The length of time the detainee shall remain under arrest;
+A clear explanation of the reason for the arrest;
+The place where the detainee is to be held;
+Whether or not it is to the detriment of the service.
+
+Article 25.- The Duty Officer shall show the notification to the detainee, who shall sign
+the document, and record it in the duty log.
+
+Article 51.- In the case of serious offenses, the superior officer on duty may order the
+preventive arrest of the offender and process the matter through the Office of Police
+Justice.
+
+120
+Cf. Organizational Law of the National Police 222/93 (evidence file, folios 10821 to 10822).
+121
+Cf. Organizational Law of the National Police 222/93, arts. 133 and 134 (evidence file, folio 10838).
+122
+Cf. Organizational Law of the National Police 222/93, arts. 140 and 141 (evidence file, folio 10839).
+
+19
+ Article 54.- The indictment shall be based on a written order issued by the Chief of the
+National Police. 123
+
+VI
+MERITS
+
+63. The instant case concerns the arrest of Mr. López Sosa on May 19, 2000, after the
+failed coup d’état that took place in Paraguay the day before, the acts of torture to which
+he was allegedly subjected, and the criminal lawsuit brought by Mr. López Sosa against
+the perpetrators of the alleged acts of torture.
+
+64. Taking into account the arguments of the parties and the Commission in the instant
+case, as well as the body of evidence, the Court will first examine the alleged violation
+of the right to personal liberty. It will then address the alleged mistreatment to which
+Mr. López Sosa was subjected and whether this can be classified as torture. Finally, it
+will analyze the criminal lawsuit brought by Mr. López for the alleged acts of torture that
+he allegedly suffered.
+
+VI-1
+RIGHT TO PERSONAL LIBERTY 124
+
+A. Arguments of the parties and the Commission
+
+65. The Commission maintained that Mr. López Sosa was detained on May 19, 2000,
+after being ordered to report to Metropolitan Police Station 11. With regard to the
+lawfulness of the detention, the Commission pointed out that, under Article 12 of
+Paraguay’s Constitution, it should have been carried out with a written warrant from the
+competent authority. The only exception that is permitted is when a person is caught in
+the act of committing an offense for which the punishment is imprisonment. The
+Commission found that the State failed to demonstrate that a judge issued a warrant,
+or that the alleged victim was caught in flagrante delicto.
+
+66. With regard to the right of individuals to be informed of the reasons for their
+detention, the Commission maintained that there was no document or evidence in the
+case file demonstrating that Mr. López was informed clearly of the essential facts and
+legal grounds for the detention.
+
+67. Finally, with respect to judicial control of the detention, the Commission noted
+preliminarily that Article 12 of Paraguay’s Constitution established that any person
+detained was to be brought before the competent judge within a period of no more than
+24 hours. It then observed that Mr. López was detained by the police on May 19, 2000,
+and that it was not until May 26, 2000, that the Supreme Court ordered the judges of
+first instance courts to visit the places where people detained under the state of
+emergency were being held within 48 hours.
+
+123
+Cf. Decision No. 7 approving the amendment to the Disciplinary Regulations of the National Police
+and annulling Decision No. 36 of August 10, 1994, in relation to Articles 22, 24, 25, 51 and 54 (evidence file,
+folios 10677, 10681 and 10682).
+124
+Article 7 of the American Convention on Human Rights.
+
+20
+68. Therefore, the Commission concluded that the State had violated Articles 7(1),
+7(2), 7(4) and 7(5) of the American Convention, read in conjunction with Article 1(1)
+thereof.
+
+69. The representative agreed “completely” with the Commission’s assertions in its
+Merits Report, and claimed that the detention also violated Article 2 of the American
+Convention, though he failed to present any arguments to that effect.
+
+70. The State maintained that it was not true that no competent authority had ordered
+Mr. López’s arrest. Under the Organizational Law of the National Police –Law 222/93– it
+was lawful at the time of the events to restrict the freedom of movement of a police
+officer for a period of between five and thirty days. In this specific case, the State argued
+that the police disciplinary justice system had initiated an administrative investigation
+against Mr. López and ordered his arrest as a “safety measure” on May 19, 2000, by
+means of Order no. 62/2000, all pursuant to the Organizational Law of the National
+Police and its regulations in force at the time. It added that this preventive arrest was
+also provided for under Articles 14, 51, and 54 of the National Police’s Disciplinary
+Regulations. Consequently, the State concluded that the arrest warrant issued in the
+case of the alleged victim was compatible with “the written order from a competent
+authority” required under the Political Constitution. Therefore, it asked the Court to
+declare that the State had not violated Article 7(2) of the Convention.
+
+71. The State added that Mr. López was investigated, charged and indicted under the
+administrative investigation entitled “Miguel Corrales, Hermes Rafael Saguier and others,
+for punishable acts committed against the existence of the State and the constitutional
+order.” As part of the investigation, the alleged victim appeared before the prosecutor
+assigned to the case to give an investigative statement on May 26, 2000, in the presence
+of his defense attorney. The prosecutor issued Decision No. 25 of May 27, 2000, in which
+he ordered Mr. López’s detention on criminal charges under Article 240 of the Code of
+Criminal Procedure. The State noted that Mr. López again enjoyed his right to a defense
+and to be heard on May 31, 2000, when a hearing was held before a criminal court judge
+to consider the appropriateness of preventive detention in the case against him.
+
+B. Considerations of the Court
+
+B.1 General considerations with regard to the right to personal liberty
+
+72. The Court holds that the essence of Article 7 of the American Convention is the
+protection of the liberty of the individual against any arbitrary or illegal interference by
+the State. 125 The Court has also held this article contains two kinds of regulations, one
+general, the other specific. The general one is contained in the first subparagraph:
+“[e]very person has the right to personal liberty and security”; while the specific one is
+contained in subparagraphs 2 to 7 and is composed of a series of guarantees that protect
+the right not to be deprived of liberty unlawfully (Art. 7(2)) or in an arbitrary manner
+(Art. 7(3)), to be informed of the reasons for the detention and the charges brought
+against him (Art. 7(4)), to judicial control of the deprivation of liberty and the reasonable
+length of time of the remand in custody (Art. 7(5)), to contest the lawfulness of the
+arrest (Art. 7(6)), and not to be detained for debt (Art. 7(7)).
+
+125
+Cf. Case of Juan Humberto Sánchez v. Honduras. Preliminary objection, merits, reparations and costs.
+Judgment of June 7, 2003. Series C No. 99, para. 84, and Case of Aroca Palma et al. v. Ecuador. Preliminary
+objection, merits, reparations and costs. Judgment of November 8, 2022. Series C No. 471, para. 78.
+
+21
+73. In the instant case, both the Commission and the representative have alleged the
+violation of Articles 7(1), 7(2), 7(4) and 7(5) of the American Convention. The Court
+recalls that any violation of subparagraphs 2 to 7 of Article 7 of the Convention
+necessarily entails the violation of Article 7(1) thereof. 126 In relation to the provisions of
+subparagraph 2 of Article 7 of the Convention, the Court has held that deprivation of
+liberty is illegal when the material and formal aspects of the applicable domestic legal
+order are not observed. 127 The Court has explained that the restriction of the right to
+personal liberty “is only viable when it occurs based on the causes and conditions
+previously established by the Constitution or by the laws enacted in conformity with the
+latter (substantive aspect) and, also, strictly subject to the procedures that they
+objectively define (formal aspect).” 128 Furthermore, regarding the requirement of
+lawfulness and the authority of the police to arrest an individual, the Court understands
+that it should be recalled that improper action by the law enforcement agencies
+represents “one of the main threats to the right to personal liberty.” 129 Therefore, the
+regulations which determine the authority of police to prevent and to investigate crime
+must include clear and specific references to parameters that prevent detentions that
+are arbitrary or contrary to constitutional mandates. 130
+
+74. Moreover, in order to avoid illegal or arbitrary detentions, Article 7 of the Convention
+establishes a requirement in paragraphs 4 and 5 to give notice of the reasons for the
+detention and for judicial control of it. The first "refers to two guarantees for the person
+who is being detained: (i) oral or written notice of the reasons for the detention, and (ii)
+written notification of the charges.” 131 Information on the reasons for the detention
+should be given when it is made, 132 which constitutes a mechanism to avoid unlawful or
+arbitrary detentions at the very moment of the deprivation of liberty and, also,
+guarantees the person’s right of defense 133 and means that the agent who makes the
+arrest must inform the person concerned “in simple language, free of technical terms,
+of the essential legal grounds and facts on which the arrest is based.” 134 When it is
+alleged that this guarantee has not been complied with, which signifies the assertion
+that an act has not been performed, the State has the burden of proving the contrary. 135
+The second, judicial control, is to constitute an effective safeguard against illegal or
+
+126
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations
+and costs. Judgment of November 21, 2007. Series C No. 170, para. 54, and Case of Aroca Palma et al. v.
+Ecuador, supra, para. 79.
+127
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador, supra, para. 57, and Case of Aroca Palma
+et al. v. Ecuador, supra, para. 80.
+128
+Cf. Case of Gangaram Panday v. Surinam. Merits, reparations and costs. Judgment of January 21, 1994.
+Series C No. 16, para. 47, and Case of Valencia Campos et al. v. Bolivia. Preliminary objection, merits,
+reparations and costs. Judgment of October 18, 2022. Series C No. 469, para. 117.
+129
+Cf. Case of Servellón García et al. v. Honduras. Judgment of September 21, 2006. Series C No. 152,
+para. 86, and Case of Valencia Campos et al. v. Bolivia, supra, para. 117.
+130
+Cf. Case of Fernández Prieto and Tumbeiro v. Argentina. Merits and reparations. Judgment of
+September 1, 2020. Series C No. 411, para. 90, and Case of Valencia Campos et al. v. Bolivia, supra, para.
+117.
+131
+Cf. Case of Cabrera García and Montiel Flores v. Mexico. Preliminary objection, merits, reparations
+and costs. Judgment of November 26, 2010. Series C No. 220, para. 106, and Case of Aroca Palma et al. v.
+Ecuador, supra, para. 81.
+132
+Cf. Case of Juan Humberto Sánchez v. Honduras, supra, para. 82, and Case of Aroca Palma et al. v.
+Ecuador, supra, para. 81.
+133
+Cf. Case of Juan Humberto Sánchez v. Honduras, supra, para. 82, and Case of Azul Rojas Marín et al.
+v. Peru. Preliminary objections, merits, reparations and costs. Judgment of March 12, 2020. Series C No. 402,
+para. 131.
+134
+Cf. Chaparro Álvarez and Lapo Íñiguez Case. v. Ecuador, supra, para. 73, and Case of Dial et al. v.
+Trinidad and Tobago, supra, para. 52.
+135
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador, supra, para. 71, and Case of Dial et al. v.
+Trinidad and Tobago, supra, para. 52.
+
+22
+arbitrary detentions and must occur “without delay.” 136 A detained person must “be
+brought” before “a judge or other officer authorized by law to exercise judicial power.”
+This implies that the judge must hear the detainee in person and consider all the
+explanations provided by the latter, in order to decide whether to release him or to
+maintain the deprivation of liberty. 137 Furthermore, if he is an “officer authorized by law
+to exercise judicial power,” he must comply with the characteristics of impartiality and
+independence that must regulate any organ responsible for determining the rights and
+obligations of the individual.” 138
+
+B.2 Application of the standards to the specific case
+
+75. Firstly, the Court notes that Mr. López was detained during a state of emergency
+decreed on May 19, 2000. In the early hours of that that day, before Mr. López was
+detained, the President issued Decree 8,772 in which he declared a state of emergency,
+pursuant to Article 288 of the Constitution. 139 Under the article in question, the Executive
+Branch was permitted, inter alia, to order the detention of individuals, provided that it
+was carried out “by decree and in each individual case,” and “the Supreme Court of
+Justice [was informed] immediately of the individuals detained under the State of
+Emergency.” The state of emergency remained in force until May 31, 2000. 140 The Court
+recalls that under certain circumstances the suspension of guarantees may be the only
+way to deal with emergency situations and, thereby, to preserve the highest values of a
+democratic society. 141 However, it must comply strictly with the limits provided for in
+international law generally and the Convention in particular, including the requirements
+established in Article 27 of the American Convention. 142 In this way, the essential judicial
+guarantees to protect rights and freedoms cannot be suspended, which includes the right
+of everyone deprived of their liberty to have recourse to a competent judge or court to
+decide the legality of their detention or habeas corpus, and the prohibition of the
+arbitrary deprivation of liberty. 143
+
+76. Although, as already mentioned, Mr. López’s initial detention was for the time
+that the state of emergency lasted, the State argued, both in its answering brief 144 and
+
+136
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador, supra, para. 57, and Case of Aroca Palma
+et al. v. Ecuador, supra, para. 81.
+137
+Cf. Case of Pollo Rivera et al. v. Peru. Merits, reparations and costs. Judgment of October 21, 2016.
+Series C No. 319, para. 103, and Case of García Rodríguez et al. v. Mexico, supra, para. 139.
+138
+Cf. Case of Vélez Loor v. Panama. Preliminary objections, merits, reparations and costs. Judgment of
+November 23, 2010. Series C No. 218, para. 108, Case of Nadege Dorzema et al. v. Dominican Republic.
+Merits, reparations and costs. Judgment of October 24, 2012. Series C No. 251, para. 137.
+139
+Cf. Office of the President, Ministry of National Defense, Decree 8,772, of May 19, 2000, available at:
+https://paraguay.justia.com/nacionales/decretos/decreto-8772-may-19-2000/gdoc/.
+140
+Cf. IACHR. Third report on the situation of human rights in Paraguay, OEA/Ser./L/VII.110, of March
+9, 2001 (evidence file, folio 1606).
+141
+Cf. Habeas corpus in emergency situations (Arts. 27(2), 25(1) and 7(6) American Convention on
+Human Rights). Advisory Opinion OC-8/87 of January 30, 1987. Series A No. 8, para. 20.
+142
+Cf. Judicial guarantees in states of emergency (Arts. 27(2), 25 and 8 American Convention on Human
+Rights). Advisory Opinion OC-9/87 of October 6, 1987. Series A No. 9, para. 21, and Case of Zambrano Vélez
+et al. v. Ecuador. Merits, reparations and costs. Judgment of July 4, 2007. Series C No. 166, para. 43.
+143
+Cf. Habeas corpus in emergency situations (Arts. 27(2), 25(1) and 7(6) American Convention on
+Human Rights). Advisory Opinion OC-8/87 of January 30, 1987. Series A No. 8, para. 24, and Case of Osorio
+Rivera and family members v. Peru. Preliminary objections, merits, reparations and costs. Judgment of
+November 26, 2013. Series C No. 274, para. 120.
+144
+Cf. State’s answering brief, June 20, 2022, paras. 68 et seq. (merits file, folios 127 et seq.).
+
+23
+during the public hearing 145 and in its final written arguments, 146 that Mr. López’s
+detention was not carried out in application of the regulations governing the state of
+emergency, but rather based on Article 12 of the Constitution and the National Police’s
+Organizational Law and Disciplinary Regulations. Therefore, and since the system was
+not applied in the instant case, the Court will not analyze the legal provisions related to
+the state of emergency.
+
+77. Having established the above, the Court notes that Mr. López was deprived of his
+liberty as a result of three different steps that were taken. The first was on May 19,
+2000, following the police disciplinary proceedings initiated against him in the wake of
+the failed coup attempt and his alleged participation therein. 147 Then, and as part of the
+criminal proceedings initiated against Mr. López on May 27, 2000, the Public Prosecution
+Service ordered his arrest along with five other people “indicted” for the crime of
+committing “punishable acts against the existence of the State and the constitutional
+order.” 148 Finally, on May 31, 2000, the Second Criminal Court of Guarantees issued an
+interlocutory order for the preventive detention of Mr. López Sosa and other officers. 149
+This Court also notes that, although the detention carried out under the aegis of the
+police disciplinary proceedings was prolonged due to the measures adopted in the
+criminal proceedings subsequently initiated against Mr. López, neither the Commission
+nor the representatives alleged that the arrests ordered as part of the criminal
+proceedings constituted a violation of the Convention. Therefore, the Court will not
+analyze them. This Court will only examine Mr. López’s first arrest, which took place as
+part of the police disciplinary proceedings.
+
+78. In particular, the Court will address the alleged violation of the right to liberty and
+examine (i) the legality of the detention, (ii) the alleged violation of Mr. López’s right to
+be informed of the reasons for his detention and the charges against him, and (iii) the
+alleged lack of judicial control in his detention, in order to finally (iv) deliver its
+conclusions. In doing so, the Court will analyze the detention in light of the provisions of
+Article 7 of the American Convention.
+
+79. Firstly, the Court recalls that Mr. López was detained on the morning of May 19,
+2000, upon arriving at the office of Chief Inspector (Comisario) J.B.P., at Metropolitan
+Police Station 11. Mr. López’s hands were immediately tied behind his back, he was
+blindfolded, and he was then interrogated about his alleged involvement in the failed
+coup d’état that had taken place the day before (supra paras. 25 to 27). The State
+maintained that the detention was carried out pursuant to Article 12 of Paraguay’s
+
+145
+By way of illustration, during the public hearing the State observed that “returning to the arrest, Law
+222 of 1993, the Organizational Law of the National Police, establishes that arrests are to be carried out at
+National Police facilities and detainees allowed free communication with their families, and this measure may
+be applied for a minimum of five days and up to a maximum of 30 days. Under those regulations and in full
+compliance therewith, Order No. 62 of May 19, 2000 was issued for the arrest of Mr. López Sosa and other
+police officers at the Specialized Group by their superior officers in the National Police. The order set out the
+reasons for the arrest, which were related to the attempted coup d’état. Regarding this matter, it should be
+noted that Mr. López Sosa’s arrest, within the disciplinary framework of the police disciplinary investigation,
+was legal, as it was permitted under the internal regulations.” Cf. State’s final oral arguments in the public
+hearing held during the 155th regular session.
+146
+Cf. State’s final written arguments of March 1, 2023, paras. 23ff. and 81ff. (merits file, folios 334ff.
+and 345ff.).
+147
+Cf. Memorandum No. 62/00 from Inspector J.B.P. addressed to Chief Inspector (Comisario) J.D.O. of
+May 19, 2000 (evidence file, folio 1614).
+148
+Cf. Public Prosecution Service, Order No. 25, of May 27, 2000 (evidence file, folios 4452 to 4453).
+149
+Cf. Judge of Second Criminal Court of Guarantees, interlocutory order of May 31, 2000 (evidence file,
+folios 1618 to 1622).
+
+24
+National Constitution and the Organizational Law and Disciplinary Regulations of the
+National Police in force at the time of the events.
+
+80. Having established the above, the Court recalls that the article of the Paraguayan
+Constitution in question expressly established that all detentions –except in the case of
+people caught in the act of committing an offense– had to be carried out by means of a
+“written order from a competent authority.” Likewise, according to the provisions of
+Article 51 of the National Police’s Disciplinary Regulations, in cases of serious misconduct
+“the superior officer on duty may order the preventive arrest of the offender and refer
+the case, through the appropriate channels, to the Directorate of Police Justice.” Article
+24 of the Regulations required that the “document ordering the detention” (i) stipulate
+the length of time that the suspect would be held; (ii) clearly explain the reason for the
+action; (iii) specify the place where the detainee would be held; and (iv) state whether
+or not it was “with prejudice to the service.”
+
+81. The Court notes that Mr. López’s detention was ordered by the alleged victim’s
+hierarchical superior as part of the police disciplinary procedure permitted under the
+disciplinary regulations in force at the time. However, Mr. López was detained without a
+prior written order from a competent authority, as required by the Constitution of
+Paraguay and the disciplinary regulations themselves. In the body of evidence it is stated
+that, on the day of the arrest, Inspector (Comisario) J.B.P. sent a memorandum to
+Metropolitan Police Headquarters informing his superiors that Mr. López and six other
+officers had been arrested and were being held in custody due to their alleged
+involvement in the “attempted attack on the residence of the Minister of the Interior,
+W.B.” 150 The Court notes that not only was the memorandum not sent prior to the arrest,
+but also was merely informative in nature, was not required under the regulations and,
+in any case, did not contain the details required by Article 24 of the National Police’s
+Disciplinary Regulations. Moreover, the State itself maintained in the public hearing
+convened by this Court that the investigation against Mr. López began on May 21, 2000,
+that is, after the arrest and not before he was deprived of his freedom. Therefore, it is
+clear that the detention did not comply with the applicable domestic regulations in force
+at the time of the events and, consequently, violated Article 7(2) of the American
+Convention.
+
+82. Secondly, with regard to the alleged violation of Mr. López’s right to be informed
+of the reasons for his arrest and the charges brought against him, the Court observes
+that the body of evidence does not show that, at the time of the detention as part of the
+police disciplinary proceedings, Mr. López was informed of the “essential legal grounds
+and facts” on which the arrest was based. 151 On the contrary, Mr. López was detained
+and immediately restrained in order to be questioned about “what he had done the night
+before,” 152 with no further explanation. Mr. López himself declared before this Court in
+the public hearing that “at no point” was he given any arrest order, nor was he informed
+of the reason for the detention, but rather “they only asked [him] questions about an
+alleged coup d’état that had taken place the day before.” 153 Added to the above is the
+
+150
+Cf. Memorandum No. 62/00 from Inspector (Comisario) J.B.P. to Inspector (Comisario) J.D.O. of May
+19, 2000 (evidence file, folio 1614).
+151
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations
+and costs. Judgment of November 21, 2007. Series C No. 170, para. 71.
+152
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure of December 12, 2000 (evidence file, folio 6); Public Prosecution Service’s indictment and summons
+to trial of June 11, 2001, Case 01-01-02-00001-2000-2626 (evidence file, folio 13), and Mr. López Sosa’s
+testimony at the public hearing held during the 155th regular session.
+153
+Cf. Mr. López Sosa’s testimony at the public hearing held during the 155th regular session.
+Furthermore, this is consistent with what was stated by another of the detained police officers, Víctor Cáceres
+
+25
+fact that the State has done nothing to gather evidence to prove that the alleged victim
+was informed of the reasons for the arrest and the charges brought against him.
+Consequently, the Court concludes that there was a clear breach of the provisions of
+Article 7(4) of the American Convention.
+
+83. Lastly, with regard to the judicial control of the detention under the police
+disciplinary procedure, the Court recalls that Paraguay’s Constitution established that
+any detained person had the right to be brought, “within a period of no more than of
+twenty-four hours, before the competent judge, who shall decide on the appropriate
+action under applicable law.” 154 The State maintained that, by virtue of an order of May
+23, 2000, the investigating judge had ordered that the court be convened at the
+Headquarters of the Specialized Group that same day and the days following, in order
+to carry out the necessary procedures, and take investigative and informative
+statements from all the police officers allegedly involved in the attempted coup d’état.
+However, the State did not furnish evidence to substantiate this; the document provided
+to this Court was the decision from the investigating judge ordering that the court be
+convened at the Specialized Group for the purpose of “carrying out procedures.” The
+precise nature of those procedures is not specified, so there is no proof that a statement
+was, in fact, taken from Mr. López. 155 In any case, all the above would have taken place
+four days after the arrest of the alleged victim, which exceeds the period of 24 hours
+provided for in the Constitution
+
+84. Furthermore, Mr. López maintained that the first visit by a judge and a forensic
+doctor took place “roughly” 15 days after his arrest. 156 This account is consistent with
+what was stated in the order of May 29, 2000, issued as part of the criminal proceedings
+before the Second Criminal Court of Guarantees of Asunción, which required Mr. López
+to appear on May 30, 2000, to give a statement and hear the case for the application of
+precautionary measures. 157 Therefore, the State is also responsible for the violation of
+Articles 7(2) and 7(5) of the American Convention.
+
+85. Finally, the Court notes that the representative also alleged the violation of Article
+2 of the American Convention, but limited himself to citing the article in question without
+offering any kind of specific argument, and failed to explain which specific provision(s)
+of the domestic legal system would constitute such a violation. For its part, the Inter-
+American Commission did not allege a breach of the article concerned. Furthermore, as
+the State has maintained and shown, both the Organizational Law and the Disciplinary
+Regulations of the National Police have been amended, and, in particular, the arrest
+measure and punishment that was applied in the instant case has already been
+revoked. 158 Consequently, as the Court does not have sufficient evidence to analyze this
+alleged violation, it will not rule on the matter.
+
+Zamudio, who said he was detained “with no paper, with no warrant.” Cf. Final Judgment No. 1 of the Collegiate
+Trial Court of the Judicial District of Asunción, Case 01-01-02-01-2000-2606, “B.P., M.P., O.V., W.P., for
+infliction of bodily injury in the performance of public duties and others,” of December 30, 2019 (evidence file,
+folio 266).
+154
+Cf. Article 12(5) of Paraguay’s Constitution.
+155
+Cf. Directorate of Police Justice, Order of May 23, 2000 (evidence file, folio 10689).
+156
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.P., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 186).
+157
+Cf. Judge of the Second Criminal Court of Guarantees, Order of May 29, 2000 (evidence file, folio
+4454).
+158
+Cf. Law 5,757 that amends several articles of Law 222/92 “Organizational Law of the National Police”
+(evidence file, folio 10772), and Decision No. 361 of the Commissioner of Paraguay’s National Police of April
+25, 2020 (evidence file, folio 1774).
+
+26
+86. Therefore, the Court concludes that Mr. López Sosa’s detention within the
+framework of the police disciplinary proceedings did not meet the standards required
+under the Convention of (i) legality, (ii) the alleged victim’s right to be informed of the
+reasons for the detention and the charges brought against him, nor was it subject to (iii)
+due judicial control, so the State is responsible for violating Articles 7(1), 7(2), 7(4) and
+7(5) of the American Convention, read in conjunction with Article 1(1) thereof.
+
+VI-2
+RIGHT TO PERSONAL INTEGRITY IN RELATION TO
+THE OBLIGATION TO RESPECT RIGHTS 159
+
+A. Arguments of the parties and the Commission
+
+87. The Commission maintained that the alleged victim had been subjected to
+“various blows and mistreatment” by state agents, including repeated blows to the soles
+of his feet for several hours. The Commission argued that this mistreatment constituted
+a form of torture based on (i) the existence of a forensic report on the victim concluding
+that Mr. López suffered torture, as well as (ii) the testimonies of numerous people about
+alleged acts of torture to their detriment, or to the detriment of Mr. López. It added that
+the mistreatment suffered by Mr. López was aimed at “pressuring him to give a
+statement acknowledging that he involved people in [the] attempted coup d’état.” It
+further maintained that the State’s argument regarding the absence of a final domestic
+ruling corroborating the alleged facts should be rejected.
+
+88. Therefore, the Commission argued that the State had violated the right to humane
+treatment established in Articles 5(1) and 5(2) of the American Convention read in
+conjunction with Article 1(1) thereof. It also maintained that the State had violated
+Articles 1 and 6 of the Inter-American Convention to Prevent and Punish Torture.
+
+89. The representative “completely” agreed with the Commission’s assertions in its
+Merits Report and argued that, despite the fact that the State is the guarantor of all
+persons deprived of their liberty, its own agents had used physical coercion to “secure a
+confession in an improper manner and based on lies.”
+
+90. The State maintained that it did not deem it pertinent to evaluate the alleged acts
+of torture and bodily injury. Since there was still no unappealable judgment
+corroborating the facts that were claimed to have occurred, to do so would be to
+prejudge the outcome of the oral public trial that would be held in Paraguay to determine
+the responsibility of the alleged perpetrators of the alleged acts of torture against Mr.
+López. It added that the Court should not rule on the existence or otherwise of the
+alleged acts of torture attributed to the accused in the criminal proceedings, because, if
+it did so, the ruling could be submitted to the ongoing criminal proceedings and might
+influence or bias the judges in making their decisions, thereby undermining the
+guarantee of the principle of presumption of innocence that should apply in all
+proceedings.
+
+159
+Article 5 of the American Convention on Human Rights.
+
+27
+ B. Considerations of the Court
+
+B.1 General considerations on the right to personal integrity and, in particular,
+to the right of every person not to be subjected to torture
+
+91. The Court recalls that while Article 5(1) of the American Convention establishes, in
+general terms, the right to personal integrity -physical, psychological and moral-, Article
+5(2) specifically prohibits torture or other cruel, inhuman or degrading treatment or
+punishment. The Court has also indicated that the violation of the right to physical and
+mental integrity has different gradations and ranges from torture to other kinds of ill-
+treatment or cruel, inhuman or degrading treatment, the physical and mental effects of
+which vary in intensity based on endogenous and exogenous factors (such as, the
+duration of the treatment and the context, and the individual’s age, sex, health and
+vulnerability), which must be analyzed in each specific case. 160 In other words, the
+personal characteristics of an alleged victim of torture or cruel, inhuman or degrading
+treatment, must be taken into account when determining whether their personal
+integrity has been violated because such characteristics may alter their perception and,
+consequently, increase the suffering and the feeling of humiliation when subjected to
+certain treatment. 161
+
+92. The Court also recalls that it has now been recognized that the absolute
+prohibition of torture, either physical or psychological, forms part of international ius
+cogens. 162 Since Article 5(2) of the American Convention does not specify what should
+be understood by the term “torture,” the Court has had recourse to both Article 2 of the
+Inter-American Convention to Prevent and Punish Torture, 163 as well as other definitions
+contained in international instruments prohibiting torture, 164 to arrive at the elements
+constitutive of torture. 165 Based on these instruments, it has been determined that an
+act constitutes torture when the mistreatment: i) is intentional; ii) causes severe physical
+
+160
+Cf. Case of Loayza Tamayo v. Peru. Merits. Judgment of September 17, 1997. Series C No. 33, para.
+127, and Case of Dial et al. v. Trinidad and Tobago, supra, para. 64.
+161
+Cf. Case of Ximenes Lopes v. Brazil. Judgment of July 4, 2006. Series C No. 149, para. 127, and Case
+of Dial et al. v. Trinidad and Tobago, supra, para. 64.
+162
+Cf. Case of Maritza Urrutia v. Guatemala. Merits, reparations and costs. Judgment of November 27,
+2003. Series C No. 103, para. 92, and Case of Dial et al. v. Trinidad and Tobago, supra, para. 63.
+163
+Article 2 of the Inter-American Convention to Prevent and Punish Torture provides, in the relevant
+part, that: “[f]or the purposes of this Convention, torture shall be understood to be any act intentionally
+performed whereby physical or mental pain or suffering is inflicted on a person for purposes of criminal
+investigation, as a means of intimidation, as personal punishment, as a preventive measure, as a penalty, or
+for any other purpose […]”.
+164
+Especially, Article 1 of the United Nations Convention against Torture and Other Cruel, Inhuman or
+Degrading Treatment or Punishment, which establishes:
+1. For the purposes of this Convention, the term “torture” means any act by which serious
+pain or suffering, whether physical or mental, is intentionally inflicted on a person, with the
+aim of obtaining from him or her third party information or a confession, to punish him for
+an act he has committed, or is suspected of having committed, or to intimidate or coerce
+that person or others, or for any reason based on any type of discrimination, when such pain
+or suffering is inflicted by a public official or other person in the performance of public duties,
+at his instigation, or with his consent or acquiescence. Pain or suffering that is the sole
+consequence of legitimate sanctions, or that is inherent or incidental to them, will not be
+considered torture.
+2. This article shall be without prejudice to any international instrument or national legislation
+that contains or may contain provisions of greater scope.
+165
+Cf. Case of Bueno Alves v. Argentina. Merits, reparations and costs. Judgment of May 11, 2007. Series
+C No. 164, paras. 78 and 79, and Case of Bedoya Lima et al. v. Colombia. Merits, reparations and costs.
+Judgment of August 26, 2021. Series C No. 431, para. 101.
+
+28
+or mental suffering, and iii) is committed for any purpose or objective. 166 Article 6 of the
+Inter-American Convention to Prevent and Punish Torture establishes the obligation of
+the States Parties to “take effective measures to prevent and punish” such conducts
+“within their jurisdiction.” This reflects the absolute prohibition of torture and cruel,
+inhuman or degrading treatment in international law. 167 Likewise, under Article 8 of the
+Convention States have an obligation to guarantee that “any person making an
+accusation of having been subjected to torture within their jurisdiction shall have the
+right to an impartial examination of his case,” and, when there is an accusation or well-
+grounded reason to believe that an act of torture has been committed within their
+jurisdiction,” to guarantee that their respective authorities “will proceed properly and
+immediately to conduct an investigation into the case and to initiate, whenever
+appropriate, the corresponding criminal process.”
+
+93. It should also be noted that, under the terms of Article 5(2) of the American
+Convention, all persons deprived of their liberty are to be treated with respect for the
+inherent dignity of the human person, and the State must guarantee their right to life
+and personal integrity. In particular, the Court has ruled that, in cases in which the
+victims allege that they have been tortured while in the custody of the State, the State,
+in its capacity of guarantor of the rights recognized in the Convention, is responsible for
+observing the right to personal integrity of every individual in its custody. Furthermore,
+in its case law the Court has indicated that whenever an individual is deprived of liberty
+in normal health and subsequently displays health problems, the State must provide a
+satisfactory and credible explanation for that situation. 168 Thus, a presumption exists
+that the State is responsible for any injuries suffered by a person who has been in the
+custody of state agents. 169 In such cases, the State has the obligation to provide a
+satisfactory and convincing explanation of what happened and to refute the allegations
+of its responsibility with satisfactory probative elements. 170
+
+B.2 Application of the standards to the specific case
+
+94. Preliminarily, the Court notes that the State argued that it was impossible for it to
+refer to the alleged acts of torture committed against Mr. López, since, as yet there is
+no unappealable judgment establishing the existence of a punishable act or the criminal
+responsibility of any specific person. The State added that the Court should not rule on
+the existence or otherwise of the acts of torture attributed to the accused in the criminal
+proceedings, since such a ruling “could influence or bias the judges in reaching decisions,
+thereby undermining the guarantee of the principle of presumption of innocence that
+should apply in all proceedings.” The Court recalls that international human rights
+jurisdiction should not be confused with criminal jurisdiction, since the States do not
+appear before the Court as defendants in a criminal action. The purpose of international
+human rights law is not to punish those individuals who are guilty of human rights
+violations, but rather to protect the victims and to provide for the reparation of the harm
+
+166
+Cf. Case of Bueno Alves v. Argentina, supra, para. 79, and Members and Militants of the Unión
+Patriótica v. Colombia. Preliminary objections, merits, reparations and costs. Judgment of July 27, 2022. Series
+C No. 455, para. 371.
+167
+Cf. Case of López Soto et al. v. Venezuela. Merits, reparations and costs. Judgment of September 26,
+2018. Series C No. 362, para. 250.
+168
+Cf. Case of Juan Humberto Sánchez v. Honduras, supra, paras. 99 and 100, and Case of Isaza Uribe et al.
+v. Colombia. Merits, reparations and costs. Judgment of November 20, 2018. Series C No. 363, para. 88.
+169
+Cf. Case of the “Street Children” (Villagrán-Morales et al.) v. Guatemala. Merits. Judgment of November
+19, 1999. Series C No. 63, paras. 95 and 170, and Case of Valencia Campos et al. v. Bolivia, supra, para. 224.
+170
+Cf. Case of Juan Humberto Sánchez v. Honduras, para. 111, and Case of Valencia Campos et al. v. Bolivia,
+supra, para. 224.
+
+29
+resulting from the acts of the States responsible. 171 Thus, in accordance with the basic
+principles of international law, in order to establish whether the State’s international
+responsibility is entailed in a case submitted to its consideration, the Inter-American
+Court must determine whether its agents have committed an act or omission, 172 which
+it will proceed to do below.
+
+95. The Court also notes that the Paraguayan State itself recognized in the proceedings
+before the Commission, in a brief dated September 11, 2008, that the Public Prosecution
+Service had concluded that “acts of torture had been carried out” against several
+detainees, including the petitioner.” 173 The Court recalls that, according to international
+practice, when a party to a litigation has adopted a specific attitude that adversely affects
+its own position or benefits the position of the other party, under the estoppel principle,
+it cannot then assume another position contrary to the first. 174
+
+96. Without prejudice to the above, the Court will proceed to analyze the acts to which
+Mr. López was subjected and consider whether they can be classified as torture pursuant
+to its case law (supra paras. 91 to 93).
+
+97. With respect to the intentional nature of the acts in question, the Court holds that
+state agents carried them out deliberately and consciously.
+
+98. With regard to the intensity of the physical or mental suffering endured, the body
+of evidence shows that Mr. López was subjected to physical and psychological
+punishments that were extremely intense and severe. When he was arrested, his hands
+were tied, he was blindfolded, and they laid him down on the ground. Several officers
+hit him on the soles of his feet numerous times. At the same time, Mr. López could hear
+another detainee being beaten and moaning from the pain being inflicted. 175 Mr. López
+was beaten throughout the morning. 176 These events were described not only by Mr.
+López, 177 but by several other individuals who witnessed them. Police officer V.C.G. said
+he was also held at the Specialized Group, where he saw Mr. López in “a terrible state,
+having clearly received blows to the neck, back and soles of his feet.” 178 Intelligence
+
+171
+Cf. Case of Velásquez Rodríguez v. Honduras. Merits, supra, para. 134, and Case of the Members of
+the Chichupac Village and neighboring communities of the Municipality of Rabinal v. Guatemala. Preliminary
+objections, merits, reparations and costs. Judgment of November 30, 2016. Series C No. 328, para. 138.
+172
+Cf. Case of Fernández Ortega et al. v. Mexico. Interpretation of the judgment on the preliminary
+objection, merits, reparations and costs. Judgment of May 15, 2011. Series C No. 224, para. 32.
+173
+Cf. National Public Prosecutor’s Office, Memorandum No. 465/08, of August 27, 2008 (evidence file,
+folio 665).
+174
+Cf. Case of Neira Alegría et al. v. Peru. Preliminary objections. Judgment of December 11, 1991.
+Series C No. 13, para. 29, and Case of Mémoli v. Argentina. Preliminary objections, merits, reparations and
+costs. Judgment of August 22, 2013. Series C No. 265, para. 34.
+175
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folio 7); Public Prosecution Service’s indictment and summons
+to trial, of June 11, 2001, Case 01-01-02-00001-2000-2606 (evidence file, folios 13 and 14), and Mr. López
+Sosa’s testimony in the public hearing held during the 155th regular session.
+176
+Cf. Public Prosecution Service’s indictment and summons to trial of June 11, 2001, Case 01-01-02-
+00001-2000-2626 (evidence file, folio 14), and Final Judgment No. 1 of the Collegiate Trial Court of the Judicial
+District of Asunción, Case 01-01-02-01-2000-2606, “J.B.P., M.P., O.V., W.B., for infliction of bodily injury in
+the performance of public duties and others,” of December 30 of 2019 (evidence file, folio 125).
+177
+Cf. Record of statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of
+Criminal Procedure, of December 12, 2000 (evidence file, folio 7), and Mr. López Sosa’s testimony in the public
+hearing held during the 155th regular session, where Mr. López Sosa said he was “…hit on the soles of my feet
+… they later sent me to the back of the police station, my hands were still tied […] we checked our feet and
+they were covered in bruises.”
+178
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.B., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folios 216 to 218).
+
+30
+agent E.L. also described how on May 19 he was detained and transferred to Police
+Station 11, where he was handcuffed and blindfolded by the same agents who Mr. López
+identified as those who had tortured him. 179 Moreover, sergeant (suboficial) S.G.
+affirmed that he was transferred to Police Station 11 where he saw Mr. López on the
+floor, “covered in blood, [with] his face swollen, [and] his feet swollen and bloody.” 180
+Furthermore, Mr. López stated that the next morning he was forced to kneel against the
+wall until around noon. That evening, he was taken to the Marine Corps, where he was
+again hit on the soles of his feet. All this time he remained handcuffed with his arms
+behind his back, which caused him “terrible pain” in his shoulders and arms. 181 Regarding
+the conditions of detention to which Mr. López was subjected, a matter disputed by the
+representative and the State, the Court finds that there is sufficient evidence to
+determine that Mr. López was subjected to serious physical and psychological suffering
+and, therefore, will not analyze those allegations.
+
+99. Finally, with regard to the purpose of the acts in question, the Court notes that,
+after being detained, state agents subjected Mr. López to severe beatings while putting
+questions to him about “what he had done the night before,” 182 in the belief that the
+alleged victim had been involved in some way in the attempted coup d’état. 183 They also
+demanded that he denounce other people involved in the coup attempt. 184
+
+100. Therefore, the Court holds that the mistreatment inflicted on Mr. López by state
+agents was intentional, caused him severe physical and psychological suffering and,
+moreover, was carried out with the objective of securing a confession from him about
+his alleged participation, along with a number of fellow officers, in the failed coup d’état
+that had taken place a day earlier. Consequently, the State is responsible for the acts of
+torture inflicted on Mr. López Sosa, in violation of Articles 5(1) and 5(2) of the American
+Convention, read in conjunction with Article 1(1) thereof, as well as Articles 1 and 6 of
+the Inter-American Convention to Prevent and Punish Torture.
+
+VI-3
+RIGHTS TO JUDICIAL GUARANTEES AND JUDICIAL PROTECTION 185
+
+A. Arguments of the parties and the Commission
+
+101. The Commission observed that there had been certain shortcomings in the
+investigation of the allegations of torture, such as the fact that the alleged victim was
+not examined by a doctor close to the time when the alleged acts of torture occurred,
+only a week later. It also stated that it did not have information indicating whether the
+
+179
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.B., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folios 224 and 225).
+180
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “J.B.P., M.P., O.V., W.B., for infliction of bodily injury in the performance of public duties
+and others,” of December 30, 2019 (evidence file, folios 229 to 230).
+181
+Cf. Mr. López Sosa’s testimony in the public hearing held during the 155th regular session.
+182
+Cf. Statement of the accused [Jorge Luis López Sosa] pursuant to Article 84 of the Code of Criminal
+Procedure, of December 12, 2000 (evidence file, folios 6 and 7); the Public Prosecution Service’s indictment
+and summons to trial, of June 11, 2001, Case 01-01-02-00001-2000-2606 (evidence file, folio 13), and Mr.
+López Sosa’s testimony in the public hearing held during the 155th regular session.
+183
+Cf. The Public Prosecution Service’s indictment and summons to trial, of June 11, 2001, Case 01-01-
+02-00001-2000-2626 (evidence file, folio 12).
+184
+Cf. Mr. López Sosa’s testimony in the public hearing held during the 155th regular session.
+185
+Articles 8 and 25 of the American Convention on Human Rights.
+
+31
+medical examination was carried out pursuant to the appropriate international
+standards.
+
+102. The Commission added that 19 years elapsed between the start of the criminal
+proceedings for the torture alleged by the alleged victim and the beginning of the oral
+trial on August 20, 2019. It also noted that on December 30, 2019, the accused were
+acquitted based on an alleged “lack of scientific evidence.” According to the Commission,
+the judgment was not final, as there were appeals pending.
+
+103. The Commission also argued that the matter was not a particularly complex one,
+since the facts of the case referred to a specific person and it was possible to investigate
+the perpetrators because a specific space, time and place were involved. The
+Commission maintained that the delays in the proceedings were due to the “malicious”
+actions of the accused’s defense attorneys. In the case of the domestic authorities, the
+Commission observed that the State had failed to explain or provide specific evidence to
+demonstrate that the judicial authorities acted with the necessary diligence. Finally, the
+Commission argued that Mr. López had been denied access to justice because the
+proceedings had been drawn out for more than 20 years.
+
+104. Therefore, the Commission held that the State had violated Articles 8(1) and 25(1)
+of the American Convention, read in conjunction with to Article 1(1) thereof, because
+the investigation was not carried out diligently and within a reasonable period of time.
+It also concluded that the lack of effective measures to prevent and punish torture also
+constituted a violation of Articles 1, 6 and 8 of the Inter-American Convention to Prevent
+and Punish Torture.
+
+105. The representative agreed “completely” with the Commission’s assertions in its
+Merits Report. He added that the criminal proceedings showed that the Paraguayan State
+was neither capable of, nor interested in, “resolving an event as serious” as the one
+involved in the instant case. Furthermore, the evidence provided in the complaint and
+by the Public Prosecution Service had not been properly assessed. The criminal
+proceedings had been ongoing for more than 20 years without the perpetrators being
+convicted for the acts of torture committed against Mr. López. The representative also
+noted that the alleged victim had acted diligently throughout the proceedings. In the
+specific case, the individuals accused of torturing Mr. López had managed to get the
+preliminary hearing suspended “more than 17 times,” which showed their objective was
+to “obstruct the progress of the proceedings” with “malicious intent.” The end result was
+a lack of judicial protection and of access to justice within a reasonable period of time.
+
+106. The State maintained that it had carried out “an official investigation, diligently
+and efficiently.” It noted that in the instant case there was no final judgment
+corroborating the alleged events, while the judgment acquitting the accused had been
+set aside and a new oral public trial was pending. It also stated that it was aware of the
+“delays in the process,” but none of the delays were the State’s responsibility. Therefore,
+the State did not accept that the right to a judicial decision within a reasonable time had
+been violated. Underscoring the complexity of the matter, the State argued that the case
+had faced a series of difficulties, including: (i) the need to lift the immunity of one of the
+accused, (ii) the need to take 161 witness statements and present 39 items of
+documentary evidence, and (iii) the large number of motions for dismissal and judges
+recusing themselves.
+
+107. It also pointed out that the criminal proceedings were interrupted mainly due to
+the action for the declaration of unconstitutionality presented by the Public Prosecution
+
+32
+Service and the “joint complaint,” whose purpose was to establish the inapplicability of
+the statute of limitations. The State also maintained that Mr. López had failed to
+demonstrate a sense of urgency with regard to the proceedings and exhibited a “passive”
+attitude throughout. It also stressed that Mr. López “agreed with the vast majority of
+the motions and appeals filed by the Public Prosecution Service.” Regarding the conduct
+of the judicial authorities, the State argued that the lengthy delays in the proceedings
+were due, in large measure, to the repeated motions, challenges and appeals filed by
+the Public Prosecution Service, the alleged victim and the accused. The different judges
+had handled the proceedings correctly and imposed penalties on the parties and their
+representatives when appropriate in order to move the proceedings forward. Finally,
+with regard to the impact on the legal situation of the plaintiff, the State reiterated that
+the length of the proceedings was justified given the recusals by the different judges
+and the many motions and appeals filed throughout the process. It added that Mr. López
+had been working as a police officer for more than 14 years, so, in this case, the passage
+of time “did not affect his employment situation to any serious or meaningful degree.”
+
+108. Therefore, the State asked the Court to declare that it was not in breach of Articles
+8(1) and 25 of the American Convention, read in conjunction with Article 1(1) thereof,
+or Articles 1, 6 and 8 of the Inter-American Convention to Prevent and Punish Torture.
+
+B. Considerations of the Court
+
+B.1 General considerations on due diligence in investigations of acts of torture
+
+109. The Court has established in general terms that, under the American Convention,
+States Parties have an obligation to provide effective judicial remedies to victims of
+human rights violations (Art. 25), remedies that must be substantiated in accordance
+with the rules of due process of law (Art. 8(1)), all in keeping with the general obligation
+of such States to guarantee the free and full exercise of the rights recognized by the
+Convention to all persons subject to their jurisdiction (Art. 1(1)). 186
+
+110. These remedies include the duty to investigate human rights violations. The
+investigation, as has been pointed out in other cases, must be serious, objective and
+effective, be aimed at determining the truth and seeking the prosecution, capture, and
+eventual trial and punishment of the perpetrators of the crimes. 187 The Court has also
+consistently noted that the duty to investigate is an obligation of means and not of
+results, which must be assumed by the State as its own legal duty, not as a mere
+formality doomed to be ineffective. 188
+
+111. In relation to the alleged commission of acts of torture in violation of Article 5 of
+the American Convention, this Court recalls that the duty to investigate is reinforced by
+the provisions of Articles 1, 6 and 8 of the Inter-American Convention to Prevent and
+Punish Torture, that oblige States to “take effective measures to prevent and punish
+torture within their jurisdiction,” and to “prevent and punish other cruel, inhuman, or
+
+186
+Cf. Case of Velásquez Rodríguez v. Honduras. Preliminary objections. Judgment of June 26, 1987.
+Series C No. 1, para. 91, and Case of Angulo Losada v. Bolivia. Preliminary objections, merits and reparations.
+Judgment of November 18, 2022. Series C No. 475, para. 92.
+187
+Cf. Case of Juan Humberto Sanchez v. Honduras. Preliminary objection, merits, reparations and costs.
+Judgment of June 7, 2003. Series C No. 99, para. 127, and Case of Garzón Guzmán et al. v. Ecuador. Merits,
+reparations and costs. Judgment of September 1, 2021. Series C No. 434, para. 67.
+188
+Cf. Case of Velasquez Rodriguez v. Honduras. Merits, supra, para. 177, and Case of Angulo Losada
+v. Bolivia, supra, para. 93.
+
+33
+degrading treatment or punishment.” 189 Thus, the Court has held that, in light of the
+general obligation of the States Parties to respect and guarantee the rights of every
+person subject to their jurisdiction, enshrined in Article 1(1) of the American Convention,
+the State must open, ex officio and immediately, an effective investigation that makes
+it possible to identify, prosecute and punish those responsible, when a complaint is filed
+or when there is a well-founded reason to believe that an act of torture has been
+committed. In these situations, the decision to open and conduct an investigation is not
+a discretionary power of the State, but constitutes a peremptory State obligation derived
+from international law and cannot be ignored or conditioned by domestic legal provisions
+or decisions of any kind. 190 This obligation remains “whosoever the agent who may
+eventually be attributed with the violation, even private individuals because, if their acts
+are not investigated in earnest, they would to a certain extent be abetted by the public
+authorities, and this would engage the international responsibility of the State.” 191
+
+112. Furthermore, pursuant to Article 8 of the Inter-American Convention to Prevent
+and Punish Torture, States Parties shall guarantee that any person making an accusation
+of having been subjected to torture within their jurisdiction shall have the right to an
+impartial examination of their case.
+
+113. Finally, it should be noted that said procedures should take into consideration the
+international rules for documenting and interpreting forensic evidence elements
+regarding the commission of acts of torture and, particularly, those defined in the Manual
+on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman
+or Degrading Treatment or Punishment (Istanbul Protocol). 192
+
+B.2 General considerations regarding “within a reasonable time”
+
+114. The Court has indicated that the right of access to justice in cases of human rights
+violations must ensure, within a reasonable time, the right of the alleged victims or their
+next of kin to know the truth of what happened and to have the relevant authorities
+investigate, prosecute and, if appropriate, punish those found to be responsible. 193 No
+less important is the Court’s view that a prolonged delay in the proceedings may, in
+itself, constitute a violation of judicial guarantees. 194
+
+115. The Court has established that the concept of reasonable time should be analyzed
+in each specific case, in relation to the total duration of the process, which could also
+include the execution of the final judgment. Thus, it has considered four elements to
+determine whether the guarantee of reasonable time was met, namely: a) the
+
+189
+The Court recalls that Paraguay deposited the instrument of ratification of the Inter-American
+Convention to Prevent and Punish Torture on September 9, 1990. Therefore, the obligations assumed under
+the Convention make the State liable for the events that occurred in the present case.
+190
+Cf. Case of the Miguel Castro-Castro Prison v. Peru. Merits, reparations and costs. Judgment of
+November 25, 2006. Series C No. 160, para. 75, and Case of J. v. Peru. Preliminary objection, merits,
+reparations and costs. Judgment of November 27, 2013. Series C No. 275, para. 350.
+191
+Cf. Case of Velasquez Rodriguez v. Honduras. Merits, supra, para. 177, and Case of Angulo Losada
+v. Bolivia, supra, para. 93.
+192
+Cf. Case of Gutiérrez Soler v. Colombia. Judgment of September 12, 2005. Series C No. 132, para.
+100, and Case of Vargas-Areco v. Paraguay. Judgment of September 26, 2006. Series C No. 155, para. 93.
+193
+Cf. Case of Bulacio v. Argentina. Merits, reparations and costs. Judgment of September 18, 2003.
+Series C No. 100, para. 114, and Case of Olivera Fuentes v. Peru, supra, para. 125.
+194
+Cf. Case of Hilaire, Constantine and Benjamin et al. v. Trinidad and Tobago. Merits, reparations and
+costs. Judgment of June 21, 2002. Series C No. 94, para. 145, and Case of Olivera Fuentes v. Peru, supra,
+para. 125.
+
+34
+complexity of the matter; 195 (b) the procedural activity of the interested party; 196 (c)
+the conduct of the judicial authorities; 197 and the impact on the legal situation of the
+alleged victim. 198 The Court recalls that it is the State’s responsibility to justify, based
+on these criteria, why it required the time that passed to process the case and that if it
+fails to do so, the Court has broad powers to form its own opinion in this regard. 199 The
+Court also reiterates that it is necessary to consider the total duration of the proceedings,
+from the initial procedural act until the final judgment is delivered, including any appeals
+that may be filed. 200
+
+B.3 Application of the standards to the specific case
+
+116. Taking into consideration the allegations of the parties and the Commission, the
+Court will now proceed to examine (i) the alleged lack of due diligence in the
+investigation of the alleged acts of torture reported by Mr. López, and then (ii) the
+alleged failure to comply with the obligation regarding reasonable time, before finally
+(iii) setting forth its conclusions.
+
+117. Firstly, the Court notes that, based on the body of evidence contained in the case
+file, it has already determined that the Criminal Court of Guarantees’ first visit took place
+on May 30, 2000, at which time Mr. López gave a statement in the hearing for the
+application of precautionary measures (supra para. 38). 201 The Court recalls that the
+judge responsible for deciding on the legal situation of the detainee or defendant, on
+whether to release him or to order precautionary measures -as the first impartial
+authority with whom detainees have contact- must be the guarantor of compliance with
+the duty to investigate established in the Inter-American Convention to Prevent and
+Punish Torture. Consequently, in cases in which there is a complaint or suspicion that a
+detained person has been subjected to torture, the judge must immediately refer the
+detained person to the competent authority for a medical examination in order to gather
+
+195
+Regarding the analysis of the complexity of the matter, the Court has taken into account, among
+other criteria, the complexity of the evidence, the number of parties to the action or the number of victims,
+the time that elapsed after what needed to be investigated was reported, the characteristics of the remedy
+contained in domestic legislation, and the context in which the violation occurred. Cf. Case of Genie Lacayo v.
+Nicaragua. Merits, reparations and costs. Judgment of January 29, 1997. Series C No 30, para. 77 and 78,
+and Case of Angulo Losada v. Bolivia, supra, paras. 126 and 128.
+196
+Regarding the activity of the plaintiff in obtaining justice, the Court has taken into consideration
+whether his conduct has contributed in some degree to unduly prolonging the proceedings. Cf. Case of Cantos
+v. Argentina. Merits, reparations and costs. Judgment of November 28, 2002. Series C No. 97, para. 57, and
+Case of Angulo Losada v. Bolivia, supra, paras. 126 and 129.
+197
+The Court has understood that, for the judgment to be completely effective, the judicial authorities
+should act quickly and without delay, as the principle of effective judicial protection requires that the
+implementation procedures be carried out without hindrance or undue delay in order to quickly, simply, and
+comprehensively satisfy their purpose. Cf. Case of Mejía Idrovo v. Ecuador. Preliminary objections, merits,
+reparations and costs. Judgment of July 5, 2011. Series C No. 228, para. 106, and Case of Angulo Losada v.
+Bolivia, supra, paras. 126 and 130.
+198
+Regarding the impact on the alleged victim’s legal situation, the Court has indicated that, to determine
+whether the time was reasonable, the effects caused by the duration of the proceedings on the legal situation
+of the person concerned must be taken into account considering, among other factors, the matter in dispute.
+Cf. Case of National Association of Discharged and Retired Persons of the National Tax Administration
+Superintendence (ANCEJUB-SUNAT) v. Peru. Preliminary objections, merits, reparations and costs. Judgment
+of November 21, 2019. Series C No. 394, para. 148, and Case of Angulo Losada v. Bolivia, supra, paras. 126
+and 132.
+199
+Cf. Case of Anzualdo Castro v. Peru. Preliminary objection, merits, reparations and costs. Judgment
+of September 22, 2009. Series C No. 202, para. 156, and Case of Angulo Losada v. Bolivia, supra, para. 126.
+200
+Cf. Case of Suárez-Rosero v. Ecuador. Reparations and costs. Judgment of January 20, 1999. Series
+C No. 44, para. 71, and Case of Angulo Losada v. Bolivia, supra, para. 126.
+201
+Cf. Judge of Second Criminal Court of Guarantees, interlocutory order of May 31, 2000 (evidence file,
+folios 1618 to 1623).
+
+35
+the necessary evidence, in a timely manner, and eventually initiate the ex officio
+procedure. Likewise, the judge must ensure that the detained person who claims to have
+been tortured or is suspected of having been tortured, is assessed by a physician who
+can provide immediate health care. The examination for the purpose of documenting
+physical injuries must be carried out by a physician who has no links with the detention
+facilities or the prison authorities. 202 The Court notes that the State has not proven that
+this occurred in the instant case, and, moreover, the fact that Mr. López was brought
+before the judge of the Criminal Court of Guarantees eleven days after he was tortured
+undoubtedly had an impact on the observation of the consequences of the acts of torture
+and how they were inflicted.
+
+118. It is important to note that in cases where there are allegations of alleged torture
+or abuse, the time elapsed for the corresponding medical examinations is essential to
+reliably determine the existence of the harm, especially when there are no witnesses
+beyond the perpetrators and the victims themselves and, consequently, evidence may
+be scarce. Thus, it may be concluded that in order for an investigation into acts of torture
+to be effective, it must be carried out promptly. 203 The Court also recalls that the
+evidence obtained through medical examinations plays a crucial role during the
+investigations carried out against detainees and in cases where mistreatment is
+alleged. 204 In this sense, the allegations of mistreatment that occurred in police custody
+are extremely difficult for the victim to substantiate if they were isolated from the outside
+world, without access to doctors, lawyers, family or friends who can support and gather
+the necessary evidence. 205
+
+119. Furthermore, the Court notes that the State failed to provide any evidence to prove
+that the investigation was carried out pursuant to the standards required by the Manual
+on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman
+or Degrading Treatment or Punishment (“the Istanbul Protocol"). 206 For purely
+illustrative purposes, the Court notes that there is no evidence that in the instant case
+(i) color photographs were taken of the injuries of the person alleging he was tortured,
+of the premises where the alleged torture occurred (interior and exterior) and of any
+other physical evidence found there; (ii) physical evidence was collected in a timely
+manner (such as, for example, elements that could have been used to inflict torture or
+fingerprint evidence); or (iii) the chain of custody of the physical evidence had been
+adequately documented. 207 The Court notes that the forensic report on Mr. López,
+mentioned in the Criminal Court judgment of December 30, 2019, which declared that
+the existence of the punishable act of torture had not been proven and acquitted the
+accused, lacked the necessary “technical-scientific methodology to confirm the
+results,” 208 which, undoubtedly, could have contributed to the ineffective investigation
+of the events as Mr. López claims.
+
+202
+Cf. Case of Montero-Aranguren et al. (Detention Center of Catia) v. Venezuela. Merits, reparations
+and costs. Judgment of July 5, 2006. Series C No. 150, para. 102, and Case of García Rodríguez et al. v.
+Mexico, supra, para. 221.
+203
+Cf. Case of Bueno Alves v. Argentina. Merits, reparations and costs. Judgment of May 11, 2007. Series C
+No. 164, para. 111, and Case of Valenzuela Ávila v. Guatemala. Merits, reparations and costs. Judgment of
+October 11, 2019. Series C No. 386, para. 184.
+204
+Cf. Case of J. v. Peru, supra, para. 333, and Case of Valenzuela Ávila v. Guatemala, supra, para. 184.
+205
+Cf. Case of J. v. Peru, supra, para. 333, and Case of Valenzuela Ávila v. Guatemala, supra, para. 184.
+206
+Cf. Case of Gutiérrez Soler v. Colombia. Judgment of September 12, 2005. Series C No. 132, para.
+100.
+207
+Cf. Manual on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or
+Degrading Treatment or Punishment (“Istanbul Protocol”), paras. 102, 103 and 106.
+208
+Cf. Final Judgment No. 1 of the Collegiate Trial Court of the Judicial District of Asunción, Case 01-01-
+02-01-2000-2606, “B.P., M.P., O.V., W.B., for infliction of bodily injury in the performance of public duties and
+others,” of December 30, 2019 (evidence file, folio 419).
+
+36
+120. In short, the Court concludes that, in the instant case, there was a lack of due
+diligence on the part of the State authorities due to the absence of judicial control
+immediately after Mr. López’s arrest, as well as shortcomings in the subsequent forensic
+investigations into the reported acts of torture suffered by Mr. López, which have
+hindered the investigation, prosecution and eventual conviction of the perpetrators.
+
+121. Secondly, with regard to the alleged failure to observe the required reasonable
+period of time, this Court notes that in this case more than 22 years have elapsed since
+the events occurred without a final judgment having been handed down. Therefore, the
+standards for reasonableness have been breached, without there being compelling
+reasons that warrant an analysis of the period of time involved based on the criteria
+developed in inter-American case law. 209 More than two decades after the events took
+place, the case remains in total impunity and, consequently, the Court finds it evident
+that the criminal proceedings were not conducted within a reasonable time.
+
+122. Therefore, the Court concludes that the shortcomings in the investigation, and the
+failure to comply with the “reasonable time” requirement of the criminal proceedings
+that means that the acts of torture suffered by Mr. López remain in total impunity, reflect
+a clear denial of justice to the victim in the instant case, which constituted a violation of
+Articles 8(1) and 25 of the Convention, read in conjunction with Article 1(1) thereof, as
+well as a breach of the obligations assumed under Articles 1, 6 and 8 of the Inter-
+American Convention to Prevent and Punish Torture, to the detriment of Jorge Luis López
+Sosa.
+
+VII
+REPARATIONS
+
+123. Based on the provisions of Article 63(1) of the American Convention, the Court has
+held that any violation of an international obligation that has caused harm entails the
+duty to make adequate reparation, and that this provision reflects a customary norm
+that constitutes one of the fundamental principles of contemporary international law on
+State responsibility. 210
+
+124. Reparation for the harm caused by the breach of an international obligation
+requires, whenever possible, full restitution (restitutio in integrum), which consists of
+reestablishing the situation prior to the violation. If this is not feasible, as occurs in the
+majority of cases of human rights violations, the Court may order measures to protect
+the rights that have been violated and repair the harm caused. 211 Accordingly, the Court
+has considered the need to provide different types of reparation in order to fully redress
+the damage; thus, in addition to pecuniary compensation, other types of measures such
+
+209
+See, for illustrative purposes, Case of the Village of Los Josefinos Massacre v. Guatemala. Preliminary
+objection, merits, reparations and costs. Judgment of November 3, 2021. Series C No. 442, para. 113, and
+Case of Benites Cabrera et al. v. Peru. Preliminary objections, merits, reparations and costs. Judgment of
+October 4, 2022. Series C No. 465, para. 101.
+210
+Cf. Case of Velásquez Rodríguez v. Honduras. Reparations and costs. Judgment of July 21, 1989.
+Series C No. 7, para. 25, and Case of Olivera Fuentes v. Peru. Preliminary objections, merits, reparations and
+costs. Judgment of February 4, 2023. Series C No. 484, para. 130.
+211
+Cf. Case of Velásquez Rodríguez v. Honduras. Reparations and costs, supra, paras. 2 and 25, and
+Case of Nissen Pessolani v. Paraguay, Merits, reparations and costs. Judgment of November 21, 2022. Series
+C No. 477, para. 124.
+
+37
+as satisfaction, restitution, rehabilitation, and guarantees of non-repetition have special
+relevance due to the severity of the harm caused. 212
+
+125. The Court has also established that reparations must have a causal nexus with the
+facts of the case, the violations declared, the damage proven, and the measures
+requested to redress the respective harm. Consequently, the Court must analyze the
+concurrence of these factors in order to rule appropriately and according to the law. 213
+
+126. Taking into account the violations of the American Convention and the Inter-
+American Convention to Prevent and Punish Torture declared in the previous chapter,
+and in light of the criteria established in its case law in relation to the nature and scope
+of the obligation to make reparation, 214 the Court will now examine the claims presented
+by the Commission and the representative, as well as the arguments of the State, for
+the purpose of ordering measures to redress the harm caused to the victim.
+
+A. Injured party
+
+127. Pursuant to Article 63(1) of the Convention, this Court considers an injured party
+anyone who has been declared the victim of a violation of any right recognized therein.
+Therefore, this Court considers Mr. Jorge Luis López Sosa an “injured party” who, as the
+victim of the violations declared in Chapter VI of this judgment, will be the beneficiary
+of the reparations ordered by the Court.
+
+B. Duty to investigate
+
+128. The Commission asked the State to continue the criminal investigation ex officio,
+diligently, effectively and within a reasonable period of time, in order to clarify the facts
+of the torture claims made by Mr. López and identify “all possible responsibilities and
+impose the appropriate sanctions.”
+
+129. The representative asked the State to deliver a final judgment within a
+reasonable period of time in order to impose the appropriate sanctions on those
+responsible for the acts of torture and other crimes committed to the detriment of Mr.
+López Sosa.
+
+130. The State argued that the body authorized to investigate the case, the Public
+Prosecution Service, had diligently and impartially fulfilled its duty to investigate and
+determine who was criminally responsible for the alleged acts of torture committed
+against Mr. López. It reiterated that the investigative stage had concluded, and no one
+had questioned the “objectivity or credibility” of the investigative work of the Public
+Prosecution Service.
+
+131. The Court determined that the State had violated the rights to judicial guarantees
+and judicial protection by failing to fulfill its duty to investigate the facts of the case with
+due diligence and proceed to the trial stage of the criminal proceedings within a
+
+212
+Cf. Case of the Las Dos Erres Massacre v. Guatemala, supra, para. 226, and Case of Olivera Fuentes
+v. Peru, supra, para. 131.
+213
+Cf. Case of Ticona Estrada v. Bolivia. Merits, Reparations and costs. Judgment of November 27, 2008.
+Series C No. 191, para. 110, and Case of Olivera Fuentes v. Peru, supra, para. 132.
+214
+Cf. Case of Velásquez Rodríguez v. Honduras. Reparations and costs, supra, paras. 25 to 27, and
+Case of Olivera Fuentes v. Peru, supra, para. 133.
+
+38
+reasonable time. Taking into consideration the above and the information available to
+this Court on the current status of the process, the Court orders the State, within a
+reasonable period of time, to effectively advance to the trial stage of the ongoing criminal
+proceedings in the domestic courts and, as appropriate, punish those responsible for the
+acts of torture to which the victim in this case was subjected.
+
+C. Measures of satisfaction requested
+
+132. The Commission requested, in general terms, comprehensive redress for the
+human rights violations declared in the Merits Report. It also argued that the State
+should adopt measures of satisfaction, without specifying what those measures should
+be.
+
+133. The representative did not present specific arguments in this regard.
+
+134. The State did not present specific arguments in this regard.
+
+135. As it has done in other cases, 215 the Court orders the State to publish, within six
+months of notification of this judgment: a) the official summary of this judgment
+prepared by the Court, once, in the Official Gazette, in a legible and adequate font size;
+b) the official summary of this judgment prepared by the Court, once, in a newspaper
+with wide national circulation in a legible and adequate font size; c) the full text of this
+judgment, available for one year on the official websites of the Judiciary and the Ministry
+of the Interior, with public access via links on the websites’ home pages; and d) to
+disseminate the judgment on the official social media accounts of the Judiciary and the
+Ministry of the Interior. The publications should mention that the Inter-American Court
+has delivered a judgment in the instant case declaring the State’s international
+responsibility, and include a link to the page where the full text of the judgment can be
+accessed directly. Each institution shall make this publication at least five times, during
+normal working hours, and the content shall remain published on their social media
+profiles.
+
+136. The State shall immediately inform this Court once it has made each of the
+publications ordered, regardless of the one-year term for submitting its first report as
+ordered in the ninth operative paragraph of this judgment.
+
+D. Guarantees of non-repetition
+
+137. The Commission requested that training programs be designed and implemented
+for security forces, judges and prosecutors on inter-American standards governing the
+prohibition of acts of torture and cruel, inhuman or degrading treatment, to prevent
+similar events from occurring in the future. It also asked that, in designing the program,
+the standards set forth in the Istanbul Protocol be used as a reference.
+
+138. The representative did not present specific arguments in this regard.
+
+139. The State argued that the security forces, judges and prosecutors were engaged
+in “regular and daily” training of their officials, “specifically regarding the application of
+
+215
+Cf. Case of Cantoral Benavides v. Peru. Reparations and costs. Judgment of December 3, 2001. Series
+C No. 88, para. 79, and Case of Olivera Fuentes v. Peru, supra, para. 145.
+
+39
+the Istanbul Protocol.” In its final arguments, it added that the National Police
+Commissioner, by means of Resolution No. 542 of September 16, 2009, created the
+Department of Human Rights, which reports directly to the Commissioner’s office. The
+department is responsible for training police personnel, which is “a core element of [the
+Department’s] plan of operations,” as is “disseminating national and international
+regulations to ensure respect for human rights.”
+
+140. The Court views positively the State’s efforts regarding guarantees of non-
+repetition and, in particular, the creation of the Department of Human Rights in 2009 to
+promote, disseminate, protect and ensure respect for human rights, and train police
+personnel in this area. However, the Court finds that the State has not shown that it
+currently has a specific, regular, permanent training program on the prohibition of acts
+of torture and cruel, inhuman or degrading treatment. Therefore, the Court deems it
+necessary to order the State to design and implement a training program for security
+forces, judges and prosecutors on inter-American standards governing the prohibition,
+prevention and investigation of acts of torture and cruel, inhuman or degrading
+treatment, also taking into account the standards developed by the Manual on the
+Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or
+Degrading Treatment or Punishment (Istanbul Protocol). The program shall be integrated
+into the training curriculum or study plans of the officials concerned. For five consecutive
+years from the implementation of the training plan, the State shall also submit to the
+Court an annual report detailing the actions that have been carried out.
+
+E. Other measures requested: measure of rehabilitation
+
+141. The Commission asked the Court to order the State to provide the necessary
+physical and mental health care measures for Mr. López’s rehabilitation, “if he so wishes
+and in a concerted manner.”
+
+142. The representative did not present specific arguments in this regard.
+
+143. The State argued that, as a member of the National Police, Mr. López receives free
+psychological care, which is available at all times. It pointed out that that the “Rigoberto
+Caballero” Police Hospital has a mental health service that assists active and retired
+police personnel and their families. It also contended that the statements made
+regarding Mr. López’s emotional stability were “very striking,” since police personnel are
+constantly monitored by their senior officers who, on the recommendation of mental
+health professionals, may arrange for staff to receive treatment with or without prejudice
+to their duties, temporarily relieve them of their duties, re-assign them to administrative
+rather than operational duties, or prohibit them from carrying weapons.
+
+144. The Court notes that the Commission requested this measure of reparation if Mr.
+López “so wished.” Since neither the representative nor Mr. López himself during the
+public hearing held before this Court requested any type of rehabilitation measure, 216
+the Court does not deem it necessary to order any such measure.
+
+216
+Mr. López stated that he had received psychological treatment from the provincial police and
+psychological evaluations had been carried out at the Police Hospital. When asked by the State, he said that
+“at no time [was he] prevented from […] receiving treatment.” Cf. Mr. López’s testimony at the public hearing
+held during the 155th regular session.
+
+40
+ F. Compensation
+
+145. The Commission requested, in general terms, comprehensive redress for the
+human rights violations declared in the Merits Report. It also argued that the State
+should adopt the appropriate pecuniary compensation measures.
+
+146. The representative requested that Mr. López be fully compensated for “both
+material and immaterial damages.” In particular, he asked the Court to award a sum of
+USD$ 800,000.00 “for the damage done to [Mr.] Jorge Luis López’s physical and mental
+health.” Specifically, the representative argued that Mr. López suffered physical and
+psychological attacks that caused him serious moral damage. He pointed out that his
+client’s marriage disintegrated following the acts of torture, leading to the “destruction
+of his family relationships.” Finally, he said that Mr. López had lost his job and rank as a
+result of the proceedings brought against him.
+
+147. The State argued that the amount claimed was not justified “and much less
+proven.” In relation to the alleged physical damages, it maintained that there was no
+evidence in the case file to support the claim. Regarding psychological damage, it pointed
+out that Mr. López had made use of the Police Hospital’s services, but decided to stop
+receiving treatment because “he felt better.” It also suggested that Mr. López’s divorce
+had no causal link with the instant case. Finally, with regard to Mr. López’s loss of
+employment, the State pointed out that the alleged victim was relieved of his duties on
+June 20, 2000, but reinstated on the same terms and conditions on December 12, 2003.
+It also noted that Mr. López was promoted to deputy inspector (subcomisario) by
+Presidential Decree 1,430/2008 and then, by Decree 2689/2013, to inspector
+(comisario). Finally, it pointed out that since 2017 Mr. López had served as chief
+inspector (comisario principal).
+
+148. In its case law, the Court has developed the concept of pecuniary damage and the
+situations in which it must be compensated. The Court has established that pecuniary
+damage involves loss of or detriment to the income of the victims, the expenses incurred
+as a result of the facts, and the pecuniary consequences that have a causal nexus with
+the facts of the case. 217
+
+149. Likewise, the Court has established in its case law that non-pecuniary damage
+“may include both the suffering and distress caused to the direct victims and their next
+of kin, the impairment of values that are very significant to them, as well as changes of
+a non-pecuniary nature in the living conditions of the victim or his family.” However,
+since it is not possible to assign a precise monetary value to non-pecuniary damage, this
+can only be compensated, for the purposes of comprehensive reparation to victims,
+through the payment of a sum of money or the delivery of goods or services that can be
+estimated in monetary terms, as prudently determined by the Court, in application of
+judicial discretion and the principle of equity. 218
+
+150. The Court notes that, although Mr. López did not work for the National Police for
+more than three years, the representative did not provide proof of any kind of the
+material damage the victim actually suffered. Nonetheless, the Court considers that the
+violations proven in this judgment did the victim financial harm. Moreover, the Court
+
+217
+Cf. Case of Bámaca Velásquez v. Guatemala, Reparations and costs. Judgment of February 22, 2002.
+Series C No. 91, para. 43, and Case of Bedoya Lima et al. v. Colombia, supra, para. 201.
+218
+Cf. Case of the “Street Children” (Villagrán-Morales et al.) v. Guatemala. Reparations and costs, supra,
+para. 84, and Case of Olivera Fuentes v. Peru. supra, para. 165.
+
+41
+also recalls that Mr. López was a victim of torture that caused him profound suffering.
+As was stated in the public hearing before this Court, he endured “terrible pain,” as well
+as psychological damage that required medical treatment. 219
+
+151. Therefore, bearing in mind the circumstances of this case, the violations
+committed, the suffering caused and experienced in different degrees and the time that
+has elapsed, the Court deems it appropriate to award the victim, in equity, compensation
+for pecuniary and non-pecuniary damages. Accordingly, the Court orders, in equity, the
+payment of the sum of USD$50,000.00 (fifty thousand United States dollars) to Mr.
+López for pecuniary and non-pecuniary damages.
+
+G. Costs and expenses
+
+152. In his final written arguments, the representative requested the payment of
+“trial costs and expenses,” without specifying a figure.
+
+153. The Court reiterates that in accordance with its case law, costs and expenses form
+part of the concept of reparation, because the efforts made by the victims in order to
+obtain justice, both at the national and the international level, imply expenditures that
+must be compensated when the international responsibility of the State is declared in a
+judgment. Regarding the reimbursement of costs and expenses, it is for the Court to
+prudently assess their scope, including the expenses incurred before the authorities of
+the domestic jurisdiction, as well as those generated during the proceedings before the
+inter-American system, taking into account the circumstances of the specific case and
+the nature of the international jurisdiction for the protection of human rights. This
+assessment may be made based on the principle of equity and taking into account the
+expenses indicated by the parties, provided that their quantum is reasonable. 220
+
+154. This Court has indicated that the claims of victims or their representatives with
+regard to costs and expenses, and the supporting evidence, must be presented to the
+Court at the first procedural opportunity granted to them, that is, in the pleadings and
+motions brief, without prejudice to such claims being subsequently updated, in
+accordance with the new costs and expenses incurred in the proceeding before this
+Court. The Court also reiterates that it is not sufficient merely to forward probative
+documents; rather, the parties are required to include arguments that relate the
+evidence to the facts that they represent and, in the case of alleged financial
+disbursements, clearly specify the items and their justification. 221
+
+155. There is no documentation in the case file substantiating the costs and expenses
+incurred by the victim or his representative. In the absence of proof of these expenses,
+the Court decides to order, in equity, the payment of USD $10,000.00 (ten thousand
+United States dollars) for costs and expenses. This amount shall be delivered directly to
+the representative. During the stage of monitoring compliance with this judgment, the
+
+219
+In the hearing, Mr. López, referring to the consequences of the torture he suffered, said “[t]he damage
+is always there on the psychological side, I was also receiving psychological treatment in order to stabilize
+myself a little, because being tortured by your fellow officers affects your attitude." Cf. Mr. López’s testimony
+in the public hearing held during the 155th regular session.
+220
+Cf. Case of Velásquez Rodríguez v. Honduras. Reparations and costs, supra, paras. 42, 46 and 47,
+and Case of Olivera Fuentes v. Peru, supra, para. 172.
+221
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations
+and costs. Judgment of November 21, 2007. Series C No. 170, para. 277, and Case of García Rodríguez et al.
+v. Mexico. Preliminary objections, merits, reparations and costs. Judgment of January 25, 2023. Series C No.
+482, para. 330.
+
+42
+Court may order the State to reimburse the victims or their representatives for
+reasonable expenses incurred in that procedural stage. 222
+
+H. Method of compliance with the payments ordered
+
+156. The State shall make the payments of the compensation ordered in this judgment
+for pecuniary and non-pecuniary damages, and reimbursement of costs and expenses,
+directly to the persons indicated therein, within a period of one year from the date of
+notification of this judgment, without prejudice to the possibility of advancing full
+payment within a shorter period, in the terms of the following paragraphs.
+
+157. In the event the beneficiary has died or dies before the amount is paid, it shall be
+be paid directly to his heirs, in accordance with the applicable domestic law.
+
+158. The State shall comply with its monetary obligations by making payment in United
+States dollars or their equivalent in national currency, using for the calculation the
+market exchange rate published or calculated by a relevant banking or financial authority
+on the date closest to the day of payment.
+
+159. If, for reasons attributable to the beneficiaries of the compensation or their heirs,
+it is not possible to pay the amounts established within the period specified, the State
+shall deposit the monies in their favor in an account or certificate of deposit in a reliable
+Paraguayan financial institution, in United States dollars, and under the most favorable
+financial conditions permitted by law and banking practice. If the compensation is not
+claimed after ten years have elapsed, the monies shall be returned to the State with the
+accrued interest.
+
+160. The amounts awarded in this judgment as compensation for pecuniary and non-
+pecuniary damages, and the reimbursement of costs and expenses, shall be paid in full
+directly to the persons specified, in accordance with the provisions of this judgment and
+free of any tax deductions.
+
+161. If the State falls into arrears with its payments, it shall pay interest on the amount
+owed at the rate of interest charged on arrears by banks in Paraguay.
+
+VIII
+OPERATIVE PARAGRAPHS
+
+162. Therefore,
+
+THE COURT
+
+DECIDES,
+
+unanimously, that:
+
+1. The State is responsible for violating Articles 7(1), 7(2), 7(4) and 7(5) of the
+American Convention on Human Rights, read in conjunction with Article 1(1) thereof, to
+the detriment of Mr. López Sosa, pursuant to paragraphs 72 to 86 of this judgment.
+
+222
+Cf. Case of Ibsen Cárdenas and Ibsen Peña v. Bolivia. Merits, reparations and costs. Judgment of
+September 1, 2010. Series C No. 217, para. 29, and Case of Olivera Fuentes v. Peru, supra, para. 173.
+
+43
+2. The State is responsible for violating Articles 5(1) and 5(2) of the American
+Convention on Human Rights, read in conjunction with Article 1(1) thereof, as well as
+Articles 1 and 6 of the Inter-American Convention to Prevent and Punish Torture, to the
+detriment of Mr. López Sosa, pursuant to paragraphs 91 to 100 of this judgment.
+
+3. The State is responsible for violating Articles 8(1) and 25(1) of the American
+Convention on Human Rights, read in conjunction with Article 1(1) thereof, as well as
+Articles 1, 6 and 8 of the Inter-American Convention to Prevent and Punish Crime.
+Torture, to the detriment of Mr. López Sosa, pursuant to paragraphs 109 to 122 of this
+judgment.
+
+AND ESTABLISHES:
+
+unanimously, that:
+
+4. This judgment constitutes per se a form of reparation.
+
+5. The State shall promote and continue, within a reasonable period of time, the
+investigations necessary to determine, try and, where appropriate, punish those
+responsible for the acts of torture suffered by Mr. Jorge Luis López Sosa, pursuant to
+paragraph 131 of this judgment.
+
+6. The State shall make the publications specified in paragraphs 135 and 136 of this
+judgment.
+
+7. The State shall design and implement training programs for security forces, judges
+and prosecutors on inter-American standards regarding the prohibition, prevention and
+investigation of acts of torture and cruel, inhuman or degrading treatment, which shall
+be integrated into the training curriculum or study plans of such officials, pursuant to
+paragraph 140 of this judgment.
+
+8. The State shall pay the amounts set forth in paragraphs 151 and 155 of this
+judgment as compensation for pecuniary and non-pecuniary damages and
+reimbursement of costs and expenses, pursuant to paragraphs 156 to 161 of this
+judgment.
+
+9. The State, within one year of the date of notification of this judgment, shall submit
+to the Court a report on the measures adopted to comply therewith, without prejudice to
+the provisions of paragraph 136.
+
+10. The Court will monitor full compliance with this judgment, in exercise of the
+authority conferred upon it by the American Convention on Human Rights, and will declare
+this case closed once the State has complied fully with all its provisions.
+
+DONE, in San Jose, Costa Rica, on May 17, 2023, in the Spanish language.
+
+44
+I/A Court HR. Case of López Sosa v. Paraguay. Merits, Reparations and Costs.
+Judgment of May 17, 2023.
+
+Ricardo C. Pérez Manrique
+President
+
+Eduardo Ferrer Mac-Gregor Poisot Humberto Antonio Sierra Porto
+
+Nancy Hernández López Verónica Gómez
+
+Patricia Pérez Goldberg Rodrigo Mudrovitsch
+
+Pablo Saavedra Alessandri
+Registrar
+
+So ordered,
+
+Ricardo C. Pérez Manrique
+President
+
+Pablo Saavedra Alessandri
+Registrar
+
+45

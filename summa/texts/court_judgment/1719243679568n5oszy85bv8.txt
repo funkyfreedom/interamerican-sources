@@ -1,0 +1,993 @@
+source: https://summa.cejil.org/api/files/1719243679568n5oszy85bv8.pdf
+record: https://summa.cejil.org/en/entity/iax2y0eiu0o
+original_name: Huacon Baidal y otros. Judgment. October 4, 2022.pdf
+language: eng
+pages: 19
+---
+INTER-AMERICAN COURT OF HUMAN RIGHTS
+CASE OF HUACÓN BAIDAL ET AL. V. ECUADOR
+JUDGMENT OF OCTOBER 4, 2022
+(Approval of friendly settlement agreement)
+
+In the Case of Huacón Baidal et al. v. Ecuador,
+
+the Inter-American Court of Human Rights (hereinafter “the Inter-American Court” or “the
+Court”), composed of the following judges:
+
+Ricardo C. Pérez Manrique, President;
+Humberto Antonio Sierra Porto, Vice President
+Eduardo Ferrer Mac-Gregor Poisot, Judge;
+Nancy Hernández López, Judge;
+Verónica Gómez, Judge;
+Patricia Pérez Goldberg, Judge, and
+Rodrigo Mudrovitsch, Judge;
+
+also present,
+
+Pablo Saavedra Alessandri, Registrar, and
+Romina I. Sijniensky, Deputy Registrar,
+
+pursuant to articles 62(3) and 63(1) of the American Convention on Human Rights (hereinafter
+also “the American Convention” or “the Convention”) and articles 31, 32, 62, 63, 65, and 67 of
+the Rules of Procedure of the Inter-American Court of Human Rights (hereinafter “the Rules of
+Procedure” or “the Court’s Rules of Procedure”), delivers this judgment, which is structured as
+follows:
+
+1
+ TABLE OF CONTENTS
+I 3
+INTRODUCTION OF THE CASE AND CAUSE OF ACTION 3
+II 4
+PROCEEDINGS BEFORE THE COURT 4
+III 5
+FRIENDLY SETTLEMENT AGREEMENT 5
+A) Friendly settlement agreement 5
+B) Commission’s comments 6
+C) Considerations of the Court 6
+C.1 General considerations on the friendly settlement agreement 7
+C.2 Considerations on William Huacón 8
+IV 9
+JURISDICTION 9
+V 10
+SUMMARY OF THE FACTS OF THE CASE AND HUMAN RIGHTS
+VIOLATIONS 10
+A) Introduction 10
+B) Facts 10
+B.1) The extrajudicial executions of Walter Huacón Baidal and Mercedes Salazar Cueva 10
+B.2) Administrative and judicial proceedings 11
+C) Human rights violations 11
+VI 12
+REPARATIONS 12
+A) Injured party and other beneficiaries of the friendly settlement
+agreement 12
+B) Obligation to report on the progress of investigations 13
+C. Measures of satisfaction 14
+C.1 Actions for access to education 14
+C.2 Publication of the friendly settlement agreement and of this judgment 14
+C.3 Transfer of remains 15
+C.4 Public act of acknowledgment of responsibility 15
+D) Compensation for pecuniary and non-pecuniary damage 16
+E) Method of compliance with the payment ordered 17
+VII 17
+OPERATIVE PARAGRAPHS 17
+
+2
+ I
+INTRODUCTION OF THE CASE AND CAUSE OF ACTION
+
+1. The case submitted to the Court. – On June 2, 2021, the Inter-American
+Commission on Human Rights (hereinafter “the Inter-American Commission” or “the
+Commission”) submitted to the jurisdiction of the Court the case of Walter Gonzalo
+Huacón Baidal, Mercedes Eugenia Salazar Cuevas [sic] and family” versus the Republic
+of Ecuador (hereinafter "the Ecuadorian State," "the State," or "Ecuador"). According to
+the Commission, the case involves the alleged extrajudicial executions of Walter Gonzalo
+Huacón Baidal and Mercedes Eugenia Salazar Cueva by State agents in March 1997, as
+well as the situation of impunity surrounding the facts. In its Report on the Merits, the
+Commission determined that the State of Ecuador was responsible for the violation of
+the rights established in articles 4(1) (right to life); 5(1) (right to personal integrity);
+8(1) (judicial guarantees); and 25(1) (judicial protection) of the American Convention
+on Human Rights, read in conjunction with articles 1(1) and 2 of the Convention, to the
+detriment of Walter Gonzalo Huacón Baidal and Mercedes Eugenia Salazar Cueva, as
+well as their relatives, Mary del Pilar Chancay Quimis, Wilson Eduardo Huacón Baidal,
+Karent Lisset Huacón Chancay, Walther Bryan Huacón Chancay, Wilson Fabián Huacón
+Salazar, Karla Fernanda Huacón Salazar, Kerlly Mercedes Huacón Salazar and William
+Huacón. The Commission stated that it was submitting the case to the Court "taking into
+account the need for justice and reparations for the victims" 1.
+
+2. Proceedings before the Commission. The proceedings before the Commission
+were as follows:
+a) Petition. The initial petition was filed with the Commission on October 28, 2002,
+by José Ricardo Villagrán.
+b) Admissibility and Merits Reports. The Commission approved admissibility report
+9/04 on February 26, 2004, and on September 28, 2019, in accordance with
+Article 50 of the Convention, issued Merits Report 149/19 (hereinafter also "the
+Merits Report" or "Report 149/19”), in which it reached a series of conclusions
+and made several recommendations to Ecuador.
+c) Notification to the State. The Commission notified the State of Report 149/19 in
+communication dated December 2, 2019, granting it a period of two months to
+report on compliance with the recommendations.
+
+3. Submission to the Court. In submitting the case to the Court on June 2, 2021,
+the Commission explained that "[f]ollowing the granting by the C[ommission] of five
+extensions for the State to comply with these recommendations, on May 20, 2021, the
+State requested a sixth extension." It continued that, “[u]pon comprehensively
+evaluating compliance with the recommendations, the Commission concluded that a year
+and a half since the notification of the Merits Report, [there had been] no substantive
+progress toward compliance with the recommendations."
+
+4. Requests of the Commission. The Commission asked this Court to find and
+declare the State internationally responsible for the violations set forth in the Report on
+the Merits (supra para. 1) and to order the State to carry out the measures of reparation
+
+1
+The Inter-American Commission appointed Commissioner Antonia Urrejola Noguera as delegate. It
+also appointed Marisol Blanchard Vera, then Deputy Executive Secretary, Jorge Humberto Meza Flores, then
+specialist of the Executive Secretariat, and Erick Acuña Pereda, specialist of the Executive Secretariat, as legal
+advisors.
+
+3
+included in that report. 2 This Court notes with concern that more than 18 years elapsed
+between the presentation of the initial petition before the Commission and the
+submission of this case to the Court.
+
+II
+PROCEEDINGS BEFORE THE COURT
+
+5. Notification to the State and to the representative of the alleged victims. The
+State and the representatives were notified of the submission of the case on July 19,
+2021. 3
+
+6. Brief with pleadings, motions and evidence. On September 19, 2021, the
+representatives filed their brief of pleadings, motions and evidence. The representatives
+were in substantial agreement with the Commission.
+
+7. Suspension of procedural deadlines. On November 19, 2021 the State reported
+an "agreement between the parties to launch a dialogue process" toward reaching a
+friendly settlement agreement based on which both parties requested "to suspend the
+litigation deadline." This request was granted on the same day. Subsequently, the State
+submitted similar information and requests on January 11 and February 11, 2022. 4 On
+the latter date, the representatives communicated that they were joining the State's
+request. Each of the these requests was granted. The procedural deadlines remained
+suspended between November 19, 2021, and April 11, 2022.
+
+8. Friendly settlement agreement. On April 11, 2022, the State communicated that
+the parties had reached a friendly settlement agreement (hereinafter also "the
+agreement"), to be signed formally at a later date. 5 On July 13, 2022, the State reported
+that the friendly settlement agreement had been signed on June 14, 2022, and
+forwarded the text of the agreement. 6 On September 22, 2022 (infra para. 10) the
+
+2
+In the Report on the Merits, the Commission issued the following recommendations: (1) make full
+reparation for the human rights violations declared in this report, including fair compensation for pecuniary
+and non-pecuniary damage; (2) provide physical and mental health care for the families of the victims who
+were extrajudicially executed; (3) carry out a full and effective investigation of the human rights violations
+declared; and (4) order a number of mechanisms to avoid repetition of the violations.
+3
+The State appointed attorney María Fernanda Álvarez as principal agent, and attorney Alonso Fonseca
+and attorney María Fernanda Narváez as alternates. The victims are represented by the following "legal
+professionals “: Héctor Bolívar Villagrán Lara, Héctor Enrique Villagrán Cepeda and Leonidas Humberto
+Villagrán Cepeda.
+4
+In filings on November 19, 2021, and January 11, 2022, the State submitted documentation signed
+by representatives of both parties requesting or consenting to suspension of the deadlines.
+5
+On April 18, 2022 the Office of the Registrar instructed the State that, should the agreement be
+signed, a copy of the duly signed agreement should be sent to the Court. On May 12, 2022 the Office of the
+Registrar asked the State to forward a duly-signed copy of the friendly settlement agreement to the Court by
+May 23, 2022, or, failing that, the pertinent explanations. On May 20, 2022 the State reported that
+because of a change in government, the agreement had yet to be signed, but that the corresponding
+procedures would be undertaken as soon as possible. On June 29, 2022, the Office of the Registrar asked that
+should the friendly settlement agreement be signed, it be submitted to the Court no later than July 14, 2022.
+6
+The record shows that the agreement, signed by both parties, was submitted to the Court by the
+State on July 13, 2022. A communication from the Office of the Registrar of the Court dated July 14, 2022,
+gave the representatives until July 28, 2022, to submit any comments they deemed pertinent. On August 3,
+2022, the representatives were informed that the deadline for submitting their comments had been extended
+until August 11, 2022. In a communication from the Office of the Registrar dated August 16, 2022, the
+representatives were informed that they had been granted a “final” deadline of August 29, 2022, to offer any
+comments they might deem appropriate. The communication indicated that, “[i]n the absence of any
+
+4
+representatives “ratif[ied] the agreement signed with the Ecuadorian State" and reported
+that “the pecuniary compensation part of the agreement has met with compliance.”
+
+9. Observations of the Inter-American Commission. On July 27, 2022 the Inter-
+American Commission submitted its observations on the friendly settlement agreement,
+indicating its positive assessment of it.
+
+10. Additional request for clarification. On September 1, 2022, the representatives
+and the State were informed that the Report on the Merits named William Huacón as a
+victim, as a relative of Walter Gonzalo Huacón Baidal. However, William Huacón is not
+mentioned as a victim or beneficiary of reparation measures in the friendly settlement
+agreement signed on June 14, 2022, so the parties were asked to provide any relevant
+comments or clarifications on this by September 9, 2022. On September 9, 2022, the
+State, "by mutual agreement" with the representatives, asked for a deadline extension
+to respond, a request that was granted on September 12, 2022. On September 22, 2022,
+the representatives reported that the victims who signed the agreement, along with they
+themselves in their capacity as representatives, 7 “believ[ed] that the only persons who
+should be considered victims are the direct relatives of the mortal victims," and they
+therefore "did not include" William Huacón as a victim.
+
+11. Deliberation of the case. The Court deliberated on this judgment, virtually, on
+October 4, 2022.
+
+III
+FRIENDLY SETTLEMENT AGREEMENT
+
+A) Friendly settlement agreement
+
+12. On June 14, 2022, in the city of Guayaquil, attorney Paola Flores Jaramillo,
+representative of the Secretariat for Human Rights, together with Mary del Pilar Chancay
+Quimis, Wilson Fabián Huacón Salazar, Karent Lisset Huacón Chancay, Karla Fernanda
+Huacón Salazar, Walther Bryan Huacón Chancay and Kerlly Mercedes Huacón Salazar,
+victims in the instant case, signed the friendly settlement agreement. 8 The parties
+submitted the agreement to the Court and asked it to issue a judgment approving it and
+ordering supervision of compliance with it.
+
+comments from the representatives, the Court would move in a timely fashion to rule as appropriate.” The
+Office of the Registrar of the Court did not receive any comments from the representatives. This
+notwithstanding, on September 22, 2022 (infra para. 10), the representatives ratified the agreement signed
+with the State. Additionally, in communications dated September 19 and 22, 2022, respectively, the State and
+the representatives stated—as they had previously—that Wilson Huacón Baidal, the victim in the case, is
+deceased.
+7
+It should be noted that on July 14, 2021, in a communication prior to the notification of the case
+(supra para. 5 ), sent in response to an inquiry from the Office of the Registrar of the Court, the representatives
+expressly indicated that they were representing Mr. William Huacón. Additionally, it is noted for the record
+that following the request of the Office of the Registrar of the Court on September 1, 2022, the State, did not
+submit any comments with respect to William Huacón.
+8
+The friendly settlement agreement is attached to this judgment. However, in view of the agreement
+between the parties to keep the information on the indemnities confidential (infra para. 64), and since part of
+the text of the agreement will be published by the State (infra paras. 54 and 55), the text will not be made
+public by the Court. Additionally, this Court notes that in the Merits Report, several of the victims’ names do
+not match with how they were written in the agreement. For the purposes of this judgment, the names will be
+spelled as they are in the agreement.
+
+5
+13. In the agreement, the parties committed to inform the Court of its contents, and
+"the beneficiaries" stated that they were desisting from pursuing the case further before
+the Court. Both parties said they were asking the Court to approve the agreement and
+to “follow up on compliance with it, within the framework of its authority to supervise
+judgments" and to “close the file as corresponds" when the agreement has reached “full
+compliance.” They freely and voluntarily expressed their agreement and satisfaction with
+the terms of the clauses of the agreement, expressly stating that they thereby bring to
+a close any dispute in which they may attempt, in the present or in the future, to hold
+the Ecuadorian State responsible for the facts of this case.
+
+14. In subparagraph 4(3)(2) of the agreement, entitled "Acceptance of international
+responsibility by the Ecuadorian State," the latter acknowledged its international
+responsibility in the instant case with respect to the facts and their legal consequences,
+as follows:
+
+[T]he Ecuadorian State acknowledges its international responsibility for violating the
+rights to life, personal integrity, judicial guarantees and judicial protection set forth in
+articles 4(1), 5(1), 8(1) and 25 of the American Convention, read in conjunction with
+articles 1(1) and 2 of the aforementioned body of law, pursuant to the terms of the
+[...] Report [on the Merits].
+
+15. In the document, the parties also agreed that Ecuador must comply with a series
+of measures to provide reparations for the human rights violations perpetrated to the
+detriment of Walter Gonzalo Huacón Baidal, Mercedes Eugenia Salazar Cueva and their
+families. Likewise, they agreed upon the “deadline" and "form of payment" for these
+measures of reparation. The agreement identifies the beneficiaries.
+
+16. In addition to the foregoing, the agreement provides a summary of the facts
+indicated by the Commission in the Merits Report; an account of the process before the
+inter-American human rights system; a contextualization and description of the dialogue
+process between the Ecuadorian State and the victims; and a description of the legal
+grounds for the friendly settlement, based on the provisions of the inter-American corpus
+iuris, the Constitution of the Republic of Ecuador, and the relevant provisions of domestic
+law.
+
+B) Commission’s comments
+
+17. In its comments (supra para. 9), the Commission “welcome[d] the fact that the
+parties have reached a friendly settlement agreement" and noted "that the measures of
+reparation agreed to by the parties incorporate the different components of
+comprehensive reparation.” It “therefore expressed [its] satisfaction with the agreement
+signed by the parties."
+
+C) Considerations of the Court
+
+18. Pursuant to Article 63 of the Rules of Procedure of the Court, 9 the Court must
+determine the admissibility and juridical effects of the friendly settlement agreement
+
+9
+Article 63, headed “Friendly settlement,” reads as follows: “When the Commission; the victims or
+alleged victims, or their representatives; the respondent State; or, if applicable, the petitioning State in a case
+before the Court inform it of the existence of a friendly settlement, compromise, or any other occurrence likely
+
+6
+reached by the parties and of the acknowledgment of international responsibility made
+by the State therein.
+
+19. The agreement includes as victims all the persons indicated as such in the Merits
+Report(supra para. 1), except for one: William Huacón (supra para. 10). The Court
+therefore deems it necessary to first conduct a general review of the agreement, and
+second, without prejudice to this review, also conduct a specific evaluation with respect
+to William Huacón. Therefore, this Court will hereinafter issue: (a) general
+considerations on the agreement reached and (b) considerations on William Huacón.
+
+C.1 General considerations on the friendly settlement agreement
+
+20. The Court has found that the agreement provides a solution to the dispute in this
+case with respect to the facts, the human rights violations, the victims, and the
+determination of measures of reparation and the persons benefiting from them. It also
+includes an acknowledgment of the State's international responsibility with respect to all
+the facts and human rights violations identified by the Inter-American Commission in
+the Merits Report. It is the Court’s understanding that, due to how the State worded its
+acknowledgment of responsibility for the violations declared by the Inter-American
+Commission(supra para. 1), it also includes the legal grounds based on which the
+Commission concluded that the violations occurred.
+
+21. The Court highlights the willingness of the victims, their representatives, and the
+State to reach a settlement to the dispute in this case. It also highlights the procedural
+moment at which they did so. This case differs from others in that the talks between the
+parties that resulted in the friendly settlement agreement and the State’s full
+acknowledgment of international responsibility took place at an early stage of the
+litigation before this Court, before the State’s deadline to submit its answering brief had
+expired. This enables the Court to resolve the dispute more quickly than if the
+international process had been pursued to its conclusion, while at the same time making
+it possible to secure justice and reparations for the victims. Thus, the dispute was settled
+without need for a public hearing; to receive testimony from experts and testimony or
+statements from the victims; and without the final written procedure stage being carried
+out. 10
+
+22. The Court also highlights the importance of the State’s acknowledgment of
+responsibility, since it recognized all the facts presented by the Commission in its Merits
+Report, as well as the legal claims contained therein with respect to the violations of the
+victims' human rights. This Court finds that the State’s acknowledgment of responsibility
+makes a positive contribution to this process and the effectiveness of the principles that
+inspire the American Convention. 11
+
+23. In view of the foregoing, in accordance with the terms of the agreement signed
+by the parties and the wording of the acknowledgment of international responsibility in
+
+to lead to a settlement of the dispute, the Court shall rule upon its admissibility and juridical effects at the
+appropriate procedural time.”
+10
+Cf. In the same sense, Case of García Cruz and Sánchez Silvestre v. Mexico. Merits, Reparations, and
+Costs. Judgment of November 26, 2013. Series C No. 273, para. 19, and Case of the Miskito Divers (Lemoth
+Morris et al.) v. Honduras. Judgment of August 31, 2021. Series C No. 432, para. 23.
+11
+Cf. Case of the Caracazo v. Venezuela. Merits. Judgment of November 11, 1999. Series C No. 58,
+para. 43 and Case of Deras Garcia et al. v. Honduras. Merits, Reparations, and Costs. Judgment of August 25,
+2022. Series C No. 462, para. 26.
+
+7
+the case, the Court finds that the dispute over the facts and the pleadings with respect
+to the violations of the following rights contained in the American Convention has been
+resolved: rights to life (Article 4(1)), personal integrity (Article 5(1)), judicial guarantees
+(Article 8(1)), and judicial protection (Article 25), all of the above read in conjunction
+with the general duty to respect rights (Article 1(1)) and to adopt domestic legal effects
+(Article 2), to the detriment of Walter Gonzalo Huacón Baidal, Mercedes Eugenia Salazar
+Cueva, Mary del Pilar Chancay Quimis (widow of Walter Gonzalo Huacón Baidal), Wilson
+Eduardo Huacón Baidal (partner of Ms. Mercedes Eugenia Salazar Cueva at the time of
+the facts), Karent Lisset Huacón Chancay (daughter of Walter Gonzalo Huacón Baidal),
+Walther Bryan Huacón Chancay (son of Walter Gonzalo Huacón Baidal), Wilson Fabián
+Huacón Salazar (son of Mercedes Eugenia Salazar Cueva), Karla Fernanda Huacón
+Salazar (daughter of Mercedes Eugenia Salazar Cueva), and Kerlly Mercedes Huacón
+Salazar (daughter of Mercedes Eugenia Salazar Cueva).
+
+24. The Court also welcomes the parties’ willingness and efforts to reach a friendly
+settlement agreement, which also reflect Ecuador's willingness to make full reparations
+for the harm caused to the victims by the violations in this case and to prevent it from
+being repeated. The Court also notes that when parties reach agreements, it contributes
+to the aims of the inter-American human rights protection system, specifically the aim
+of finding fair solutions to a case’s specific problems. 12 This also makes it possible to
+provide comprehensive reparations for the violations that harmed the victims more
+quickly than if the litigation before this Court had been allowed to fully run its course.
+As on other occasions, 13 in order to contribute to fulfilling this purpose, the Court issues
+this judgment in the shortest time possible.
+
+25. Based on the foregoing, the Court finds, as on prior occasions, 14 that the friendly
+settlement agreement and the acknowledgment of responsibility have full legal effects
+in this case.
+
+26. Regarding the measures of reparation described in the agreement reached by the
+State and the victims and their representatives, the Court approves them pursuant to
+the terms of this judgment (infra Chapter VI), as they contribute to the aim and purpose
+of the American Convention. The Court will analyze the measures in order to determine
+their scope and forms of execution.
+
+C.2 Considerations on William Huacón
+
+27. According to the Report on the Merits, William Huacón is the cousin of Walter
+Gonzalo Huacón Baidal and one of the persons identified by the Commission as a victim
+in the case. 15 At the time, the representatives (supra footnote 7) explicitly indicated that
+they were representing William Huacón. The friendly settlement agreement did not
+
+12
+Cf. Case of Pacheco Teruel et al v. Honduras. Merits, Reparations, and Costs. Judgment of April 27,
+2012. Series C No. 241, para. 19; and Case of the Miskito Divers (Lemoth Morris et al.) v. Honduras, supra,
+para. 19.
+13
+Case of García Cruz and Sánchez Silvestre v. United Mexican States, supra, para. 22; and Case of the
+Miskito Divers (Lemoth Morris et al.) v. Honduras, supra, para. 23.
+14
+Cf. Case of Acevedo Jaramillo et al. v. Peru. Preliminary Objections, Merits, Reparations, and Costs.
+Judgment dated February 7, 2006. Series C No. 144, paras. 176 to 180; Case of Torres Millacura et al. v.
+Argentina. Merits, Reparations, and Costs. Judgment of August 26, 2011. Series C No. 229, para. 37; Case of
+Pacheco Teruel et al. v. Honduras, supra, para. 19, Case of García Cruz and Sánchez Silvestre v. United
+Mexican States, supra, para. 23.
+15
+As shown in paragraphs 9, 77, 82, and 83 of the Merits Report.
+
+8
+include William Huacón as a victim or beneficiary of reparation measures. The
+representatives reported in this regard that they “believ[ed] that the only persons who
+should be considered victims are the direct relatives of the mortal victims” (supra para.
+10).
+
+28. First, the Court deems it necessary to highlight the importance of the parties and
+their representatives acting in good faith within the framework of the international
+process. It is not consistent with this for those representing victims or alleged victims in
+a process to claim to act in defense of their rights and interests and then, when actually
+exercising that representation, fail to do so, as happened in this case.
+
+29. Second, this Court recalls that, within the framework of its competence and
+functions as a human rights court, it is incumbent upon it to evaluate the admissibility
+and legal effects of the friendly settlement agreement reached by the parties. 16 In that
+sense, this Court has found as follows:
+
+[I]n exercise of its authority to ensure the international judicial protection of human rights, a matter
+of international public order that transcends the will of the parties, it is incumbent upon the Court to
+ensure that acts of acknowledgment of responsibility and possible agreements between the parties are
+admissible for the purposes of the inter-American system. This task is not limited to merely verifying,
+recording or taking note of the acknowledgment made by the State, or to confirming the formal
+conditions of such acts; rather, the Court must examine them in keeping with the nature and
+seriousness of the alleged violations, the requirements and interests of justice, the particular
+circumstances of the specific case, and the attitude and position of the parties, so that it can clarify
+the truth about what happened insofar as possible and in the exercise of its competence. 17
+
+30. The foregoing, in turn, must be considered bearing in mind the pro persona
+principle, a hermeneutic criterion that must govern the understanding of human rights
+norms. It arises from Article 29 of the American Convention, which calls for an extensive
+interpretation of rights and a restrictive understanding of their limitations.
+
+31. Therefore, and given that, as indicated (supra para. 14), the terms of the
+agreement include an acknowledgment the State's international responsibility with
+respect to all the facts and human rights violations identified by the Inter-American
+Commission in the Merits Report, William Huacón must be considered a victim and
+beneficiary of the measures of reparation. 18
+
+IV
+JURISDICTION
+
+32. The Inter-American Court has jurisdiction to hear this case pursuant to Article
+62(3) of the American Convention, given that Ecuador has been a State party to this
+instrument since December 28, 1977, and accepted the contentious jurisdiction of the
+Court on July 24, 1984.
+
+16
+Cf. Case of García Cruz and Sánchez Silvestre v. United Mexican States, supra, para. 17; and Case of
+the Miskito Divers (Lemoth Morris et al.) v. Honduras, supra, para. 18.
+17
+Case of García and family members v. Guatemala. Merits, Reparations, and Costs. Judgment of
+November 29, 2012, Series C No. 258, para. 16. See, in the same sense, Case of Kimel v. Argentina. Merits,
+Reparations, and Costs. Judgment of May 2, 2008. Series C No. 177, para. 24; Case of Manuel Cepeda Vargas
+v. Colombia. Preliminary Objections, Merits, Reparations and Costs. Judgment dated May 26, 2010. Series C
+No. 213, para. 17 and, Case of the Massacres of El Mozote and nearby places v. El Salvador. Merits,
+Reparations, and Costs. Judgment of October 25, 2012. Series C No. 252, para. 23.
+18
+It is therefore clarified that, henceforth, when this judgment refers to "family members," this
+includes William Huacón.
+
+9
+ V
+SUMMARY OF THE FACTS OF THE CASE AND HUMAN RIGHTS VIOLATIONS
+
+A) Introduction
+
+33. In view of all the juridical aspects of the friendly settlement agreement and
+Ecuador’s acknowledgment of responsibility therein, as well as the procedural moment
+at which they were raised for review, it is not necessary for this Court to make its own
+determination of facts and legal consequences in this case based on an analysis and
+assessment of the evidence submitted up to this procedural moment. However, in order
+to ensure a better understanding of the State's international responsibility in this case,
+and so this judgment might also constitute a form of reparation for the victims and
+contribute to avoiding repetition of similar violations, the Court deems it necessary to
+summarize the facts of the case and the human rights violations that are covered by the
+State's acknowledgment of responsibility.
+
+B) Facts
+
+34. The State acknowledged its international responsibility with respect to "the
+provisions of the Merits Report," which includes the Commission’s factual
+determinations. Additionally, based on the factual framework established in the Merits
+Report, the agreement clarifies the facts of the case. The Court will now briefly review
+some of the facts, based on the agreement and on the Merits Report.
+
+B.1) The extrajudicial executions of Walter Huacón Baidal and Mercedes Salazar
+Cueva
+
+35. On the afternoon of March 31, 1997, at the home of Walter Gonzalo Huacón Baidal
+and his wife, Mary del Pilar Chancay Quimis, located in the city of Guayaquil, the
+aforementioned persons met with Mercedes Eugenia Salazar Cueva, Wilson Eduardo
+Huacón Baidal, William Huacón and other family members to plan a 15th birthday party.
+At approximately 5:30 p.m., Wilson Huacón went home with his two daughters. His
+partner, Mercedes Salazar, left half an hour later accompanied by Walter Huacón, who
+asked his cousin, William Huacón, to lend him his vehicle, a taxi that was parked outside
+the meeting place.
+
+36. Walter Huacón forgot to take his driver's license and vehicle documents with him.
+Nevertheless, he drove the taxi down Avenida Perimetral for about 200 meters, until,
+when stopped by a patrolman of the Traffic Commission who was requesting documents,
+he realized that he did not have them and turned around to go back to the house, going
+the wrong way.
+
+37. In response to this maneuver, two members of the Traffic Commission proceeded
+to chase him. Four police officers on two motorcycles joined the chase. The police and
+traffic officers began firing shots at the taxi, which hit Mercedes Salazar. Subsequently,
+Walter Huacón arrived at the house yelling at Mary Chancay to pass him the documents.
+As she came out of the house, Mary saw Walter get out of the cab with his hands in the
+air, and police officer J.C.B. shot him in the legs. The same police officer stuck his gun
+through the back window of the taxi and fired two shots aimed at the heart of the body
+of Mercedes Salazar. When Mary Chancay tried to help Walter Huacón, police officer
+J.C.B. pushed her and shot him again, this time under the chin, killing him. Ms. Salazar
+
+10
+also died as a result of the attack. The officers fled the scene and did not report the
+incident to their superiors.
+
+B.2) Administrative and judicial proceedings
+
+38. The Judicial Technical Police conducted an investigation in which they concluded
+that J.C.B. was responsible for the death of Walter Huacón, given that the ballistics test
+indicated that the projectiles found in his body had been fired from this officer's weapon.
+Questions persist as the whether the other officers participated in Ms. Mercedes Salazar’s
+death, as it was reported that they fired shots at the car. However, they did not appear
+to give statements and did not surrendered their weapons for the corresponding ballistic
+tests.
+
+39. In view of the facts, a criminal action was filed before the ordinary justice system,
+which was referred to the police criminal jurisdiction. On March 16, 2000, the Second
+Court of the Fourth District of the National Police issued charges only against J.C.B. for
+the crime of simple homicide, whose case went to plenary. Charges against the other
+agents were provisionally dismissed. Upon appeal, on November 30, 2000, the Second
+District Police Court upheld the decision of the lower courts to dismiss the case with
+respect to the five officers; it did the same on November 9, 2001, regarding the decision
+with respect to J.C.B. He did not to testify during the process, the proceedings were
+suspended, and the crime was declared time-barred under the statute of limitations on
+October 11, 2012.
+
+40. Moreover, in April 2000, the family members filed two civil actions for
+compensation. A court fee equivalent to 1% of the amount of the claim was requested
+in order to continue with the process, which amounted, in each case, to USD 40,000
+(forty thousand United States dollars). As stated in the agreement, “[t]here is no further
+information on these cases."
+
+C) Human rights violations
+
+41. In view of the State's acknowledgment of responsibility in the case and its
+acceptance of the facts of the case, there is no longer any dispute over the human rights
+violations committed. With its approval of the friendly settlement agreement (supra
+paras. 18-26), the Court therefore declares Ecuador responsible for the human rights
+violations summarized below.
+
+42. The State is responsible for the violation of the right to life, recognized in Article
+4(1) of the American Convention on Human Rights, read in conjunction with Article 1(1)
+of the same instrument, as a result of the extrajudicial executions of Walter Huacón and
+Mercedes Salazar carried out by police officers who fired at the aforementioned victims
+in actions that were unjustified, unnecessary, and disproportionate, as well as lacking a
+legitimate aim.
+
+43. The State is responsible for the violation of the right to personal integrity,
+recognized in Article 5(1) of the American Convention, read in conjunction with Article
+1(1) of the same instrument, to the detriment of Walter Huacón and Mercedes Salazar.
+Both were shot at with firearms while pursued by six police officers. Ecuador
+acknowledged that Mr. Huacón was pulled from his vehicle and shot in the right leg by
+a police officer. Mr. Huacón remained alive for a few minutes until he was shot in the
+
+11
+chin. Ms. Salazar was shot several times while in the vehicle. These circumstances
+caused them suffering, in a situation of great anxiety and fear. In addition, the State is
+responsible for the violation of the right to personal integrity to the detriment of the next
+of kin of the persons named in the Merits Report (supra para. *) because they suffered
+harm to their psychological and moral integrity.
+
+44. Additionally, pursuant to its acknowledgment of responsibility, Ecuador is
+responsible for the violation of the rights to judicial guarantees and judicial protection,
+set forth in Articles 8(1) and 25 of the American Convention, read in conjunction with
+articles 1(1) and 2 of the same instrument, to the detriment of the aforementioned
+relatives of Mr. Huacón and Ms. Salazar, as a result of:
+i. The lack of sufficient guarantees of independence and impartiality on the part
+of the police criminal judges, due to the “functional and administrative
+dependence of the police justice system on the Executive and the impossibility
+of requesting a judicial review in the ordinary jurisdiction”; the “manner in
+which [the police criminal judges] were appointed”; the “lack of sufficient
+guarantees of stability in their position”; and the “active service status of the
+majority of those intervening.”
+ii. The violation of the right to a competent authority, since the investigation
+should have been conducted in the ordinary jurisdiction, and not in the police
+criminal jurisdiction, as was done in the instant case, given that “since human
+rights violations were involved (specifically, violations of the right to life and
+personal integrity), there is no way the facts may be construed as offenses
+committed during the course of duties.”
+iii. The violation of due diligence and reasonable period of time, given the
+irregularities related to the police officers’ failure to hand over their weapons
+for ballistics reports; the failure to conduct a forensic examination of Mr.
+Huacón's car; and the fact that the investigation of officer J.C.B. remained
+open for more than 22 years after the facts took place.
+iv. The situation of impunity surrounding the facts of the case, and that the State
+“has failed to comply with its duty to conduct an adequate investigation with
+a view to identifying and, where applicable, punishing the persons responsible
+for the extrajudicial executions of Walter Gonzalo Huacón Baidal and
+Mercedes Eugenia Salazar Cueva.”
+
+VI
+REPARATIONS 19
+
+45. In view of the friendly settlement agreement reached by the parties to provide
+reparations to the victims in the instant case, which has been approved by this Court
+(supra paras. 25 and 26), and taking into account the significance and extent of the
+violations recognized by the State, the Court will now set forth the measures agreed
+upon and, where necessary, establish their scope and forms of execution, as well as
+details on supervising compliance with them. Moreover, as determined above (supra
+para. 31), this Court will establish reparations to the benefit of William Huacón.
+
+A) Injured party and other beneficiaries of the friendly settlement
+agreement
+
+19
+Application of Article 63(1) of the American Convention in the context of approval of the friendly
+settlement agreement.
+
+12
+46. The Court considers Walter Gonzalo Huacón Baidal, Mercedes Eugenia Salazar
+Cueva, Mary del Pilar Chancay Quimis, Wilson Eduardo Huacón Baidal, Karent Lisset
+Huacón Chancay, Walther Bryan Huacón Chancay, Wilson Fabián Huacón Salazar, Karla
+Fernanda Huacón Salazar, Kerlly Mercedes Huacón Salazar and William Huacón as the
+"injured party," as they are the persons declared victims in this judgment, based on the
+agreement reached by the parties and Ecuador's acknowledgment of responsibility(supra
+paras. 18 to 26, 31 and 41 to 44). Therefore, the aforementioned persons will be
+considered beneficiaries of the reparations ordered by the Court. Notwithstanding the
+foregoing, it is noted for the record that the parties reported that Wilson Huacón Baidal
+had passed away (supra footnote 6), and the representatives clarified that, "in the
+agreement [...] the amounts corresponding to his compensation as a victim—because
+he was widowed by the extrajudicial execution—were directly added to the monetary
+compensation received by his children.”
+
+47. Additionally, the Court notes that in section 4(3)(5) of the friendly settlement
+agreement, “Access to higher education," the State agreed to grant measures of
+reparation for the benefit of Kaite Debora Huacón Franco, Wilson Gabriel Huacón Franco,
+Ashley Dennise Castro Huacón, Ayleen Alexandra Murillo Huacón and Jostin Randi Castro
+Huacón, grandchildren of Walter Gonzalo Huacón Baidal and Mercedes Eugenia Salazar
+Cueva. In view of the State’s acknowledgment of responsibility and the spirit and scope
+of the agreement to the benefit of the victims' relatives, the Court approves this aspect
+of the agreement and will consider these persons as beneficiaries of the reparation
+measures set forth in the document. 20
+
+B) Obligation to report on the progress of investigations
+
+48. As a measure to “investigate and punish those responsible,” the parties agreed
+to the following:
+
+[T]he State shall report annually on the progress or limitations for a period of five years via the
+Secretariat of Human Rights. After 5 years, the State, through its Secretariat for Human Rights,
+will prepare a report on the right to truth and work with the victims to evaluate the possibility of
+keeping the investigation open in the domestic jurisdiction. Additionally, after the aforementioned
+period of time has elapsed, the State, through the State Attorney General's Office, will ask the
+Inter-American Court to assess compliance with the measure and will request that the case be
+closed at the international level.
+
+49. In addition, it was stipulated that "through the appropriate institutions, the State
+shall coordinate actions to exercise the right of recourse against the public servants
+whose actions led to the State’s international responsibility in the instant case. This right
+shall be exercised in accordance with the laws in force on the matter."
+
+50. Consequently, the Court orders the State to take the necessary actions to comply
+with the provisions of the agreement with respect to investigation of the facts (supra
+para. 48). Notwithstanding the foregoing, the Court clarifies that: a) the provision in the
+agreement that the State, when appropriate, shall request the "case be closed at the
+international level" does not compromise any determination that this Court may make
+where necessary, within the framework of its competence and functions; and b) the
+State action consisting of exercising the "right of recourse against [...] public servants"
+will not be supervised.
+
+20
+Cf, in the same sense, Case of García Cruz and Sánchez Silvestre v. Mexico, supra, para. 68.
+
+13
+ C. Measures of satisfaction
+
+C.1 Actions for access to education
+
+51. The State committed to taking "affirmative action measures" in favor of the
+beneficiaries for admission to institutions of higher learning, pursuant to articles 39 and
+35 of the Regulations of the National Placement and Admissions System. Consequently,
+the following scores were established as affirmative actions: using ruralness and
+geographical location as reference variables, 15 points for Kerlly Mercedes Huacón
+Salazar, who wants to study early childhood education at the Universidad de Guayaquil;
+15 points for Walther Bryan Huacón Chancay, who wants to study logistics and
+transportation at the Universidad de Guayaquil; 15 points for Kaite Debora Huacón
+Franco, who wants to study business administration at the Universidad de Guayaquil;
+and 15 points for Wilson Gabriel Huacón Franco, who wants to study industrial
+engineering at the Universidad de Guayaquil.
+
+52. Additionally, in the case of Ashley Denisse Castro Huacón, it was agreed that the
+Secretariat for Human Rights would support her before the SENESCYT with respect to
+her request to return to higher education until her case is resolved. Should a new
+application process be required, it was agreed to offer 15 points to account for variables
+of ruralness and geographical location. Regarding Ayleen Alexandra Murillo Huacón, it
+was agreed that "the Secretariat of Human Rights will provide her with support before
+SENESCYT for the process of changing universities. Should changing schools require a
+new application process, 15 points will be offered to account for variables of ruralness
+and geographical location." Regarding Jostin Randi Castro Huacón, it was agreed that
+“the Secretariat for Human Rights will monitor the process [...] for admission to the
+Master's Degree in Process Improvement at ESPOL and, if necessary, will activate the
+competent entity to verify whether affirmative actions can be taken for admission to the
+program." Regarding this issue, it was agreed that the measure would be “review[ed]"
+by the Secretariat for Human Rights, "until all the persons mentioned enter the higher
+education system or until such time as they desist from these measures."
+
+53. The Court notes that the facts of the case caused significant changes in the lives
+of the family members of Walter Gonzalo Huacón Baidal and Mercedes Eugenia Salazar
+Cueva, impacting their human relationships and their personal development. In view of
+the foregoing, and taking into consideration the friendly settlement agreement, as a
+measure of satisfaction in the instant case, the Court orders the State to take the actions
+provided for in the agreement, in the terms established therein (supra paras. 51 and
+52).
+
+C.2 Publication of the friendly settlement agreement and of this judgment
+
+54. The agreement includes the following as a measure "expressly requested by the
+victims”:
+
+In view of the actions or omissions that caused the violation of the human rights enshrined in the
+American Convention on Human Rights, the Ecuadorian State will, through its Secretary for
+Human Rights, coordinate the following publications with the competent State institutions: a) the
+[...] part of the friendly settlement agreement on public apologies and non-pecuniary reparations,
+available for at least one year, on an official website of a national State institution accessible to
+the public; and, b) a summary of this agreement, once only, in a widely-circulated national
+newspaper. Neither the publication on the official website nor in the widely-circulated national
+newspaper will make reference to the compensation, for reasons of the victims’ safety. All of the
+above shall be carried out within a period of six months from the signing of the [...] agreement.
+
+14
+55. The Court orders the State to comply with the actions stipulated in the
+agreement, in the terms indicated therein(supra para. 54). The State must advise this
+Court immediately when it has issued each of the publications ordered, regardless of the
+one-year time frame for presentation of its first report, as established in the operative
+paragraph 9 of this judgment.
+
+56. Also, as it has in other cases, the Court orders the State to publish this judgment
+in full 21 on an official website of the national government within six months of its
+notification. This publication shall be available for a period of one year. The State must
+advise this Court immediately when it has issued this publication, regardless of the one-
+year time frame for presentation of its first report established in operative paragraph 9
+of this judgment.
+
+C.3 Transfer of remains
+
+57. The parties determined the following as a measure of reparation "expressly
+requested by the victims":
+
+The State, through the Secretariat for Human Rights, will make the necessary arrangements with
+the Municipality of Guayaquil to transfer the remains of Walter Huacón Baidal to a vault in the
+cemetery of the Ángel María Canales suburb; and, for the transfer of the remains of Mercedes
+Salazar Cueva, to a vault in the cemetery located in Milagro, in the Lorenzo Guaraicoa area; the
+transfer must be made within a period of six months, counting from the signing of the [...] friendly
+settlement agreement. The victims will not incur any costs in these procedures.
+
+58. Consequently, as a measure of satisfaction in the instant case, the Court orders
+the State to take the actions provided for in the agreement to transfer the remains of
+Walter Huacón Baidal and Mercedes Salazar Cueva, in the terms indicated(supra para.
+57). The State must advise this Court immediately when it has complied with the
+measure ordered, regardless of the one-year time frame for presentation of its first
+report established in operative paragraph 9 of this judgment.
+
+C.4 Public act of acknowledgment of responsibility
+
+59. In the friendly settlement agreement, the parties agreed to the following:
+
+In view of the actions or omissions that caused the violation of the human rights enshrined
+in the American Convention on Human Rights, the Ecuadorian State will, through its
+Secretary for Human Rights, hold a public event during which the most senior authorities
+of the respective institutions will, on behalf of the State, offer apologies to the families of
+Walter Huacón Baidal and Mercedes Salazar Cueva for the facts acknowledged in [the]
+Friendly Settlement Agreement. This public apology shall be carried out within a period of
+six months from the signing of the [...] agreement.
+
+60. The Court therefore orders Ecuador to hold the public event provided for in the
+agreement, in the terms indicated therein (supra para. 59). The State must advise this
+Court immediately when it has complied with the measure ordered, regardless of the
+
+21
+Although the text of the agreement is annexed to this judgment and is an integral part of it, it shall
+not be published by the State in compliance with this measure. This is without prejudice to the publications
+referred to in paragraph 54 of this judgment.
+
+15
+one-year time frame for presentation of its first report established in operative paragraph
+9 of this judgment.
+
+D) Compensation for pecuniary and non-pecuniary damage
+
+61. In the friendly settlement agreement, under the section entitled “pecuniary and
+non-pecuniary reparation,” the State committed to delivering a sum of money pursuant
+to the terms and conditions indicated in the agreement.
+
+62. According to the provisions of the agreement, the amount set for compensation
+for pecuniary and non-pecuniary damages would be paid by the State "immediately upon
+signing" of the agreement. The agreement also indicated that the distribution of the
+respective amounts among the beneficiaries, although indicated in the agreement,
+“depends purely on the internal agreement among those of them who are alive" and that
+"responsibility for allotting and distributing the amounts to each individual victim falls
+exclusively to the shared attorneys appointed for this purpose," who are named in the
+agreement.
+
+63. Consistent with the foregoing, in the first paragraph of point eight of the
+agreement, entitled “Payment deadline and form," the agreement established a single
+and total amount that the State committed to paying out.
+
+64. The Court deems it appropriate to approve the reparations to which the State has
+committed in the friendly settlement agreement for pecuniary and non-pecuniary
+damages. It also deems it appropriate to approve the provisions of the agreement with
+respect to not making "reference to the compensation, for reasons of the victims’ safety,"
+for which reason it has omitted the respective amounts from this judgment.
+
+65. The Court notes that on September 22, 2022(supra paras. 8 and 10) the
+representatives stated that "the pecuniary compensation part of the agreement has met
+with compliance." Therefore, without prejudice to the part below regarding William
+Huacón, this Court will not supervise compliance with the pecuniary measures of
+reparation.
+
+66. In view of what has been previously expressed in this judgment(supra paras. 31,
+41 to 44 and 46), this Court will now determine a measure of reparation to the benefit
+of William Huacón. With respect to the non-pecuniary damage he experienced, the Court
+emphasizes first that the State has recognized that, as a result of the facts of the case,
+several of his rights were violated, including the right to personal integrity(supra para.
+43). This Court also notes that William Huacón was present at the family gathering that
+took place on March 31, 1997, and that he provided the car to Mr. Huacón Baidal and
+Ms. Salazar Cueva in which they were executed. The deaths of Mr. Huacón and Ms.
+Salazar took place near the residence where the family gathering—at which Mr. Huacón
+was present—took place. All of the above indicates a proximity to the facts that must
+presumably have caused harm to William Huacón’s integrity of person. This can be
+gleaned not only from the Merits Report, but also from the initial petition and suit for
+compensation filed by Mr. Huacón and Ms. Salazar's relatives on April 13, 2000. 22
+Therefore, in view of the particular circumstances of the case, in equity, and as
+reparation for the non-pecuniary damage suffered by this victim, the Court determines
+
+22
+Cf. Suit for compensation of April 13, 2000, filed before the Civil Judge of Guayas (evidence file,
+annex 1(1) to the Merits Report, fs. 783 to 785).
+
+16
+that the State must pay William Huacón the amount of USD 5,000.00 (five thousand
+United States dollars) within one year of notification of this judgment. Should the
+beneficiary pass away before the compensation is paid out, it shall be delivered directly
+to their heirs, pursuant to applicable domestic law.
+
+E) Method of compliance with the payment ordered
+
+67. The State shall comply with its monetary obligations set forth in this judgment
+(supra para. 66) through payment in United States dollars.
+
+68. If, for reasons attributable to the beneficiary of the pecuniary measure or to their
+beneficiaries, it is not possible to pay the amount established by the deadline given
+(supra para. 66), the State shall deposit the amount established to their benefit in an
+account or certificate of deposit in their favor in a solvent Ecuadorian financial institution,
+in United States dollars, and on the most favorable financial terms permitted by the
+State’s law and banking practice. If the corresponding amount is not claimed after ten
+years, the amounts shall be returned to the State with the interest accrued. If this is not
+possible, the State must guarantee that the funds remain available internally for a period
+of 10 years.
+
+69. The amount allocated in this judgment as compensation shall be delivered in full
+to the corresponding person indicated, as established in this judgment, without any
+deductions arising from possible taxes.
+
+70. If the State should fall into arrears, it shall pay interest on the amount owed,
+corresponding to banking interest on arrears in Ecuador.
+
+VII
+OPERATIVE PARAGRAPHS
+
+71. Therefore,
+
+THE COURT
+
+DECIDES,
+
+Unanimously,
+
+1. To approve the friendly settlement agreement signed by the victims in this case
+and the State of Ecuador, which forms part of this judgment and is annexed hereto, in
+the terms of paragraphs 25 and 26 of this judgment.
+
+2. To accept the full acknowledgment of international responsibility made by the
+State in the agreement, pursuant to paragraphs 22, 23, and 25 of this judgment.
+
+3. To welcome this friendly settlement agreement for its importance in resolving the
+dispute in this international proceeding, pursuant to the terms of paragraphs 20 to 26
+of this judgment.
+
+DECLARES,
+
+Unanimously that:
+
+17
+4. The State, as recognized in the friendly settlement agreement, is responsible for
+the violation of the right to life, recognized in Article 4(1) of the American Convention
+on Human Rights, read in conjunction with Article 1(1) of the Convention, to the
+detriment of Walter Gonzalo Huacón Baidal and Mercedes Eugenia Salazar Cueva,
+pursuant to the terms of paragraph 42 of this judgment.
+
+5. The State, as recognized in the friendly settlement agreement, is responsible for
+the violation of the right to personal integrity, recognized in Article 5(1) of the American
+Convention on Human Rights, read in conjunction with Article 1(1) of the Convention, to
+the detriment of Walter Gonzalo Huacón Baidal, Mercedes Eugenia Salazar Cueva, Mary
+del Pilar Chancay Quimis, Wilson Eduardo Huacón Baidal, Karent Lisset Huacón Chancay,
+Walther Bryan Huacón Chancay, Wilson Fabián Huacón Salazar, Karla Fernanda Huacón
+Salazar, Kerlly Mercedes Huacón Salazar and William Huacón, pursuant to the terms of
+paragraph 43 of this judgment.
+
+6. The State, as recognized in the friendly settlement agreement, is responsible for
+the violation of the rights to judicial guarantees and judicial protection, recognized,
+respectively, in articles 8(1) and 25 of the American Convention on Human Rights, read
+in conjunction with articles 1(1) and 2 of the Convention, to the detriment of Mary del
+Pilar Chancay Quimis, Wilson Eduardo Huacón Baidal, Karent Lisset Huacón Chancay,
+Walther Bryan Huacón Chancay, Wilson Fabián Huacón Salazar, Karla Fernanda Huacón
+Salazar, Kerlly Mercedes Huacón Salazar and William Huacón, pursuant to the terms of
+paragraph 44 of this judgment.
+
+AND ESTABLISHES
+
+Unanimously that:
+
+7. This judgment constitutes, per se, a form of reparation.
+
+8. In accordance with the provisions of the friendly settlement agreement and as
+indicated in this Judgment, the State shall:
+
+a) carry out the actions related to investigating the facts, pursuant to the terms of
+paragraphs 48 and 50 of this judgment;
+b) take the necessary actions to enable access to higher education for the
+beneficiaries indicated, pursuant to the terms of paragraphs 51 to 53 of this
+judgment;
+c) carry out the publications indicated, pursuant to paragraphs 54 to 56 of this
+judgment;
+d) transfer the remains of Walter Gonzalo Huacón Baidal and Mercedes Eugenia
+Salazar Cueva, pursuant to the terms of paragraphs 57 and 58 of this judgment;
+e) carry out a public act of acknowledgment of responsibility, pursuant to the terms
+of paragraphs 59 and 60 of this judgment; and
+f) make the payment ordered as compensation for non-pecuniary damage in
+paragraph 66 of this judgment, pursuant to the terms of paragraphs 66 to 70 of
+this judgment.
+
+9. The State, within one year of notification of this judgment, shall provide the Court
+with a report on the measures adopted to comply with it, notwithstanding the provisions
+of paragraph 54 to 60 of this judgment.
+
+18
+10. The Court will monitor full compliance with this judgment, in exercise of its
+authority and in fulfillment of its duties under the American Convention on Human
+Rights, and will close this case when the State has complied fully with all its provisions.
+
+Done, at San José, Costa Rica, on October 4, 2022, in the Spanish language.
+
+I/A Court H.R., Case of Huacón Baidal et al. v. Ecuador. Judgment of October 4, 2022.
+
+Ricardo C. Pérez Manrique
+President
+
+Humberto Antonio Sierra Porto Eduardo Ferrer Mac-Gregor Poisot
+
+Nancy Hernández López Verónica Gómez
+
+Patricia Pérez Goldberg Rodrigo Mudrovitsch
+
+Pablo Saavedra Alessandri
+Registrar
+
+So ordered
+
+Ricardo C. Pérez Manrique
+President
+
+Pablo Saavedra Alessandri
+Registrar
+
+19

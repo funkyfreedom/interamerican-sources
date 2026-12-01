@@ -1,0 +1,2565 @@
+source: https://summa.cejil.org/api/files/1719243083012lhm683w7hq.pdf
+record: https://summa.cejil.org/en/entity/hhw2689kyjw
+original_name: Cortez Espinoza. Judgment. October 18, 2022.pdf
+language: eng
+pages: 45
+---
+INTER-AMERICAN COURT OF HUMAN RIGHTS
+
+CASE OF CORTEZ ESPINOZA V. ECUADOR
+
+JUDGMENT OF OCTOBER 18, 2022
+
+(Preliminary objections, merits, reparations, and costs)
+
+In the case of Cortez Espinoza v. Ecuador,
+
+the Inter-American Court of Human Rights (hereinafter also “the Inter-American Court” or
+“the Court”), composed of the following judges:
+
+Ricardo C. Pérez Manrique, President,
+Humberto Antonio Sierra Porto, Vice President,
+Eduardo Ferrer Mac-Gregor Poisot, Judge,
+Nancy Hernández López, Judge,
+Verónica Gómez, Judge,
+Patricia Pérez Goldberg, Judge, and
+Rodrigo Mudrovitsch, Judge;
+
+also present:
+
+Pablo Saavedra Alessandri, Registrar,
+Romina I. Sijniensky, Deputy Registrar,
+
+pursuant to Articles 62(3) and 63(1) of the American Convention on Human Rights
+(hereinafter “the American Convention” or “the Convention”) and Articles 31, 32, 62, 65, and
+67 of the Rules of Procedure of the Inter-American Court of Human Rights (hereinafter “the
+Rules of Procedure” or “the Court’s Rules of Procedure”), delivers this judgment structured as
+follows:
+
+1
+ TABLE OF CONTENTS
+
+I INTRODUCTION OF THE CASE AND CAUSE OF ACTION ..................................................... 4
+
+II PROCEEDINGS BEFORE THE COURT ..................................................................................... 4
+
+III JURISDICTION ........................................................................................................................ 5
+
+IV PRELIMINARY OBJECTIONS .................................................................................................. 6
+A. Preliminary objection regarding the violation of the State’s right to defense ........ 6
+A.1 Arguments of the State and of the Commission ....................................................... 6
+A.2 Considerations of the Court .................................................................................. 6
+B. Preliminary objection regarding the failure to exhaust domestic remedies ........... 7
+B.1 Arguments of the State and the Commission........................................................... 7
+B.2 Considerations of the Court .................................................................................. 8
+
+V PRELIMINARY CONSIDERATION .......................................................................................... 10
+A. Arguments of the Commission and the parties .................................................... 10
+B. Considerations of the Court ................................................................................. 10
+
+VI EVIDENCE ................................................................................................................................ 10
+
+VII FACTS ..................................................................................................................................... 11
+A. Relevant domestic legal framework .................................................................... 11
+B. Facts preceding the first detention of Mr. Cortez ................................................. 12
+C. Facts related to the first detention of Mr. Cortez ................................................. 13
+D. Facts related to the second detention of Mr. Cortez and the progress and
+resolution of the military criminal trial .................................................................... 13
+E. Facts related to the third detention of Mr. Cortez and actions within ordinary
+courts ……………………………………………………………………………………………………………………………….…………16
+
+VIII MERITS................................................................................................................................. 18
+
+VIII.1 RIGHT TO JUDICIAL GUARANTEES ............................................................................. 18
+A. Arguments of the Commission and the parties .................................................... 18
+B. Considerations of the Court ................................................................................. 21
+
+VIII.2 RIGHTS TO PERSONAL LIBERTY, JUDICIAL GUARANTEES, AND JUDICIAL
+PROTECTION ................................................................................................................................ 23
+A. Arguments of the Commission and the parties .................................................... 23
+A.1 The detentions of Mr. Cortez ................................................................................23
+A.2 The pretrial detentions of Mr. Cortez .....................................................................25
+A.3 Remedies for Mr. Cortez’s deprivations of liberty ....................................................25
+B. Considerations of the Court ................................................................................. 26
+B.1 Detentions of Mr. Cortez......................................................................................26
+B.1.1 Unlawfulness of the detentions………………………………………………………………………………..27
+B.1.2 Information on the reasons for and judicial review of the detentions……………………28
+B.2 The pretrial detentions of Mr. Cortez .....................................................................29
+B.3 Remedies for Mr. Cortez’s deprivations of liberty ....................................................30
+
+2
+ B.4 Conclusion .........................................................................................................31
+
+VIII.3 RIGHT TO PERSONAL INTEGRITY ............................................................................... 32
+A. Arguments of the Commission and the parties .................................................... 32
+B. Considerations of the Court ................................................................................. 33
+
+VIII.4 RIGHT TO PRIVATE PROPERTY .................................................................................... 34
+A. Arguments of the Commission and the parties .................................................... 34
+B. Considerations of the Court ................................................................................. 35
+
+IX REPARATIONS ........................................................................................................................ 36
+A. Injured party ....................................................................................................... 36
+B. Measure of satisfaction ....................................................................................... 36
+C. Measure of rehabilitation ..................................................................................... 37
+D. Other measures requested .................................................................................. 37
+E. Compensation ...................................................................................................... 38
+F. Costs and expenses ............................................................................................. 41
+G. Reimbursement of expenses to the Victims' Legal Assistance Fund of the Inter-
+American Court ........................................................................................................ 41
+H. Method of compliance with the payments ordered .............................................. 42
+
+X OPERATIVE PARAGRAPHS ..................................................................................................... 42
+
+3
+ I
+INTRODUCTION OF THE CASE AND CAUSE OF ACTION
+
+1. The case submitted to the Court. On June 14, 2020, the Inter-American Commission
+on Human Rights (hereinafter also “the Inter-American Commission” or “the Commission”)
+submitted to the jurisdiction of the Court the case of “Gonzalo Orlando Cortez Espinoza”
+against the Republic of Ecuador (hereinafter “the State of Ecuador,” “the State,” or
+“Ecuador”). As the Commission indicated, the case concerns the alleged international
+responsibility of the State for the unlawful and arbitrary detention of Gonzalo Orlando Cortez
+Espinoza three times in 1997 and 2000, for harm to his physical integrity, and for the
+infringement of due process in criminal proceedings against him for “crimes against property.”
+The Commission concluded in its Merits Report that the State was responsible for violating
+the rights to personal integrity, personal liberty, judicial guarantees, and private property,
+established in Articles 5(1), 5(2), 7(1), 7(2), 7(3), 7(4), 7(5), 7(6), 8(1), 8(2), 8(2)(b),
+8(2)(c), 8(2)(d), and 21 of the American Convention, in conjunction with the obligations
+established in Articles 1(1) and 2, to the detriment of Gonzalo Cortez Espinoza.
+
+2. Procedure before the Commission. The procedure before the Commission was as
+follows:
+
+a) Petition. On March 29, 2000, the Commission received the initial petition, presented
+by the Human Rights Clinic of the School of Law of the Pontifical Catholic University of
+Ecuador.
+b) Reports on admissibility and merits. On November 1, 2011, the Commission approved
+Admissibility Report No. 148/11, in which it concluded that the petition was admissible,
+and on February 12, 2019, it approved Merits Report No. 13/19 (hereinafter “Merits
+Report” or “Report No. 13/19”), in which it drew certain conclusions and made
+recommendations to the State.
+c) Notification to the State. The Commission notified the State of Report No. 13/19 on
+March 14, 2019.
+
+3. Submission to the Court. On June 14, 2020, after granting the State four extensions
+to comply with the recommendations, the Commission submitted to the Court all of the facts
+and human rights violations described in the Merits Report, on account of the need for justice
+and reparation for Mr. Cortez Espinoza.
+
+4. The Commission’s requests. Based on the above, the Commission asked this Court to
+declare the State’s international responsibility for the violations contained in the Merits Report
+(supra para. 1) and to order the State to implement the measures of reparation included
+therein (infra chapter IX). This Court notes with concern that over 20 years passed between
+the presentation of the initial petition to the Commission and the submission of the case to
+the Court.
+
+II
+PROCEEDINGS BEFORE THE COURT
+
+5. Notification to the State and to the representatives. 1 On August 4, 2020, the Court
+notified the alleged victims’ representatives (hereinafter “the representatives”) and the State
+of the submission of the case.
+
+1
+The alleged victims are represented by the Human Rights Clinic of the School of Law of the Pontifical Catholic
+University of Ecuador (hereinafter “CDH-PUCE” or “the organization”).
+
+4
+6. Brief with pleadings, motions, and evidence. On October 4, 2022, the representatives
+presented their brief with pleadings, motions, and evidence (hereinafter “pleadings and
+motions brief”), pursuant to Articles 25 and 40 of the Court’s Rules of Procedure. They
+substantially agreed with the Commission's arguments, but they also added arguments on
+the violation of Article 25 of the Convention. They asked that Ecuador be ordered to adopt
+several measures of reparation.
+
+7. Answering brief. On January 4, 2021, the State presented to the Court its answering
+brief to the submission of the case by the Commission and to the pleadings and motions brief
+(hereinafter “answering brief” or “answer”). Ecuador presented two preliminary objections,
+regarding a failure to exhaust domestic remedies and an alleged violation of the State’s right
+to defense (infra para. 13).
+
+8. Observations on the preliminary objections. On February 10, 2021, the Commission
+submitted its observations on the State’s preliminary objections. The representatives
+submitted their observations late, on February 12, 2021.
+
+9. Public hearing. On February 14, 2022, the Court called the parties and the Commission
+to a public hearing on the preliminary objections and potential merits, reparations, and costs. 2
+That hearing was held virtually on March 21, 2022, during the Court's 147th regular session. 3
+
+10. Final written arguments and observations. On April 22, 2022, the representatives, the
+Commission, and the State presented their final written arguments and annexes. On May 5,
+2022, the Commission stated that it did not have observations on the annexes presented by
+the State or the representatives, and the State presented its observations on the annexes to
+the representatives’ final written arguments. On May 6, 2022, the representatives submitted
+observations on the annexes to the State’s final written arguments.
+
+11. Deliberation of the case. The Court deliberated this judgment on October 17 and 18,
+2022.
+
+III
+JURISDICTION
+
+12. The Inter-American Court has jurisdiction to hear this case pursuant to Article 62(3)
+of the American Convention because Ecuador has been a State Party to that convention since
+December 28, 1977, and accepted the contentious jurisdiction of the Court on July 24, 1984.
+
+2
+Cf. Case of Cortez Espinoza v. Ecuador. Call for a hearing. February 14, 2022, Order of the President of the
+Inter-American Court of Human Rights. Available in Spanish at:
+https://www.corteidh.or.cr/docs/asuntos/cortez_espinoza_14_02_22.pdf.
+3
+Present at this hearing were: (a) for the Inter-American Commission: Edgar Stuardo Ralón Orellana,
+Commissioner; Marisol Blanchard, Assistant Executive Secretary; Jorge Meza, Advisor; and Erick Acuña, Advisor; (b)
+for the representatives: David Cordero Heredia, Attorney; Mario Melo Cevallos, Attorney; José Feliciano Valenzuela
+Rosero, Attorney; Camila Bernarda Cedeño Dávila, Diana Cristina Carrión Mena, and Víctor Daniel Espinosa
+Mogrovejo; and (c) for the State: María Fernanda Álvarez Alcívar, National Director of Human Rights; Carlos Alfonso
+Espín Arias, Assistant National Director of Human Rights; and Alejandra Vargas Jaramillo, Human Rights Litigation
+Attorney.
+.
+
+5
+ IV
+PRELIMINARY OBJECTIONS
+
+13. The State submitted two preliminary objections: (1) the violation of the State’s right
+to defense during the proceedings before the Inter-American Commission and (2) the failure
+to exhaust domestic remedies. The Court will analyze each objection individually.
+
+A. Preliminary objection regarding the violation of the State’s right to defense
+
+A.1 Arguments of the State and of the Commission 4
+
+14. The State noted that the initial petition was presented on March 29, 2000,
+Admissibility Report No. 148/11 was approved on November 1, 2011, and the Merits Report
+was approved on February 12, 2019. It stated that more than 11 years passed between the
+first action and the second, and almost 19 years passed between the first action and the third.
+It asserted that “the excessive length of the proceedings” affected the “State’s defense”
+because (a) due to “[t]he passage of time, [it] faced difficulties in securing evidentiary
+support;” (b) the “factual account” of the case “has changed over time,” 5 and (c) as
+circumstances of fact changed, the petitioner sought to be released from the obligation to
+exhaust domestic remedies for some of them. 6
+
+15. The Commission maintained that a “legality review” of its actions should be carried
+out on an “extremely limited and exceptional” basis and that such a review is only admissible
+with respect to serious errors that affect the right to defense of the State, which has the
+burden of proof for it. It argued that during the case proceedings, it informed the State of all
+communications and evidence submitted by the petitioner, and that the State had multiple
+opportunities to conduct its defense.
+
+A.2 Considerations of the Court
+
+16. The Court recalls that in matters under its consideration, it can review the legality of
+the Commission’s actions, and that such a review can be appropriate in those cases in which
+one of the parties alleges a serious error that violates its right to defense, in which case that
+party shall fully demonstrate the harm. 7
+
+4
+The representatives, as has been established (supra para. 8), submitted their observations on the State’s
+preliminary objections late. As their arguments were not presented at the proper time, it is not appropriate to take
+them—or the assertions the representatives made concerning those preliminary objections in their final arguments—
+into consideration.
+5
+The State noted that the Merits Report includes both circumstances that occurred prior to the initial petition
+in 2000 and circumstances that occurred after it, as well as both circumstances that occurred before the release of
+the Admissibility Report in 2011 and after it, until 2019, when the Merits Report was issued. It argued that this
+creates a “variable” factual framework as well as “procedural uncertainty” with respect to that framework.
+6
+Specifically, with regard to its argument about the violation of its right to defense, Ecuador stated that “at
+the beginning of the proceedings, the State argued that because the criminal trial against Mr. Cortez was in process,
+it was appropriate to argue that domestic remedies had not been exhausted. Later, however, after that trial ended
+and the alleged victim expressed his disagreement with the duration of the proceedings, it was clearly appropriate
+for the State to inform the Court that he intended to use it as an additional instance to release him from the obligation
+to exhaust domestic remedies.”
+7
+Cf. Case of the Saramaka People v. Suriname. Preliminary objections, merits, reparations, and costs.
+Judgment of November 28, 2007. Series C No. 172, para. 32, and Case of the National Federation of Maritime and
+Port Workers (FEMAPOR) v. Peru. Preliminary objections, merits, and reparations. Judgment of February 1, 2022.
+Series C No. 448, para. 18.
+
+6
+17. This Court considers it important for the Commission to ensure a reasonable timeframe
+in processing cases. 8 It has also expressed its concern, with regard to this case, about the
+duration of the proceedings before the Commission (supra para. 4), as a long delay of case
+proceedings in the inter-American system can harm victims’ rights by directly affecting access
+to justice. Nevertheless, a lengthy process is not in itself a reason for the Court to not hear a
+case, if concrete, significant harm to the State's right to defense is not shown.
+
+18. Ecuador has not demonstrated that concrete harm. Its assertion regarding difficulties
+in securing evidentiary support is general; it does not specify which evidentiary elements it
+was prevented from gathering. With respect to the change in the “factual account” of the
+case, this Court has previously noted that even if the passage of time has required the State
+to modify its litigation strategy, that in itself does not prevent it from exercising its right to
+defense. 9 It is the same in this case. Moreover, during the admissibility stage, Ecuador had
+the opportunity to rectify the human rights violations alleged by the petitioner. 10
+
+19. The Court has observed no concrete harm to the State’s right to defense during the
+proceedings of the case before the Commission. The Court therefore rejects the State's
+preliminary objection concerning an alleged violation of its right to defense.
+
+B. Preliminary objection regarding the failure to exhaust domestic remedies
+
+B.1 Arguments of the State and the Commission
+
+20. The State first addressed the criminal trial. It argued that the alleged victim presented
+his initial petition before the Inter-American Commission while the criminal trial against him
+was in progress, and that the trial was in its initial stage at that point.
+
+21. Second, it referred to remedies related to the deprivation of liberty. It noted that Mr.
+Cortez did not present the remedy of habeas corpus, which “could have ended the allegedly
+arbitrary or unlawful detention he experienced [in 1997].” 11 It mentioned also the “remedy
+of the liberty amparo.” It argued that this remedy allows, during the course of the criminal
+trial, for the judge above the one who had ordered the deprivation of liberty to decide on its
+lawfulness and, if appropriate, release the detained individual. Ecuador stated that “Mr. Cortez
+Espinoza had the opportunity to propose [this] remedy [...] in 1997 during the course of the
+military criminal trial against him, as the law established neither a time limit for using this
+remedy nor formal requirements for filing it.” Notably, it stated that this remedy would have
+been appropriate for the deprivation of liberty Mr. Cortez experienced in July of 1997. 12 It
+
+8
+Cf. Case of Mémoli v. Argentina. Preliminary objections, merits, reparations, and costs. Judgment of August
+22, 2013. Series C No. 265, para. 41.
+9
+Cf. Case of Montesinos Mejía v. Ecuador. Preliminary objections, merits, reparations, and costs. Judgment
+of January 27, 2020. Series C No. 398, para. 39.
+10
+Cf. Case of Wong Ho Wing v. Peru. Preliminary objection, merits, reparations, and costs. Judgment of June
+30, 2015. Series C No. 297, para. 28, and Case of Barbosa de Souza et al. v. Brazil. Preliminary objections, merits,
+reparations, and costs. Judgment of September 7, 2021. Series C No. 435, para. 33. The State also argued that
+there was a change in the factual circumstances of the case after the decision on admissibility. The Merits Report,
+however, did not analyze facts after November 1, 2011, when the Admissibility Report was issued. It is true that the
+Merits Report mentions, in its “determinations of fact,” documents issued in 2010 and 2017 concerning Mr. Cortez
+Espinoza’s criminal background, but those are factual elements that did not influence the Commission’s legal analysis.
+11
+The State noted that the Inter-American Court has “already taken note of the effectiveness of the remedy
+as it was previously conceived, as it would be resolved by an administrative authority.” It stated, however, that
+“unfavorable decisions by the [m]ayor could be appealed before the Constitutional Court, an authority that did
+exercise judicial review,” and that “[i]n the case of Mr. Cortez Espinoza, this is in effect what happened, as it was
+the Constitutional Court that accepted the remedy of habeas corpus and ordered that the alleged victim be released
+due to the February 2000 detention.”
+12
+The State indicated that “the alleged victim could have taken this action at any point during his 1997
+detention.” Though the Commission and the representatives argued that Mr. Cortez was deprived of liberty not just
+
+7
+stated that despite this fact, neither the alleged victim nor his relatives or representatives
+made use of it. 13
+
+22. Third, the State mentioned in its answering brief that it had noted to the Commission,
+with respect to “the arguments concerning failures in the administration of justice,” that Mr.
+Cortez “had at his disposal the action for failures in the administration of justice and the action
+for damages.”
+
+23. Regarding the criminal trial, the Commission considered the State's argument
+groundless, asserting that the time for assessing whether domestic remedies have been
+exhausted is not during the initial petition but when the admissibility of the case is decided.
+It also argued that in its Admissibility Report, it had concluded that the exhaustion of the
+remedies of habeas corpus and amparo of liberty was not enforceable. It stated that the
+former was not effective because it was not judicial and its processing before an
+administrative authority produced obstacles. Regarding the latter remedy, it stated that (a)
+neither Mr. Cortez nor anyone acting on his behalf truly had the ability to file it while he was
+in solitary confinement, and (b) it would have been handled in a military criminal venue, which
+did not have jurisdiction.
+
+B.2 Considerations of the Court
+
+24. The Court notes that Article 46(1)(a) of the American Convention establishes that for
+determining the admissibility of a petition or communication submitted to the Inter-American
+Commission under the terms of either Article 44 or Article 45 of the Convention, remedies
+under domestic law must have been pursued and exhausted in accordance with generally
+recognized principles of international law. For a preliminary objection on the basis of a failure
+to exhaust domestic remedies to be admissible, the State must: (a) have presented that
+objection during the admissibility stage of the case before the Commission; (b) argue before
+the Court for the same remedies that it argued for before the Commission; 14 and (c)
+demonstrate that the remedies put forward are “suitable and effective.” 15 Moreover, it is
+necessary to be able to do a preliminary analysis of the objection, which does not happen if
+it concerns a matter that is inseparable from the merits of the dispute. 16
+
+in July of 1997 but also in January of that year, given the State’s declarations and the nature of the facts, it is
+understood that the State’s argument refers to the deprivation of liberty that began in July of 1997. In fact, Ecuador
+maintained in its answering brief that the “event of January of 1997 [...] was not a detention, but an appearance
+proceeding of Mr. Cort[ez].”
+13
+Regarding the “amparo liberty,” the State explained that it was regulated in the Code of Criminal Procedure
+in force from 1983–2000 and that it was used “as a supplement to the Code of Military Criminal Procedure” under
+the following terms: “Art. 458: Anyone detained for violating the established rules of this Code can file a petition for
+release before the judge above the one who ordered their detention [...] If the deprivation of liberty was unlawful,
+the judge shall order the immediate release of the detainee.” The officials and employees responsible for custody of
+the detainee shall follow the order [...].” Ecuador explained that “[t]he criminal adjective law established that the
+remedy was to be filed before the judge above the one who had ordered the deprivation of liberty and that the
+request was to be presented in writing. The higher judge would then order the immediate presentation of the
+detainee, hear their statement, and make a record of it. The judge could even request any information deemed
+necessary for making a determination and ensuring the lawfulness of the judgment; come to a decision within 48
+hours; and, if the detention is found illegitimate, order the immediate release of the detainee.”
+14
+Cf. Case of Brewer Carías v. Venezuela. Preliminary objections. Judgment of May 26, 2014. Series C No.
+278, para. 77. In the same vein, Case of Duque v. Colombia. Preliminary objections, merits, reparations, and costs.
+Judgment of February 26, 2016. Series C No. 310, para. 23, and Case of Former Employees of the Judiciary v.
+Guatemala. Preliminary objections, merits, and reparations. Judgment of November 17, 2021. Series C No. 445,
+para. 25.
+15
+Cf. Case of Velásquez-Rodríguez v. Honduras. Preliminary objections. Judgment of June 26, 1987. Series C
+No. 1, para. 88, and Case of Barbosa de Souza et al. v. Brazil, supra, para. 28.
+16
+Cf. In the same vein, Case of Velásquez-Rodríguez v. Honduras. Preliminary objections, supra, para. 95,
+and Case of Teachers of Chañaral and other Municipalities v. Chile. Preliminary objection, merits, reparations, and
+costs. Judgment of November 10, 2021. Series C No. 443, para. 27.
+
+8
+25. The Court confirms that the State alleged a failure to exhaust domestic remedies
+before the Admissibility Report was issued. In a communication to the Commission dated July
+11, 2000, it referred to habeas corpus and the liberty amparo. 17 Later, in a communication
+dated March 2, 2011, 18 it mentioned the possibility of filing an action for failures in the
+administration of justice and an action for damages.
+
+26. The Court notes that the State mentioned in its July 11, 2000, communication that the
+criminal trial was still in progress when the petition was presented, 19 an issue it also raised
+before the Court. On this matter, the Court refers to its discussion above on the preliminary
+objection concerning the violation of the State’s right to defense (supra paras. 16–19). This
+Court also notes that in the above-mentioned document presented to the Commission,
+Ecuador, in its discussion of the criminal trial, did not link its argument directly to the
+requirement for the exhaustion of domestic remedies established in section (a) of Article 46(1)
+of the Convention; rather, it asserted that the petition was not presented within six months
+of the notification of the final decision, as established in section (b) of the same article. Thus,
+with respect to the criminal trial not having been concluded by the date of the initial petition,
+Ecuador did not present before the Commission the objection regarding the failure to exhaust
+domestic remedies that it also presented before the Court.
+
+27. Moving now to an analysis of the remedy of habeas corpus, it is important to recall
+that the Court has already established that it was not effective. This is because it would have
+been processed in the first instance before an administrative authority, not a judicial
+authority, in violation of Article 7(6) of the Convention. 20
+
+28. Ecuador also mentioned the “amparo of liberty,” which allowed a detainee to petition
+for release before the judicial body above the one that had imposed the deprivation of liberty.
+The State indicated that this remedy was appropriate for the deprivation of liberty of Mr.
+Cortez that began in July of 1997 in the context of a military criminal trial. The Court notes
+that the Commission, both before the Court and in its Admissibility Report, stated that there
+were obstacles to using this remedy when it could have been effective. Specifically, it argued
+that Mr. Cortez was in solitary confinement during the first days of his detention. This Court
+therefore finds that the State’s argument cannot be analyzed without examining the merits
+of the matter, and that the preliminary objection is therefore inadmissible.
+
+29. Lastly, it must be made clear that with respect to the arguments on failures in the
+administration of justice, the State, in its answering brief before the Court, only mentioned
+that it had presented before the Commission arguments for the remedies of an action for
+failures in the administration of justice and an action for damages, which is what in fact
+occurred. However, it did not put forward in its answering brief any arguments for the
+supposed suitability and effectiveness of those remedies. Moreover, the case fundamentally
+concerns alleged violations of personal liberty, personal integrity, and other rights in the
+context of judicial proceedings. Suitable remedies, therefore, would have allowed for halting
+
+17
+Cf. State document dated July 6, 2000, received by the Commission on July 11, 2000 (evidence file,
+proceeding before the Commission, folios 701–709).
+18
+Cf. March 2, 2011, document presented by the State to the Commission (evidence file, proceeding before
+the Commission, folios 2839–2845).
+19
+Cf. July 6, 2000, document from the State, supra.
+20
+Cf. Case of Chaparro Álvarez and Lapo Iñiguez v. Ecuador, Preliminary objections, merits, reparations, and
+costs. Judgment of November 21, 2007. Series C No. 170, para. 129, and Case of Carranza Alarcón v. Ecuador.
+Preliminary objections, merits, reparations, and costs. Judgment of February 3, 2020. Series C No. 399, para. 21.
+
+9
+or rectifying those violations, as appropriate. Thus, in cases such as this one, the alleged
+victims do not have to exhaust remedies that are exclusively aimed at seeking reparations. 21
+
+30. Accordingly, the Court rejects the preliminary objection regarding the failure to
+exhaust domestic remedies.
+
+V
+PRELIMINARY CONSIDERATION
+
+A. Arguments of the Commission and the parties
+
+31. The Commission, in its Merits Report, found that the only victim was Gonzalo Orlando
+Cortez Espinoza. The representatives, however, asked the Court to declare that specified
+relatives 22 of Mr. Cortez also suffered a violation of their right to personal integrity. The State
+objected to “any claims for reparation” for individuals other than Mr. Cortez, arguing that he
+is the only alleged victim identified in the Merits Report.
+
+B. Considerations of the Court
+
+32. The Court has noted that under Article 35(1) of the Rules of Procedure, it is the
+Commission’s responsibility to identify specific alleged victims when submitting a case to the
+Court via a Merits Report. As a general rule, the principle of legal certainty demands that all
+of the alleged victims be identified in that document. Only under the exceptional
+circumstances set forth in Article 35(2) of the Rules of Procedure—regarding massive or
+collective violations of human rights—can other individuals be added as alleged victims. 23 This
+case does not concern massive or collective violations, and in the Merits Report, the
+Commission only identified Mr. Cortez as a victim. Accordingly, the Court will consider only
+Mr. Cortez Espinoza an alleged victim, not his family members. It will therefore not discuss
+or analyze arguments or claims that concern them.
+
+VI
+EVIDENCE
+
+33. The Court admits documents presented at the appropriate procedural moment by the
+parties and the Commission (Article 57 of the Rules of Procedure) whose admissibility was
+not contested or opposed and whose authenticity was not called into question. 24 The Court
+also finds it appropriate to admit the statements provided at public hearings 25 and by
+affidavit 26 insofar as they are in keeping with the purpose defined by the President in the
+
+21
+Cf. In the same vein, Case of the Massacre of Santo Domingo v. Colombia. Preliminary objections, merits,
+and reparations. Judgment of November 30, 2012. Series C No. 259, para. 38, and Case of Julien Grisonas Family v.
+Argentina. Preliminary objections, merits, reparations, and costs. Judgment of September 23, 2021. Series C No.
+437, para. 40.
+22
+Those relatives of Mr. Cortez are: his wife Eugenia Magdalena López Gutiérrez and his children Mauricio
+Bladimir Cortez López, Sandra Priscila Cortez López, and Damaris Eunice Cortez López.
+23
+Cf. Case of the Massacre of the Village of Los Josefinos v. Guatemala. Preliminary objection, merits,
+reparations, and costs. Judgment of November 3, 2021. Series C No. 442, para. 23, and Case of Maidanik et al. v.
+Uruguay. Merits and reparations. Judgment of November 15, 2021. Series C No. 444, para. 15.
+24
+Cf. Case of Velásquez-Rodríguez v. Honduras. Merits. Judgment of July 29, 1988. Series C No. 4, para. 140,
+and Case of Habbal et al. v. Argentina. Preliminary objections and merits. Judgment of August 31, 2022. Series C
+No. 463, para. 26.
+25
+Statements were received from Gonzalo Orlando Cortez Espinoza and the expert Pablo Geovanny Bermúdez
+Aguinaga at the public hearing held on March 21, 2022 (supra para. 9).
+26
+Statements were received from the witnesses Galo Leonardo Guerrero Aguirre and Edie Marco Tulio Almeida
+Puga, as well as the experts Álvaro Francisco Román Márquez and Lisset del Rocío Coba Mejía. As indicated in the
+order dated February 14, 2022 (supra para. 9), because the representatives had alleged human rights violations of
+Mr. Cortez “and his family,” it was appropriate at that procedural stage for Ms. López Gutiérrez, wife of Mr. Cortez,
+
+10
+orders requiring them in this case. 27 Furthermore, the Court accepts the documentation
+presented by the representatives as proof of expenses and utilization of the Court's Victims’
+Fund in litigating this case before this Court (infra paras. 188–190). 28
+
+34. In addition, the Court observes that the parties submitted, along with their final written
+arguments, a set of documents related to the subject matter and dispute of the case. Their
+admissibility was not contested by the representatives or by the Commission. The State
+contested the admissibility of documentary annexes 2–5 to the representatives’ final written
+arguments, arguing that they were not submitted in a timely manner. The Court does admit
+those documents, as they are of use in confirming the criminal record of Mr. Cortez, a matter
+about which the Court requested information at the public hearing and about which the State
+also submitted information. The Court thus admits all the documents submitted by the parties
+along with their final written arguments, in accordance with Article 58(a) of the Rules of
+Procedure, considering them relevant and useful for resolving the case. 29
+
+VII
+FACTS
+
+35. The Court will detail in this chapter the facts established in this case, on the basis of
+the factual framework and the body of admitted evidence, 30 in the following order: (a)
+relevant domestic legal framework; (b) facts preceding the first detention of Mr. Cortez; (c)
+facts related to the first detention of Mr. Cortez; (d) facts related to the second detention of
+Mr. Cortez and the progress and resolution of the military criminal trial; and (e) facts related
+to the third detention of Mr. Cortez and actions within ordinary courts.
+
+A. Relevant domestic legal framework 31
+
+36. Aspects of the legal order that are relevant to the circumstances of the case are
+discussed here. It should be clarified that the codes of military and criminal procedure noted
+below (infra paras. 39–41) ceased to have effect after the events of the case (infra para. 176
+and footnote 151). Furthermore, as this Court has previously noted, 32 it is widely known that
+Ecuador adopted a new constitution in 2008.
+
+37. The constitutional text in effect in 1997 stated in Article 19(17)(h) that: “[n]o one shall
+be deprived of their liberty except by written order of a competent authority for the crimes,
+for the time periods, and under the terms prescribed by law, except in cases of crimes
+discovered while in progress, in which case the suspect still cannot be detained for more than
+
+to be included as an alleged victim, which is why she was called to make a victim statement. That order also indicated
+that said inclusion did not constitute a prejudgment regarding any determinations the Court might later make. As
+this judgment indicates, (supra para. 32), Ms. Cortez is not considered an alleged victim in the case.
+27
+The purposes of the statements are set forth in the February 14, 2022, Order of the President of the Court
+(supra para. 9).
+28
+The representatives submitted support documentation for expenses for affidavit preparation and bank fees.
+29
+The documents are the following: (a) annexes to the representatives’ final written arguments: (i) Record
+No. 993 – 2010 JTPP, issued on December 23, 2010, by the Third Judge of Criminal Guarantees of Pichincha (Annex
+1), (ii) records from the Automated System of Judicial Proceedings of Ecuador (SATJE) concerning trials 17121-2010-
+0920 (Annex 2), 17253-2000-0046 (Annex 3), and 17245-2010-0103 (Annexes 4 and 5); and (b) Annexes 1, 2, and
+3 to the State’s final written arguments: (i) Ministry of Government of Ecuador. Certificate of Criminal Record of
+Gonzalo Orlando Cortez Espinoza dated April 14, 2022, (ii) Criminal Code of Ecuador. Official Registry Supplement
+147 of January 22, 1971, and (iii) Record No. 993-2010-JTPP issued on December 23, 2010, by the Third Judge of
+Criminal Guarantees of Pichincha.
+30
+To clarify, in cases in which a description of the facts does not refer to any evidence, those facts will be
+considered established if the parties have not disputed them.
+31
+Constitutional and legal texts cited in this section are public facts.
+32
+Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Monitoring Compliance with Judgment. Resolution
+of the Inter-American Court of Human Rights of April 29, 2009, considering paragraph 30.
+
+11
+24 hours without a trial. In no case shall the suspect be detained in solitary confinement for
+more than 24 hours.” The constitution adopted in 1998 established in Article 24(6) that:
+
+[n]o one shall be deprived of their liberty except by written order of a competent judge for the crimes, for the
+time periods, and under the terms prescribed by law, except in cases of crimes discovered while in progress,
+in which case the suspect still cannot be detained for more than 24 hours without a trial. An exception is made
+for disciplinary detentions established by law within public security forces. No one shall be held in solitary
+confinement.
+
+38. Article 19(17)(j) of the constitution that was in effect in 1997, as well as Article 93 of
+the Constitution of 1998, established the “right” of habeas corpus, which could be exercised
+“directly or through a third party, without need for an order,” by “any person” who believes
+he or she “is being unlawfully deprived of liberty.” Both provisions stated that the petition for
+habeas corpus had to be presented before the mayor of the jurisdiction in which the detained
+person was located. According to both legal texts, “[t]he municipal authority” could order the
+release of the petitioner. The Constitution of 2008 (supra para. 36) required that the “action”
+for habeas corpus be processed by a judicial authority. 33
+
+39. Regarding infra-constitutional law, the Military Criminal Procedure Code of 1961 is
+important, as its Article 25 indicated that “given the proven existence of a crime or a fact with
+the characteristics of an offense under investigation, if there is circumstantial evidence or
+there are presumptions pointing to someone as a perpetrator, accomplice, or accessory, that
+person shall be detained.” Article 29 of the same code established that: “[t]he detention shall
+always take place within the barracks or a military criminal facility where the preliminary
+proceedings are taking place. The suspect will be held in solitary confinement before making
+the initial formal statement.”
+
+40. It is also important to mention the 1983 Code of Criminal Procedure, which functioned,
+according to the State, as “a supplement to adjective military criminal law.” Its Article 170
+established that: “[i]n order to guarantee the procedural immediacy of the defendant in the
+trial, the payment of compensation for damages, and procedural expenses, the judge can
+order precautionary (preventive) measures of a personal or substantive nature.” Article 172
+established:
+
+[f]or the purpose of investigating a crime before the criminal trial for it has begun, the competent judge can
+order the detention of an individual, whether on the basis of personal knowledge or verbal or written reports
+of agents of the National Police or Judicial Police or of any other person, that document the crime and the
+corresponding presumptions of culpability.
+
+41. Article 177 of the same code established that:
+
+[t]he judge can issue an order for pretrial detention if he or she deems it necessary, as long as the following
+procedural information is present: (1) Circumstantial evidence indicating the existence of a crime meriting
+the deprivation of liberty; and (2) Circumstantial evidence indicating that the defendant is the perpetrator or
+accomplice of the crime at issue in the trial. The order shall specify the circumstantial evidence on which the
+detention is based.
+
+B. Facts preceding the first detention of Mr. Cortez
+
+42. Gonzalo Orlando Cortez Espinoza was a member of the Armed Forces of Ecuador from
+August 25, 1978, to February 28, 1994, at which point he was discharged at his request. 34 In
+
+33
+Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Monitoring Compliance with Judgment, supra,
+considering paragraph 30.
+34
+Cf. Ministry of National Defense. Personnel archive of the Armed Forces. Time-in-service settlement No.
+000557 of March 3, 2005 (evidence file, annex 1 to the Merits Report, folio 6).
+
+12
+the Armed Forces, he was initially an aeronautics technician before reaching the rank of
+Second Sergeant of the Air Force. From August 9, 1993, until early 1997, Mr. Cortez worked
+as an aeronautics radio maintenance technician at the private company Ícaro, S.A. 35.
+
+C. Facts related to the first detention of Mr. Cortez
+
+43. On January 10, 1997, intelligence personnel with the Air Force logged the recording of
+a phone conversation between two individuals they believed to be engaged in an unlawful act
+related to the theft and smuggling of airplane equipment in exchange for money. The report
+stated that one of the individuals in the conversation was Mr. Cortez. 36
+
+44. On January 20, 1997, the military criminal judge declared a “pre-trial measure in which
+he order[ed] the preventive detention of [Mr. Cortez],” later issuing the “corresponding
+detention order.” 37
+
+45. On January 21, 1997, Mr. Cortez was detained. According to his subsequent
+statements, while he was working in the hangar of the Ícaro company, he was presented with
+a detention order issued by the Military Prosecutor of the First Aerial Zone for questioning
+about the theft of radio navigation equipment. He stated that he was taken violently and put
+in a vehicle, where he was interrogated. 38
+
+46. That same day, Mr. Cortez made a statement, without a defense attorney present,
+before the Intelligence Department Chief of the Aerial Transportation Command and the
+Military Prosecutor of the First Aerial Zone. He explained that he had put a person interested
+in obtaining certain “avionics” equipment in contact with a military member, but that he had
+not taken any other actions and had not received any money or equipment nor made any
+payments. 39 He asserted that the following day, he was subjected to a medical exam and
+then released, but that while he was in custody, he was kept in solitary confinement without
+food or water, in a cold and uncomfortable room. 40
+
+D. Facts related to the second detention of Mr. Cortez and the progress and
+resolution of the military criminal trial
+
+47. On March 19, 1997, the Military Criminal Judge of the First Aerial Zone indicted four
+people, including Mr. Cortez Espinoza, for allegedly unlawful conduct related to the theft and
+smuggling of Ecuadorian Air Force equipment in exchange for money. That indictment
+ordered, on the basis of Article 25 of the Code of Military Criminal Procedure (supra para. 39),
+the preventive detention of the defendants, which in the case of Mr. Cortez had to be in the
+men’s detention center of Quito. To that end, it ordered that the respective detention orders
+be issued. 41
+
+35
+Cf. Ecuadorian Institute of Social Security. Member card of Gonzalo Orlando Cortez Espinoza; Employer
+attestations of arrival and departure of employee or worker (evidence file, annex 2 to the Merits Report, folio 8).
+Ícaro, S.A, Certificate issued on March 5, 1997 (evidence file, annex 2 to the pleadings and motions brief, folio 820).
+36
+Cf. Report of the results of equipment theft investigation VOR-2-51-RV-4 S/N 5037 (evidence file, annex 3
+to the Merits Report, folio 11).
+37
+Military Criminal Court of the First Aerial Zone. Military criminal court indictment 03-97 from March 19, 1997
+(evidence file, annex V to the answering brief, folios 982–985).
+38
+Cf. Affidavit of Gonzalo Cortez Espinoza on March 8, 2012 (evidence file, annex 4 to the Merits Report, folios
+270–276). Oral statement of Gonzalo Orlando Cortez Espinoza at the public hearing (supra para. 9).
+39
+Testimony of Mr. Cortez before the Intelligence Department Chief of the Aerial Transportation Command
+and the Military Prosecutor of the First Aerial Zone on January 21, 1997 (evidence file, annex 3 to the Merits Report,
+folio 14).
+40
+Cf. Affidavit of Gonzalo Cortez Espinoza on March 8, 2012, supra, and oral statement of Gonzalo Orlando
+Cortez Espinoza at the public hearing (supra para. 9).
+41
+Military Criminal Judge of the First Aerial Zone, Criminal trial indictment 03-97 of March 19, 1997, supra.
+
+13
+48. On March 24, 1997, the Military Criminal Judge of the First Aerial Zone ordered the
+Director of Intelligence of the Ecuadorian Armed Forces to execute the indictment for the
+preventive detention of Mr. Cortez. The judge stated, “this document shall have the effects
+of a constitutional detention order.” 42
+
+49. Mr. Cortez was detained on July 11, 1997. He stated that eleven intelligence agents
+carrying machine guns surprised him at a corner near his home and made him get in a vehicle,
+taking him to an air base and later to a room in a place known as “Villa Avión.” 43 He remained
+in solitary confinement for 17 or 19 days (infra para. 54). 44
+
+50. On July 14, 1997, the Intelligence Department communicated to the Military Criminal
+Court of the First Aerial Zone that it was putting Mr. Cortez Espinoza under that court’s
+authority. 45
+
+51. That same day, it issued a medical certificate showing that Mr. Gonzalo Cortez had
+been given a psychological and physical exam, which found no signs of impairment or trauma
+to any part of his body. 46
+
+52. On July 16, 1997, the Military Criminal Court of the First Aerial Zone issued a detention
+order to the Commander of Transport Wing No. 11 to request that Mr. Cortez continue to be
+detained at that location. It requested, through that document, that Mr. Cortez remain
+“detained while certain procedures are carried out [...], after which the judge w[ould]
+immediately order his transfer to the Provisional Detention Center of Pichincha [...] due to his
+status as a civilian.” 47
+
+53. On July 30, 1997, Mr. Cortez gave his initial formal statement before the Military
+Criminal Court of the First Aerial Zone. He stated that he had been detained in facilities of the
+Intelligence Service since July 11, 1997, alleging, among other things, that before his
+statement he had not been presented with a detention order or informed of the reasons for
+his deprivation of liberty. 48
+
+54. Mr. Cortez would later explain the circumstances of his detention in more detail: “I
+was in solitary confinement for 19 days[, d]uring which time they kept me awake by knocking
+on my cell door all night long. The food they gave me had often been spit on, and I could not
+
+42
+Military Criminal Court of the First Aerial Zone, Decision 047-CM-2-0-97 of March 24, 1997 (evidence file,
+annex 3 to the Merits Report, folio 38). On March 26, 1997, the Military Criminal Court issued more decisions: to
+retain and block bank funds, to prohibit departure from the country, and to prohibit the transfer of real property (cf.
+Military Criminal Court of the First Aerial Zone, Decisions 052-CM-2-0-97, 053-CM-2-0-97, and 054-CM-2-0-97, all
+from March 26, 1997 (evidence file, annex 3 to the Merits Report, folios 41–43).
+43
+Statement of Mr. Cortez at the public hearing (supra para. 9) and statement of Mr. Cortez on March 8, 2012,
+supra. In his statement before the Court, Mr. Cortez referred to several agents when he described the event, not
+specifying a number, but he did specify the number in his March 8, 2012, statement. See also the witness testimony
+of Galo Leonardo Guerrero Aguirre (evidence file, folios 1076–1079). The witness stated that Mr. Cortez was detained
+at the Mariscal Sucre Air Base in a residential area known as “Villa Avión.”
+44
+The wife of Mr. Cortez stated that for the first few days of his deprivation of liberty, she received no news
+about him, and that after 10 or 12 days a military member informed her unofficially that her spouse was detained.
+So she went to the military court, where she was advised to seek legal assistance (evidence file, folios 1096–1098).
+45
+Ecuadorian Air Force, Department of Intelligence, Communication 085-eZ-2b-0-97 of July 14, 1997, sent to
+the Military Criminal Court of the First Aerial Zone (evidence file, annex 3 to the Merits Report, folio 130).
+46
+Ministry of National Defense, Health Service of the Ecuadorian Armed Forces, Medical certificate of the Quito
+Health Unit from July 14, 1997 (evidence file, annex 3 to the Merits Report, folio 131).
+47
+Military Criminal Court of the First Aerial Zone, Constitutional Detention Document 150-CM-2-0-97 of July
+16, 1997 (evidence file, annex 3 to the Merits Report, folio 132).
+48
+Military Criminal Court of the First Aerial Zone, initial formal statement of Mr. Cortez in military criminal trial
+03-97, received on July 30, 1997 (evidence file, annex 3 to the Merits Report, folios 134–136).
+
+14
+even speak with the guard.” 49 On another occasion, he described having been held in solitary
+confinement “for 17 days” in a dungeon with unknown individuals. 50 At the public hearing
+(supra para. 9), Mr. Cortez added that he was beaten with socks filled with some kind of
+material, which he believed to be sand.
+
+55. In a 2012 statement, Mr. Cortez added:
+
+One night, a lower-level guard [...] came to my cell (...), recognized me, and asked me what I was doing
+there. I told him I had been detained for a few days and asked that he get in touch with my family. It was
+through him that my family found out where I was and what the conditions were like, after which they secured
+an attorney for my defense. After 19 days, I was taken to make my statement before the military judge while
+I was in an utterly deplorable state. I indicate[d] that I had no knowledge of the crime and certainly did not
+admit to having participated in it. I was detained for five months and three weeks at the air base. 51
+
+56. On August 11, 1997, Mr. Cortez submitted a document to the Military Criminal Court
+of the First Aerial Zone. In it, he requested that he be kept detained in the military base for
+the time being, as he believed that his life would be in danger in “the men’s prison” because
+he was ex-military. In that same action, he requested that his preventive detention be
+terminated. He noted that both he and his family were suffering “genuine emotional and
+psychological trauma with harmful consequences.” 52
+
+57. The file contains a request by Mr. Cortez to the Military Criminal Court of the First
+Aerial Zone that a bail amount be set for his release. 53 Bail was set by the judge on December
+17, 1997. 54 After the payment of USD 1,500.00 (one thousand five hundred United States
+dollars) on December 18, 1997, the Military Criminal Court of the First Aerial Zone ordered
+the release of Mr. Cortez, which occurred on December 19, 1997. 55
+
+58. On November 23, 1998, the Military Court of Law of the First Aerial Zone decided that
+it would hear the case. It declared that it had jurisdiction and called the defendants to a
+criminal trial “for not having proven that they did not participate in the crime [under
+investigation].” 56
+
+49
+Statements made on March 8, 2012, supra. The witness Guerrero Aguirre noted that he took food to Mr.
+Cortez once and that the military base where he was detained was not a detention center and did not meet standards
+for ensuring adequate nutrition for Mr. Cortez. He stated that Mr. Cortez had to pay for his food and that “[m]any
+times they gave him leftovers and sometimes nothing at all” (written witness testimony of Galo Leonardo Guerrero
+Aguirre, evidence file, folios. 1075–1082). Mr. Cortez’s wife also stated that he had to pay for his food (written
+statement of Eugenia Magdalena López Gutiérrez, supra).
+50
+National Police of Ecuador, National Directorate of Judicial Police and Investigations, Medical Legal
+Department, Forensic Psychological Report No. 2013-892, carried out on July 16, 19, 24, and 19, 2013 (evidence
+file, annex 4 to the pleadings and motions brief, folios 832–836). The document shows that Mr. Cortez stated, as he
+did on other occasions, that his captors knocked loudly on his door to keep him from sleeping and that they gave
+him food that had been spit on.
+51
+Statement made on March 8, 2012, supra.
+52
+Document from Mr. Cortez seeking the termination of his pretrial detention, addressed to the Military
+Criminal Court of the First Aerial Zone, submitted in military criminal trial 03-97 (evidence file, annex 3 to the Merits
+Report, folios 138–140). This document is undated, but the Commission and the representatives indicated that it
+was submitted on August 11, 1997.
+53
+Document from Mr. Cortez requesting that a bail amount be set, addressed to the Military Criminal Court of
+the First Aerial Zone, submitted in criminal trial 03-97 (evidence file, annex 3 to the Merits Report, folio 176).
+54
+Military Criminal Court of the First Aerial Zone, Order of December 17, 1997, setting bail for the defendants
+in the case (evidence file, annex 3 to the Merits Report, folio 196).
+55
+Military Criminal Court of the First Aerial Zone, Order of December 19, 1997 (evidence file, annex 3 to the
+Merits Report, folio 203). The defendants were ordered to remain within the First Aerial Zone jurisdiction for the
+duration of the trial.
+56
+Military Court of Law of the First Aerial Zone, Decision initiating military criminal trial 03-97, from November
+23, 1998 (evidence file, annex 3 to the Merits Report, folios 247 and 248).
+
+15
+59. On November 12, 1999, the Court of Military Justice, in response to an appeal filed by
+Mr. Cortez against the November 23, 1998, decision, declared all actions previously taken
+against him null and void due to his status as a civilian. It ordered that certified copies of all
+the records be sent to the appropriate judicial body. 57
+
+E. Facts related to the third detention of Mr. Cortez and actions within ordinary
+courts
+
+60. On January 11, 2000, the Criminal Court of the First Aerial Zone sent certified copies
+of the military trial records to the Case Assignment Division of the Superior Court of Justice
+of Quito. 58
+
+61. On January 28, 2000, the Third Criminal Court of Pichincha indicted Mr. Cortez,
+ordering his arrest and pretrial detention “as all the requirements of Article 177 of the Code
+of Criminal Procedure have been met” (supra para. 41). 59
+
+62. On February 28, 2000, Mr. Cortez’s bail money (supra para. 57) was returned to him. 60
+
+63. Mr. Cortez was apprehended that same day. 61 He described the events as follows:
+
+[O]n February 28, 2000, I decided to go to the first aerial zone to get my bail money back, and I went without
+my attorney [...]. While I was withdrawing the bail money, the [...] intelligence chief of the First Aerial Zone
+came to me with two sergeants and told me that he had a detention order from the Third Criminal Judge [...].
+The order said the detention was to be carried out by the National Police, not by a member of the military.
+However[,] he forced me to go with him to the military intelligence office. [Later] he sent me with two
+sergeants to the Judicial Police. When we got there, the guard decided not to accept the detention because
+the intelligence agent had given him a photocopy of the order, and he told me that I was free to go. Then the
+sergeant pointed his gun at me and took me in the vehicle to the Quito Regiment [...] where he asked for a
+military police member. That member was called and proceeded to register me as a delinquent. Then a police
+report was drawn up under the assumption that I had voluntarily turned myself in, and I was sent in a patrol
+car to the Provisional Detention Center. [...] I was put in the Detention Center, and after three days I was
+shown the original detention order; I had been detained without an original order. 62
+
+64. The Chief of the Judicial Police of Pichincha informed the Third Criminal Judge of
+Pichincha on February 29, 2000, of the detention of Mr. Cortez. 63
+
+57
+Court of Military Justice, Order of November 12, 1999, concerning military criminal trial 03-97 (evidence
+file, annex XXII to the answering brief, folios 1034 and 1035). In declaring the prior actions null and void, the order
+did not expressly note the civilian status of Mr. Cortez; rather, it mentioned provisions of the Code of Military Criminal
+Procedure. The State, the representatives, and the Commission—in the answering brief, pleadings and motions brief,
+and Merits Report respectively—are in agreement that Mr. Cortez’s civilian status was the reason for that declaration.
+Moreover, though the representatives stated that the military criminal trial “remained open until 2011” and “was
+dismissed” in 2020, they supported that statement with reference to actions that noted the expiration of the statute
+of limitations of the actions taken against Mr. Cortez and others and ordered that the proceedings be closed (infra
+footnote 72). The Court has no information indicating the existence of actions within the military justice system
+aimed at the criminal prosecution of Mr. Cortez after 1999.
+58
+Ministry of National Defense, Ecuadorian Air Force, Criminal Court of the First Aerial Zone, File No. 012-AB-
+B-0-2000 of January 12, 2000 (evidence file, annex 3 to the Merits Report, folio 266).
+59
+Indictment of January 28, 2000, and Arrest warrant of January 28, 2000, by the judge in charge (evidence
+file, proceeding before the Commission, folios 367–369 and 370, respectively). The indictment was undated. The
+parties and the Commission, however, stated that it was issued on January 28, 2000.
+60
+Cf. Ecuadorian Air Force, Air Transport Command, Department of Finance, Certificate of bail return to Mr.
+Cortez on March 22, 2000 (evidence file, annex 10 to the Merits Report, folio 295).
+61
+Cf. Intake certification at the Men's Social Rehabilitation Center of Quito issued March 20, 2000 (evidence
+file, proceeding before the Commission, folio 346).
+62
+Statement made on March 8, 2012, supra.
+63
+Cf. National Police of Ecuador, Chief of the Judicial Police of Pichincha, Record No. 2987-PJP of
+February 29, 2000 (evidence file, annex XXVII to the answering brief, folio 1053).
+
+16
+65. On March 3, 2000, the Third Criminal Court of Pichincha issued a detention order for
+Mr. Cortez, who was already deprived of liberty. 64
+
+66. On March 8, 2000, Mr. Cortez filed a habeas corpus before the Mayor of the City of
+Quito, requesting his release. 65
+
+67. When his habeas corpus was denied, 66 Mr. Cortez filed a second habeas corpus request
+on March 29, 2000, which was declared inadmissible on the same day. 67
+
+68. On April 4, 2000, a brother of Mr. Cortez asked the Constitutional Court to analyze the
+constitutionality of the habeas corpus requests Mr. Cortez had filed. 68 In response, on May 9,
+2000, the Constitutional Court reversed the March 8, 2000, order issued by the Mayor of Quito
+and granted the remedy of habeas corpus file by Mr. Cortez, ordering his release. That
+decision noted the following:
+
+Gonzalo Orlando Cortez Espinoza was detained on February 28, 2000, even though an order for his detention
+had not been issued by the judge with jurisdiction. This is shown by the fact that at 10:15 a.m. on March 3,
+2000, the Third Criminal Judge of Pichincha issued an order [...] for him to remain [in custody], when the
+Metropolitan Mayor of Quito, in processing the habeas corpus, had ordered that Gonzalo Orlando Cortez
+Espinoza be brought before him at 9:30 a.m. on March 3. 69
+
+69. On May 11, 2000, Mr. Cortez Espinoza was released. 70
+
+70. On September 2, 2009, the Third Criminal Court of Pichincha declared that the criminal
+case against Mr. Cortez had exceeded the statute of limitations. It noted that Article 101 of
+the Criminal Code established a five-year term for the prosecution of public crimes carrying a
+penalty of imprisonment. The five-year term began, “in the case of a trial,” on the date of the
+indictment. It also stated the following:
+
+(1) The crime GONZALO ORLANDO CORTES ESPINOZA (sic) has been charged with carries a penalty of
+imprisonment; and (2) The period of time since March 19, 1997, when the Third Criminal Judge of Pichincha
+issued the indictment, until the present, exceeds the statute of limitations established in the abovementioned
+legal provision. Therefore, in accordance with Article 101 of the Criminal Code, THIS CRIMINAL CASE IS
+DECLARED EXPIRED UNDER THE STATUTE OF LIMITATIONS. 71
+
+71. The expiration of the statute of limitations was confirmed by the Provincial Court of
+Justice of Pichincha on January 3, 2011, and on the 17th of the same month, the case was
+closed. 72
+
+64
+Cf. Constitutional Court, Order of the Third Division on May 9, 2000 (evidence file, annex 12 to the Merits
+Report, folios 299 and 300).
+65
+Cf. Habeas corpus of Mr. Cortez before the Mayor of Quito, March 8, 2000 (evidence file, annex 7 to the
+pleadings and motions brief, folio 844).
+66
+The Commission, in its Merits Report, stated that the first habeas corpus filed by Mr. Cortez was declared
+inadmissible, and it stated that it did not have a copy of the order declaring its inadmissibility. The State also said
+that the first habeas corpus request was declared inadmissible. Mr. Cortez, at the public hearing (supra para. 9),
+declared that the denial of the habeas corpus was communicated to him orally by security officers.
+67
+Cf. Habeas corpus request of Mr. Cortez before the Mayor of Quito on March 29, 2000, and Notification of
+the denial of the request from the Municipality of Quito on March 29, 2000 (evidence file, annexes 16 and 17 of the
+Merits Report, folios 312 and 314 respectively).
+68
+Cf. Presentation before the Constitutional Court by G. Cortez on April 4, 2000 (evidence file, annex 18 to
+the Merits Report, folio 316).
+69
+Constitutional Court, Order of the Third Division on May 9, 2000, supra.
+70
+Document by Mr. Cortez on May 18, 2000, sent to the Commission on Human Rights of the National Congress
+(evidence file, annex 20 to the Merits Report, folios 318 and 319).
+71
+Third Criminal Judge of Pichincha, record of statute of limitations expiration in criminal trial, September 2,
+2009 (evidence file, annex XXXI to the answering brief, folio 1070).
+72
+Cf. Decision issued by the Provincial Court of Justice of Pichincha, First Division of Criminal Guarantees, on
+March 3, 2011 (evidence file, annex 15 to the pleadings and motions brief, folio 870), and Automated System of
+
+17
+72. An October 12, 2010, certificate of “personal records” issued by the National Police
+shows that Mr. Gonzalo Orlando Cortez Espinoza “does have a record.” 73 A criminal records
+certificate from October 4, 2020, stated that Mr. Cortez Espinoza had no criminal
+background. 74 The representatives stated that there were no criminal records for Mr. Cortez
+from 2012 on, and that on July 28, 2020, the case brought against Mr. Cortez and others
+“unlawfully by the [m]ilitary [r]egime” was ordered closed. 75
+
+VIII
+MERITS
+
+73. The case under consideration here concerns alleged violations of the rights to personal
+integrity, personal liberty, judicial guarantees, judicial protection, 76 and property, as a
+consequence of criminal proceedings against Gonzalo Orlando Cortez Espinoza beginning in
+1997, in both military and civilian courts, during which he was deprived of his liberty on
+different occasions.
+
+74. The Court will assess below the allegations concerning: (a) the right to judicial
+guarantees with respect to the criminal proceedings against Mr. Cortez, (b) the rights to
+personal liberty, judicial guarantees, and judicial protection with respect to Mr. Cortez’s
+deprivation of liberty, (c) the right to personal integrity, and (d) the right to private property.
+
+VIII.1
+RIGHT TO JUDICIAL GUARANTEES 77
+
+A. Arguments of the Commission and the parties
+
+75. The Commission argued that military justice must be reserved for active-duty
+members and that Mr. Cortez was subjected to military proceedings for two years and nine
+months—from February of 1997 to November of 1999. It therefore concluded that the right
+to be tried by competent authorities, established in Article 8(1) of the Convention, in
+conjunction with Article 1(1), was violated. The Commission stated that as a consequence,
+“all decisions” taken in the military criminal jurisdiction “that affected [the] rights [of Mr.
+Cortez] should be considered violations of the Convention.”
+
+Judicial Proceedings of Ecuador report on trial 17253-2000-0046 (evidence file, annex 3 to the representatives’ final
+written arguments, folio 1174). The representatives also reported an action taken on August 26, 2011, which declared
+the military case against Mr. Cortez and others expired under the statute of limitations, and another on July 28,
+2020, which closed the case (cf. Fifth Court of Criminal Guarantees of Pichincha, case 17245-2010-0103, case closure
+record from August 26, 2011 (evidence file, annex 5 to the representatives’ final written arguments, folios 1191 and
+1192) and Court of Criminal Guarantees headquartered in the Iñaquito Parish of the Metropolitan District of Quito,
+Province of Pichincha, case 17245-2010-0103, case closure record from July 28, 2020 (evidence file, annex 4 to the
+representatives’ final written arguments, folio 1178)).
+73
+Cf. National Police of Ecuador, National Directorate of the Judicial Police, Certificate of personal records of
+Mr. Cortez issued on October 12, 2010 (evidence file, annex 22 to the Merits Report, folio 321).
+74
+Cf. Ministry of Internal Affairs, Certificate of criminal records of Mr. Cortez Espinoza, issued on October 4,
+2020 (evidence file, annex 17 to the pleadings and motions brief, folio 876).
+75
+Court of Criminal Guarantees headquartered in the Iñaquito Parish of the Metropolitan District of Quito,
+Province of Pichincha, case closure record from July 28, 2020 (evidence file, annex 4 to the representatives’ final
+written arguments, folio 1178).
+76
+It is appropriate for the Court to analyze arguments of law regarding the violation of Article 25 of the
+Convention put forth by the representatives and not the Commission. The Court's settled case law has established
+that “the representatives or the presumed victims may invoke rights other than those indicated by the Commission,
+provided that their allegations are based on the factual framework established in the Merits Report” (cf. Case of the
+“Five Pensioners” v. Peru. Merits, reparations, and costs. Judgment of February 28, 2003. Series C No. 98, para.
+155, and Case of Habbal et al. v. Argentina, supra, paras. 6, 52, and 85).
+77
+Article 8 of the American Convention on Human Rights.
+
+18
+76. The Commission also noted that when Mr. Cortez made statements on July 21 and 30,
+1997, he did so without professional defense services and without knowledge of the charges
+against him. It therefore concluded that the State violated Mr. Cortez’s rights to defense and
+to be informed of the charges against him, in violation of Article 8(2) of the Convention,
+paragraphs (b), (c), and (d), in conjunction with Article 1(1). 78
+
+77. The Commission added that on November 23, 1998, the prosecutor requested the final
+dismissal of the case, as Mr. Cortez was not involved in the events, and that nevertheless the
+Court on the same day issued a summons for trial, including the alleged victim. The
+Commission’s view was that given the prosecutor's opinion that the defendant did not
+participate in the events under investigation, the principle of the presumption of innocence
+imposes—if the case against him continues—an “enhanced burden of substantiation” of the
+reasons for that prosecution. It argued that enhanced substantiation was not evident in the
+case and that the criminal proceedings therefore violated Mr. Cortez's right to a presumption
+of innocence. It concluded that Ecuador violated Article 8(2) of the Convention in conjunction
+with Article 1(1).
+
+78. Lastly, the Commission noted that the proceedings against Mr. Cortez lasted for 12
+years and six months: from February of 1997 to September of 2009, when the case was
+declared time-barred under the statute of limitations. It did not believe the State had
+adequately justified this duration. The Commission argued that in fact the case was stalled
+“for many years” and that there was no evidence that Mr. Cortez had hindered the process in
+any way. The Commission therefore concluded that Ecuador had violated Mr. Cortez’s right
+to a trial within a reasonable time, in violation of Article 8(1) of the Convention, in conjunction
+with Article 1(1).
+
+79. The representatives argued that Mr. Cortez’s right (under Article 8(1) of the
+Convention) to be tried by “a competent, independent, and impartial judge” was violated
+because: (a) during his first detention, he was not brought before a competent authority; (b)
+during his second detention, he was put “under the authority of a [m]ilitary [j]udge who did
+not have jurisdiction to investigate him or try him,” as Mr. Cortez had not been a member of
+the armed forces since 1994; and (c) the proceedings continued for over two years in the
+military criminal system, which did not have jurisdiction.
+
+80. The representatives also argued that the State violated Mr. Cortez’s right “to a hearing”
+established in Article 8(1) of the Convention because: (a) when he was detained on July 11,
+1999, he was kept in solitary confinement for 19 consecutive days without the ability to be
+heard by a judicial authority; and (b) on February 28, 2000, he was detained without an
+existing order, and he was not brought before a judge on that occasion either.
+
+81. The representatives also asserted that the State violated Mr. Cortez’s right under
+Article 8(1) of the Convention that the “orders in a trial” be substantiated. This is because
+“the military criminal judge [...] disregarded the opinion of the military prosecutor,” who had
+requested a final dismissal on November 23, 1998, instead “summoning on the same day [...]
+four individuals to trial, including [Mr.] Cortez.” They added that: (a) “no grounds were
+provided for either of the pretrial detention orders,” (b) the military judge “did not state the
+grounds for his jurisdiction over a civilian,” and (c) the Mayor of Quito “rejected in limine” the
+habeas corpus requests without providing a justification.
+
+78
+Paragraph 94 of the Merits Report, in which the Commission made this argument, mentioned only
+paragraphs (b) and (c). However, in its conclusion (in paragraph 96 of that document), it added paragraph (d) of
+Article 8 of the Convention. In its final written arguments, it stated that all three of the paragraphs had been violated.
+
+19
+82. The representatives also argued, on the basis of Article 8(1) of the Convention, that
+Mr. Cortez’s right to defense was violated because: (a) “in January of 1997, he did not even
+have contact with a defense attorney,” and (b) he remained in solitary confinement for 19
+days “without access to a defense attorney,” which is not remedied by the fact that these
+conditions subsequently ended, as the right to defense exists from the very beginning of the
+proceedings.
+
+83. For these same reasons, as well as because of the statement that “[Mr. Cortez] was
+not allowed immediate access to a defense attorney” during the 2000 detention either, they
+understood that the right of the alleged victim to defense assistance, pursuant to Article
+8(2)(d) of the Convention, 79 had been violated. Moreover, they asserted that Mr. Cortez’s
+rights under Article 8(2)(b) of the Convention were violated, as “he was not informed of the
+reasons he was being detained during either of the detentions.”
+
+84. The representatives also asserted that “at no time” was the principle of the
+presumption of innocence—established in Article 8(2) of the Convention—respected for Mr.
+Cortez, and that this “is demonstrated when, despite the military prosecutor’s request for
+dismissal[,] his pretrial detention was ordered at the beginning of the civilian trial.”
+
+85. In addition, the representatives argued that the length of the trial was unreasonable.
+They stated that Mr. Cortez was “enmeshed in military and civilian criminal proceedings for
+over 23 years.” They noted in this regard that: (a) the matter, “an alleged theft of property,”
+was not especially complex; (b) given the nature of the proceedings, it was not Mr. Cortez’s
+responsibility to move the process forward himself; (c) the authorities took absolutely no
+action from 2000 to 2009; and (d) Mr. Cortez suffered due to the length of the proceedings,
+as they caused psychological and financial harm to him and his family.
+
+86. The State argued that “[w]hen the case was sent to a regular court and decided there,
+Mr. Cortez Espinoza was guaranteed due process, as the State itself expeditiously remedied
+the military court’s lack of jurisdiction by transferring the case to a civilian criminal judge.” 80
+It added that the body that was involved was independent and impartial. It therefore denied
+having violated the right to be tried by a competent, independent, and impartial authority.
+
+87. Ecuador also stated that “during the criminal trial, the alleged victim enjoyed basic
+procedural guarantees, including respect for the principle of the presumption of innocence.”
+
+88. Ecuador asserted that the representatives’ argument about a lack of legal grounds was
+unsupported, as “the Court of Military Justice and the Constitutional Court each issued
+substantiated orders to remedy the facts of the case.”
+
+79
+In their final written arguments concerning the events of 1997 within the military justice system, the
+representatives also argued that paragraph (c) of Article 8(2) of the Convention had been violated because “[Mr.]
+Cortez did [not] have access to his attorney.” In the same document, they referenced paragraph (e) of Article 8(2)
+in connection with the events of January of 1997, asserting that that provision, in conjunction with paragraph (d) of
+the same article, was violated by the solitary confinement of Mr. Cortez for a day and his inability to file a request
+for release.
+80
+Ecuador added that Mr. Cortez “at no point complained that the judge did not have jurisdiction to try him
+due to his status as a civilian; nor did he challenge the continuation of the trial by filing the disqualification action
+established in the domestic legal system. To the contrary, he provided his consent and his express willingness to
+continue under said authority.”
+
+20
+89. The State also argued that Mr. Cortez was familiar with “the proceedings” and the
+charges brought against him, 81 and that he “always” had access to legal assistance during
+both the military and civilian proceedings. 82
+
+90. Moreover, it denied having failed to process the case within a reasonable timeframe.
+It noted in this regard that in the criminal proceedings “there is no evidence of irregular
+actions on the part of the judges who heard the case.” It added that the fact that “the criminal
+case began in a military court and was later transferred to a regular court” should be taken
+into consideration. It argued that the reasonableness of the timeframe “should be analyzed
+on the basis of the applicant's procedural actions, which were practically nonexistent in the
+regular courts.” The criminal trial was declared expired under the statute of limitations by the
+authorities “with no action having been taken by Mr. Cortez, despite his alleged suffering due
+to the length of the trial.” 83
+
+B. Considerations of the Court
+
+91. The Court has stated that when a military court takes jurisdiction over a matter that
+regular courts should hear, the right to a hearing by a competent judge and, a fortiori, the
+right to due process are violated. 84
+
+92. The facts of this case show that Mr. Cortez was subjected to a criminal trial in a military
+court beginning in 1997. However, that case was declared invalid on November 12, 1999, due
+to the military court's lack of jurisdiction to try Mr. Cortez, a civilian (supra para. 59). This
+Court is in agreement with that ruling of invalidity because there was no legal harm of a
+military nature that could justify military prosecution, given that Mr. Cortez was a civilian.
+The Court recalls that, by virtue of the principle of complementarity, and pursuant to the
+examination of the particular circumstances of a case, when the State has halted the measure
+or situation that gave rise to its international responsibility and has addressed, remedied, or
+made compensation for those violations, it is not appropriate for the Court to declare that
+responsibility. 85 This Court holds that the military court's declaration of its case as invalid
+rendered devoid of effect any situations that, by virtue of their connection to his procedural
+guarantees in that case or to potential formal or legal effects of the case, could have caused
+Mr. Cortez harm.
+
+93. Accordingly, the Court notes that it is unnecessary to examine here the various
+violations of the rights to judicial guarantees, recognized in Article 8 of the American
+
+81
+To support this assertion, it stated that during the July 1997 detention, Mr. Cortez was shown an order
+informing him of the charges and also that Mr. Cortez was informed of the report about the theft of an airplane
+(supra para. 43).
+82
+The State even included the names of the attorneys involved.
+83
+The State argued that “if Mr. Cortez Espinoza felt harmed by a supposedly unjustified delay in the resolution
+of the case, he could well have filed a disqualification action against the trial judge, and even an action for damages.”
+84
+Case of Castillo Petruzzi et al. v. Peru. Merits, reparations, and costs. Judgment of May 30, 1999. Series C
+No. 52, para. 128, and Case of Casierra Quiñonez et al. v. Ecuador. Preliminary objection, merits, reparations, and
+costs. Judgment of May 11, 2022. Series C No. 450, para. 151.
+85
+Cf. Case of Amrhein et al. v. Costa Rica. Preliminary objections, merits, reparations, and costs. Judgment
+of April 25, 2018. Series C No. 354, paras. 97 and 115, Case of Colindres Schonenberg v. El Salvador. Merits,
+reparations, and costs. Judgment of February 4, 2019. Series C No. 373, para. 75, and Case of Habbal et al. v.
+Argentina, supra, para. 82. Cf., similarly, Case of Las Palmeras v. Colombia. Merits. Judgment of December 6, 2001.
+Series C No. 90, para. 33; Case of the Massacre of Santo Domingo v. Colombia, supra, para. 171; Case of Duque v.
+Colombia, supra, para. 137; Case of Andrade Salmón v. Bolivia. Merits, reparations, and costs. Judgment of
+December 1, 2016. Series C No. 330, paras. 92–96; Case of Rosadio Villavicencio v. Peru. Preliminary objections,
+merits, reparations, and costs. Judgment of October 14, 2019. Series C No. 388; and Case of Urrutia Laubreaux v.
+Chile. Preliminary objections, merits, reparations, and costs. Judgment of August 27, 2020. Series C No. 409, paras.
+90 and 91.
+
+21
+Convention, that could have arisen in the criminal trial against Mr. Cortez in military courts. 86
+This Court will therefore analyze the allegations regarding violations of the rights to judicial
+guarantees with respect to the civilian criminal trial.
+
+Criminal proceedings in regular criminal courts
+
+94. With respect to the criminal trial against Mr. Cortez in the regular courts, the
+Commission and the representatives have argued that the following rights were violated: (a)
+the right to defense assistance, pursuant to Article 8(2), paragraph (d), of the Convention,
+due to the absence of a defense attorney “immediately” upon his detention, and (b) the right
+to a trial within a reasonable time. The Court will focus its analysis on these elements because
+other arguments made by the representatives concern the right to personal liberty, which will
+be analyzed later (infra chapter VIII.2).
+
+95. The guarantees established in Article 8 of the Convention refer to procedural
+requirements that must be observed, and they include the broad ability of individuals involved
+in a trial to be heard and to act, such that they are able to bring their petitions and present
+evidence, and for the evidence to be analyzed thoroughly and earnestly by the authorities
+prior to any rulings on the facts, responsibility, sentences, or reparations—in general, on the
+determination of rights and obligations. 87 A person must be able to exercise their right to
+defense from the moment when they are identified as a possible perpetrator or participant in
+a punishable offense. 88 Hindering defense assistance at key procedural occasions, for example
+when taking the defendant’s statement, is to seriously limit that defendant’s right to defense,
+which gives rise to procedural inequality and leaves the individual without protection against
+the State’s punitive power. 89 The person providing defense assistance may be chosen by the
+defendant or, if the defendant does not choose one, provided by the State. 90
+
+96. Moreover, Article 8(1) of the Convention establishes that the procedures must be
+followed within a reasonable timeframe. The Court has established that four elements must
+be taken into consideration in determining the reasonableness of the duration: (a) the
+complexity of the issue, (b) the procedural actions of the party, (c) the conduct of the legal
+authorities, and (d) the effects of the legal situation on the person involved in the trial. 91
+
+97. With respect to the alleged lack of immediate defense assistance at the time of Mr.
+Cortez’s detention, the Court notes that the facts presented to the Court, which have been
+
+86
+Thus, the Court will not examine the arguments specific to the military criminal trial related to Articles 8(1),
+8(2), 8(2)(b), 8(2)(c), and 8(2)(d) of the Convention. That includes arguments concerning the presumption of
+innocence (Article 8(2) of the Convention) in connection with the pretrial detention of Mr. Cortez in 1997; those will
+not be discussed or considered.
+87
+Cf. Judicial guarantees in states of emergency (Arts. 27(2), 25, and 8 of the American Convention on
+Human Rights). Advisory Opinion OC-9/87 of October 6, 1987. Series A No. 9, para. 27 and 28; Case of the
+Constitutional Court v. Peru. Merits, reparations, and costs. Judgment of January 31, 2001. Series C No. 71, para.
+69; andCase of Manuela et al. v. El Salvador. Preliminary objections, merits, reparations, and costs. Judgment of
+November 2, 2021. Series C No. 441, para. 118; and Case of Habbal et al. v. Argentina, supra, para. 59.
+88
+Cf. Case of Barreto Leiva v. Venezuela. Merits, reparations, and costs. Judgment of November 17, 2009.
+Series C No. 206, para. 29; and Case of Manuela et al. v. El Salvador, supra, para. 118.
+89
+Cf. Case of Tibi v. Ecuador. Preliminary objections, merits, reparations, and costs. Judgment of September
+7, 2004. Series C No. 114, paras. 193, 194, and 196; Case of Barreto Leiva v. Venezuela, supra, para. 62; and Case
+of Manuela et al. v. El Salvador, supra, para. 121.
+90
+Exceptions to the exhaustion of domestic remedies (Art. 46(1), 46(2)(a), and 46(2)(b), American
+Convention on Human Rights). Advisory Opinion OC-11/90 of August 10, 1990. Series A No. 11, para. 25; and Case
+of Tibi v. Ecuador, supra, paras. 191–194.
+91
+Cf. Case of Genie Lacayo v. Nicaragua. Merits, reparations, and costs. Judgment of January 29, 1997. Series
+C No. 30, para. 77; Case of Valle Jaramillo et al. v. Colombia. Merits, reparations, and costs. Judgment of November
+27, 2008. Series C No. 192, para. 155; and Case of Sales Pimenta v. Brazil. Preliminary objections, merits,
+reparations, and costs. Judgment of June 30, 2022. Series C No. 454, para. 107.
+
+22
+confirmed, do not show that the State provided Mr. Cortez access to legal defense assistance.
+However, this Court also notes the State’s assertion that Mr. Cortez did have access to
+attorneys of his choice during the civilian proceedings. There is no evidence that Mr. Cortez
+was prevented from naming an attorney of his choice to act in his defense. The Court thus
+lacks sufficient information in this case to declare a violation of the right to defense assistance,
+established in Article 8(2)(d) of the Convention.
+
+98. With regard to the length of the proceedings, in keeping with the findings above (supra
+para. 93), the Court will examine here the duration of criminal proceedings in ordinary courts
+only, not military courts. The total duration of the proceedings was close to 11 years (supra
+paras. 60–71). Within that span of time, there is no evidence of actions taken for nine years:
+from May 11, 2000, to September 2, 2009 (supra paras. 69 and 70). Given that extended
+period of judicial inactivity, the Court sees it as unnecessary to conduct a detailed analysis of
+the various elements of a reasonable timeframe for the trial (supra para. 96). Mr. Cortez
+Espinoza was subjected to almost 11 years of criminal proceedings, a duration which was
+unjustified. Thus, his right to be tried in a reasonable amount of time was violated. The State
+violated Article 8(1) of the American Convention, in conjunction with Article 1(1), to the
+detriment of Mr. Cortez Espinoza.
+
+VIII.2
+RIGHTS TO PERSONAL LIBERTY, 92 JUDICIAL GUARANTEES, AND JUDICIAL
+PROTECTION 93
+
+99. The Court notes that the representatives and the Commission alleged violations of the
+rights to personal liberty, judicial guarantees, and judicial protection, with respect to: (a)
+alleged detentions of Mr. Cortez on three occasions, (b) preventive deprivation of Mr. Cortez’s
+liberty on two occasions, and (c) the suitability and effectiveness of the existing remedies for
+the acts of deprivation of liberty. The State denied responsibility for all the allegations. These
+three sets of arguments will be presented separately below. The Court will then discuss its
+assessment of the alleged violations. Lastly, it will present its conclusion.
+
+A. Arguments of the Commission and the parties
+
+A.1 The detentions of Mr. Cortez
+
+100. The Commission argued that Mr. Cortez’s three detentions were unlawful 94 and in
+violation of Article 7(2) of the Convention: (a) the first, on January 21, 1997, because it was
+ordered by a military prosecutor who did not have jurisdiction to do so, as Mr. Cortez was not
+active duty at the time, but retired; (b) the second, on July 11, 1997, because the detention
+order was not shown to him and he was not informed of the reasons for the detention; and
+(c) the third, on February 28, 2000, because the detention order was issued three days after
+the detention was carried out. The Commission added that the State did not prove that the
+military authorities had jurisdiction to issue or enforce a detention order against a civilian. In
+its final written observations, the Commission argued that all of the detentions were also
+arbitrary.
+
+92
+Article 7 of the American Convention on Human Rights.
+93
+Article 25 of the American Convention on Human Rights.
+94
+Regarding what constitutes an unlawful detention, the Commission stated that in 1997 as well as in 2000,
+the domestic laws of Ecuador required detention orders to be carried out pursuant to a judicial order or if a person
+is caught in the act of committing a crime.
+
+23
+101. It is evident from the Merits Report that the Commission sees in the second detention
+of Mr. Cortez—on July 11, 1999—a violation of his right to be informed of the reasons for his
+detention, as established in Article 7(4) of the Convention. 95
+
+102. The Commission also stated that after the second detention, on July 11, 1999, Mr.
+Cortez was brought before a legal authority on the 30th of that month, a delay that
+represented a violation of his right to prompt judicial review established in Article 7(5) of the
+Convention. 96
+
+103. The representatives claimed that at no point during Mr. Cortez’s three detentions
+were there “written detention orders” and that during the second one (which began on July,
+11, 1997) he was held in solitary confinement for 19 days. They asserted that the three
+detentions were “arbitrary.” They also stated that “the detention” of Mr. Cortez was
+“unlawful.” 97 They stressed that the July 11, 1997, detention of Mr. Cortez was carried out by
+11 agents of the Air Force Intelligence Service, which was “utterly excessive,” and that he
+was not “clearly informed of the reasons for his detention or the charges against him.”
+
+104. The representatives explained that in accordance with the laws in effect in July of
+1997, 98 Mr. Cortez should have been brought before a judge within 24 hours of his detention
+on the 11th of that month. However, he was kept in solitary confinement for 19 days before
+that happened. They also stated with regard to the events of 1997 that Mr. Cortez’s right to
+personal liberty was violated by the actions of the military authorities, who did not have
+jurisdiction.
+
+105. In their pleadings and motions brief, the representatives asserted that Ecuador had
+violated Article 7 of the Convention, in conjunction with Article 1(1). 99
+
+106. The State denied that “the event of January 1997” was a “detention.” It indicated that
+“because it was an appearance proceeding for Mr. Cort[ez] Espinoza to give a statement
+before the chief of the intelligence department and the military prosecutor for an internal
+investigation, it was in no way a deprivation of liberty.”
+
+107. Ecuador also argued that Article 172 of the Code of Criminal Procedure (a
+supplementary code for military justice) allowed judges to order the detention of an individual
+when there is evidence of a crime and a presumption of the individual's responsibility. It noted
+that in this case, on July 11, 1997, Mr. Cortez was detained pursuant to a judicial order issued
+by a criminal military judge three months before the detention. 100 It added that the detention
+that took place in 2000 was carried out “pursuant to a preventive detention order that had
+been issued by the Third Criminal Judge of Pichincha a month before, in the context of the
+January 28, 2000, indictment,” and that the day after the detention was carried out—on
+
+95
+In its Merits Report, the Commission held that Article 7(4) had been violated, but it did not clearly explain
+how it had reached that conclusion. However, in discussing the lawfulness of the detentions, the Commission stated
+that the second one was carried out without informing Mr. Cortez of the reasons. It did not make the same assertion
+in the Merits Report with respect to the other detentions. In its final written observations, it noted that when Mr.
+Cortez was first detained, he was not informed of the reasons for that detention.
+96
+In its final written observations, the Commission also argued that Article 7(5) of the American Convention
+had been violated during Mr. Cortez’s first detention.
+97
+The representatives did not explicitly state which of the three detentions they considered “unlawful” or
+whether they were referring to all three detentions despite using the singular word.
+98
+The representatives stated that the 1983 Code of Criminal Procedure and the 1971 Criminal Code were in
+effect.
+99
+In their final written arguments, the representatives argued that with respect to the events of January 1997,
+the State had violated subparagraphs 1, 2, 3, and 4 of Article 7 of the Convention.
+100
+The State mentioned specifically “the March 19, 1997, indictment, in which the preventive detention of the
+defendant was ordered, and the March 24, 1997, ruling specifying how that order was to be implemented.”
+
+24
+February 29, 2000—the judge hearing the case was informed of it. The State therefore
+maintained that the detentions had been carried out in accordance with the constitution and
+the law on the basis of judicial orders.
+
+108. In addition, the State asserted that “during the July 1997 detention, Mr. Cortez
+Espinoza was shown the detention order, which informed him of the charges against him.”
+
+109. Ecuador also noted that when Mr. Cortez was detained in July of 1997, “he was
+immediately placed under the authority of the Military Criminal Judge of the First Aerial Zone,”
+and that when he was detained in February of 2000, “he was placed under the authority of
+theThird Criminal Judge of Pichincha without delay,” because in both cases those judges “were
+the judicial authorities who had jurisdiction.” It concluded that “Mr. Cortez Espinoza was taken
+to competent authorities when he was detained.”
+
+A.2 The pretrial detentions of Mr. Cortez
+
+110. The Commission argued that Mr. Cortez was in preventive detention from July 30,
+1997, to December 19, 1997, and from February 28, 2000, to May 11, 2000, and that in
+neither case were specific justifications given regarding the procedural purposes of those
+detentions. It asserted that, to the contrary, the facts show that the justification for the
+preventive deprivations of liberty was the existence of circumstantial evidence of
+responsibility, in accordance with the criminal legislation in force at the time. 101 The
+Commission therefore concluded that the preventive detentions were arbitrary, in violation of
+Article 7(3) of the Convention, in conjunction with Articles 1(1) and 2. It also noted that, for
+the same reasons, Mr. Cortez’s second pretrial detention also violated his right to a
+presumption of innocence, recognized in Article 8(2) of the Convention.
+
+111. The representatives described the preventive detention of Mr. Cortez from July 30,
+1997, to December of that year as “unlawful” and the one from February 28, 2000, to May
+10, 2000, as “unjust.” They added that “the decision that ordered the [first] temporary
+detention [of Mr. Cortez] was issued by a military judge,” who did not have jurisdiction.
+Furthermore, they stated that “the order for the 1997 pretrial detention [...] was not
+reasonable in terms of duration because [Mr. Cortez] spent over five months in custody at
+the air base without a timely judicial response.” They also considered the preventive detention
+in 2000 unreasonable because “it did not respect the principle of innocence, and it did not
+involve a detailed analysis of the military proceedings that had already occurred.” They argued
+that the State had violated Article 7 of the Convention in conjunction with Article 1(1).
+
+112. The State argued that “the precautionary measures of pretrial detention ordered were
+the appropriate mechanisms for ensuring the appearance of the defendant in the proceedings,
+[in accordance with] Article 170 of the Code of Criminal Procedure in effect at the time of the
+events.” It thus considered the purpose legitimate and the measures suitable for achieving
+that purpose. It also stated that the measures were “necessary” because “the purpose, in
+accordance with the State’s obligation to prosecute crimes expeditiously, was to ensure the
+appearance of the defendant in the criminal trial.” Ecuador also stated that those measures
+“[were] as a rule used exceptionally.”
+
+A.3 Remedies for Mr. Cortez’s deprivations of liberty
+
+113. The Commission noted that Mr. Cortez did not file a habeas corpus petition for the
+July 11, 1997, detention, and that he did file one for the February 28, 2000, detention.
+
+101
+In making this assertion, the Commission did not mention specific legal provisions.
+
+25
+Regarding the first, it stated that the habeas corpus established by the legislation in force at
+the time was not effective, as it had to be presented before an administrative authority.
+Regarding the second, it noted that Mr. Cortez had just been released by virtue of a decision
+of the Constitutional Court on May 11, 2000, after two requests for habeas corpus were denied
+by the administrative authority and over two months had passed since he was taken into
+custody. For these reasons, the remedy did not meet “standards of simplicity and speed.”
+They therefore argued that the State had violated Article 7(6) of the Convention in conjunction
+with Articles 1(1) and 2.
+
+114. The representatives maintained that while Mr. Cortez was in solitary confinement
+during his first two detentions, he was deprived of the ability to file judicial remedies. They
+added that although Mr. Cortez filed two requests for habeas corpus during his third detention,
+those were ineffective, as they were handled by an administrative authority. Thus, they
+argued that the State infringed Mr. Cortez’s right to judicial protection, violating Article 25 of
+the Convention in conjunction with Article 1(1). The representatives also argued that Mr.
+Cortez’s right to due substantiation, established in Article 8(1) of the Convention, was violated
+when the mayor, “without any justification,” dismissed the habeas corpus requests that had
+been filed on March 8 and 29, 2000. In their final written arguments, they also asserted that
+the actions taken in the military jurisdiction violated Article 7(6) of the Convention, as Mr.
+Cortez “was not brought before a competent judge or court.”
+
+115. The State maintained that Mr. Cortez had access to “various remedies” to inform the
+authorities about alleged violations of his human rights. 102 It stated that “the majority of these
+remedies, in particular the remedy of habeas corpus for the 1997 detention, were not utilized
+by the alleged victim or his family members.”
+
+116. Ecuador also argued that, though the representatives mentioned an “alleged solitary
+confinement” that would have prevented Mr. Cortez from filing remedies when he was
+detained, “his attorney appeared on his behalf, communicating his client's acceptance of the
+continued detention by the military criminal judge as well as his request to not be transferred
+to the Provisional Detention Center, where he believed his personal integrity would be at risk.”
+
+117. Regarding habeas corpus, the State argued that even though the mayor was not
+officially the judge, he acted as such, meeting the requirement under the terms of Article 8(1)
+of the Convention for a competent authority to decide rights, in this case the right to personal
+liberty. It noted that Mr. Cortez filed remedies for habeas corpus on two occasions, which
+were effective, as they resulted in the Constitutional Court overturning the prior decisions and
+ordering his release.
+
+118. The State therefore believed that it had ensured Mr. Cortez’s right to judicial
+protection.
+
+B. Considerations of the Court
+
+B.1 Detentions of Mr. Cortez
+
+119. It has been argued that Mr. Cortez was deprived of his liberty on certain occasions
+between 1997 and 2000: (a) first, in January of 1997; (b) second, on July 11, 1997; and (c)
+finally, on February 28, 2000.
+
+102
+The State did not specify which remedies it was referring to beyond what is detailed below regarding habeas
+corpus.
+
+26
+120. That the events of July 11, 1997, and February 28, 2000, constituted deprivations of
+liberty is not disputed. The State has denied, however, that Mr. Cortez was detained in
+January of 1997, maintaining instead that the events were an “appearance proceeding” (supra
+para. 106). Mr. Cortez stated that he had been detained after being shown a detention order
+from a military prosecutor (supra para. 45). In any case, the Court holds that the arrest of
+an individual, even when not directly for the purpose of detaining them, but for other
+purposes, does limit their freedom of movement, and should therefore be analyzed in relation
+to the right to personal liberty. 103 Hence, the circumstances of January 1997, as well as those
+of July 11, 1997, and February 28, 2000, will be analyzed with respect to Article 7 of the
+Convention.
+
+B.1.1 Unlawfulness of the detentions
+
+121. This Court has stated that if domestic laws, whether in the material aspect or the
+formal aspect, are not observed in the deprivation of a person’s liberty, that deprivation is
+unlawful and contrary to the American Convention, pursuant to Article 7(2). 104
+
+122. The above-mentioned constitutional provisions (supra para. 37) in effect in Ecuador at
+the time of the events required a written order from a competent authority for a deprivation
+of liberty.
+
+123. The detentions of Mr. Cortez in January and July of 1997 were ordered and carried out
+by military authorities in the context of military proceedings. They were declared null and
+void by the military justice system itself due to a lack of jurisdiction (supra para. 59). Those
+two detentions thus did not meet the requirement, established in the applicable domestic law,
+of being ordered by a competent authority. They were therefore unlawful. Moreover, in July
+of 1997, Mr. Cortez was in solitary confinement for at least 17 days. The expert witness
+Román Márquez pointed out that Article 29 of the Code of Military Criminal Procedure required
+solitary confinement for arrested individuals until their initial formal statement had been
+received. 105 However, the constitutional text permitted a maximum of 24 hours of solitary
+confinement. The duration of Mr. Cortez’s solitary confinement thus constitutes an additional
+element of unlawfulness. It is unnecessary to assess additional arguments related to the
+unlawfulness of the detentions of 1997.
+
+124. In addition, the Constitutional Court found that the detention of Mr. Cortez on February
+28, 2000, did not meet the requirements established in the applicable legal order, as written
+detention orders had not been issued. In fact, the evidence shows that the Constitutional
+Court declared on May 9, 2000, that the detention was carried out “even though an order for
+his detention had not been issued by the judge with jurisdiction” (supra para. 68). The Inter-
+American Court is in agreement with the Constitutional Court that the February 28, 2000,
+deprivation of Mr. Cortez’s liberty was unlawful. 106
+
+103
+The Court held the same view on other occasions, such as in cases in which the police acted with the aim of
+“identification” (cf. Case of Azul Rojas Marín et al. v. Peru. Preliminary objections, merits, reparations, and costs.
+Judgment of March 12, 2020. Series C No. 402, paras. 110–135, and Case of Fernández Prieto and Tumbeiro v.
+Argentina. Merits and reparations. Judgment of September 1, 2020. Series C No. 411, paras. 76–101).
+104
+Cf. Case of Gangaram Panday v. Suriname. Merits, reparations, and costs. Judgment of January 21, 1994.
+Series C No. 16, para. 47, and Case of González et al. v. Venezuela. Merits and reparations. Judgment of September
+20, 2021. Series C No. 436, para. 95
+105
+Written expert opinion of Álvaro Francisco Román Márquez (evidence file, folios 1104–1137). Article 29
+states: “[...] The suspect will be held in solitary confinement before making the initial formal statement.”
+106
+This Court would like to clarify that, in the context of its jurisdiction and functions, its assessment is not
+determined by the decisions of domestic legal authorities, but that these decisions can be considered (cf. Case of
+Movilla Galarcio et al. v. Colombia. Merits, reparations, and costs. Judgment of June 22, 2022. Series C No. 462,
+para. 122) This Court notes that there is no evidence that the Constitutional Court’s decision of May 10, 2000—which
+was based on an interpretation of the requirements set forth in applicable domestic law for the deprivation of liberty—
+
+27
+125. In the particular circumstances of this case, given the determination already made,
+this Court finds that the arguments of the Commission and the representatives regarding the
+arbitrary nature of the detentions refer to elements of the unlawfulness that has already been
+declared, and that they therefore do not require further analysis.
+
+B.1.2 Information on the reasons for and judicial review of the detentions
+
+126. With the aim of preventing unlawful or arbitrary detentions, Article 7 of the
+Convention—in its subparagraphs 4 and 5—calls for the charges and the reasons for the
+detention to be communicated, as well as for judicial review of the detention or holding.
+
+127. The first “refers to two guarantees for the individual who is being detained: (i) oral or
+written information on the reasons for the detention, and (ii) notification of the charges, which
+must be in writing.” 107 The information on the reasons for the detention must be provided at
+the time of the detention. 108 The agent carrying out the detention must communicate “in
+simple language, free of jargon, the facts and the fundamental legal grounds for the
+detention.” 109 In the case of an allegation that the State failed to fulfill this obligation, i.e.,
+that it failed to take an action, it is the State’s responsibility to prove the contrary. The
+argument that a detained individual was in fact informed of the reasons for their detention is
+a positive one, which means that it can be proven. Moreover, “the State’s defense cannot be
+based on the [alleged victim's] impossibility of providing evidence that, in many cases, cannot
+be obtained without the cooperation of the State.” 110
+
+128. Regarding the second part, in order for the judicial review of detentions to constitute
+an effective safeguard against unlawful and arbitrary detentions, it must be exercised
+“promptly,” “bearing in mind that, under the rule of law, the judge is responsible for
+guaranteeing the rights of the detained person, authorizing the adoption of precautionary or
+coercive measures when strictly necessary and, in general, ensuring that the accused is
+treated in a manner in keeping with the presumption of innocence.” 111 The Court has stated,
+with respect to Article 7(5) of the Convention, that “[t]he fact that a Judge takes cognizance
+of the case or receives the respective police report [...] does not fulfill this guarantee, as the
+detainee must personally appear before the Judge or competent authority.” 112
+
+was challenged domestically. Neither the parties nor the Commission, in the international proceedings before the
+Court, have put forward objections regarding the decisions made by the Constitutional Court.
+107
+Cf. Case of Cabrera García and Montiel Flores v. Mexico. Preliminary objection, merits, reparations, and
+costs. Judgment of November 26, 2010. Series C No. 220, para. 106, and Case of Guerrero, Molina et al. v. Venezuela.
+Merits, reparations, and costs. Judgment of June 3, 2021. Series C No. 424, para. 105.
+108
+This “is a mechanism to avoid illegal or arbitrary detentions, from the very moment when a person is
+deprived of his or her liberty. It also ensures the right to defense of the detainee.” (cf. Case of Juan Humberto
+Sánchez v. Honduras. Preliminary objection, merits, reparations, and costs. Judgment of June 7, 2003. Series C No.
+99, para. 82, and Case of Guerrero, Molina et al. v. Venezuela, supra, para. 105 and footnote 110).
+109
+Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations, and
+costs, supra, para. 71, and Case of Guerrero, Molina et al. v. Venezuela, supra, para. 105 and footnote 110.
+110
+Case of Velásquez-Rodríguez v. Honduras. Merits, supra, para. 135; Case of Chaparro Álvarez and Lapo
+Íñiguez. v. Ecuador. Preliminary objections, merits, reparations, and costs, supra, para. 71, and Case of Norín
+Catrimán et al. (Leaders, Members, and Activist of the Mapuche Indigenous People) v. Chile. Merits, reparations, and
+costs. Judgment of May 29, 2014. Series C No. 279, para. 258.
+111
+Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations, and
+costs, supra, para. 81, and Case of Guerrero, Molina et al. v. Venezuela, supra, para. 105 and footnote 111.
+112
+Case of Tibi v. Ecuador, supra, para. 118.
+
+28
+129. It is appropriate to analyze the relevant facts of the case according to the above
+standards in order to assess the alleged violations of subparagraphs 4 and 5 of Article 7 of
+the Convention. 113
+
+130. With respect to Article 7(4) of the Convention, the Court notes that Mr. Cortez stated
+that during his July 11, 1997, detention, he was not informed of a detention order nor of the
+reasons for his deprivation of liberty (supra para. 53). The State asserted that it did show
+Mr. Cortez a written detention order (supra para. 108), but it did not present any evidence to
+support that assertion. This Court thus concludes that Ecuador did not ensure Mr. Cortez’s
+right to be informed of the reasons for his detention.
+
+131. Regarding the judicial review required by Article 7(5) of the Convention, Mr. Cortez
+was detained on July 11, 1997, and on the 14th of that month, the chief of the intelligence
+department presented a brief to the military criminal judge hearing the case to inform him of
+the detention and put the detainee under his authority (supra paras. 49 and 50). Mr. Cortez
+testified before the judge on July 30, 1997 (supra para. 53). It has been noted that observing
+the right established in Article 7(5) of the Convention requires that the detained person
+appear in person before a competent authority. In this case, the military criminal judge did
+not have jurisdiction (supra paras. 59 and 91). Moreover, there is no record of Mr. Cortez
+appearing before that judge prior to July 30, 1997 (19 days after his detention). It is clear
+that this delay is inconsistent with the prompt action required by the Convention. Therefore,
+Ecuador failed to respect Mr. Cortez’s right to the prompt judicial review of his detention.
+
+132. In addition, there is no record that Mr. Cortez appeared in person before a competent
+judicial authority after his first or third detention. Article 7(5) of the Convention was thus also
+violated by these deprivations of liberty.
+
+B.2 The pretrial detentions of Mr. Cortez
+
+133. Mr. Cortez was subjected to pretrial detention for the first time from July 11, 1997, to
+December 19, 1997, in the context of military criminal proceedings (supra paras. 49 and 57).
+That pretrial detention was unlawful because it had been ordered by the military justice
+system, which, as domestic authorities determined, did not have jurisdiction (supra para. 59).
+Accordingly, the Court finds that the pretrial detention of Mr. Cortez in 1997 violated his right
+to personal liberty and Article 7(2) of the American Convention. It is thus unnecessary to
+further analyze that preventive deprivation of personal liberty.
+
+134. Mr. Cortez was also subjected to pretrial detention from February 28, 2000, to May
+11, 2000, in the context of criminal proceedings in the regular courts (supra paras. 63 and
+69). The Court will analyze below this pretrial detention.
+
+135. The Court has held that in order for a precautionary measure that restricts liberty to
+not be arbitrary: (i) there must be material presumptions of the existence of an unlawful act
+and of the involvement of the detainee in that act; (ii) the measure must be suitable for
+achieving a legitimate purpose, namely, preventing the defendant from obstructing the
+proceedings or evading justice; (iii) the measure must be necessary—in other words,
+“absolutely essential”—for achieving that purpose; and (iv) the measure must be strictly
+proportionate, which means that the sacrifice inherent to the restriction of liberty must not
+be excessive compared to the benefits of that restriction and the achievement of the purpose
+
+113
+The representatives alleged a lack of judicial review of Mr. Cortez’s third detention, arguing that it violated
+his right “to a hearing” established in Article 8(1) of the American Convention. In this case, the Court sees it as
+appropriate to analyze the judicial review of the detention on the basis of Article 7(5) of the Convention rather than
+Article 8(1).
+
+29
+sought. Pretrial detention must be used on an exceptional basis and must be duly justified,
+not resting solely on the seriousness of the alleged crime or on personal characteristics of the
+alleged perpetrator. If the above conditions are not met—and this shall be reassessed
+periodically—the pretrial detention will become arbitrary and the sentence will be anticipated,
+which violates the presumption of innocence guaranteed by Article 8(2) of the Convention. 114
+In addition, Article 2 of the Convention requires that States adapt their domestic laws to
+ensure that preventive deprivations of liberty, when carried out, meet the parameters
+indicated. 115
+
+136. On January 28, 2000, the Third Criminal Court of Pichincha ordered the pretrial
+detention of Mr. Cortez on the basis of Article 177 of the Code of Criminal Procedure (supra
+para. 61). The State argued that the pretrial detention was also ordered in accordance with
+Article 170 of the same code (supra para. 112).
+
+137. Article 177 of the Code of Criminal Procedure (supra para. 41) authorized pretrial
+detention when there was (a) circumstantial evidence of the existence of a crime meriting
+deprivation of liberty and (b) circumstantial evidence that “the defendant is the perpetrator
+or accomplice of the crime.” The Court has previously found Article 177 to be incompatible
+with the Convention because that domestic provision allowed for the preventive deprivation
+of liberty without valid procedural purposes. 116
+
+138. According to the cited provision, the judicial decision that ordered the pretrial detention
+of Mr. Cortez did not have a legitimate purpose as the Convention requires, because it did not
+specify reasons related to the need to prevent the obstruction of proceedings or the evasion
+of justice, which are the legitimate procedural purposes of that precautionary measure (supra
+para. 135).
+
+139. Thus, the pretrial detention of Mr. Cortez on the basis of the decision in the ordinary
+courts was an arbitrary deprivation of his liberty. It also violated the principle of the
+presumption of innocence. These rights violations were connected to a failure of the State to
+adopt domestic legal provisions.
+
+B.3 Remedies for Mr. Cortez’s deprivations of liberty
+
+140. The Commission and the representatives argued that the State violated Mr.
+Cortez’s right to suitable and effective legal remedies to safeguard his right to personal liberty,
+with respect to the three deprivations of his liberty (supra paras. 113 and 114). The Court
+finds it appropriate to analyze this question based on Article 7(6) of the American Convention,
+which is the specific provision that concerns the judicial protection of personal liberty. The
+legal recourse mandated by Article 7(6) is a specific type of the protection established in
+Article 25 of the Convention, and it has its own legal status. Thus, bearing in mind the principle
+
+114
+Cf. Cf. Case of Suárez Rosero v. Ecuador. Merits. Judgment of November 12, 1997. Series C No. 35, para.
+77; Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations, and costs,
+supra, paras. 92 and 117; Case of Bayarri v Argentina. Preliminary objection, merits, reparations, and costs.
+Judgment of October 30, 2008. Series C No. 187, para. 74; Case of Usón Ramírez v. Venezuela. Preliminary objection,
+merits, reparations, and costs. Judgment of November 20, 2009. Series C No. 207, para. 144; Case of Villarroel
+Merino et al. v. Ecuador. Preliminary objections, merits, reparations, and costs. Judgment of August 24, 2021. Series
+C No. 430, paras. 87–93; and Case of Manuela et al. v. El Salvador, supra, paras. 99–101.
+115
+Cf. Case of Hilaire, Constantine, and Benjamin et al. v. Trinidad and Tobago. Merits, reparations, and costs.
+Judgment of June 21, 2002. Series C No. 94, para. 113, and Case of Manuela et al. v. El Salvador, supra, para. 108–
+112.
+116
+Cf. Case of Herrera Espinoza et al. v. Ecuador. Preliminary objections, merits, reparations, and costs.
+Judgment of September 1, 2016. Series C No. 316, paras. 148 and 150–153, and Case of Carranza Alarcón v.
+Ecuador, supra, paras. 79–81.
+
+30
+of effectiveness (effet utile), this Court does not consider it necessary to analyze the pertinent
+arguments and facts under Article 25 of the Convention. 117
+
+141. Article 7(6) of the Convention protects the right of every detained person to recourse
+to a competent court, with the aim that the court would promptly rule on the lawfulness of
+the deprivation of liberty and, if appropriate, order the person's release. 118 The Court has
+specified that the remedies available for ensuring this right “must not only exist formally in
+the legislation, but they must also be effective, that is, they must fulfill the objective of
+obtaining, without delay, a decision on the legality of the arrest or detention.” 119
+
+142. The Court notes that during the first detention and for at least the first 17 days of the
+second, Mr. Cortez, unlawfully deprived of his liberty and under an authority without
+jurisdiction to hear the case, remained in solitary confinement. Such a situation hinders a
+detained person’s ability to exercise their right to file judicial remedies in defense of their
+freedom of movement. Moreover, with respect to all three of Mr. Cortez’s detentions, it is
+important to recall that habeas corpus petitions were to be submitted to the mayor—an
+administrative authority (supra para. 38). In this regard, the Court has already established
+that such a regulation of habeas corpus is contrary to the Convention. This Court has stated
+that “Article 7(6) of the Convention is clear when it establishes that the authority who must
+decide on the lawfulness of the ‘arrest or detention’ must be a judge or court. The Convention
+is thereby ensuring that control of deprivation of liberty must be of a judicial nature. Although
+he may have been granted competence by law, a mayor is not a judicial authority.” 120
+
+143. In addition, even though the State argued that Mr. Cortez could have made use of the
+“liberty amparo,” it clarified in its final written arguments that if the victim had presented that
+remedy, it would have been handled by the President of the Court of Military Justice. As has
+been stated previously, and as was decided by the domestic authorities, the military courts
+did not have jurisdiction in this case (supra paras. 59 and 92). Accordingly, as the remedy
+would have been processed before an authority without jurisdiction, it cannot be deemed an
+appropriate judicial remedy in this case.
+
+B.4 Conclusion
+
+144. The Court has noted that any violation of subparagraphs 2 through 7 of Article 7 of the
+Convention will necessarily entail the violation of Article 7(1). 121
+
+145. Accordingly, bearing in mind the violations already determined, the Court declares that
+Ecuador violated Gonzalo Orlando Cortez Espinoza’s rights to personal liberty and to the
+presumption of innocence by infringing Articles 7(1), 7(2), 7(4), and 7(5) of the American
+Convention in conjunction with Article 1(1), as well as Articles 7(1), 7(3), 7(6), and 8(2) of
+the Convention in conjunction with Articles 1(1) and 2.
+
+117
+Cf. Case of Anzualdo Castro v. Peru. Preliminary objection, merits, reparations, and costs. Judgment of
+September 22, 2009. Series C No. 202, para. 77, and Case of González et al. v. Venezuela, supra, para. 124.
+118
+Cf. Habeas Corpus Under the Suspension of Guarantees (Arts. 27(2), 25(1), and 7(6) of the American
+Convention on Human Rights). Advisory Opinion OC-8/87 of January 30, 1987, para. 33, and Case of González et al.
+v. Venezuela. Merits and reparations, supra, para. 101.
+119
+Cf. Case of Acosta Calderón v. Ecuador. Merits, reparations, and costs. Judgment of June 24, 2005. Series
+C No. 129, para. 97, and Case of González et al. v. Venezuela, supra, para. 101.
+120
+Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations, and
+costs, supra, para. 128, and Case of Herrera Espinoza et al. v. Ecuador, supra, para. 165. Due to the mayor’s lack
+of competence, it is unnecessary to analyze the representatives’ arguments about the lack of substantiation in the
+administrative authority’s decisions in response to the habeas corpus petitions filed by Mr. Cortez.
+121
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations, and
+costs, supra, para. 54, and Case of Habbal et al. v. Argentina, supra, para. 62.
+
+31
+ VIII.3
+RIGHT TO PERSONAL INTEGRITY 122
+
+A. Arguments of the Commission and the parties
+
+146. The Commission considered it established that Mr. Cortez suffered harm to his
+personal integrity “in the context of his [first two] detentions,” stating the following: In the
+first, violent methods were used and he spent the night cold; in the second, he was deprived
+of sleep, he was sometimes given food that had been spit on, and he was kept in solitary
+confinement for 19 days. It asserted that the solitary confinement alone was a violation of
+personal integrity. Taking into account also the lack of judicial review of the solitary
+confinement, the Commission concluded that, although “it is not possible to determine the
+details of the mistreatment of [Mr. Cortez],” his right to personal integrity was infringed, in
+violation of Articles 5(1) and 5(2) of the Convention, in conjunction with Article 1(1). 123
+
+147. Like the Commission, the representatives asserted that Mr. Cortez’s personal
+integrity was harmed by his 19-day solitary confinement, by receiving food that had been spit
+on, and by the sleep deprivation he suffered during the detention that began on July 11,
+1997. They considered these acts cruel, inhuman, and degrading treatment. 124 They added
+that Mr. Cortez did not have visitation arrangements.
+
+148. The representatives also asserted that Mr. Cortez’s personal integrity was harmed by
+“[t]he series of human rights violations” against him. 125 They noted that the physical and
+psychological harm to Mr. Cortez persisted over time, as the case against him was not closed
+until 2009. They added that Mr. Cortez was harmed financially and emotionally by “all the
+suffering he experienced.” They said that “the detention,” “double investigation,” and
+“unnecessarily protracted judicial proceedings against him” affected “[Mr.] Cortez’s life plans.”
+They stated that because the alleged victim lost the job he had at the time of his detention
+and he had a criminal record until 2012, “it was impossible for him to find a good, stable job,
+which caused additional ongoing suffering in his life.”
+
+149. The representatives asked that the State be declared internationally responsible for
+violating Article 5 of the Convention, in conjunction with Article 1(1), to the detriment of Mr.
+Cortez.
+
+150. The State argued that “there are no reasonable grounds for deducing that Article 5 of
+the Convention has been violated [...] to the detriment of Mr. Cortez.” It noted that while Mr.
+Cortez was detained in military facilities, “he had access to comfortable lodgings with all basic
+services provided, where he received food and visits from relatives and attorneys, as well as
+
+122
+Article 5 of the American Convention on Human Rights.
+123
+The Commission did not make a determination on whether the mistreatment constituted torture or any other
+type of cruel, inhuman, or degrading punishment or treatment.
+124
+However, in their pleadings and motions brief, in the conclusion regarding alleged violations of the right to
+personal integrity, they mentioned only Article 5 of the Convention, without expressly noting paragraph 2 of that
+Article and without specifying which parts of that article they believed had been violated. Furthermore, in their final
+written arguments, the representatives added that the treatment of Mr. Cortez during his second detention, which
+began on July 11, 1997, was “torture.”
+125
+That series included: the July 11, 1997, detention, which included 19 days of solitary confinement; the
+preventive deprivation of liberty from July 30, 1997, to December 19, 1997; the ongoing criminal proceedings in
+violation of the presumption of innocence, after which the prosecutor requested dismissal on November 23, 1998;
+the alleged “double investigation for the same events,” in reference to the proceedings in ordinary courts beginning
+in 2000; the deprivation of liberty in that year in violation of several rights; and the transfers to various detention
+centers under duress.
+
+32
+regularly taking advantage of the outdoor facilities.” 126 Ecuador also added that the
+Commission itself, in its Merits Report, noted that it was not possible to establish the details
+of the alleged mistreatment, and that on July 14, 1997, a medical certificate was issued
+declaring that Mr. Cortez showed no “signs of trauma” on his body.
+
+B. Considerations of the Court
+
+151. The Court has explained that the violation of the right to physical and psychological
+integrity “has several gradations,” ranging from “torture to other types of humiliation or cruel,
+inhuman or degrading treatment with varying degrees of physical and psychological
+effects.” 127
+
+152. Furthermore, with respect to deprivations of liberty, the Court has stated that “any
+use of force that is not strictly necessary to ensure proper behavior on the part of the detainee
+constitutes an assault on the dignity of the person in violation of Article 5 of the American
+Convention.” 128 Similarly, “incommunicado detention is considered to be an exceptional
+instrument,” due to the vulnerability it causes for the detained person and the fact that it can
+cause anyone in that situation “moral and psychological suffering.” 129 Prolonged isolation and
+solitary confinement constitute, in themselves, forms of cruel and inhuman treatment. 130
+
+153. During his first unlawful detention, Mr. Cortez remained in solitary confinement from
+the time when he was detained on January 21, 1997, until his release the next day. He stated
+that he was taken into custody violently and that he suffered cold during the night. During
+his second detention, he was in solitary confinement for 17 or 19 days. He stated that he was
+deprived of sleep, received food that had been spit on, and was beaten 131 (supra para. 54).
+Referring to this period, Mr. Cortez declared in the public hearing (supra para. 9) that: “the
+first three days [of solitary confinement] they would take me out of my cell at six in the
+morning and return me to the cell at nine at night. [T]hose three days, I did not eat food or
+drink water, I was in solitary confinement, [...] and I was mistreated, [...] they laid me down
+on a bed and hit me with socks, which they said were filled with sand. The second day, a
+member of military intelligence said [to calm down], [that] this hurts inside but doesn’t leave
+any marks.” The expert witness Bermúdez Aguinaga noted that Mr. Cortez showed symptoms
+
+126
+The State argued that when Mr. Cortez gave his initial formal statement, and in subsequent briefs, he did
+not mention having been mistreated at military installations. Ecuador noted that in a communication on August 11,
+1997, Mr. Cortez even requested to be kept at the air base rather than being transferred to another detention center.
+127
+Case of Loayza Tamayo v. Peru. Merits. Judgment of September 17, 1997. Series C No. 33, para. 57 and
+Case of Vera Rojas et al. v. Chile. Preliminary objections, merits, reparations, and costs. Judgment of October 1,
+2021. Series C No. 439, para. 94.
+128
+Cf. Case of Loayza Tamayo v. Peru, supra, para. 57 and Case of Manuela et al. v. El Salvador, supra, para.
+198.
+129
+Cf. Case of Suárez Rosero v. Ecuador, supra, para. 90 and Case of Chaparro Álvarez and Lapo Íñiguez v.
+Ecuador. Preliminary objections, merits, reparations, and costs, supra, para. 171.
+130
+Cf. Case of Velásquez-Rodríguez v. Honduras. Merits, supra, para. 156, and Case of Pollo Rivera et al. v.
+Peru. Merits, reparations, and costs. Judgment of October 21, 2016. Series C No. 319, para. 159. Cf. also Case of
+Lori Berenson Mejía v. Peru. Merits, reparations, and costs. Judgment of November 25, 2004. Series C No. 119, para.
+103. The Court has had occasion to hear circumstances which it declared to be in violation of Article 5(2) of the
+Convention for the solitary confinement of detained individuals for eight days, as well as for longer periods of time
+(cf. Case of Suárez Rosero v. Ecuador, supra, para. 91, and Case of Cantoral Benavides v. Peru. Merits. Judgment of
+August 18, 2000. Series C No. 69, paragraphs 81–83).
+131
+The Court observes that the State, in its final written arguments, noted that Mr. Cortez mentioned in the
+public hearing having “been beaten with socks filled with sand.” The State stresses that because the above is not
+referenced in the circumstances discussed in the Merits Report, by virtue of the procedural principle of estoppel, it is
+not part of the factual framework of the case. The Court sees Mr. Cortez’s statement about having been beaten as
+complementary to the description of events in the Merits Report. The Court also points out that the above is
+independent of its conclusion regarding the violation of Article 5(2) of the Convention.
+
+33
+of post-traumatic stress associated with his deprivations of liberty. 132 A previous psychological
+evaluation, performed by state authorities in 2013, had concluded that Mr. Cortez showed
+“evidence of suffering.” 133
+
+154. The circumstances mentioned arose in the context of unlawful actions, during which
+the victim was subject to an authority who lacked jurisdiction. Moreover, with respect to the
+second detention, the State argued that on July 14, 1997, a medical certificate was issued
+that established that Mr. Cortez showed no signs of impairment or physical trauma. However,
+the solitary confinement continued for several days after that certificate was issued. As
+indicated above (supra para. 152), prolonged solitary confinement and isolation constitute
+cruel and inhuman punishment.
+
+155. Accordingly, the Court concludes that during the two deprivations of liberty suffered
+by Mr. Cortez in 1997, his personal integrity was harmed. Furthermore, during the 17 or 19
+days of Mr. Cortez’s solitary confinement during his second detention, he suffered
+mistreatment in violation of Article 5(2) of the Convention.
+
+156. Regarding the torture alleged by the representatives in their final written arguments
+(supra footnote 124), it is important to recall that torture constitutes a particularly heinous
+attack on the dignity of a human being because the perpetrator intentionally inflicts severe
+pain or suffering on a powerless victim for a specific purpose, or uses methods designed to
+annul their personality or diminish their physical or mental capacity to achieve a specific
+purpose. 134 The Court holds that the facts established in this case, as well as the documentary
+and expert evidence, do not meet the requirements for drawing that conclusion.
+
+157. In accordance with the above, the State is responsible for violating Mr. Cortez
+Espinoza's right to personal integrity, having violated Articles 5(1) and 5(2) of the American
+Convention, in conjunction with Article 1(1).
+
+158. It should be noted that it is not appropriate to analyze the arguments made by the
+representatives on harm to Mr. Cortez's personal integrity due to the effects of a “series of
+violations” of the rights of the victim (supra para. 148). Those arguments, in part, reiterate
+allegations of violations of rights other than personal integrity. They also refer to harmful
+effects of those violations, which should be analyzed in relation to any measures of reparation
+that might be appropriate.
+
+VIII.4
+RIGHT TO PRIVATE PROPERTY 135
+
+A. Arguments of the Commission and the parties
+
+132
+Cf. Oral statement by expert witness Pablo Geovanny Bermúdez Aguinaga at the public hearing (supra para.
+9).
+133
+National Police of Ecuador. National Directorate of Judicial Police and Investigations. Forensic Psychological
+Report No. 2013-892. July of 2013 (evidence file, annex 6 to the Merits Report, folios 280–283). In its final written
+arguments, the State noted that in its view, the conclusions of the expert witness Bermúdez Aguinaga contradict
+those of this forensic report. It also disputed the suitability of Bermúdez Aguinaga as an expert witness. The foregoing
+makes clear that the expert and documentary evidence noted above are taken into consideration as a complement
+to the conclusion to which this Court has arrived, and that, where relevant, the two types of evidence are in
+agreement as regards the suffering experienced by Mr. Cortez due to the facts of the case.
+134
+Cf. Case of Guzmán Albarracín et al. v. Ecuador. Merits, reparations, and costs. Judgment of June 24, 2020.
+Series C No. 405, para. 152.
+135
+Article 21 of the American Convention on Human Rights.
+
+34
+159. The Commission observed that Mr. Cortez paid USD 1,500.00 (one thousand five
+hundred dollars) as bail “for his release on December 19, 1997.” It noted that this was for a
+preventive deprivation of liberty and a trial that did not ensure the presumption of innocence
+or the right to be tried by a competent authority. The Commission argued that the bail
+payment violated the right to property until the money was returned on February 28, 2000.
+It argued therefore that the State had violated Article 21 of the Convention in conjunction
+with Article 1(1).
+
+160. The representatives agreed with the Commission. They also argued that the right to
+property was violated for additional reasons: (a) the cost of food in the air base where Mr.
+Cortez was detained, which he had to pay for; (b) the payment of attorney fees before he
+was sponsored free of charge; (c) the loss of Mr. Cortez’s job at the Ícaro company; and (d)
+the fact that Mr. Cortez was “hindered” from finding other work because the trial against him
+appeared on his “criminal record.” 136
+
+161. The State explained that the bail was set at the request of Mr. Cortez so that he could
+be released, which took place on December 19, 1997. It also noted that later, once the military
+trial had been declared invalid, the amount was returned to Mr. Cortez at his request. It
+argued that the amount was not excessive and that the bail did not involve a transfer of
+ownership of the money. Ecuador also denied that the payment of attorney fees could be
+blamed on the State, because “it represents an outlay inherent to court proceedings.” 137 The
+State therefore held that there were no grounds for arguing that the right to property had
+been violated.
+
+B. Considerations of the Court
+
+162. The Court considers it appropriate to analyze the arguments concerning the setting of
+bail. 138 This Court has explained that the measure of bail “does not constitute per se a violation
+of the right to property, as it does not [represent] a transfer of the ownership right.” 139
+Nevertheless, it noted that depending on the circumstances of the case, it could effect a
+violation of the right to property when it is not based on an analysis of proportionality,
+objective information, and the defendant's ability to pay, or when it is held for a prolonged
+period of time without periodic review. 140
+
+163. Although the bail was imposed within the context of criminal proceedings that the
+domestic authorities themselves nullified (supra para. 59), the sum paid by Mr. Cortez was
+returned to him, and it has not been argued that the amount was excessive or that it was
+held for an excessive length of time; nor does that follow from the confirmed facts. Thus,
+given the circumstances of the case, the Court does not find financial harm that could be
+understood as an infringement of the right to property. Accordingly, the State is not
+responsible for violating Article 21 of the Convention.
+
+136
+The representatives explained that “the Judicial Council keeps public records of criminal trials, so that anyone
+can find out if someone is being prosecuted, [and] not all employers note whether the person was found innocent.”
+They added that “the National Police of Ecuador maintains a database of detentions[,] which many companies manage
+to access despite it being for internal use.”
+137
+In the part of its answering brief that addresses the right to property, the State did not comment on other
+allegations the representatives had made on this point. Later, regarding reparations, it did mention certain requests
+related to those arguments, and it rejected them.
+138
+Other arguments by the representatives (supra para. 160) will, when relevant, be taken into consideration
+in relation to the pertinent measures of reparation in the case (infra chapter IX).
+139
+Case of Andrade Salmón v. Bolivia, supra, para. 128.
+140
+Cf. Case of Andrade Salmón v. Bolivia, supra, paras. 121–135.
+
+35
+ IX
+REPARATIONS 141
+
+164. Pursuant to the provisions of Article 63(1) of the American Convention, the Court has
+indicated that any violation of an international obligation that has caused harm entails the
+obligation to remedy it adequately, and that this provision reflects a customary norm that
+constitutes one of the fundamental principles of contemporary international law on state
+responsibility. 142
+
+165. Remedying the harm produced by the infringement of an international obligation
+requires, whenever possible, full restitution (restitutio in integrum), which consists in
+restoring the prior situation. When this is not feasible, as in the majority of cases of human
+rights violations, the Court will determine measures to guarantee the violated rights and to
+remedy the consequences of those violations. 143 Therefore, the Court has considered “the
+need to provide different types of reparation so as to fully redress the damages, therefore in
+addition to pecuniary measures, other measures such as satisfaction, restitution,
+rehabilitation, and guarantees of non-repetition have special relevance due to the gravity of
+the infringements and collective nature of the damage caused.” 144
+
+166. Furthermore, this Court has established that reparations must have a causal nexus
+with the facts of the case, the violations declared, the harm proven, and the measures
+requested to redress the harm. Accordingly, the Court must analyze the concurrence of these
+factors in order to rule appropriately and in keeping with the law. 145
+
+167. Therefore, in accordance with the above considerations on the merits and the violations
+of the Convention declared in this judgment, the Court will proceed to analyze the claims put
+forth by the Commission and the victim’s representatives, as well as the State’s observations
+on them, in light of the criteria established in its case law concerning the nature and scope of
+the obligation to remedy, with the purpose of ordering measures designed to redress the
+harm caused. 146
+
+A. Injured party
+
+168. Pursuant to Article 63(1) of the Convention, this Court considers that an injured party
+is anyone who has been declared a victim of the violation of any right recognized in the
+Convention. This Court therefore considers Gonzalo Orlando Cortez Espinoza to be “the
+injured party,” who as victim of the violations declared in chapter VIII will be considered the
+beneficiary of any reparations the Court orders.
+
+B. Measure of satisfaction
+
+141
+Application of 63(1) of the American Convention.
+142
+Cf. Case of Velásquez-Rodríguez v. Honduras. Reparations and costs. Judgment of July 21, 1989. Series C
+No. 7, para. 25, and Case of Moya Chacón et al. v. Costa Rica. Preliminary objections, merits, reparations, and costs.
+Judgment of May 23, 2022. Series C No. 451, para. 94.
+143
+Cf. Case of Velásquez-Rodríguez v. Honduras. Reparations and costs, supra, para. 26, and Case of Deras
+García et al. v. Honduras. Merits, reparations, and costs. Judgment of August 25, 2022. Series C No. 462, para. 91.
+144
+Case of the “Las Dos Erres” Massacre v. Guatemala. Preliminary objection, merits, reparations, and costs.
+Judgment of November 24, 2009. Series C No. 211, para. 226, and Case of Deras García et al. v. Honduras, supra,
+para. 91.
+145
+Cf. Case of Ticona Estrada et al. v. Bolivia. Merits, reparations, and costs. Judgment of November 27, 2008.
+Series C No. 191, para. 110, and Case of Deras García et al. v. Honduras, supra, para. 92.
+146
+Cf. Case of Velásquez-Rodríguez v. Honduras. Reparations and costs, supra, para. 25 and 26, and Case of
+Deras García et al. v. Honduras, supra, para. 93.
+
+36
+169. The Court orders, as it has in other cases, 147 that the State publish within six months
+of the notification of this judgment, in a legible and appropriate font size: (a) the Court’s
+official summary of this judgment, once, in the Official Gazette in a legible and appropriate
+font size; (b) the Court’s official summary of the judgment, once, in a media outlet with broad
+national circulation in a legible and appropriate font size; and (c) this judgment in its entirety,
+available for one year on the homepage of an official website accessible to the public. The
+State shall immediately inform this Court once it has issued each of the publications ordered,
+regardless of the one-year timeframe it has to present its first report as indicated in operative
+paragraph 12 of this judgment.
+
+C. Measure of rehabilitation
+
+170. The representatives requested as a measure of rehabilitation that “free medical care”
+be provided to Mr. Cortez and that he be provided “private whole life insurance for the rest
+of his life.” 148
+
+171. The State argued that the measure of rehabilitation demanded should not be granted
+because the representatives had not proven specific harm to Mr. Cortez’s health necessitating
+medical care and full private medical insurance for the rest of his life as a consequence of the
+facts of this case.
+
+172. The Court has found that the personal integrity of Mr. Cortez was harmed, including
+through cruel and inhuman treatment (supra paras. 154, 155, and 157). There is also the
+expert evidence indicating that the victim shows symptoms of post-traumatic stress (supra
+para. 153). Accordingly, as it has done in other cases, 149 this Court finds it necessary to order
+a measure of reparation to provide appropriate treatment for psychological and/or psychiatric
+problems. The amount for this is specified below, together with the relevant non-pecuniary
+damage suffered (infra para. 184).
+
+D. Other measures requested
+
+173. The Commission requested “measures of non-repetition that are necessary to: (i)
+ensure that both the applicable law and the respective practices of preventive detention be
+made compatible with the standards established in the Merits Report” and (ii) “ensure that
+military criminal justice not be applied to civilians under any circumstances, including for
+retired military members.”
+
+174. The representatives asked the Court to order: (a) the investigation and punishment
+of the public officials responsible—through action or omission—for Mr. Cortez’s unlawful
+detention and for the violation of his right to personal integrity, judicial guarantees, and
+property, as well as the “remov[al] of all de facto and de jure obstacles to the due
+investigation of the facts;” (b) as a measure of satisfaction, a public act acknowledging
+international responsibility, in which “public apologies are made;” and (c) as a guarantee of
+
+147
+This is required even in the absence of an explicit request, as occurred in this case (cf. Case of Cantoral
+Benavides v. Peru. Reparations and costs. Judgment of December 3, 2001. Series C No. 88, para. 79; Case of
+Carranza Alarcón v. Ecuador, supra, para. 102 and footnote 65; Case of Deras García et al. v. Honduras, supra, para.
+108; and Case of Huacón Baidal et al. v. Ecuador. Judgment of October 4, 2022. Series C No. 466, para. 56). Without
+prejudice to the indicated absence of an explicit request, it is noted that the Commission requested, in general terms,
+the adoption of measures of satisfaction.
+148
+The Commission did not expressly request measures of rehabilitation, though it did request that the State
+be ordered to take measures “to comprehensively remedy the human rights violations” including the “non-pecuniary
+aspects.”
+149
+Cf. Case of Barrios Altos v. Peru. Reparations and costs. Judgment of November 30, 2001. Series C No. 87,
+paras. 42 and 45, and Case of Movilla Galarcio et al. v. Colombia, supra, para. 212.
+
+37
+non-repetition, “the inclusion of a rule in the Comprehensive Organic Criminal Code that
+establishes the automatic payment of compensation to detainees for income lost due to
+pretrial detention if they are found not guilty.” 150
+
+175. The State commented on some of these requests. It held that the requested
+guarantees of non-repetition are not appropriate because the national legal order already
+permits adequate protection of the rights enshrined in the American Convention: It noted that
+any individual who “is dissatisfied with the administration of justice in Ecuador c[an ...] file a
+liability action against the State or against justice officials for a failure to properly administer
+justice.” In addition, the State argued that the requested acknowledgment of responsibility
+and public apologies were not appropriate because the national authorities have fulfilled their
+obligation to protect and ensure the effective enjoyment of the rights established in the
+American Convention.
+
+176. Regarding the guarantees of non-repetition requested by the Commission, the Court
+notes, first, as it has on one occasion in the past, 151 that the procedural rules for pretrial
+detention applied in this case are no longer in force, nor are those concerning military
+courts. 152 Regarding the representatives’ request for a mechanism for “automatic payment”
+to individuals subjected to pretrial detention and later found not guilty, the Court holds that
+the representatives have not provided enough information with respect to domestic
+mechanisms for seeking reparations to allow for the assessment of the relevance of this
+measure.
+
+177. The Court considers the measures already ordered in this judgment to be sufficient,
+and it holds that it is therefore not appropriate to order the rest of the measures requested
+by the representatives (supra para. 174).
+
+E. Compensation
+
+178. The Commission asked that the State be ordered “[t]o comprehensively remedy the
+human rights violations” committed, in terms of both “pecuniary and non-pecuniary aspects,”
+including “measures of financial compensation.”
+
+179. The representatives asked that Ecuador be ordered to: 1. Pay USD 145,724.62 (one
+hundred forty-five thousand seven hundred twenty-four dollars and sixty-two cents) as
+compensation for the pecuniary damage suffered by Mr. Cortez, bearing in mind the following:
+(a) the loss of his job at the Ícaro company, which caused damages of USD 143,862.52 (one
+
+150
+The representatives described standards that, in their view, the requested measure should follow: (a) if the
+person loses their job during the pretrial detention and is found innocent, the State should continue paying the salary
+lost until they find a new job; (b) if the new job pays less than the previous one, the State should pay the difference
+until the person secures an income equivalent to what was lost; and (c) if the person “was unemployed when the
+pretrial detention was ordered, they should be paid a minimum living wage.”
+151
+In the case of Carranza Alarcón v. Ecuador, the Court denied a similar request for guarantees of non-
+repetition, noting that “Article 177 of the Code of Criminal Procedure [...] is not in effect.” (Case of Carranza Alarcón
+v. Ecuador, supra, para. 104). The expert witness Álvaro Francisco Román Márquez, in his written statement
+(evidence file, folios 1104–1139), also noted that the 1983 Code of Criminal Procedure was no longer in force, having
+been replaced by another in June of 2001, and that the Military Criminal Procedure Code had not been in force since
+2009.
+152
+Furthermore, with respect to the finding in this judgment of the incompatibility of the domestic legal order
+with the Convention as regards habeas corpus (supra para. 142), it is noted that in these proceedings, a measure of
+reparation was not requested for this. Nevertheless, this Court recalls that in deciding the case of Chaparro Álvarez
+and Lapo Íñiguez, it ordered the State to make the relevant modifications to its domestic laws (cf. Case of Chaparro
+Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations, and costs, supra, para. 268 and
+operative paragraph 11), and that this has been done in regard to habeas corpus (Case of Chaparro Álvarez and
+Lapo Íñiguez v. Ecuador. Monitoring Compliance with Judgment, supra, considering paragraphs 30 and 31).
+
+38
+hundred forty-three thousand eight hundred sixty-two dollars and fifty-two cents); 153 (b) the
+bail payment of USD 1,500.00 (one thousand five hundred dollars); and (c) the estimated
+amount paid for food at the air base where he was detained, USD 326.10 (three hundred
+twenty-six dollars and ten cents); 2. Pay as compensation for “harm to life plans”
+USD 800,000.00 (eight hundred thousand dollars), an estimate they argue is justified because
+when “a person has been investigated and prosecuted unjustly, it is very difficult to return to
+normal life,” and in this case, the events hindered Mr. Cortez from “finding new work” and
+affected both him and his family; 3. Pay USD 1,500,000.00 (one million five hundred thousand
+dollars) as compensation for non-pecuniary damage suffered by Mr. Cortez and his family due
+to his treatment as a “delinquent” and “inhuman punishment,” as well as his inability to find
+work. 154
+
+180. The State opposed the pecuniary measures sought, arguing that: 1. In general terms,
+prosecution alone cannot produce a right to reparation; 2. The amount claimed for pecuniary
+damage is not appropriate because: (a) it is not appropriate to compensate Mr. Cortez for
+income lost due to the alleged loss of his job, as the representatives have not proven that he
+was dismissed, and even if they had, a causal relationship with state actions has not been
+proven, 155 and furthermore, because the victim continued to work after his separation from
+the Ícaro company, granting the representatives’ request would result in undue enrichment;
+(b) the bail amount was returned; and (c) the alleged payments of Mr. Cortez for food when
+he was deprived of liberty in military installations have not been documented; 3. The harm
+to life plans cannot be taken into consideration because in order to do so, greater harm would
+need to be demonstrated than simply a reduction in work prospects, and even taking this into
+account, Mr. Cortez worked at different companies after the events of the case; 156 and 4. The
+amount claimed for non-pecuniary damage is “clearly excessive.”
+
+181. In its case law, the Court has developed the concept that pecuniary damage
+“presumes loss or harm to the victims’ earnings, expenses incurred as a result of the facts,
+and the consequences of a pecuniary nature that have a relation of cause and effect with the
+facts of the case sub judice.” 157 The Court has also indicated that non-pecuniary damage may
+include both the suffering and affliction caused by the violation and also the impairment of
+values of great significance to the individuals, as well as any alteration of a non-pecuniary
+character in the living conditions of the victims. In addition, since it is not possible to assign
+a precise monetary value to non-pecuniary damage, it can only be compensated, for the
+purposes of comprehensive reparation to the victims, by the payment of a sum of money or
+
+153
+The representatives arrived at this sum by (1) assuming that if it were not for the events of the case, Mr.
+Cortez would have continued working at that company, which closed in 2011, and (2) taking into account the income
+he would have earned and the “commitment of [the] employer” of Mr. Cortez to pay him at least triple the salary of
+a second sergeant.
+154
+In making these arguments, in the section on reparations in the pleadings and motions brief, the
+representatives stated that Mr. Cortez’s “right to honor and his good name” had been harmed. However, as an
+argument on the merits, they did not make reference to this right or to Article 11 of the Convention, which recognizes
+the right to the protection of honor and dignity.
+155
+Ecuador also argued that, even if a causal relationship were proven, it would still not be logical to assume
+that Mr. Cortez would have stayed at the same company for 14 years because many workers lost their jobs due to a
+national economic crisis that began in 1998. Moreover, Ecuador maintained that because there is no record of the
+alleged commitment by Mr. Cortez’s employer at the Ícaro company to pay him a salary three times that of a second
+sergeant, that cannot be taken into consideration.
+156
+Ecuador stated that Mr. Cortez’s contributions to the Ecuadorian Institute of Social Security show that he
+continued to work. The State specified three companies where it says Mr. Cortez worked: Grupo Octagon, Sistemas
+de escape Masterax, and Imporfamily.
+157
+Case of Bámaca Velásquez v. Guatemala. Reparations and costs. Judgment of February 22, 2002. Series C
+No. 91, para. 43, and Case of Deras García et al. v. Honduras, para. 123.
+
+39
+the delivery of goods or services with a monetary value determined by the Court in reasonable
+application of sound judicial criteria and based on equity. 158
+
+182. Regarding the claimed pecuniary damage and in connection with the consequential
+damage, the Court notes that the bail payment was returned to Mr. Cortez (supra para. 62)
+and that the representatives did not document the amount they stated the victim had to
+spend to cover his meals while he was deprived of his liberty. With respect to loss of earnings,
+the representatives’ claim is based on the loss of Mr. Cortez’s job at the company where he
+worked. The Court holds that as the expert Coba Mejía indicated, individuals deprived of
+liberty in connection with a criminal trial can suffer social stigmatization after their release,
+which negatively affects their lives due to a distrust of individuals who have been “in trouble
+with the law.” 159 It is appropriate to bear this in mind with regard to non-pecuniary damage
+(infra para. 184). The representatives have not been able to prove a causal nexus between
+Mr. Cortez’s deprivations of liberty in 1997 and the end of his employment. 160 The mere fact
+that his employment ended on February 25, 1997—that is, close to a month after his first
+detention—is not sufficient to prove a causal nexus. Nevertheless, the Court understands that
+Mr. Cortez could not work while he was detained, and notes his statement that after the first
+two detentions, he had debt from his legal expenses and had difficulty making a living. He
+also said that he lost his license as an aviation technician because of detentions. Accordingly,
+the Court sets the amount of USD 25,000.00 (twenty-five thousand dollars) in equity for
+pecuniary damage, which the State shall pay to Mr. Cortez.
+
+183. In addition, the representatives demanded compensation for “harm to life plans,”
+noting the impact of the case on Mr. Cortez’s family and on his work prospects. With regard
+to the first, it must be remembered that Mr. Cortez’s relatives are not victims in this case or
+beneficiaries of measures of reparation (supra para. 32 and 168). With regard to the second,
+the Court lacks the evidence to establish a causal nexus between the facts related to the
+violations found in this judgment and Mr. Cortez’s reduced work prospects. Moreover, the
+representatives have also pointed to the inability to find work in their demands for
+compensation for non-pecuniary damage. Thus, it is not appropriate to set a monetary
+amount as reparation for “harm to life plans.”
+
+184. Regarding compensation for non-pecuniary damage, the Court deems it appropriate
+to decide this on the basis of its case law as well as the circumstances of the case. The Court
+takes into account here the harm that violations of the rights to personal liberty and personal
+integrity cause by themselves. It notes, moreover, that Mr. Cortez was subjected to treatment
+that was at the very least cruel and inhuman, and it is reasonable to assume that the
+conditions he endured, beyond the suffering they caused, also affected his family, social, and
+work ties. This is also reflected in the psychological testimony of Mr. Bermúdez Aguinaga.
+Furthermore, a psychological report issued in 2013 by the state authorities describes Mr.
+Cortez’s “worsening sense of dignity [...] because of having been detained.” The same
+
+158
+Case of the “Street Children” (Villagrán Morales et al.) v. Guatemala. Reparations and costs, Judgment of
+May 26, 2001. Series C No. 77, para. 84, and Case of Deras García et al. v. Honduras, para. 123.
+159
+Cf. Written expert testimony of Lisset del Rocío Coba Mejía (evidence file, folios 1143–1152). It must be
+clarified that, in line with the purpose set for the expert testimony, the Court only takes into consideration here the
+general assertions the expert made about “access to work opportunities for individuals subjected to deprivations of
+liberty,” and not Mr. Cortez’s occasional statements on the matter in this case.
+160
+The representatives referred to a document, which they provided, in which the Ícaro company attests that
+Mr. Cortez stopped providing his services on February 25, 1997, and that while he was employed there, he fulfilled
+his duties correctly (cf. Ícaro S.A., Certificate issued on March 5, 1997, supra). They also presented a payroll
+settlement document for Mr. Cortez issued by the same company due to the conclusion of the employment
+relationship (cf. Payroll settlement issued by the Ícaro company on February 25, 1997 (evidence file, annex 20 to
+the pleadings and motions brief, folios. 887 and 888)). None of those documents states the reasons the employment
+relationship ended.
+
+40
+document states that Mr. Cortez’s deprivation of liberty caused “very serious harm” to his
+“life plans” and “serious harm to [his] work activities.” 161 On this matter, Mr. Cortez stated
+that “being detained caused me to lose my [aviation technician] license, which ended my
+career in aviation. That was my strength, working in aviation.” Furthermore, as has been
+stated (supra para. 182), the expert Coba Mejía referred to the stigmatization people can
+experience when they are detained in connection with a criminal trial. It is thus appropriate
+to order compensation for the non-pecuniary damage suffered. Accordingly, the Court sets,
+in equity, for non-pecuniary damage, compensation of USD 25,000.00 (twenty-five thousand
+dollars). Moreover, related to the non-pecuniary damage suffered, and as a measure of
+rehabilitation (supra para. 172), Mr. Cortez is awarded USD 6,000.00 (six thousand dollars).
+The State shall pay Mr. Cortez, as reparation for the non-pecuniary damage he suffered, a
+total of USD 31,000.00 (thirty-one thousand dollars).
+
+F. Costs and expenses
+
+185. The representatives requested a payment in equity for costs and expenses that takes
+into account their estimate that they spent an average of USD 5,000.00 (five thousand
+dollars) per year of litigation of the case (nationally and internationally). 162
+
+186. The State maintained that no costs or expenses should be covered because the CDH-
+PUCE allegedly indicated that it represents Mr. Cortez at no cost, and furthermore, “in this
+case no hearings were held before the C[ommission] that could have generated expenses.”
+
+187. The Court notes that the representatives did not provide documentation of expenses.
+It is reasonable to assume, however, that the national and international litigation of the case
+involved some expenditures that should be covered. Accordingly, this Court establishes the
+amount of USD 15,000.00 (fifteen thousand dollars), in equity, for costs and expenses. This
+amount shall be paid by the State to the representatives. At the stage of monitoring
+compliance with this judgment, the Court will be able to order the state to reimburse the
+victims or their representatives for reasonable expenses incurred during that procedural
+stage. 163
+
+G. Reimbursement of expenses to the Victims' Legal Assistance Fund of
+the Inter-American Court
+
+188. In 2008, the General Assembly of the Organization of American States created the
+Legal Assistance Fund of the Inter-American Human Rights System “to facilitate access to the
+inter-American human rights system by persons who currently lack the resources needed to
+bring their cases before the system.” 164
+
+189. On July 12, 2022, the Court Secretariat sent the State a report on disbursements
+made to the Victims' Legal Assistance Fund in this case, amounting to USD 80.46 (eighty
+
+161
+National Police of Ecuador. National Directorate of Judicial Police and Investigations. Forensic Psychological
+Report No. 2013-892. July of 2013 (evidence file, annex 6 to the Merits Report, folios 280–283).
+162
+They noted, however, in their pleadings and motions brief, that “during the relevant procedural stage,” they
+could provide details on the expenses incurred during the “international contentious proceedings,” and they requested
+that the acceptance of those details be authorized.
+163
+Cf. Case of Ibsen Cárdenas and Ibsen Peña v. Bolivia. Merits, reparations, and costs. Judgment of September
+1, 2010. Series C No. 217, para. 291 and Case of Sales Pimenta v. Brazil, supra, para. 196.
+164
+AG/RES. 2426 (XXXVIII-O/08), Resolution adopted by the 38th General Assembly of the OAS in its fourth
+plenary session, held on June 3, 2008, “Creation of the Legal Assistance Fund of the Inter-American Human Rights
+System,” operative paragraph 2(a); and CP/RES. 963 (1728/09), Resolution adopted on November 11, 2009, by the
+Permanent Council of the OAS, “Rules of Procedure for the Operation of the Legal Assistance Fund of the Inter-
+American Human Rights System,” Article 1(1).
+
+41
+dollars and forty-six cents); pursuant to Article 5 of the Rules of Procedure of the Inter-
+American Court of Human Rights for the Operation of the Victims' Legal Assistance Fund, it
+gave Ecuador a deadline for submitting any comments it deems relevant. The State did not
+submit any comments.
+
+190. Pursuant to Article 5 of the Rules of Procedure of the Inter-American Court for the
+operation of the Fund, because of the violations declared in this judgment and the fulfillment
+of the requirements for using the Fund, the Court orders the State to reimburse the Fund in
+the amount of USD 80.46 (eighty dollars and forty-six cents) for necessary expenditures. This
+amount shall be reimbursed within six months of the notification of this judgment.
+
+H. Method of compliance with the payments ordered
+
+191. The State shall pay compensation for pecuniary and non-pecuniary damage as well as
+the reimbursement of costs and expenses established in this judgment directly to the
+individual and organization indicated above within one year of the notification of this
+judgment, without prejudice to the option of making the full payment in advance, under the
+terms of the following paragraphs.
+
+192. In the event that the individual beneficiary dies before the sums are rendered to him,
+payment shall be made directly to his heirs in accordance with applicable domestic law.
+
+193. The State shall fulfill its monetary obligations through payments in United States
+dollars.
+
+194. If, for reasons attributable to the beneficiaries of the pecuniary measures or their
+rights-holders, it is not possible to pay the amount determined within the indicated timeframe,
+the State shall deposit the amounts for them in a deposit account or certificate of deposit in
+a solvent Ecuadorian financial institution, in United States dollars, and in the most favorable
+financial conditions permitted by banking law and practice. If those funds are not claimed
+within ten years, they shall be returned to the State along with the interest accrued. If this is
+not possible, the State shall ensure the domestic availability of the funds for a period of ten
+years.
+
+195. The amounts set in this judgment as compensation for pecuniary and non-pecuniary
+damage, as reimbursement for costs and expenses, and as a measure of rehabilitation shall
+be rendered to the indicated individual and organization in full, in accordance with the
+provisions of this judgment, with no reductions resulting from potential tax charges.
+
+196. If the State falls behind, it shall pay interest on the amount owed that is equivalent to
+the bank interest rate for arrears in Ecuador.
+
+X
+OPERATIVE PARAGRAPHS
+
+197. Therefore,
+
+THE COURT
+
+DECIDES,
+
+unanimously,
+
+42
+1. To reject the preliminary objection concerning the violation of the State’s right to
+defense, pursuant to paragraphs 16 to 19 of this judgment.
+
+2. To reject the preliminary objection concerning the failure to exhaust domestic
+remedies, pursuant to paragraphs 24 to 30 of this judgment.
+
+DECLARES,
+
+unanimously, that:
+
+3. The State is responsible for violating Article 8(1) of the American Convention on Human
+Rights, in conjunction with Article 1(1), to the detriment of Gonzalo Orlando Cortez Espinoza,
+pursuant to paragraphs 96 and 98 of this judgment.
+
+4. The State is responsible for violating Articles 7(1), 7(2), 7(4), and 7(5) of the American
+Convention on Human Rights, in conjunction with Article 1(1), as well as Articles 7(1), 7(3),
+7(6), and 8(2), in conjunction with Articles 1(1) and 2, to the detriment of Gonzalo Orlando
+Cortez Espinoza, pursuant to paragraphs 119 to 145 of this judgment.
+
+5. The State is responsible for violating Articles 5(1) and 5(2) of the American
+Convention on Human Rights, in conjunction with Article 1(1), to the detriment of Gonzalo
+Orlando Cortez Espinoza, pursuant to paragraphs 151 to 155 and 157 of this judgment.
+
+6. The State is not responsible for violating Article 21 of the American Convention on
+Human Rights, pursuant to paragraphs 162 and 163 of this judgment.
+
+AND ESTABLISHES,
+
+unanimously, that:
+
+7. This judgment constitutes, per se, a form of reparation.
+
+8. The State shall make the publications indicated in paragraph 169 of this judgment.
+
+9. The State shall pay the amount set in paragraph 184 of this judgment as a measure
+of rehabilitation.
+
+10. The State shall pay the amounts established in paragraphs 182, 184, and 187 of this
+judgment as compensation for pecuniary and non-pecuniary damage and for reimbursement
+of costs and expenses, pursuant to paragraphs 191 to 196 of this judgment.
+
+11. The State shall reimburse the Victims' Legal Assistance Fund of the Inter-American
+Court of Human Rights for the amount disbursed during the proceedings of this case, under
+the terms of paragraph 190 of this judgment.
+
+12. The State, within one year of notification of this judgment, shall provide the Court with
+a report on the measures taken to comply with it, without prejudice to the provisions of
+paragraph 169 of this judgment.
+
+13. The Court will monitor full compliance with this judgment in exercise of its authority
+and in fulfillment of its duties under the American Convention on Human Rights and will
+consider this case closed when the State has complied fully with all its provisions.
+
+43
+Done in Spanish in Maldonado, Uruguay, on October 18, 2022.
+
+44
+ I/A Court HR. Case of Cortez Espinoza v. Ecuador. Preliminary objections, merits,
+reparations, and costs. Judgment of October 18, 2022. Judgment adopted in
+Maldonado, Uruguay.
+
+Ricardo C. Pérez Manrique
+President
+
+Humberto Antonio Sierra Porto Eduardo Ferrer Mac-Gregor Poisot
+
+Nancy Hernández López Verónica Gómez
+
+Patricia Pérez Goldberg Rodrigo Mudrovitsch
+
+Pablo Saavedra Alessandri
+Registrar
+
+So ordered,
+
+Ricardo C. Pérez Manrique
+President
+
+Pablo Saavedra Alessandri
+Registrar
+
+45

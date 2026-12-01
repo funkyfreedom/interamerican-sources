@@ -1,0 +1,1823 @@
+source: https://summa.cejil.org/api/files/171924275204924xto7sq2ju.pdf
+record: https://summa.cejil.org/en/entity/aoqeaoh9w85
+original_name: Aroca Palma y otros. Judgment. November 8, 2022.pdf
+language: eng
+pages: 32
+---
+INTER-AMERICAN COURT OF HUMAN RIGHTS
+
+CASE OF AROCA PALMA ET AL. V. ECUADOR
+
+JUDGMENT OF NOVEMBER 8, 2022
+(Preliminary objection, merits, reparations and costs)
+
+In the case of Aroca Palma et al. v. Ecuador,
+
+the Inter-American Court of Human Rights (hereinafter “the Inter-American Court” or “the
+Court”), composed of the following judges:
+
+Ricardo C. Pérez Manrique, President
+Humberto Antonio Sierra Porto, Vice President
+Eduardo Ferrer Mac-Gregor Poisot
+Nancy Hernández López
+Verónica Gómez
+Patricia Pérez Goldberg
+Rodrigo Mudrovitsch,
+
+also present:
+
+Pablo Saavedra Alessandri, Registrar
+Romina I. Sijniensky, Deputy Registrar,
+
+pursuant to articles 62(3) and 63(1) of the American Convention on Human Rights (hereinafter
+“the American Convention” or “the Convention”) and with articles 31, 32, 42, 65 and 67 of the
+Rules of Procedure of the Court (hereinafter “the Rules of Procedure”), delivers this judgment,
+structured as follows:
+ Table of Contents
+I INTRODUCTION OF THE CASE AND CAUSE OF ACTION 4
+II PROCEEDINGS BEFORE THE COURT 4
+III JURISDICTION 6
+IV PRELIMINARY OBJECTION 6
+A. Arguments of the parties and the Commission 6
+B. Considerations of the Court 7
+V EVIDENCE 8
+A. Admissibility of documentary evidence 8
+B. Admissibility of testimonial and expert evidence 8
+VI FACTS 8
+A. Joffre Antonio Aroca Palma and his family 9
+B. The events of February 27, 2001 9
+C. Domestic proceedings before ordinary and police courts 10
+D. The inclusion of the “Joffre Aroca” case in the Truth Commission’s report 13
+E. Actions of Ecuador’s Public Prosecution Service following publication of the Truth
+Commission’s report 14
+VIII MERITS 14
+VIII.1 RIGHTS TO LIFE, PERSONAL INTEGRITY AND PERSONAL 14
+LIBERTY, IN RELATION TO THE OBLIGATIONS TO 14
+RESPECT AND GUARANTEE RIGHTS 14
+A. Arguments of the Commission and of the parties 14
+A.1. Right to personal liberty 14
+A.2. Right to life 15
+A.3. Right to personal integrity 16
+B. Considerations of the Court 17
+B.1. Right to personal liberty 17
+B.2. Right to life 18
+B.3. Right to personal integrity 19
+B.4. General conclusion 20
+VIII.2 RIGHTS TO JUDICIAL GUARANTEES AND JUDICIAL PROTECTION, 20
+READ IN RELATION TO THE OBLIGATIONS TO RESPECT AND 20
+GUARANTEE RIGHTS AND ADOPT DOMESTIC REMEDIES 20
+A. Arguments of the Commission and of the parties 20
+B. Considerations of the Court 21
+VIII.3 RIGHT TO PERSONAL INTEGRITY OF THE MEMBERS OF 23
+JOFFRE ANTONIO AROCA PALMA’S FAMILY, IN RELATION TO 23
+THE OBLIGATIONS TO RESPECT AND GUARANTEE RIGHTS 23
+A. Arguments of the Commission and of the parties 23
+B. Considerations of the Court 23
+IX REPARATIONS 24
+A. Injured party 25
+
+2
+B. Obligation to investigate 25
+C. Measures of rehabilitation requested 26
+D. Measures of satisfaction requested 26
+E. Other measures requested 27
+F. Compensation 28
+G. Costs and expenses 29
+H. Method of compliance with the payments ordered 29
+X OPERATIVE PARAGRAPHS 30
+
+3
+ I
+INTRODUCTION OF THE CASE AND CAUSE OF ACTION
+
+1. The case submitted to the Court. On November 6, 2020, the Inter-American Commission
+on Human Rights (hereinafter also “the Commission” or “the Inter-American Commission”)
+submitted to the jurisdiction of the Court the case of “Joffre Antonio Aroca Palma and family”
+v. the Republic of Ecuador (hereinafter “the State,” “the Ecuadorian State” or “Ecuador”).
+According to the Commission, the case concerns the State’s alleged international responsibility
+for “the illegal and arbitrary detention and extrajudicial execution” of Joffre Antonio Aroca
+Palma on February 27, 2001, and “the situation of impunity that continues to prevail in relation
+to the facts of the case.”
+
+2. Proceedings before the Commission. The proceedings before the Commission were as
+follows:
+
+a) Petition. On June 20, 2002, Winston Joffre Aroca Melgar and Gabriel Palacios
+Verdesoto filed the initial petition with the Commission.
+
+b) Admissibility Report. On July 16, 2009, the Commission approved Admissibility
+Report No. 59/09, which was notified to the parties on July 21 of the same year.
+
+c) Report on the Merits. On May 4, 2019, the Commission approved Merits Report No.
+59/19 (hereinafter “the Merits Report” or “Report No. 59/19”), in which it reached a
+series of conclusions and made several recommendations to the State.
+
+3. Notification to the State. In a communication dated June 6, 2019, the Commission
+informed the State that it had approved the Merits Report and granted the State two months
+to inform the Commission that it had complied with its recommendations. The Commission
+granted five extensions.
+
+4. Submission to the Court. On November 6, 2020, the Commission submitted to the Court
+details of all the facts and human rights violations involved in the case. As it noted, it did so
+“taking into account the [the State’s] failure to comply” with its recommendations and “given
+the need to obtain justice for the [alleged] victims.” 1 This Court notes with concern that more
+than eighteen years elapsed between the presentation of the initial petition before the
+Commission and the submission of the case to the Court.
+
+5. Requests of the Commission. The Commission asked the Court to declare the Ecuadorian
+State’s international responsibility for violating the rights to life, personal integrity, personal
+liberty, judicial guarantees and judicial protection, established in articles 4(1), 5(1), 7(1),
+7(2), 7(3), 7(4), 7(5), 8(1) and 25(1) of the American Convention, read in conjunction with
+articles 1(1) and 2 thereof, to the detriment, respectively, of Joffre Aroca Palma and the
+following members of his family: Winston Aroca Melgar, father; Perla Palma Sánchez, mother;
+Cynthia Aroca Palma, sister; Ronald Aroca Palma, brother; Amalia Melgar Solórzano, paternal
+grandmother, and Amalia Antonieta Aroca Melgar, paternal aunt. Likewise, the Commission
+asked the Court to order the State to adopt various measures of reparation.
+
+II
+PROCEEDINGS BEFORE THE COURT
+
+1
+The Commission named the then Commissioner Antonia Urrejola Noguera as its delegate to the Court, and
+appointed the then Assistant Executive Secretary Marisol Blanchard, Jorge Humberto Meza Flores and Erick Acuña,
+attorneys from the Executive Secretariat, as legal advisors.
+
+4
+6. Notification to the State and to the representative. The State 2 and the representative
+of the alleged victim (hereinafter “the representative”) 3 were notified of the fact that the case
+had been submitted to the Court, in communications dated January 14, 2021.
+
+7. Failure to file the brief with pleadings, motions and evidence. The representative of the
+alleged victims failed to file the brief with pleadings, motions and evidence within the time
+allowed.
+
+8. Brief with preliminary objection and answering brief. On May 19, 2021, the State
+presented its answering brief in response to the Commission’s submission and Merits Report
+(hereinafter “answering brief”). In its brief, Ecuador raised a preliminary objection. It asked
+the Court to declare that it was not internationally responsible for the alleged violations and,
+therefore, to refrain from ordering reparation measures.
+
+9. Briefs with observations on the preliminary objection. In briefs dated July 18 and 19,
+2021, the representative and the Commission, respectively, submitted their observations on
+the preliminary objection raised by the State.
+
+10. Public Hearing. On May 17, 2022, the President of the Court issued a call to a public
+hearing on the preliminary objection, and the possible merits, reparations and costs. 4 The
+public hearing was held on July 1, 2022, by videoconference, pursuant to the Court’s Rules of
+Procedure, during the Court’s 147th regular session. 5
+
+11. Amici Curiae. The Court received two amicus curiae briefs, presented by: a) Damián A.
+González-Salzberg, professor and researcher in international law and human rights at the
+University of Birmingham, United Kingdom; 6 and b) the Human Rights Clinic of the University
+of Santa Clara. 7
+
+12. Final written arguments and observations. On July 31 and August 1, 2022, the
+representative, the Commission, and the State, respectively, submitted their final written
+arguments and their final written observations. The documents from the State included a
+number of annexes. 8
+
+2
+In a communication dated February 12, 2021, the State named María Fernanda Álvarez Alcívar as its principal
+representative, and Mirella Tonato, Carlos Espín Arias and Alonso Fonseca Garcés as alternate representatives.
+3
+Gabriel Palacios Verdesoto served as the representative of the alleged victims.
+4
+Cf. Case of Aroca Palma et al. v. Ecuador. Call to a hearing. Order of the President of the Inter-American Court
+of Human Rights of May 17, 2022. Available at:
+https://www.corteidh.or.cr/docs/asuntos/aroca_palma_y_otros_17_05_22.pdf.
+5
+The hearing was attended by: a) on behalf of the Commission: Jorge Meza Flores, Assistant Executive
+Secretary, and Erick Acuña Pereda, Advisor; b) on behalf of the alleged victims: Gabriel Palacios Verdesoto and Ronald
+Aroca Palma; and c) on behalf of the Ecuadorian State: María Fernanda Álvarez, National Director of Human Rights;
+Carlos Espín Arias, National Deputy Director of Human Rights; Alonso Fonseca Garcés, human rights litigation
+attorney; and Mirella Tonato Chica, human rights litigation attorney.
+6
+The brief includes proposed reparations to be considered in the instant case, with special reference to
+compensation for non-pecuniary damage.
+7
+The brief was signed by Francisco J. Rivera Juaristi, Director of the Human Rights Clinic. The brief deals with
+points of law regarding the use of lethal force by agents of the state.
+8
+The State submitted the following documents: a) judgment of conviction of Second Lieutenant Carlos Eduardo
+Rivera Enríquez of the National Police; b) statements of the four people involved in Mr. Aroca Palma’s death; c)
+memorandum from the Metropolitan Police officer detailing the events that occurred in the early hours of February
+27, 2001; d) measure requesting the files from the court previously in charge of the case and ordering the preventive
+detention of the police officer and the patrol car driver; e) indictment against the Metropolitan Police officer and the
+patrol car driver as accessories in the case; f) measure of March 30, 2001, issued by the Second Court of the Fourth
+National Police District; g) prosecutor’s indictment of September 18, 2001, against police officer Carlos Eduardo Rivera
+Enríquez as the perpetrator of the murder of Joffre Aroca, and National Police officer EPYE as an accessory after the
+fact; h) summons to appear of October 29, 2001, in which the Court also ordered the arrest of Second Lieutenant
+Carlos Eduardo Rivera Enríquez; i) ruling of January 8, 2002, on the challenges to the summons to appear, confirming
+in all its parts the reasoned order issued by the lower court; j) measure of January 31, 2002, ordering Second
+Lieutenant Carlos Eduardo Rivera Enríquez and officer EPYE to appear on the date and time specified to be examined
+
+5
+13. Observations on the annexes to the final written arguments. On August 19, 2022, the
+representative submitted his observations on the annexes that the State presented along with
+its final written arguments. The same day, the Inter-American Commission stated that it had
+no observations to make on the subject.
+
+14. Helpful evidence and information. On October 18, 2022, based on Article 58(b) of the
+Rules of Procedure, the State was asked to submit certain information. 9 The State responded
+to the request on November 4, 2022.
+
+15. The Court deliberated on this judgment on November 7 and 8, 2022.
+
+III
+JURISDICTION
+
+16. The Court has jurisdiction to hear this case, pursuant to Article 62(3) of the American
+Convention, as Ecuador has been a State Party to the Convention since December 28, 1977,
+and recognized the contentious jurisdiction of the Court on July 24, 1984.
+
+IV
+PRELIMINARY OBJECTION
+
+17. In the instant case, the State presented a preliminary objection that it called “the
+subsidiary nature of the Inter-American System for the protection of human rights.”
+
+A. Arguments of the parties and the Commission
+
+18. The State argued that it had a “legitimate national investigation and reparation
+mechanism derived from the technical work of the Truth Commission,” implemented in 2003.
+It noted that the Truth Commission, in its final report, had analyzed the case of Mr. Aroca
+Palma in relation to the crime of extrajudicial execution, assigning it the number C 97.
+
+19. It pointed out that in July 2010, after it issued its report, the Truth Commission handed
+over the documentation it had gathered to the Public Prosecution Service, the body that
+created the Directorate of the Truth and Human Rights Commission, “given the historical
+importance of justicializing the events that occurred.” In addition, in light of the Truth
+Commission’s recommendations, 2013 saw the enactment of “The law for the reparation of
+victims and the justicialization of serious human rights violations and crimes against humanity
+
+by the court; k) measure of February 13, 2002, incorporating officer EPYE’s brief into the case file, and specifying the
+date and time for him to be examined by the court; l) measure of February 18, 2002 issued by the Second Court of
+the Fourth National Police District; m) measure of June 11, 2003, ordering the authorities to locate and arrest Second
+Lieutenant Carlos Eduardo Rivera Enríquez in order for him to serve the sentence imposed by the Court; n) ruling of
+the Disciplinary Court dismissing or discharging officer EPYE from the ranks of the National Police; ñ) memorandum
+No. 2015-278-UATH-DNPJeI, stating that Carlos Eduardo Rivera Enríquez and EPYE had been discharged from the
+ranks of the National Police; o) communication No. 2015-1939-DGPA-SL-CH, stating that Carlos Eduardo Rivera
+Enríquez had been discharged from the ranks of the National Police; p) memorandum No. FGE-GCVDH-2019-00547-
+M from the Prosecutor’s Office, detailing the actions undertaken in the Joffre Aroca case for the alleged crime of
+extrajudicial execution; q) brief of September 23, 2009, issued by the Inter-American Commission, informing the
+Ecuadorian State of the petitioning party’s willingness to enter into a process aimed at a friendly settlement; r) brief
+issued by the Commission informing the State that the petitioner had decided to terminate its involvement in the
+friendly settlement process and continue with the proceedings; s) communication No. DPE-DNRVPI-2018-0059-0 of
+August 16, 2018 from the Office for Reparation to Victims and Protection Against Impunity of the Ombudsman’s Office
+of Ecuador; t) activities carried out by the Public Prosecution Service; and u) judgment No. 33-20-IN/21 and
+consolidated cases, of May 5, 2021, Constitutional Court of Ecuador, in which it applied the inter-American standard
+on the use of force.
+9
+To that end, the State was asked to report the following: a) the current state of the Public Prosecution Service’s
+investigation into the facts included in the Truth Commission’s report on the death of Joffre Aroca; and b) the person
+or persons under investigation by the Public Prosecution Service.
+
+6
+that occurred in Ecuador between October 4, 1983 and December 31, 2008” (hereinafter “Law
+for the reparation of victims”), which “regulate[d] comprehensive reparation for victims.” In
+doing so, the law delegated powers to different public entities, in particular to the
+Ombudsman’s Office, which is in charge of the reparations program that falls under the
+administrative jurisdiction.
+
+20. The State said that as Ecuador “has a reparation mechanism for victims that guarantees
+people’s rights,” the Court “should not declare that it has jurisdiction to hear the case, since
+its involvement would undermine all the national reparation proceedings carried out.” It added
+that the Court “should accept the preliminary objection with respect to the subsidiary nature
+of the Inter-American System, and allow the State to make domestic reparation through its
+own legal mechanisms.”
+
+21. The representative argued that the family of Joffre Aroca had waited more than twenty
+years for the State to fulfill its obligation to make comprehensive reparation for its
+responsibility for the extrajudicial execution of the alleged victim. He maintained that, were
+the State to be allowed “at this time” to make “‘supposed’ reparation through its domestic
+mechanisms,” “the [alleged] victims would be left without the protection of the only body that
+can put an end to the impunity that has prevailed for so many years.” He asked the Court to
+“dismiss” the preliminary objection.
+
+22. The Commission suggested that the State’s argument was not, in fact, a preliminary
+objection, but rather a substantive aspect, because in order to respond to it “the elements of
+[the] domestic [reparation] mechanisms would have to be analyzed in light of the international
+standards of justice, truth and reparation.” It pointed out that the Truth Commission and the
+controls established in the Law for the reparation of victims were put in place after the
+Admissibility Report had been issued, but the State had not presented arguments regarding
+its application before the issuance of the Merits Report.
+
+23. It added that the principle of the subsidiary nature of the Inter-American System “does
+not mean that states should have unlimited opportunities to resolve a matter,” because, once
+a state has had the opportunity to respond to an alleged violation “but has failed to do so, it
+must be understood that the principle of subsidiarity no longer applies.” Otherwise, an
+excessive burden would be placed on the victims who, “having received a rejection at the
+domestic level, [would] need to continue attempting to obtain a favorable response.” It argued
+that the principle of subsidiarity should be taken into consideration as a matter of priority in
+the admissibility stage of a case, so that, once the matter has been admitted, “the progress
+made by the state may be taken into account when establishing reparations.” It asked the
+Court to “dismiss” the preliminary objection.
+
+B. Considerations of the Court
+
+24. The Court recalls that, in accordance with its case law, it will only consider as preliminary
+objections those arguments that have, or that might have exclusively those characteristics, in
+terms of their content and purpose; that is, if favorably resolved, they would prevent the
+continuation of the proceedings or a ruling on the merits. 10 The Court has consistently held
+that through a preliminary objection, matters are raised concerning the admissibility of a case
+or the Court’s jurisdiction to hear a specific case or of one of its aspects, owing to the person,
+matter, time or place. 11 Accordingly, regardless of whether the State defines an approach as
+
+10
+Cf. Case of Cepeda Vargas v. Colombia. Preliminary objections, merits, reparations and costs. Judgment of
+May 26, 2010. Series C No. 213, para. 35, and Case of Habbal et al. v. Argentina. Preliminary objections and merits.
+Judgment of August 31, 2022. Series C No. 463, para. 21.
+11
+Cf. Case of Las Palmeras v. Colombia. Preliminary objections. Judgment of February 4, 2000. Series C No. 67,
+para. 32, and Case of Habbal et al. v. Argentina, supra, para. 21.
+
+7
+a “preliminary objection,” if these arguments cannot be considered without previously
+analyzing the merits of a case, they cannot be examined by means of a preliminary objection. 12
+
+25. The Court notes that the purpose of this case is to determine whether the State violated
+the rights to life, personal integrity, personal liberty, judicial guarantees, and judicial
+protection to the detriment of the alleged victims. Ecuador’s arguments, related to the
+existence of domestic reparation mechanisms after the Admissibility Report was issued in
+2009, refer to issues that will be resolved when the Court hears the merits of the matter. In
+any event, the Court must determine whether the alleged violations occurred and, if so,
+whether the State has repaired such violations, or has the mechanisms in place to do so. All
+these decisions are matters relating to the merits of the dispute and, if applicable, the
+discussion of reparations. Therefore, since the State’s argument does not refer to matters
+related to the admissibility of the case, the Court dismisses the preliminary objection.
+
+V
+EVIDENCE
+
+A. Admissibility of documentary evidence
+
+26. The Court received several documents submitted as evidence by the Commission and
+the State, attached to their main briefs (supra paras. 1 and 8). As is its practice, the Court
+admits documents duly presented on time (Article 57 of the Rules of Procedure) 13 by the
+parties and the Commission at the proper procedural moment, whose admissibility was neither
+contested nor opposed, and whose authenticity was not questioned. 14
+
+27. In addition, at the proper procedural moment and along with its final written arguments,
+the State submitted documents as annexes to the answering brief that were added to the file.
+
+B. Admissibility of testimonial and expert evidence
+
+28. The Court deems it pertinent to admit the statements made in the public hearing, 15 to
+the extent that they comply with the purpose defined by the President in the Order requiring
+that they be submitted, and with the purpose of the instant case. 16
+
+VI
+FACTS
+
+29. The Court will determine the facts of the instant case based on the factual framework
+presented by the Commission, the arguments of the State, and the evidence provided. In
+order to set out the facts more clearly, they will be addressed in the following order: a) Joffre
+Aroca and his family; b) the events of February 27, 2001; c) the domestic proceedings
+(ordinary legal proceedings and police proceedings); d) the inclusion of the “Joffre Aroca” case
+
+12
+Cf. Case of Castañeda Gutman v. Mexico. Preliminary objections, merits, reparations and costs. Judgment of
+August 6, 2008. Series C No. 184, para. 39, and Case of Habbal et al. v. Argentina, supra, para. 21.
+13
+Documentary evidence may be presented, in general and pursuant to Article 57(2) of the Rules of Procedure,
+together with the submission of the case, the pleadings, motions and answering briefs, where applicable. At other
+procedural moments, however, it is only admissible in the exceptional circumstances established in Article 57(2)
+(namely, force majeure, serious impediment), or if it refers to an event that occurred after the procedural moments
+specified.
+
+14
+Cf. Case of Velásquez Rodríguez v. Honduras. Merits. Judgment of July 29, 1988. Series C No. 4, para. 140,
+and Case of Deras García et al. v. Honduras. Merits, reparations and costs. Judgment of August 25, 2022. Series C
+No. 462, para. 31.
+15
+In a public hearing, the Court heard the testimony of Cynthia Aroca Palma and the expert opinion of Christian
+Gallo Molina.
+16
+The purpose of the statements is established in the order issued by the President of the Court, dated May 17,
+2022.
+
+8
+in the Truth Commission’s report; and e) the actions of the Public Prosecution Service after
+the Truth Commission issued its report.
+
+A. Joffre Antonio Aroca Palma and his family
+
+30. At the time of the events, Joffre Aroca was twenty-one years old, 17 lived in the city of
+Guayaquil, in Guayas province, and worked as a farmer. 18 His family was made up of Winston
+Aroca Melgar, father; 19 Perla Palma Sánchez, mother; 20 Cynthia Aroca Palma, sister; 21 Ronald
+Aroca Palma, brother; 22 Amalia Melgar Solórzano, paternal grandmother; 23 and Amalia
+Antonieta Aroca Melgar, paternal aunt. 24
+
+B. The events of February 27, 2001
+
+31. On February 27, 2001, at approximately 3:30 a.m., Mr. Aroca Palma was outside his
+home, in the city of Guayaquil, in the company of friends. A group of police officers detained
+him (two from the National Police and one from the Metropolitan Police, who were
+accompanied by a driver). 25
+
+32. According to two of the people who were with him on the day that the events took place,
+they were playing cards and had not been drinking when Mr. Aroca Palma was detained. The
+police officers approached them and asked to see their identity cards. Joffre Aroca refused to
+show them the document, at which point he was detained and put into a police vehicle. They
+said that one of the police officers smelled of liquor and, when they questioned why they were
+detaining Mr. Aroca Palma, the officers pushed them away without answering them. 26
+
+33. In their statements, the police officers said they took the group of people drinking liquor
+in the street by surprise, and proceeded to question and search them, having found “some
+packets possibly containing drugs” in Joffre Aroca’s possession, which was the reason why
+they detained him. According to the police officers, they did not fill out a report on the
+detention, nor did they call it in over the police radio communication system, because the
+“frequency was busy.” 27
+
+34. After Mr. Aroca Palma was put into the police vehicle, Second Lieutenant Carlos Eduardo
+Rivera Enríquez of the National Police instructed the driver to go to the headquarters of the
+
+17
+Cf. Identification and autopsy of the body of Joffre Antonio Aroca Palma, carried out by the Guayas Forensic
+Medicine Department on February 27, 2001 (evidence file, volume I, annex 8 to the Merits Report, folios 68 and 69).
+18
+Cf. Initial petition filed with the Inter-American Commission on Human Rights (evidence file, volume II,
+proceedings before the Commission, folio 361).
+19
+Cf. Citizenship certificate of Winston Joffre Aroca Melgar (evidence file, volume I, annex 1 to the Merits Report,
+folio 6).
+20
+Cf. Citizenship certificate of Perla Annabella Palma Sánchez (evidence file, volume I, annex 1 to the Merits
+Report, folio 7).
+21
+Cf. Citizenship certificate of Cynthia Annabella Aroca Palma (evidence file, volume I, annex 1 to the Merits
+Report, folio 8).
+22
+Cf. Citizenship certificate of Ronald Byron Aroca Palma (evidence file, volume I, annex 1 to the Merits Report,
+folio 9).
+23
+Cf. Citizenship certificate of Amalia Germania Melgar Solórzano (evidence file, volume I, annex 1 to the Merits
+Report, folio 10).
+24
+Cf. Citizenship certificate of Amalia Antonieta Aroca Melgar (merits file, volume I, annex to the brief of
+December 17, 2020, folio 47).
+25
+Cf. Certificate of expert inspection of the scene of the events of May 21, 2001 (evidence file, volume I, annex
+2 to the Merits Report, folio 12); witness statement of Duval Bernardo Orobio Coello of May 9, 2001 (evidence file,
+volume I, annex 3 to the Merits Report, page 20), and witness statement of Mariuxi Ángela Sani Salcedo of May 9,
+2001 (evidence file, volume I, annex 3 to the Merits Report, folio 22).
+26
+Cf. Witness statement of Duval Bernardo Orobio Coello of May 9, 2001 (evidence file, volume I, annex 3 to
+the Merits Report, folios 20 and 21), and witness statement of Mariuxi Ángela Sani Salcedo of May 9, 2001 (evidence
+file, volume I, annex 3 to the Merits Report, folios 22 and 23).
+27
+Cf. Police investigation report of May 10, 2001 (evidence file, volume I, annex 4 to the Merits Report, folios
+34, 35 and 37).
+
+9
+Guayas Judicial Police. However, as they drove along Barcelona Avenue, he ordered the driver
+to enter and drive along the esplanade of the Estadio Isidro Romero, until they reached a dark
+area. The National Police officers then got out of the car with Mr. Aroca Palma, while the
+Metropolitan Police officer and the driver remained in the vehicle. They took Joffre Aroca
+around the back of the stadium. Five minutes later, one of the National Police officers returned,
+and roughly two minutes after that a gunshot was heard. Second Lieutenant Carlos Eduardo
+Rivera Enríquez then came trotting back to the patrol car and ordered the driver to drive off. 28
+
+35. According to the Metropolitan Police officer, when Mr. Aroca Palma was put into the
+vehicle after his arrest, Second Lieutenant Rivera Enríquez covered Joffre Aroca’s face with
+the shirt he was wearing. The Metropolitan Police officer also stated that when he asked the
+second lieutenant what had happened at the stadium, he said he had let Mr. Aroca Palma
+escape, firing a shot into the air to frighten him. 29
+
+36. Joffre Aroca’s body was found some hours later by stadium cleaning staff. 30 According
+to the autopsy that was performed, the cause of death was acute internal hemorrhaging and
+laceration of the right lung and heart caused by the entry and exit of a bullet from a firearm. 31
+
+C. Domestic proceedings under the ordinary and police jurisdictions
+
+37. On February 27, 2001, Mr. Aroca Palma’s paternal aunt, Amalia Antonieta Aroca Melgar,
+filed a criminal complaint for the death of her nephew. On March 7, 2001, the judge in charge
+of the Fifth Criminal Court of Guayas asked the Provincial Chief of the Judicial Police of Guayas
+to send her the results of the investigations carried out in response to the complaint. 32
+
+38. On March 7, 2001, the Provincial Chief of the Judicial Police of Guayas asked the Guayas
+Criminal Court Judge on Duty to issue arrest warrants for the Metropolitan Police officer and
+the patrol car driver. The judge ordered that the arrest warrants be issued, and an
+investigation carried out. 33
+
+39. On March 8, 2001, the Second Judge of the Fourth National Police District ordered the
+arrest of Second Lieutenant Rivera Enríquez “on the grounds of well-founded suspicions that
+he had been involved in [Mr. Aroca Palma’s] death.” The same day, the Head of the Crimes
+against Persons Unit of the Judicial Police of Guayas reported that National Police officer EPYE
+had been arrested. 34
+
+40. On March 19, 2001, Mr. Winston Joffre Aroca Melgar, Joffre Aroca’s father, brought a
+private prosecution against the police officers and the patrol car driver. 35
+
+41. On March 22, 2001, the Fifth Criminal Court Judge of Guayas issued an order setting a
+preliminary hearing for the case against the Metropolitan Police officer and the driver of the
+patrol car for Mr. Aroca Palma’s death. The judge also observed that, since Second Lieutenant
+
+28
+Cf. Police investigation report of May 10, 2001 (evidence file, volume I, annex 4 to the Merits Report, folios
+34 and 35).
+29
+Cf. Witness statement of JFBF of April 6, 2001 (evidence file, volume I, annex 5 to the Merits Report, page
+44), and witness statement of WKLV of April 6, 2001 (evidence file, volume I, annex 5 to the Merits Report, folio 51).
+30
+Cf. Authorization for removal of the body of February 28, 2001 (evidence file, volume I, annex 7 to the Merits
+Report, folio 66).
+31
+Cf. Autopsy report of February 27, 2001 (evidence file, volume I, annex 8 to the Merits Report, page 69).
+32
+Cf. Police investigation report of May 10, 2001 (evidence file, volume I, annex 4 to the Merits Report, folio
+28).
+33
+Cf. Police investigation report of May 10, 2001 (evidence file, volume I, annex 4 to the Merits Report, folio
+28).
+34
+Cf. Police investigation report of May 10, 2001 (evidence file, volume I, annex 4 to the Merits Report, folio
+29).
+35
+Cf. Indictment of the Public Prosecutor’s Office of the Second District Court of Police Justice (evidence file,
+volume I, annex 6 to the Merits Report, folio 54).
+
+10
+Rivera Enríquez and National Police officer EPYE “were on duty” when the events occurred,
+under the terms of the Code of Criminal Procedure she was obliged to disqualify herself from
+ruling on their legal situation and ordered that a copy of the case documents be forwarded to
+the Second Court of the Fourth National Police District, which was in charge of the proceedings
+related to the same matters. 36
+
+42. On April 5, 2001, the Commander of the Fourth National Police District ordered that a
+disciplinary court be set up to “hear, judge and punish the alleged disciplinary offense(s)”
+committed by National Police officer EPYE. On April 11 the same year, the disciplinary court
+found officer EPYE guilty of the disciplinary offense of failing to inform his superiors of what
+had occurred, and ordered that he be “[dismissed] or [discharged] from the ranks of the
+National Police.” 37
+
+43. In a report dated July 5, 2001, the Provincial Commander of the National Police of
+Guayas was informed that Second Lieutenant Rivera Enríquez had twice attempted to escape
+from the place where he was being held. 38
+
+44. On July 17, 2001, the Fifth Criminal Judge of Guayas issued an order to proceed to trial
+against the Metropolitan Police officer and the patrol car driver, considering them accessories
+after the fact in Joffre Aroca’s death. The judge also set aside the committal order and ordered
+the release of both defendants. 39
+
+45. On October 29, 2001, the Second Judge of the Fourth National Police District ordered
+that Second Lieutenant Rivera Enríquez of the National Police be tried for the crime of
+manslaughter or murder, upholding the arrest warrant against him. He also ordered National
+Police officer EPYE to be tried as an accessory after the fact to the crime of manslaughter or
+murder. As an accessory after the fact, the judge did not deem it necessary to order his arrest,
+however. 40
+
+46. On February 18, 2002, the Second Court of the Fourth National Police District ordered
+that officer EPYE be located and arrested, because he had failed to appear to render his
+statement on several occasions. The police court also ordered the suspension of the
+proceedings against the National Police officer until he was apprehended or surrendered
+himself voluntarily. 41
+
+47. On March 27, 2002, the Second Court of the Fourth National Police District ordered the
+release of Second Lieutenant Rivera Enríquez because the period of time allowed under the
+Constitution, read in conjunction with the Code of Criminal Procedure, had expired. 42
+
+48. On April 19, 2002, the National Police’s Criminal Court for Senior Officers issued a
+judgment declaring Second Lieutenant Rivera Enríquez guilty of the crime of manslaughter or
+murder, imposing a sentence of eight years in prison. The court found:
+
+36
+Cf. Ruling of the Fifth Criminal Court of Guayas of March 22, 2001 (evidence file, volume I, annex 6 to the
+Merits Report, folio 54).
+37
+Cf. Ruling of the Disciplinary Court of April 11, 2001 (evidence file, volume I, annex 20 to the Merits Report,
+folio 131).
+38
+Cf. Report of July 5, 2001, addressed to the Provincial Commander of the National Police of Guayas (evidence
+file, volume I, annex 10 to the Merits Report, folio 78).
+39
+Cf. Ruling of the judge of the Fifth Criminal Court of Guayas of July 17, 2001 (evidence file, volume I, annex
+11 to the Merits Report, folio 87).
+40
+Cf. Ruling of the Second Court of the Fourth National Police District of October 29, 2001 (evidence file, volume
+I, annex 13 to the Merits Report, folios 96 and 97).
+41
+Cf. Ruling of the Second Court of the Fourth National Police District of February 18, 2002 (evidence file, volume
+I, annex 14 to the Merits Report, folio 100).
+42
+Cf. Ruling of the Second Court of the Fourth National Police District of March 27, 2002 (evidence file, volume
+I, annex 15 to the Merits Report, folio 102).
+
+11
+ That no more than two minutes elapsed between the moment that the officer was left alone with the
+detainee and the moment when the shot was heard, and it has been established that no other person
+was present during that time. It has also been proven that the officer returned to the vehicle after
+the shot was heard, but did not explain what had happened to the detainee. […] [O]ne of the medical
+examiners involved in the forensic identification and autopsy, clarified, among other things, that,
+given the location of the internal injuries in vital organs such as the lungs and heart, death must
+have occurred within a few seconds, in other words, death was instantaneous, and it is not possible
+that the victim ran away as the defendant claimed. Nor can it have been the result of a struggle,
+with the detainee trying to seize the police officer’s weapon, because the technical evidence indicated
+that the shot was fired at a distance of more than 80 cm. […], demonstrating that whoever shot the
+victim was behind him, and the victim had his back turned to him. 43
+
+49. The police court considered as mitigating factors “his conduct before and after the
+offense,” as well as the fact that he had “surrendered himself for trial voluntarily.” The court
+ruled that the time that the defendant had spent in custody should be deducted from the
+custodial sentence, and ordered as additional parts of the sentence that he be dismissed from
+the National Police and pay damages. 44
+
+50. On November 5, 2002, the Second District Court of the National Police confirmed the
+sentence, following an appeal filed by the person who brought the private prosecution and a
+consultation filed by the lower court. 45
+
+51. On February 25, 2003, the National Court of Police Justice confirmed the sentence after
+the person who brought the private prosecution took the case to the highest level of appeal. 46
+
+52. On February 18, 2003, by means of general order No. 35, officer Rivera Enríquez was
+dismissed from the police force. 47
+
+53. On June 11, 2003, the Second Court of the Fourth National Police District ordered that
+former Second Lieutenant Rivera Enríquez be located and arrested, so that he could serve the
+sentence imposed. 48 He was not captured.
+
+54. On January 5, 2007, the Second Court of the Fourth National Police District cancelled
+the arrest warrant issued against former officer EPYE because he had surrendered himself for
+trial through his defense attorney. 49 This Court was not informed of the continuation of the
+proceedings against him.
+
+55. On March 15, 2012, at the request of former Second Lieutenant Rivera Enríquez, the
+Tenth Court of Criminal Guarantees of Guayas declared that execution of the sentence
+imposed had fallen under the statute of limitations, because:
+
+Eight years and 363 days have elapsed […] since the date of the final judgment; as the defendant
+was sentenced to eight years’ imprisonment and the sentence expires after the length of time
+specified therein, [...] the sentence has now expired [...]. 50
+
+43
+Cf. Judgment of the Criminal Court of Senior Officers of the National Police of April 19, 2002 (evidence file,
+volume I, annex 16 to the Merits Report, folios 109 and 110).
+44
+Cf. Judgment of the Criminal Court of Senior Officers of the National Police of April 19, 2002 (evidence file,
+volume I, annex 16 to the Merits Report, folios 109 and 110).
+45
+Cf. Ruling of the Second District Court of the National Police of November 5, 2002 (evidence file, volume I,
+annex 17 to the Merits Report, folios 112 and 113).
+46
+Cf. Ruling of the National Court of Police Justice of February 25, 2003 (evidence file, volume I, annex 18 to
+the Merits Report, folios 116 to 119).
+47
+Cf. General Order No. 35 of February 18, 2003 (evidence file, volume III, annex 27 to the answering brief,
+folios 1174 and 1175).
+48
+Cf. Decision of the Second Court of the Fourth National Police District of June 11, 2003 (evidence file, volume
+I, annex 19 to the Merits Report, folio 122).
+49
+Cf. Decision of the Second Court of the Fourth National Police District of January 5, 2007 (evidence file, volume
+III, annex 23 to the answering brief, folio 1123).
+50
+Cf. Decision of the Tenth Court of Criminal Guarantees of Guayas of March 15, 2012 (evidence file, volume
+III, annex 24 to the answering brief, folio 1158).
+
+12
+ D. The inclusion of the “Joffre Aroca” case in the Truth Commission’s report
+
+56. On May 3, 2007, the Truth Commission was created by means of Presidential Decree
+No. 305, with a mandate to “investigate and clarify and prevent impunity with respect to the
+violent acts and human rights violations that occurred between 1984 and 1988 and in other
+periods.” To that end, the objectives of the Truth Commission included: “conducting an in-
+depth, independent investigation into the human rights violations that occurred between 1984
+and 1988, and other special cases […],” and “promoting recognition of the victims of the
+violations and designing reparation policies.” 51
+
+57. On June 6, 2010, the Truth Commission presented its final report, entitled: “Without
+truth there is no justice.” Said report “presented and analyzed the general results established
+by the Truth Commission regarding the human rights violations that took place in Ecuador in
+the period from 1984 to 2008.” 52
+
+58. Thus, the “Joffre Aroca” case was included with the reference number “C 97,” as follows:
+
+Extrajudicial killing of young Guayaquil farmer
+
+On February 27, 2001, in Guayaquil, at 17th and Alcedo streets, Joffre Aroca Palma was with some
+friends with whom he was going on an excursion to the beach. His father, Winston Aroca, says that
+the young people “... were on the corner and as there had been a party about three houses down
+from where they were standing, a patrol car from the (...) Municipality [of Guayaquil, part of the
+Más Seguridad plan] passed by] and saw them (…). The police officers got out of the patrol car to
+ask them what they were doing and asked to see their respective documents. They showed them
+and the police officers left. They returned about half an hour later, stopped the car and again asked
+to see their documents. So my son [Joffre Aroca], according to the testimony of someone who was
+there, said to them: ‘You already asked to see our documents, then you come by again and ask to
+see them again.’ The officer with the other policeman came over and hit him, he reacted because
+they hit him, and his friends protested. A [neighbor] lady came up to explain to the police that the
+boys were waiting to go on an excursion. The police officers grabbed [detained] him and shoved him
+[into the vehicle], then a woman approached the driver and said: ‘Why are you taking him away?’
+They replied: ‘We’re going to take him for a spin because he’s been misbehaving!’ (…) They said
+then they’d take him to the JP [Judicial Police].”
+
+The police officers headed off in the direction of the “Barcelona stadium, they stopped the car, took
+him [Joffre Aroca] behind the stadium, one police officer came back and the other officer […] stayed
+with my son. A shot was heard, (…) three or four minutes later the officer trotted back to the car
+and one of them asked him ‘What happened to the guy we detained?’ He replied: ‘I fired a shot and
+made him run away!’ They got into the car and went to the JP [Judicial Police] (…).”
+
+Shortly after he found out that his son had not gone on the excursion with his friends because the
+police had detained him, [Joffre Aroca’s] father visited the Judicial Police and hospitals but could not
+find him. One of the young man’s aunts said that hours later “at three in the afternoon a car
+approached to ask where the Aroca family lived. I was there at that moment, and I said to them:
+What’s going on? I’m a member of the Aroca family! They said to me: There’s a young guy in the
+morgue!
+
+I was surprised. ‘What do you mean, in the morgue?’ And they replied: ‘A young guy called Joffre
+Antonio Aroca Palma is in the morgue!’ They went to the morgue and found that it was indeed the
+dead body of their relative. They could see that the corpse had a gunshot wound and bruises on the
+face, a sign that he had been beaten. […]
+
+On March 2, 2001, the complaint for the crime of murder was filed before the Fifth Criminal Court of
+Guayas. […]
+
+The officer […] was held in custody at a police barracks. He escaped shortly afterwards, but was
+recaptured. However, after a year of pretrial detention, he was released due to the delay in the
+proceedings. While he was at liberty, he received official notice that he had been sentenced to eight
+
+51
+Cf. Decree No. 305 of May 3, 2007 (evidence file, volume III, annex 28 to the answering brief, folios 1178 to
+1182).
+52
+Cf. Case of Casierra Quiñonez et al. v. Ecuador. Preliminary objection, merits, reparations and costs. Judgment
+of May 11, 2022. Series C No. 450, para. 90.
+
+13
+ years’ imprisonment, but he is yet to be taken into custody. On May 18, 2004, Joffre Aroca Melgar
+filed a petition with the Inter-American Commission on Human Rights. 53
+
+E. Actions of Ecuador’s Public Prosecution Service following publication of the
+Truth Commission’s report
+
+59. After the case was included in the Truth Commission’s final report, it was assigned to
+the Truth Commission’s Public Prosecutor No. 2, under the aegis of the Public Prosecution
+Service. In a memorandum dated July 25, 2019, the Prosecutor’s Office said it had carried out
+a number of actions, inspected the scene of the events (i.e., next to the Estadio Monumental,
+formerly known as the “Estadio Isidro Romero”), and ordered that a report be compiled with
+a reconstruction of the facts for the alleged crimes of torture, illegal deprivation of liberty, and
+extrajudicial execution. 54
+
+VIII
+MERITS
+
+60. This case concerns the alleged international responsibility of the Ecuadorian State for
+“the illegal, arbitrary detention and extrajudicial execution” of Joffre Antonio Aroca Palma on
+February 27, 2001, and “the situation of impunity that continues to prevail in relation to the
+facts of the case.” The Court will consider the merits of the case in the following order: a)
+rights to life, personal integrity and personal liberty, in relation to the obligations to respect
+and guarantee rights; b) rights to judicial guarantees and judicial protection, in relation to the
+obligations to respect and guarantee rights and to adopt domestic remedies; and c) the right
+to personal integrity of the members of Joffre Aroca’s family, in relation to the obligations to
+respect and guarantee rights.
+
+VIII.1
+RIGHTS TO LIFE, PERSONAL INTEGRITY AND PERSONAL
+LIBERTY, IN RELATION TO THE OBLIGATIONS TO
+RESPECT AND GUARANTEE RIGHTS 55
+
+61. The Court will proceed to study the various issues raised with regard to the allegations
+of violations of the rights to personal liberty, life and personal integrity.
+
+A. Arguments of the Commission and of the parties
+
+A.1. Right to personal liberty
+
+62. The Commission argued that it was an undisputed fact that on the day of the events
+Mr. Aroca Palma was with a group of friends and, when he asked four police officers who
+approached them why they were being required to show their identity cards, he was detained.
+Also undisputed was the fact that no arrest warrant had been issued, and no situation of in
+flagrante delicto existed that would have justified the detention.
+
+63. The Commission maintained that there was no document authorizing the search to which
+some of the police officers referred in their statements, claiming that the alleged victim had
+packets in his possession allegedly containing drugs. Any search would have been carried out
+after the arrest, so it could not have been the reason for detaining Joffre Aroca and placing
+
+53
+Cf. Report of the Truth Commission. Volume IV: Reports of Cases, Period 1989-2008. Ecuador, 2010, pp. 135
+and 136. Available at: https://panchurtado.files.wordpress.com/2013/02/tomo4.pdf.
+54
+Cf. Memorandum No. FGE-GCVDH-2019-00547-M of July 25, 2019, issued by the Public Prosecution Service
+(evidence file, volume III, annex 29 to the answering brief, folios 1184 and 1185).
+55
+Articles 4, 5 and 7 of the American Convention, read in conjunction with Article 1(1) thereof.
+
+14
+him in the police vehicle. Furthermore, in none of the statements did the officers state “the
+reason why they had detained [Mr. Aroca Palma] in the first place.” In fact, no official report
+on the arrest was issued, nor was it called in over the police radio communication system.
+
+64. The Commission pointed out that no information had been provided regarding the
+existence of internal regulations authorizing officers to detain suspects for identification
+purposes or to conduct searches on the grounds of reasonable suspicion, although the State
+had not alleged that regulations of that kind existed in any case. Neither was it alleged that
+legislation existed requiring the police to explain, in writing and to their superiors, the reasons
+why they would have made an arrest without a warrant, or if it was because the alleged victim
+had been caught red-handed. Therefore, the detention of the alleged victim was unlawful and
+arbitrary, in violation of Articles 7(1), 7(2), and 7(3) of the American Convention, read in
+conjunction with Articles 1(1) and 2 thereof.
+
+65. The Commission added that the State had not presented information confirming the fact
+that the police officers had told Mr. Aroca Palma why he was being detained. Nor did the
+individuals who were with the alleged victim at the time of his detention hear the police give
+any such explanations. It is also evident that the purpose of the detention was not to present
+the alleged victim to the competent authority so they could determine the legality of the arrest
+and protect his personal safety. Therefore, the State was responsible for the violation of
+Articles 7(4) and 7(5) of the Convention, read in conjunction with Article 1(1) thereof.
+
+66. The representative argued that the State’s responsibility had been fully demonstrated,
+as confirmed by the Law for the Reparation of Victims, whose Article 2 establishes that the
+State “recognizes that the victims suffered unjustifiable violations of their life, liberty, integrity
+and dignity.” 56
+
+67. The State maintained that, at the time of the events, it had “legal mechanisms […] to
+guarantee and ensure the protection of the right to personal liberty,” including Article 23 of
+the 1998 Constitution and the provisions contained in Article 24, which “concretely recognized
+the procedural requirements that public agents must follow when depriving someone of their
+liberty.” The Constitution also recognized the right to a writ of habeas corpus in the event of
+a violation of the right to personal liberty. Furthermore, the Penal Code in effect at the time
+“punished all unlawful and arbitrary arrests.”
+
+68. The State also argued that the current provisions of the Constitution and ordinary law
+maintained and reinforced the guarantees and protection mechanisms relating to the right to
+personal liberty. It added that, from the date on which the events occurred to the present
+time, Ecuador “has maintained an institutional structure that protects the right to personal
+liberty of all persons under its jurisdiction,” and “has shown that it has taken progressive [...]
+legal steps to broaden and complement this right with other procedural and jurisdictional
+guarantees.”
+
+A.2. Right to life
+
+69. The Commission argued that it was an undisputed fact that Joffre Aroca died on
+February 27, 2001 as a result of the shot fired by a second lieutenant of the National Police,
+who was on duty. It pointed out that the police officer in question had been convicted of the
+crime, and his version of events had been discounted (he alleged that the victim had run
+away, and that the shot fired was the result of a struggle between the two).
+
+70. It maintained that while the State had a responsibility to provide a satisfactory account
+of what happened, it had failed to offer any explanation of how the death of the alleged victim
+
+56
+Argument put forward in the final written arguments.
+
+15
+could have resulted from a legitimate use of lethal force, which its actions had also failed to
+demonstrate. On the contrary, the State acknowledged the fact that the officer had fired the
+shot, and that the subsequent investigation culminated in his conviction. Therefore, the death
+of Joffre Aroca “constituted an extrajudicial execution.” The Commission concluded that
+Ecuador was responsible for the violation of Article 4(1) of the American Convention, read in
+conjunction with the obligations established in Article 1(1) thereof, to the detriment of Mr.
+Aroca Palma.
+
+71. The representative observed that the State’s responsibility had been fully
+demonstrated, as confirmed by Article 2 of the Law for the Reparation of Victims, which
+establishes that the State “recognizes that the victims suffered unjustifiable violations of their
+life, liberty, integrity and dignity.” 57
+
+72. The State argued that, as the Truth Commission had stated in its final report, at the
+time of the events Ecuador had a legal order that protected the lives of all persons, established
+in Article 23 of the Political Constitution of 1998 and in the Penal Code, which were in effect
+at that time and punished “any act that impairs and violates the right to life.” It pointed out
+that the Constitution promulgated in 2008 and the Organic Criminal Code, in effect since 2014,
+also recognize the inviolability of the right to life. It added that the criminal code included the
+crime of extrajudicial execution, a development that various international bodies had viewed
+positively. It reported that implementation of human rights training programs for police
+officers was ongoing, demonstrating the efforts undertaken in this area.
+
+73. It alleged that Mr. Aroca Palma’s death was investigated in a timely manner, to the point
+where the State agent responsible for the crime had been convicted and sentenced. In
+addition, since December 2010 the Public Prosecution Service had continued to make efforts
+to capture the former police officer convicted of killing the alleged victim. The Ministry of the
+Interior had also implemented actions to locate and capture the fugitive. All of this
+“demonstrate[s] that the Ecuadorian State guarantees the right to the inviolability of life, the
+prohibition of extrajudicial executions, and the reasonable prevention of acts that could
+potentially affect” the right in question.
+
+A.3. Right to personal integrity
+
+74. The Commission argued that Mr. Aroca Palma had been detained unlawfully and
+arbitrarily, with no explanation of the reasons why he had been detained. He was forced into
+a police vehicle where his face was covered with a T-shirt, and then taken to a place close to
+a stadium where the police officers made him get out of the car and, after walking for a couple
+of minutes, “he was shot dead.” The Commission contended that it was “reasonable to
+conclude” that these events “had created great anxiety and fear” in the alleged victim about
+what his fate would be. Therefore, the State had violated his right to personal integrity.
+
+75. The representative pointed out that the State’s responsibility had been fully
+demonstrated, as confirmed by Article 2 of the Law for the Reparation of Victims, which
+establishes that the State “recognizes that the victims suffered unjustifiable violations of their
+life, liberty, integrity and dignity.” 58
+
+76. The State maintained that the 1998 Constitution “specifically recognized and
+guaranteed” the right to personal integrity, inasmuch as it prohibited “all cruel, inhuman or
+degrading treatment that could lead to physical, psychological or sexual violence or moral
+coercion.” This recognition “was improved considerably in the 2008 Constitution,” and
+
+57
+Argument put forward in the final written arguments.
+58
+Argument put forward in the final written arguments.
+
+16
+broadened further in the provisions of the 2014 Comprehensive Organic Criminal Code, which
+defines a wide range of offenses against personal integrity.
+
+B. Considerations of the Court
+
+77. The Court will proceed to analyze the violations of rights resulting from the detention
+and subsequent death of Joffre Aroca. The Court notes that it is an undisputed fact, as the
+State’s own institutions have decided, that in the early hours of February 27, 2001, Mr. Aroca
+Palma was detained by police officers who drove him to the esplanade of the then Estadio
+Isidro Romero, where, hours later, his body was found.
+
+B.1. Right to personal liberty
+
+78. The Court holds that the essence of Article 7 of the American Convention is the
+protection of the liberty of the individual against any arbitrary or illegal interference by the
+State. 59 The Court has also found that “improper actions” of police officials “in their interaction
+with those they should protect represents one of the main threats to the right to personal
+liberty, which, when it is violated, results in a risk that other rights will be violated, such as to
+personal integrity and, in some cases, to life.” In this regard, in order to address this threat,
+it is crucial for the State, through its agents, to observe its “duty to use procedures that are
+in keeping with the law and respect the fundamental rights of every individual subject to its
+jurisdiction.” 60
+
+79. As has been noted on a number of previous occasions, the article cited above
+
+contains two distinct types of regulations: one general, the other specific. The general one is
+contained in the first subparagraph: “[e]very person has the right to personal liberty and security”;
+while the specific one is composed of a series of guarantees that protect the right not to be deprived
+of liberty unlawfully (Art. 7(2)) or in an arbitrary manner (Art. 7(3)), to be informed of the reasons
+for the detention and the charges brought against him (Art. 7(4)), to judicial control of the
+deprivation of liberty and the reasonable length of time of the remand in custody (Art. 7(5)), to
+contest the lawfulness of the arrest (Art. 7(6)), and not to be detained for debt (Art. 7(7)). Any
+violation of subparagraphs 2 to 7 of Article 7 of the Convention necessarily entails the violation of
+Article 7(1) thereof. 61
+
+80. Deprivation of liberty is illegal when the material and formal aspects of the applicable
+domestic legal order are not observed. 62 Arbitrariness is not only unlawful, but is also broader
+in that it includes elements of impropriety, injustice and unpredictability. Thus, the deprivation
+of liberty “for grounds and by methods that, while classified as legal, could be deemed to be
+incompatible with the respect for the fundamental rights of the individual because it was,
+among others, unreasonable, unforeseeable or lacking in proportionality, would be
+arbitrary.” 63
+
+81. In order to avoid illegal or arbitrary detentions, Article 7 of the Convention establishes
+a requirement in paragraphs 4 and 5 to give notice of the reasons for the detention and for
+judicial control of it. The first “refers to two guarantees for the person who is being detained:
+
+59
+Cf. Case of Juan Humberto Sánchez v. Honduras. Preliminary objection, merits, reparations and costs.
+Judgment of June 7, 2003. Series C No. 99, para. 84, and Case of Habbal et al. v. Argentina, supra, para. 62.
+60
+Cf. Case of Servellón García et al. v. Honduras. Merits, reparations and costs. Judgment of September 21,
+2006. Series C No. 152, para. 86, and Case of Guerrero, Molina et al. v. Venezuela. Merits, reparations and costs.
+Judgment of June 3, 2021. Series C No. 424, supra, para. 102.
+61
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador. Preliminary objections, merits, reparations and
+costs. Judgment of November 21, 2007. Series C No. 170, para. 51, and Case of Habbal et al. v. Argentina, supra,
+para. 62.
+62
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador, supra, para. 57, and Case of González et al. v.
+Venezuela. Merits and reparations. Judgment of September 20, 2021. Series C No. 436, para. 104.
+63
+Cf. Case of Gangaram Panday v. Suriname. Merits, reparations and costs. Judgment of January 21, 1994.
+Series C No. 16, para. 47, and Case of González et al. v. Venezuela, supra, para. 97.
+
+17
+(i) oral or written notice of the reasons for the detention, and (ii) written notification of the
+charges.” 64 Information on the reasons for the detention should be given when it is made. 65
+The second, judicial control, is to constitute an effective safeguard against illegal or arbitrary
+detentions and must occur “without delay.” 66
+
+82. In analyzing the specific case, the Court notes that Article 24 of the Political Constitution
+of the Republic of Ecuador, adopted in 1998 and in force at the time of the events, established
+the following:
+
+To ensure due process, the following basic guarantees must be observed, without prejudice to others
+established by the Constitution, international instruments, laws or jurisprudence: […]
+4. Every person, upon being detained, shall have the right to clearly understand the reasons for their
+detention, and the identity of the authority that ordered it, the agents carrying it out, and those
+responsible for the respective interrogation. […]
+6. No one shall be deprived of their liberty except by written order of a competent judge, in the
+cases, for the length of time, and with the formalities established by law, except in cases of in
+flagrante delicto, in which they may not be held in custody without trial for more twenty-four hours.
+Disciplinary arrests established by law within law enforcement agencies are an exception. No one
+may be held incommunicado. 67
+
+83. According to the proven facts, Joffre Aroca was detained by police officers in the early
+hours of February 27, 2001. There is no evidence to suggest that the arrest was preceded by
+a court order or that it was a case of in flagrante delicto. Furthermore, the police officers
+neither filled out an arrest report, nor called it in over the police radio communication system.
+
+84. According to the statements of two of the people who were with Mr. Aroca Palma on the
+day of the events, he was detained because he refused to show the officers his identity
+document, which would suggest that the police officers overstepped their authority. Under the
+regulations in effect cited by the State, they did not have the authority to make an arrest for
+identification purposes.
+
+85. At any event, according to the statements of the people who were with the alleged victim
+on the day of the events, the officers did not explain why they were detaining him. Neither is
+there any evidence to suggest that Joffre Aroca immediately appeared before a judge.
+Consequently, the detention was neither lawful nor complied with the safeguards regarding
+notification of the reasons for the detention and judicial control.
+
+86. Based on the above, the Court concludes that the State violated the right to personal
+liberty of Mr. Aroca Palma, established in paragraphs 1, 2, 4 and 5 of Article 7 of the American
+Convention, read in conjunction with the obligation to respect human rights without
+discrimination enshrined in Article 1(1) thereof.
+
+B.2. Right to life
+
+87. The Court has established that the right to life plays a fundamental role in the American
+Convention, because it is the essential prerequisite for the exercise of the other rights. Respect
+for Article 4, in relation to Article 1(1) of the American Convention, not only supposes that no
+one may be deprived of their life arbitrarily (negative obligation), but also requires States to
+
+64
+Cf. Case of Cabrera García and Montiel Flores v. Mexico. Preliminary objection, merits, reparations and costs.
+Judgment of November 26, 2010. Series C No. 220, para. 106, and Case of Guerrero, Molina et al. v. Venezuela,
+supra, para. 105.
+65
+Cf. Case of Juan Humberto Sánchez v. Honduras, supra, para. 82, and Case of Guerrero, Molina et al. v.
+Venezuela, supra, para. 105.
+66
+Cf. Case of Chaparro Álvarez and Lapo Íñiguez v. Ecuador, supra, para. 57, and Case of Guerrero, Molina et
+al. v. Venezuela, supra, para. 105.
+67
+Cf. Political Constitution of the Republic of Ecuador, published on August 11, 1998 and repealed by the
+Constitution of the Republic of Ecuador of 2008. Available at:
+https://www.acnur.org/fileadmin/Documentos/BDL/2002/0061.pdf.
+
+18
+adopt all appropriate measures to protect and preserve the right to life (positive obligation), 68
+pursuant to the obligation to ensure to all persons subject to their jurisdiction the free and full
+exercise of their rights. 69
+
+88. Likewise, the case law of this Court has indicated that the State is in a special position
+as guarantor of the rights of the individual in its custody. 70 The Court also recalls that,
+according to its case law, whenever the use of force by State agents has caused death or
+injuries to one or more persons, the State must offer a satisfactory and convincing explanation
+of the events and rebut the allegations regarding its responsibility by providing appropriate
+evidence. 71
+
+89. In the instant case, the circumstances surrounding Joffre Aroca’s death are not disputed.
+He died from a gunshot wound after being detained by police officers. The Ecuadorian
+authorities reached the same conclusion. Indeed, Second Lieutenant Rivera Enríquez of the
+National Police was convicted of the crime in the domestic courts, because of his arbitrary
+conduct. In other words, the domestic courts dismissed the police officer’s version of the
+circumstances surrounding the death of the alleged victim. All of this was also confirmed in
+the Truth Commission’s final report, which described the event as an “extrajudicial execution.”
+
+90. Although the State contested its international responsibility based on the fact that the
+officer had been tried and convicted, and given the investigations carried out as a result of
+the Truth Commission’s final report, the allegations described above are related to the analysis
+of the violation of the rights to judicial guarantees and judicial protection, which forms part of
+the next chapter. The Court has already held it to have been proven, undisputedly, that the
+death of the alleged victim occurred while he was in the custody of the State. This fact alone
+establishes the State’s international responsibility.
+
+91. Therefore, based on the rulings of the domestic institutions, supported by Ecuador’s
+arguments, Mr. Aroca Palma’s death was irrefutably the result of the arbitrary exercise of force
+by an agent of the State. This means that the facts of the case can be classified as an
+extrajudicial execution, and constitute a violation of Article 4(1) of the American Convention,
+read in conjunction with Article 1(1) thereof.
+
+B.3. Right to personal integrity
+
+92. This Court has heard cases in which it determined that, in addition to the right to life,
+extrajudicial executions violated the right to personal integrity, given the victims’ “profound
+fear, faced with the real, imminent danger that the aggressions … would culminate in [their]
+death.” 72
+
+93. It has been established that, according to the Metropolitan Police officer, when Mr. Aroca
+Palma was put into the police vehicle, Second Lieutenant Rivera Enríquez covered the alleged
+victim’s face with his shirt (supra para. 35). Then, instead of taking the victim to a police
+68
+Cf. Case of the “Street Children” (Villagrán Morales et al.) v. Guatemala. Merits. Judgment of November 19,
+1999, para. 144, and Case of Digna Ochoa and family v. Mexico. Preliminary objections, merits, reparations and costs.
+Judgment of November 25, 2021. Series C No. 447, para. 141.5
+69
+Cf. Case of Myrna Mack Chang v. Guatemala. Merits, reparations and costs. Judgment of November 25, 2003.
+Series C No. 101, para. 153, and Case of Digna Ochoa and family v. Mexico, supra, para. 141.
+70
+Cf. Case of Neira Alegría et al. v. Peru. Merits. Judgment of January 19, 1995. Series C No 20, para. 60, and
+Case of Manuela et al. v. El Salvador. Preliminary objections, merits, reparations and costs. Judgment of November
+2, 2021. Series C No. 441, para 239.
+71
+Cf. Case of Montero Aranguren et al. (Catia Detention Center) v. Venezuela. Preliminary objection, merits,
+reparations and costs. Judgment of July 5, 2006. Series C No. 150, para. 80, and Case of Olivares Muñoz et al. v.
+Venezuela. Merits, reparations and costs. Judgment of November 10, 2020. Series C No. 415, para. 89.
+72
+Cf. Case of Cantoral Huamaní and García Santa Cruz v. Peru. Preliminary objection, merits, reparations and
+costs. Judgment of July 10, 2007. Series C No. 167, para. 99, and Case of Deras García et al. v. Honduras, supra,
+para. 80.
+
+19
+station, Rivera Enríquez ordered the patrol car driver to head to the esplanade of the Estadio
+Isidro Romero, to an area where it was dark. Once there, the National Police officers ordered
+the victim to get out of the car and took him around to the rear of the stadium (supra para.
+34). Minutes later a shot was heard, and the alleged victim died.
+
+94. Given the circumstances in which the events occurred and the actions of the police
+officers, particularly Second Lieutenant Rivera Enríquez, it is possible to infer that Mr. Aroca
+Palma would have suffered anguish, anxiety and fear given the real possibility that the events
+would culminate in his own death, in clear violation of his mental and moral integrity,
+enshrined in Article 5(1) of the American Convention.
+
+95. Therefore, even though Ecuador claimed in its defense that at the time of the events the
+State had policies in place designed to protect the right to personal integrity, it made no
+difference.
+
+B.4. General conclusion
+
+96. Based on the above, the Court concludes that the Ecuadorian State is internationally
+responsible for the violation of Articles 4(1), 5(1), 7(1), 7(2), 7(4) and 7(5) of the American
+Convention, read in conjunction with Article 1(1) thereof, to the detriment of Joffre Antonio
+Aroca Palma.
+
+VIII.2
+RIGHTS TO JUDICIAL GUARANTEES AND JUDICIAL PROTECTION,
+READ IN RELATION TO THE OBLIGATIONS TO RESPECT AND
+GUARANTEE RIGHTS AND ADOPT DOMESTIC REMEDIES 73
+
+A. Arguments of the Commission and of the parties
+
+97. The Commission pointed out that, since human rights violations were involved, the
+facts of the case could not be regarded as “crimes committed in the line of duty.” Therefore,
+the investigation into the alleged victim’s death should have been conducted under the
+ordinary jurisdiction. Hence, since the case was dealt with by the police criminal jurisdiction,
+the State had violated the right to recourse to a competent, independent and impartial
+authority, and to an adequate, effective judicial remedy.
+
+98. The Commission further argued that, while one of the police officers was convicted under
+the police criminal jurisdiction, the sentence was not executed. According to the information
+obtained, the person in question was “a fugitive,” as was another police officer involved in the
+events. If an ordinary court had been in charge of the proceedings, the case would have
+remained open indefinitely. The State failed to demonstrate that it had pursued the matter
+with all due diligence and within a reasonable time. In any event, since there was only a
+judgment delivered by a police court, Mr. Aroca Palma’s family was not guaranteed
+“clarification of the facts and [the] determination of the responsibilities of everyone involved.”
+
+99. The Commission added that “to date a situation of impunity continues to prevail in
+relation to facts of the case,” as the domestic authorities failed in their duty “to guarantee an
+adequate investigation in order to identify and, if applicable, punish everyone responsible for
+the death” of the alleged victim, “and to enforce the only sentence imposed for his extrajudicial
+execution.” Therefore, the State had violated Articles 8(2) and 25(1) of the Convention, read
+in conjunction with Articles 1(1) and 2 thereof, to the detriment of the members of Mr. Aroca
+Palma’s family.
+
+73
+Articles 8 and 25 of the American Convention, read in conjunction with Articles 1(1) and 2 thereof.
+
+20
+100. The representative contended that the State’s responsibility had been fully
+demonstrated, as confirmed by Article 2 of the Law for the Reparation of Victims, which
+establishes that the State “recognizes that the victims suffered unjustifiable violations against
+their life, liberty, integrity and dignity.” 74
+
+101. The State maintained that the Commission’s argument was contradictory, since “on the
+one hand […] it is calling for […] investigation and punishment, and on the other, efforts to
+enforce the punitive measure or sentence against the person responsible for the crime.” It
+noted that the criminal investigation at the domestic level had resulted in the conviction of the
+perpetrator. In addition, the National Police took disciplinary action against one of the agents
+involved (relieving him of his position), while the second lieutenant had been dismissed from
+the ranks of the police.
+
+102. It further alleged that, based on the Truth Commission’s report, the Public Prosecution
+Service was engaged in a “complex comparison of documents [...] aimed at gathering material
+elements for the case.” Ecuador “confirms its willingness to undertake an investigation […] in
+keeping with inter-American human rights standards in the context of serious human rights
+violations.” It stated that “there are no concordant, consistent or visible elements that make
+it possible to conclude that violations of judicial guarantees and judicial protection were
+committed.”
+
+B. Considerations of the Court
+
+103. The Court has reiterated that, pursuant to the American Convention, States Parties are
+obliged to provide effective judicial remedies to the victims of human rights violations (Article
+25), remedies that must be substantiated in keeping with the rules of due process of law
+(Article 8(1)), all of this under the general obligation of those States to ensure the free and
+full exercise of the rights recognized by the Convention for all persons subject to their
+jurisdiction (Article 1(1)). 75
+
+104. The Court recalls that in the case of Valencia Hinojosa et al. v. Ecuador, whose
+conclusions were reiterated in the case of Villarroel Merino et al. v. Ecuador, it found that the
+police criminal jurisdiction in Ecuador, during the time in which it was in force, did not form
+part of the Judiciary, but was functionally and administratively dependent on the Executive. 76
+Also, in that case, the Court concluded:
+
+The functional and administrative dependence of the police justice system on the Executive and
+the impossibility of requesting a judicial review by the ordinary jurisdiction did not guarantee the
+institutional independence and impartiality of the police jurisdiction. In addition, the relationship of
+subordination and the chain of command characteristic of the National Police did not offer sufficient
+guarantees of the personal or individual independence and impartiality of the police criminal judges
+owing to the way in which they were appointed; the absence of sufficient guarantees of stability in
+the post (especially in the district courts, where the judges were freely appointed and removed
+and, as in this case, had competence to determine whether or not a case continued); and the status
+of officers on active duty of most of those involved (which resulted in the possibility that the district
+judges, for example, had to investigate higher-ranking officers or their own peers). 77
+
+105. In the instant case, it is an undisputed fact that Second Lieutenant Carlos Eduardo
+Rivera Enríquez of the National Police was investigated, prosecuted, convicted and sentenced
+74
+Argument put forward in the final written arguments.
+75
+Cf. Case of Velásquez Rodríguez v. Honduras. Preliminary objections. Judgment of June 26, 1987. Series C
+No. 1, para. 91, and Case of Sales Pimenta v. Brazil. Preliminary objections, merits, reparations and costs. Judgment
+of June 30, 2022. Series C No. 454, para. 82.
+76
+Cf. Case of Valencia Hinojosa et al. v. Ecuador. Preliminary objections, merits, reparations and costs. Judgment
+of November 29, 2016. Series C No. 327, para. 113, and Case of Villarroel Merino et al. v. Ecuador. Preliminary
+objections, merits, reparations and costs. Judgment of August 24, 2021. Series C No. 430, para. 138.
+77
+Cf. Case of Valencia Hinojosa et al. v. Ecuador, supra, para. 114, and Case of Villarroel Merino et al. v. Ecuador,
+supra, para. 138.
+
+21
+under the police criminal jurisdiction because the case could not be tried under the ordinary
+jurisdiction. This Court was not informed of the progress of the proceedings against officer
+EPYE, also a member of the National Police, under the same criminal police jurisdiction. Nor
+is there information about the proceedings brought under the ordinary jurisdiction against the
+Metropolitan Police officer and the driver of the patrol car used on the day of the events.
+
+106. Therefore, with regard to the only proceedings that resulted in a conviction, the Court
+holds, based on the precedents cited and viewed from an institutional perspective, that the
+police criminal jurisdiction did not offer guarantees of independence and impartiality. 78 As a
+result, the very operation of the special jurisdiction constituted a violation of Articles 8(1) and
+25(1) of the American Convention. In addition, the only person found responsible for what
+occurred did not serve the sentence imposed on him because he failed to appear at the trial
+and the authorities then failed to take action to ascertain his whereabouts. Instead, former
+Second Lieutenant Rivera Enríquez simply waited for the statute of limitations to expire and
+asked the corresponding court to acknowledge that it no longer had jurisdiction. This resulted
+in the violation of the right to access to justice of the members of Mr. Aroca Palma’s family.
+
+107. The Court also recalls that under Article 2 of the American Convention States are
+required to adapt their domestic legislation in order to guarantee the rights and freedoms
+enshrined therein. 79 The Court takes note of the fact that, in 2008, Ecuador adopted a new
+Constitution which abolished the police jurisdiction. However, it underscores that, at the time
+of the facts, that jurisdiction was in force, and it conducted and concluded the investigation
+against the presumed victims in violation of the guarantees of independence and impartiality.
+Even though this Court appreciates the legal amendments made by Ecuador, it notes that the
+aforesaid reform was not applied to the instant case. Therefore, the Court finds that, in
+addition, the State failed to comply with its obligation to adapt its domestic law in order to
+ensure access to an independent and impartial system of justice. 80
+
+108. The Court has noted the fact that the case of Mr. Aroca Palma’s death was included in
+the final report of the Truth Commission, where it was described as an “extrajudicial
+execution.” Likewise, following the report’s release, the Public Prosecution Service began
+investigating the case for the alleged commission of the crimes of torture, illegal deprivation
+of liberty and extrajudicial execution, and the investigation remains open. Without denying
+the efforts that the competent authorities are making with regard to this matter, Ecuador’s
+international responsibility remains the same. The work of the Truth Commission and the
+Public Prosecution Service’s investigation of the case do not alter the fact that the violations
+took place.
+
+109. Therefore, the Ecuadorian State is internationally responsible for the violation of Articles
+8(1) and 25(1) of the American Convention, read in conjunction with Articles 1(1) and 2
+thereof, to the detriment of the following members of Joffre Aroca’s family: Winston Aroca
+Melgar, father; Perla Palma Sánchez, mother; Cynthia Aroca Palma, sister; Ronald Aroca
+Palma, brother; Amalia Melgar Solórzano, paternal grandmother, and Amalia Antonieta Aroca
+Melgar, paternal aunt.
+
+78
+Cf. Case of Valencia Hinojosa et al. v. Ecuador, supra, para. 115, and Case of Villarroel Merino et al. v. Ecuador,
+supra, para. 141.
+79
+Cf. Case of Castillo Petruzzi et al. v. Peru. Merits, reparations and costs. Judgment of May 30, 1999. Series C
+No. 52, para. 207, and Case of Movilla Galarcio et al. v. Colombia. Merits, reparations and costs. Judgment of June
+22, 2022. Series C No. 452, para. 138.
+80
+Cf. Case of Valencia Hinojosa et al. v. Ecuador, supra, para. 118, and Case of Villarroel Merino et al. v. Ecuador,
+supra, para. 142.
+
+22
+ VIII.3
+RIGHT TO PERSONAL INTEGRITY OF THE MEMBERS OF
+JOFFRE ANTONIO AROCA PALMA’S FAMILY, IN RELATION TO
+THE OBLIGATIONS TO RESPECT AND GUARANTEE RIGHTS 81
+
+A. Arguments of the Commission and of the parties
+
+110. The Commission argued that the members of Mr. Aroca Palma’s family had suffered
+greatly because of the way he met his death, and given the fact that the only sentence handed
+down had not been executed and the investigations regarding the other police officers involved
+had not concluded. It affirmed that the State was internationally responsible for the violation
+of Article 5(1) of the Convention, read in conjunction with Article 1(1) thereof.
+
+111. The representative pointed out, as Cynthia Aroca Palma had observed at the public
+hearing, that the members of Mr. Aroca Palma’s family were victims, not only because of the
+suffering caused by his death, but also in view of their tireless efforts to obtain justice and
+make the State fulfill its obligation. 82
+
+112. The State maintained that since “the actions undertaken by public officials to investigate
+the facts, and prosecute and punish those responsible [...] was a restitution of [the] right,”
+“the personal integrity of the members of Joffre Aroca’s family was protected at all times
+within the national jurisdiction.” It concluded that the State “has demonstrated, through its
+legal order and actions, constant protection of the right to personal integrity.”
+
+B. Considerations of the Court
+
+113. The Court has held on several occasions that the members of the families of victims of
+human rights violations can be victims in their own right. 83 The Court has considered that it is
+possible to declare the violation of the right to mental and moral integrity of “direct family
+members” of victims and other individuals with close ties to those victims, owing to the
+additional suffering they have experienced as a result of the particular circumstances of the
+violations perpetrated against their loved ones and due to the subsequent acts or omissions
+of state authorities in relation to those events, 84 taking into account, among other matters,
+the steps taken to obtain justice and the existence of a close family relationship. 85 Thus, there
+is a violation of the right to personal integrity, applying a presumption of iuris tantum with
+regard to family members such as the parents, children, spouses and permanent companions
+(the direct next of kin) of the victims of certain human rights violations, provided that this
+responds to the particular circumstances in the case. 86 With respect to those family members,
+it is up to the State to disprove said presumption, which is appropriate, among other
+circumstances, in cases of extrajudicial executions. 87
+
+81
+Article 5 of the American Convention, read in conjunction with Article 1(1) thereof.
+82
+Argument put forward in the final written arguments.
+83
+Cf. Case of Castillo Páez v. Peru. Merits. Judgment of November 3, 1997. Series C No. 34, fourth operative
+paragraph, and Case of Sales Pimenta v. Brazil, supra, para. 125.
+84
+Cf. Case of Blake v. Guatemala. Merits. Judgment of January 24, 1998. Series C No. 36, para. 114, and Case
+of Sales Pimenta v. Brazil, supra, para. 125.
+85
+Cf. Case of Bámaca Velásquez v. Guatemala. Merits. Judgment of November 25, 2000. Series C No. 70, para.
+163, and Case of Sales Pimenta v. Brazil, supra, para. 125.
+86
+Cf. Case of Valle Jaramillo et al. v. Colombia. Interpretation of the judgment on merits, reparations and costs.
+Judgment of July 7, 2009. Series C No. 201, para. 146, and Case of Maidanik et al. v. Uruguay. Merits and reparations.
+Judgment of November 15, 2021. Series C No. 444, para. 185.
+87
+Cf. Case of the “Mapiripán Massacre” v. Colombia. Judgment of September 15, 2005. Series C No. 134, para.
+146, and Case of Maidanik et al. v. Uruguay, supra, para. 185.
+
+23
+114. In the instant case, the seriousness of the events that led to Mr. Aroca Palma’s death
+allows the Court to presume that his father and mother’s personal integrity was affected as a
+result of the State’s conduct in violating the human rights examined in this judgment.
+
+115. Furthermore, in giving testimony before this Court Mrs. Cynthia Aroca spoke of the harm
+that had been done to her family as a consequence of her brother’s death. It had an impact
+on her parents, her brother, her paternal grandmother and paternal aunt, who were part of
+the family circle at the time of the events. She said that the pain that his parents felt caused
+by the death of their son did not diminish as the years went by. 88
+
+116. The Court established that Mr. Winston Joffre Aroca Melgar, father of Joffre Aroca, urged
+the competent authorities to investigate what had happened (supra para. 40), with the result,
+as already mentioned, that the only person declared responsible for the killing did not serve
+his sentence.
+
+117. The Court also notes that, at the time of the events, Mr. Aroca Palma’s family circle
+consisted, in addition to his parents and his siblings, of his paternal grandmother and paternal
+aunt, the latter of whom filed a criminal complaint for the death of her nephew (supra para.
+30). Consequently, all the people mentioned should be regarded as victims.
+
+118. Therefore, the Court is convinced that Mr. Aroca Palma’s death affected his family
+members’ mental and moral integrity. The State’s claims notwithstanding, the authorities’
+actions at the judicial level cannot be construed as a “restitution” of the victims’ rights,
+especially since the only person convicted of the crime never served his sentence.
+
+119. Therefore, the Ecuadorian State is internationally responsible for the violation of Article
+5(1) of the American Convention, read in conjunction with Article 1(1) thereof, to the
+detriment of the following members of Joffre Aroca’s family: Winston Joffre Aroca Melgar,
+father; Perla Palma Sánchez, mother; Cynthia Aroca Palma, sister; Ronald Aroca Palma,
+brother; Amalia Melgar Solórzano, paternal grandmother, and Amalia Antonieta Aroca Melgar,
+paternal aunt.
+
+IX
+REPARATIONS
+
+120. Pursuant to the provisions of Article 63(1) of the American Convention, the Court has held
+that every violation of an international obligation which results in harm creates a duty to make
+adequate reparation, and that this provision reflects a customary norm that constitutes one of the
+fundamental principles of contemporary international law on State responsibility. 89
+
+121. Reparation of harm brought about by the violation of an international obligation means,
+whenever possible, full restitution (restitutio in integrum), which includes the restoration of the prior
+situation. If this is not possible, the Court will order measures to guarantee the rights that have
+been violated and to redress the consequences of the violations. 90 Therefore, the Court has seen
+the need to award different types of reparation in order to provide comprehensive redress for the
+harm; thus, in addition to pecuniary compensation, the measures of restitution, rehabilitation
+and satisfaction, as well as guarantees of non-repetition, are particularly relevant to the harm
+
+88
+Cf. Testimony of Cynthia Aroca Palma, rendered at a public hearing before this Court.
+89
+Cf. Case of Velásquez Rodríguez v. Honduras. Reparations and costs. Judgment of July 21, 1989. Series C No.
+7, para. 25, and Case of Deras García et al. v. Honduras, supra, para. 90.
+90
+Cf. Case of Velásquez Rodríguez v. Honduras. Reparations and costs, supra, para. 65, and Case of Deras García
+et al. v. Honduras, supra, para. 91.
+
+24
+caused. 91 Furthermore, this Court has established that reparations must have a causal nexus
+with the facts of the case, the alleged violations, the proven damages, as well as with the
+measures requested to repair the resulting damage. 92
+
+122. Accordingly, in accordance with the violations declared in this judgment, the Court will
+proceed to examine the petitions made by the Commission, as well as the arguments of the State.
+
+A. Injured party
+
+123. This Court, under the terms of Article 63(1) of the Convention, holds as an injured party
+anyone who has been declared the victim of violation of a right recognized in this judgment.
+Therefore, the Court considers Joffre Aroca and family members Winston Joffre Aroca Melgar,
+Perla Palma Sánchez, Cynthia Aroca Palma, Ronald Aroca Palma, Amalia Melgar Solórzano and
+Amalia Antonieta Aroca Melgar to be injured parties.
+
+124. The Court notes that Mr. Aroca Palma’s parents, Winston Joffre Aroca Melgar 93 and Perla
+Palma Sánchez 94 have passed away, and this fact will be taken into account for all pertinent
+purposes.
+
+B. Obligation to investigate
+
+125. The Commission asked that the State be ordered to “conduct a full, effective investigation
+of the alleged human rights violations,” which would entail: a) “making every effort to capture”
+the police officer declared responsible, “so that he can serve the sentence imposed,” and b)
+“investigate whoever else is responsible under the ordinary criminal jurisdiction.”
+
+126. The State argued that the Public Prosecution Service had provided details of various actions
+it had carried out, as it continues to “take the steps required to advance the investigation and
+initiate the corresponding criminal proceedings.” It pointed out that in a working meeting with
+members of Joffre Aroca’s family in August 2020, the latter were informed that, if they required
+information about the progress of the investigations, “a meeting could be arranged with the
+Prosecutor.”
+
+127. According to the proven facts, the only person convicted for Mr. Aroca Palma’s death did not
+serve the sentence imposed. Furthermore, there is no information about the progress of the
+proceedings initiated against former police officer EPYE, or the Metropolitan Police officer and the
+driver of the patrol car.
+
+128. The Court views positively Ecuador’s efforts, undertaken through the Public Prosecution
+Service, to continue the investigation under the ordinary jurisdiction and fully clarify what
+happened. This Court therefore orders the State, within a reasonable period and with all due
+diligence, to promote, continue and conclude whatever investigations may be necessary to
+determine all the circumstances of Joffre Aroca’s death, and, if relevant, prosecute and punish
+the person or persons responsible. In so doing, the State must guarantee the victims full
+
+91
+Cf. Case of the “Las Dos Erres” Massacre v. Guatemala. Preliminary objection, merits, reparations and costs.
+Judgment of November 24, 2009. Series C No. 211, para. 226, and Case of Deras García et al. v. Honduras, supra,
+para. 91.
+92
+Cf. Case of Ticona Estrada et al. v. Bolivia. Merits, reparations and costs. Judgment of November 27, 2008.
+Series C No. 191, and Case of Deras García et al. v. Honduras, supra, para. 92.
+93
+Cf. Death certificate of Winston Joffre Aroca Melgar, issued by the General Directorate of the Civil Registry,
+Identification and Certification (merits file, volume I, annex to the brief of December 17, 2020, folio 42).
+94
+Cf. Death certificate of Perla Palma Sánchez, issued by the General Directorate of the Civil Registry,
+Identification and Certification (merits file, volume I, annex to the brief of December 17, 2020, folio 43).
+
+25
+access and the capacity to act by the victims during all stages of the investigations, pursuant
+to domestic law and to the provisions of the American Convention. 95
+
+129. Finally, the Court notes that the Public Prosecution Service reopened its investigation for the
+possible commission of the crimes of torture, illegal deprivation of liberty and extrajudicial
+execution, in keeping with the conclusions of the final report of the Truth Commission. The Court
+also reiterates its settled case law regarding the non-applicability of legal concepts such as the
+statute of limitations in cases of serious human rights violations, as they are contrary to the
+provisions of the American Convention on Human Rights.
+
+C. Measures of rehabilitation requested
+
+130. The Commission asked that the necessary physical and mental health care measures be
+provided for the members of Joffre Aroca’s family, which should be implemented “if the victims
+so wish and as agreed with them and their representatives.”
+
+131. The State maintained that the Ministry of Public Health, through the National
+Undersecretariat for the Promotion of Health and Equality, had provided details of the various
+actions undertaken with the members of Mr. Aroca Palma’s family, “to protect their health.” This
+was confirmed by the victim’s siblings, who, during the working meeting held with public officials
+in 2020 to establish the mechanisms for complying with the Commission’s recommendations, said
+“they are in direct contact” with the health authorities.
+
+132. The Court views positively Ecuador’s efforts to comply in a timely manner with the
+recommendations of the Inter-American Commission. Therefore, bearing in mind the victims’
+wishes in this matter and given the violations declared in this judgment, the Court orders the
+State to provide, or to continue providing, psychological and/or psychiatric treatment to Cynthia
+Aroca Palma, Ronald Aroca Palma, Amalia Melgar Solórzano and Amalia Antonieta Aroca Melgar.
+Treatment shall be provided free of charge and as a matter of priority, and should include the
+provision of any necessary medications and, where appropriate, transportation and other directly
+related and necessary expenses. In addition, the treatments shall be provided, to the extent
+possible, at locations that are closest to their places of residence and for the length of time
+necessary. In the provision of treatments, the particular circumstances and needs of each victim
+shall be taken into consideration, as well as the desires of the victim and the findings of an initial
+evaluation. 96
+
+133. The beneficiaries have a period of six months from the notification of this judgment to
+inform the State of their intention to receive psychological and/or psychiatric treatment. 97 The
+State shall then have a maximum of six months from the receipt of the request to provide the
+treatment requested in an effective manner.
+
+D. Measures of satisfaction requested
+
+134. The Commission asked the Court to order measures of satisfaction “duly agreed with the
+members of [Mr. Aroca Palma’s] family.”
+
+95
+Cf. Case of the Caracazo vs. Venezuela. Reparations and costs. Judgment of August 29, 2002. Series C No.
+95, para. 118, and Case of Deras García et al. v. Honduras, supra, para. 97.
+96
+Cf. Case of Kawas Fernández v. Honduras. Merits, reparations and costs. Judgment of April 3, 2009. Series C
+No. 196, para. 209, and Case of Sales Pimenta v. Brazil, supra, para. 151.
+97
+Cf. Case of Rosendo Cantú et al. v. Mexico. Preliminary objection, merits, reparations and costs. Judgment of
+August 31, 2010. Series C No. 216, para. 253, and Case of Sales Pimenta v. Brazil, supra, para. 152.
+
+26
+135. As it has in other cases, 98 the Court orders the State to publish, within six months of
+notification of this judgment and in a legible and appropriate font size: a) the official summary of
+this judgment prepared by the Court, once, in the Official Gazette; b) the official summary of this
+judgment prepared by the Court, once, in a national newspaper with wide circulation; and c) this
+judgment in its entirety, available for one year, on an official website of the State, in a manner
+accessible to the public from a banner on the home page of the website. The State must inform
+this Court immediately when it has made each of the publications ordered, irrespective of the one-
+year timeframe for presenting its first report established in the eleventh operative paragraph of
+this judgment.
+
+136. Furthermore, in order to redress the damage caused to the victims and prevent similar
+incidents from occurring in the future, the Court deems it necessary to order the State to hold
+a public act of recognition of international responsibility for the incidents in the instant case within
+one year of the date of notification of this judgment. The human rights violations declared in
+this judgment should be named in the ceremony. The act should take the form of a public
+ceremony in the presence of the victims declared herein, if they so desire, and high-level state
+officials. The date of the act, place where it will be held, and what it will include, should be
+determined by advance agreement with the victims and/or their representatives. In addition,
+in order to help raise awareness and thereby prevent and avoid a repetition of harmful acts
+such as those that occurred in this case, the Court orders the State to broadcast the ceremony
+over a free-to-air television channel with nationwide coverage. 99
+
+E. Other measures requested
+
+137. The Commission asked the Court to order the State to implement the following
+mechanisms aimed at non-repetition: a) permanent training programs for police officers on the
+use of force, including the use of lethal force, according to international standards; b) “measures
+to ensure effective accountability in criminal, disciplinary, and administrative courts,” in the face
+of the “alleged abuse of power by officers […] in charge of public security in the context of arrests
+such as the one that occurred in the present case”; and c) measures aimed at “strengthening the
+capacity to investigate, with all due diligence and pursuant to international standards … possible
+extrajudicial executions in the context of the use of lethal force by police officers, so that effective
+protocols exist to conduct such investigations.”
+
+138. The State alleged that it “has implemented various measures to prevent the commission of
+new acts that could jeopardize the effective fulfillment of the human rights of all persons within
+the national jurisdiction.” It pointed out that the Ministry of the Interior had provided information
+about the permanent training programs for police personnel on human rights issues including the
+use of force and extrajudicial execution.
+
+139. It added that the Court “should bear in mind the Constitutional Court of Ecuador’s
+international acceptance of inter-American law in its Judgment No. 33-20-IN/21 and consolidated
+cases of May 5, 2021,” which was based on the rulings in the Zambrano Vélez and García Ibarra
+cases, and in various reports of the Inter-American Commission “regarding the use of force by
+the National Police.” Actions of this kind “confirm the State’s position that it respects and
+guarantees human rights.”
+
+140. The Court notes, as the State itself informed it, that the State has implemented various
+training programs for police officers on matters relating to national and international standards on
+the use of force and procedures applied to the use of force, forced disappearances, extrajudicial
+
+98
+Cf. Case of Cantoral Benavides v. Peru. Reparations and costs. Judgment of December 3, 2001. Series C No.
+88, para. 79, and Case of Deras García et al. v. Honduras, supra, para. 108.
+99
+Cf. Inter alia, Case of the Miguel Castro-Castro Prison v. Peru. Merits, reparations and costs. Judgment of
+November 25, 2006. Series C No. 160, para. 445, and Case of Deras García et al. v. Honduras, supra, para. 109.
+
+27
+executions, torture and the “maintenance of order.” Therefore, the Court does not deem it
+appropriate to order measures in this regard.
+
+141. Nor does it deem it necessary to order additional measures aimed at guaranteeing the
+accountability of law enforcement officers and strengthening the capacity to investigate cases
+involving the use of lethal force by police officers. The reason being that the matters analyzed in
+this judgment are not meant to suggest that the Court has reservations about or questions the
+Prosecution Service’s capacity to exercise those responsibilities, as it is currently the authority
+responsible for such matters.
+
+F. Compensation
+
+142. The Commission asked the State to “comprehensively redress the human rights violations
+declared [...], including fair compensation for the pecuniary and non-pecuniary damage caused.”
+
+143. The State argued that it had informed the Commission during the proceedings that a
+number of working meetings had been held with the members of Mr. Aroca Palma’s family in order
+to comply with the recommendations made in the Merits Report. The purpose of the meetings
+held at the domestic level was to hear what the alleged victims had to say regarding possible
+compensation, what they were seeking, in accordance with the national mechanisms for
+reparation for victims whose cases the Truth Commission had documented. It asked that no
+reparations be ordered “as it had been shown that no damage existed” and “there was no evidence
+to the contrary.”
+
+144. This Court has developed the concept of pecuniary damages in its case law, holding that
+it covers loss or detriment to the victims’ income, expenses incurred as a result of the facts of the
+case and the monetary consequences that have a causal nexus with the facts. 100 Case law has
+also asserted repeatedly that damages serve a clearly compensatory purpose, and the nature and
+amount depend on the injury caused; thus, they may not entail either enrichment or
+impoverishment for the victims or their successors. 101 It has held that nonpecuniary damages
+may cover both the suffering and distress caused to the direct victims and their next of kin, and
+the impairment of values that are highly significant to them, as well as other sufferings of a
+nonpecuniary nature in the living conditions of the victims or their families. 102
+
+145. With regard to pecuniary damages, the victims’ representative did not provide any
+documentation regarding expenses incurred related to the facts of the case, because he did
+not submit a pleadings, motions, and evidence brief. However, based on the proven factual
+framework, the Court assumes that expenses were incurred, in relation to both the burial of
+the body of Joffre Aroca, and to the efforts undertaken to gain access to justice.
+
+146. Compensation for material damages is also appropriate to make up for lost earnings,
+income not received as a result of Mr. Aroca Palma’s death. Once again, the Court does not
+have precise information and data that would permit it to quantify the amount involved.
+
+147. Therefore, the Court deems it appropriate to order the payment, in equity, of USD
+50,000 (fifty thousand United States dollars) for pecuniary damages, to the parents of Joffre
+Antonio Aroca Palma. Since both have passed away, the payment shall be made, in equal
+parts, to their children Cynthia Aroca Palma and Ronald Aroca Palma.
+
+100
+Cf. Case of Bámaca Velásquez v. Guatemala. Reparations and costs. Judgment of February 22, 2002. Series
+C No. 91, para. 43, and Case of Deras García et al. v. Honduras, supra, para. 123.
+101
+Cf. Case of the “White Van” (Paniagua-Morales et al.) v. Guatemala. Reparations and costs. Judgment of May
+25, 2001. Series C No. 76, para. 79, and Case of Deras García et al. v. Honduras, supra, para. 123.
+102
+Cf. Case of the “Street Children” (Villagrán-Morales et al.) v. Guatemala. Reparations and costs. Judgment of
+May 26, 2001. Series C No. 77, para. 84, and Case of Deras García et al. v. Honduras, supra, para. 123.
+
+28
+148. Regarding non-pecuniary damages, given the human rights violations established in this
+judgment, the suffering caused, the time that has elapsed and the impact on the life project
+of each of the victims, the Court establishes the corresponding compensation in equity. The
+Court therefore orders the State to make a payment of USD 80,000.00 (eighty thousand
+United States dollars) to Joffre Aroca Palma. His parents should be the ones to receive this
+payment, but since both have passed away, the money shall be paid, in equal parts, to their
+children Cynthia Aroca Palma and Ronald Aroca Palma.
+
+149. In view of the violations proven as a result of Joffre Aroca’s death, the Court establishes,
+in equity, the sum of USD 20,000.00 (twenty thousand United States dollars) for each of the
+following members of Joffre Aroca Palma’s family: Winston Joffre Aroca Melgar, father; Perla
+Palma Sánchez, mother; Cynthia Aroca Palma, sister; Ronald Aroca Palma, brother; Amalia
+Melgar Solórzano, paternal grandmother, and Amalia Antonieta Aroca Melgar, paternal aunt.
+Since Mr. Aroca Palma’s parents have died, the compensation to which they would be entitled
+shall be paid, in equal parts, to their children Cynthia Aroca Palma and Ronald Aroca Palma,
+Joffre Aroca’s siblings.
+
+G. Costs and expenses
+
+150. The Court recalls that, based on its case law, costs and expenses form part of the concept
+of reparation, because the activities carried out by the victims in order to obtain justice, both
+at the national and the international level, entail disbursements that must be compensated
+when the State’s international responsibility is declared in a judgment. Regarding the
+reimbursement of costs and expenses, it is for the Court to prudently assess their scope, which
+includes the expenses generated before the authorities of the domestic jurisdiction and those
+incurred during the proceedings before the inter-American system, taking into account the
+circumstances of the specific case and the nature of the international jurisdiction for the
+protection of human rights. This assessment may be made based on the equity principle and
+taking into account the expenses indicated by the parties, provided their quantum is
+reasonable. 103
+
+151. In the instant case, the file contains no supporting documentary evidence at all regarding
+the victims’ costs and expenses. However, the Court deems it reasonable to assume that
+financial expenditures were indeed incurred in pursuing legal proceedings of this kind. It
+therefore decides that the State shall pay the sum of USD 5,000.00 (five thousand United
+States dollars) to the representative, attorney Gabriel Palacios Verdesoto.
+
+H. Method of compliance with the payments ordered
+
+152. The State shall pay the amounts set as compensation for pecuniary and non-pecuniary
+damages and costs established in this judgment directly to the persons identified, within one
+year of notification of this judgment. This does not rule out the State making the payments
+sooner. In the event that the beneficiaries die before they receive their compensation, it shall
+be paid directly to their heirs, in accordance with applicable domestic law.
+
+153. The State shall fulfill its monetary obligations by means of payments in United States
+dollars.
+
+154. If, for reasons attributable to the beneficiaries of the compensation or their heirs, it
+should prove impossible to pay the amounts established within the specified time, the State
+shall deposit the monies in their favor in an account or a certificate of deposit in a solvent
+
+103
+Cf. Case of Garrido and Baigorria v. Argentina. Reparations and costs. Judgment of August 27, 1998. Series C
+No. 39, para. 82, and Case of Pavez Pavez v. Chile. Merits, reparations and costs. Judgment of February 4, 2022.
+Series C No. 449, para. 200.
+
+29
+Ecuadorian financial institution, in United States dollars or the equivalent in the national
+currency, and under the most favorable financial conditions allowed by law and banking
+practice. If the compensation has not been claimed after ten years, the monies shall be
+returned to the State along with the accrued interest. If that is not possible, the State shall
+ensure that the funds are available for a period of ten years.
+
+155. The amounts allocated as compensation for pecuniary and non-pecuniary damages and
+costs shall be paid to the individuals specified in full, pursuant to the provisions of this
+judgment, with no deductions for possible taxes.
+
+156. If the State falls into arrears with its payments, it shall pay interest on the amount owed
+at the rate of interest charged on arrears by banks in Ecuador.
+
+X
+OPERATIVE PARAGRAPHS
+
+157. Therefore,
+
+THE COURT
+
+DECIDES,
+
+unanimously:
+
+1. To dismiss the preliminary objection invoking the principle of subsidiarity in the Inter-
+American System for the Protection of Human Rights, pursuant to paragraphs 24 and 25 of
+this judgment.
+
+DECLARES,
+
+unanimously, that:
+
+2. The State is internationally responsible for violating the rights to life, personal integrity
+and personal liberty, recognized in articles 4(1), 5(1), 7(1), 7(2), 7(4) and 7(5) of the
+American Convention on Human Rights, read in conjunction with the obligations to respect
+and guarantee the rights established in Article 1(1) thereof, to the detriment of Joffre Antonio
+Aroca Palma, pursuant to paragraphs 77 to 96 of this judgment.
+
+3. The State is internationally responsible for violating the rights to judicial guarantees and
+judicial protection, recognized in articles 8(1) and 25(1) of the American Convention on Human
+Rights, read in conjunction with the obligations to respect and guarantee rights and adopt
+remedies under domestic law established in articles 1(1) and 2 thereof, to the detriment of
+Winston Joffre Aroca Melgar, Perla Palma Sánchez, Cynthia Aroca Palma, Ronald Aroca Palma,
+Amalia Melgar Solórzano and Amalia Antonieta Aroca Melgar, pursuant to paragraphs 103 to
+109 of this judgment.
+
+4. The State is internationally responsible for the violation of the right to personal integrity,
+recognized in Article 5(1) of the American Convention on Human Rights, read in conjunction
+with the obligations to respect and guarantee the rights established in Article 1(1) thereof, to
+the detriment of Winston Joffre Aroca Melgar, Perla Palma Sánchez, Cynthia Aroca Palma,
+Ronald Aroca Palma, Amalia Melgar Solórzano and Amalia Antonieta Aroca Melgar, pursuant
+to paragraphs 113 to 119 of this judgment.
+
+AND ESTABLISHES:
+
+30
+unanimously, that:
+
+5. This judgment constitutes per se a form of reparation.
+
+6. The State shall continue and conduct, within a reasonable period of time and with all
+due diligence, whatever investigations are necessary to determine all the circumstances of the
+death of Joffre Antonio Aroca Palma and, if applicable, prosecute and punish the person or
+persons responsible, pursuant to paragraphs 128 and 129 of this judgment.
+
+7. The State shall provide the psychological and/or psychiatric treatment that the victims
+require, pursuant to paragraphs 132 and 133 of this judgment.
+
+8. The State shall make the publications ordered in paragraph 135 of this judgment.
+
+9. The State shall hold a public act of acknowledgement of international responsibility in
+relation to the facts of this case, pursuant to paragraph 136 of this judgment.
+
+10. The State shall pay the amounts established in paragraphs 147, 148, 149 and 151 of
+this judgment for pecuniary and nonpecuniary damages and costs, pursuant to paragraphs
+152 to 156 of this judgment.
+
+11. The State, within one year of the date of notification of this judgment, shall submit to
+the Court a report on the measures adopted to comply therewith, without prejudice to the
+provisions of paragraph 135 of this judgment.
+
+12. The Court will monitor full compliance with this judgment, in exercise of its authority and
+in compliance with its obligations under the American Convention on Human Rights, and shall
+declare this case closed when the State has fully complied with all the measures ordered
+herein.
+
+DONE, at San José, Costa Rica, on November 8, 2022, in the Spanish language.
+
+31
+IHR Court. Aroca Palma et al. v. Ecuador. Preliminary objection, merits, reparations and costs.
+Judgment of November 8, 2022. Judgment adopted in San Jose, Costa Rica.
+
+Ricardo C. Perez Manrique
+President
+
+Humberto Antonio Sierra Porto Eduardo Ferrer Mac-Gregor
+Poisot
+
+Nancy Hernández López Veronica Gómez
+
+Patricia Pérez Goldberg Rodrigo Mudrovitsch
+
+Pablo Saavedra Alessandri
+Registrar
+
+So ordered,
+
+Ricardo C. Perez Manrique
+President
+
+Pablo Saavedra Alessandri
+Registrar
+
+32
