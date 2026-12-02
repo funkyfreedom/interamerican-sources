@@ -1,5 +1,5 @@
 import json,glob,os,re,html,unicodedata,collections
-S='/home/claude/interamerican-sources/summa'; OUT='/home/claude/africamericas-site/doc'
+S='/home/claude/interamerican-sources/summa'; OUT='/home/claude/africamericas/public/doc'
 KIND={'case':'Case','cidh_admissibility':'Commission admissibility report','cidh_merits':'Commission merits report','cidh_adm_merits':'Commission admissibility and merits report','cidh_resolution':'Commission resolution','cidh_submission_letter':'Commission letter of submission to the Court','court_judgment':'Court judgment','court_order':'Court order','court_president_order':"Order of the Court's President",'separate_opinion':'Separate opinion','provisional_measure':'Provisional measure','judge_commissioner':'Judge or commissioner','hearing':'Hearing'}
 LANG={'spa':'Español','eng':'English','por':'Português','fra':'Français'}
 e=html.escape
@@ -94,6 +94,7 @@ def render(rec,f,kind,others,marks):
 {''.join(paras)}
 </main></div></div>
 <footer><p>Decisions belong to the Inter-American Commission and Court of Human Rights. SUMMA records are credited to CEJIL and HURIDOCS. Made by Daniel D'Esposito, with Claude.</p>
+<p class="pod">Part of <a href="https://thepowerofdocumentation.org"><strong>The Power of Documentation</strong></a>, an initiative by Daniel D'Esposito, former executive director of HURIDOCS. With AI tools like Claude, anyone can now turn open documents into libraries and charts like these in days. It takes imagination, and it takes the raw documents. Thank you to HURIDOCS for Uwazi, which keeps collections like these open and within reach.</p>
 <p><strong>Accessibility.</strong> I built this site to work with a keyboard, screen readers, phone screens and 200% zoom, with high-contrast text, and I aim for WCAG 2.2 AA. If anything gets in your way, <a href="/contact/">tell me</a> and I'll fix it.</p></footer>
 <script src="/doc.js" defer></script></body></html>'''
 if __name__=='__main__':

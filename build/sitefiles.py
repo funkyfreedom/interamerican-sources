@@ -1,5 +1,5 @@
 import json,os,datetime
-SITE='/home/claude/africamericas-site'; D=datetime.date.today().isoformat()
+SITE='/home/claude/africamericas/public'; D=datetime.date.today().isoformat()
 F1=json.load(open('/tmp/finding1.json')); F2=json.load(open('/tmp/finding2.json'))
 main=['/','/africa/','/americas/','/compared/','/accountability/','/findings/','/findings/waiting-for-the-court/','/findings/two-commissions-two-clocks/','/findings/what-the-commissions-find/','/findings/where-the-cases-come-from/','/findings/who-cites-whom/','/library/','/method/','/contact/']
 docs=sorted(os.listdir(f'{SITE}/doc'))

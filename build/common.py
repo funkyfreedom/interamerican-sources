@@ -2,7 +2,7 @@
 import json, html
 
 e = html.escape
-SITE = '/home/claude/africamericas-site'
+SITE = '/home/claude/africamericas/public'
 BASE = 'https://africamericas.org'
 
 LOGO = '<svg viewBox="0 0 64 64" aria-hidden="true" width="34" height="34"><rect width="64" height="64" rx="14" fill="#1f2a44"/><g stroke-linejoin="round" stroke-width="1.2"><path fill="#8fb0ff" stroke="#8fb0ff" d="M11 12 L17 9.5 L24 10.5 L29 13.5 L33.5 17 L37 20.5 L35.5 25.5 L32.5 30 L30 35.5 L26.5 39.5 L24 44 L21.5 49.5 L19 55 L17 60 L15.2 58 L14.6 52 L14 45 L13 38.5 L11.5 33 L8.5 27.5 L7 22.5 L8 17 Z" transform="translate(1,9) scale(.74)"/><g transform="translate(14,7) scale(.74)"><path fill="#f08a5d" stroke="#f08a5d" d="M33 9 L40 5.5 L48 5 L55 6.5 L59 9.5 L61 13 L63 16.5 L60 19.5 L57.5 25 L56.5 31 L53.5 37 L50 43 L45.5 47.5 L42 48 L40.5 43 L39.5 36.5 L39 30.5 L36.5 26.5 L32 25.5 L28.5 23 L28 17.5 L30 12.5 Z"/><path fill="#f08a5d" d="M55.5 37 L57.5 39 L56.5 44.5 L54.8 43 Z"/></g></g></svg>'
@@ -115,7 +115,8 @@ def page(path, title, desc, body, *, og_image='/og.jpg', og_alt='Africamericas: 
 {body}
 </main>
 <div class="wrapw"><footer class="site-foot">
-<p>Made by Daniel D'Esposito, with Claude. The decisions belong to the African Commission and Court on Human and Peoples' Rights and the Inter-American Commission and Court of Human Rights. Inter-American records come from <a href="https://summa.cejil.org">SUMMA</a>, by CEJIL with HURIDOCS; African records from <a href="https://africanstandards.org">African Standards</a>. How it is built: <a href="/method/">Method</a>. Data, checks and code: <a href="https://github.com/funkyfreedom/interamerican-sources">github.com/funkyfreedom/interamerican-sources</a>. Our tables and texts are public domain (CC0).</p>
+<p>Made by Daniel D'Esposito, with Claude. The decisions belong to the African Commission and Court on Human and Peoples' Rights and the Inter-American Commission and Court of Human Rights. Inter-American records come from <a href="https://summa.cejil.org">SUMMA</a>, by CEJIL with HURIDOCS; African records from <a href="https://africanstandards.org">African Standards</a>. How it is built: <a href="/method/">Method</a>. Site files: <a href="https://github.com/funkyfreedom/africamericas">github.com/funkyfreedom/africamericas</a>. Data, checks and code: <a href="https://github.com/funkyfreedom/interamerican-sources">github.com/funkyfreedom/interamerican-sources</a>. Our tables and texts are public domain (CC0).</p>
+<p class="pod">Part of <a href="https://thepowerofdocumentation.org"><strong>The Power of Documentation</strong></a>, an initiative by Daniel D'Esposito, former executive director of HURIDOCS. With AI tools like Claude, anyone can now turn open documents into libraries and charts like these in days. It takes imagination, and it takes the raw documents. Thank you to HURIDOCS for Uwazi, which keeps collections like these open and within reach.</p>
 <p class="sister">Sister sites, by the same author and also public record: <a href="https://africanstandards.org">African Standards</a>, the human rights standards of the African Commission; <a href="https://securitycouncilrecord.org">Security Council Record</a>, every UN Security Council resolution, vote and veto.</p>
 <p><strong>Accessibility.</strong> I built this site to work with a keyboard, screen readers, phone screens and 200% zoom, with high-contrast text, and I aim for WCAG 2.2 AA. If anything gets in your way, <a href="/contact/">tell me</a> and I'll fix it.</p>
 </footer></div>{scripts}

@@ -2,7 +2,7 @@ import sys as _s; _s.path.insert(0,'/home/claude/iachr/build'); from common impo
 """Build /findings/waiting-for-the-court/ from /tmp/finding1.json and /tmp/court_delay_quotes.json."""
 import json, html, datetime as dt, csv, os, re
 
-SITE = '/home/claude/africamericas-site'
+SITE = '/home/claude/africamericas/public'
 OUTD = f'{SITE}/findings/waiting-for-the-court'
 F = json.load(open('/tmp/finding1.json'))
 QD = json.load(open('/tmp/court_delay_quotes.json'))

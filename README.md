@@ -1,6 +1,6 @@
 # Inter-American sources
 
-Source snapshot for a planned site comparing the African and Inter-American human rights systems, built the same way as [africanstandards.org](https://africanstandards.org). Every figure the site shows must trace back to a document in this repository or in the official record.
+Sources, figures and build code for [africamericas.org](https://africamericas.org), which compares the African and Inter-American human rights systems. Every figure the site shows traces back to a document in this repository or in the official record. The built site itself lives in [funkyfreedom/africamericas](https://github.com/funkyfreedom/africamericas), which Cloudflare publishes on every push.
 
 ## What is here
 
@@ -23,6 +23,9 @@ Source snapshot for a planned site comparing the African and Inter-American huma
 | `records/judge_commissioner.json` | 143 judges and commissioners |
 
 Each count matches SUMMA's own total for that type. The records list 6,113 attached files (3,844 in Spanish, 1,996 in English, 257 in Portuguese). `index.csv` has one line per record with its country, date, files and SUMMA link.
+
+- `analysis/` holds the data behind each chart on the site, with the scripts that compute it.
+- `build/` holds the scripts that write the site.
 
 ## Full texts and originals
 
