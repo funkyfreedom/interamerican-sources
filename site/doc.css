@@ -1,7 +1,7 @@
 *{box-sizing:border-box;min-width:0}
-:root{--bg:#fbfaf7;--ink:#1b2333;--muted:#4a5263;--acc:#0b6e4f;--line:#e3e1da;--card:#fff;--mark:#fff1a8}
-@media (prefers-color-scheme:dark){:root{--bg:#121722;--ink:#e8eaf0;--muted:#a9b0bf;--acc:#5fd3a8;--line:#2a3142;--card:#171d2a;--mark:#5c4d00}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style",serif;overflow-x:clip}
+:root{color-scheme:light;--bg:#fff;--ink:#1b1b1f;--muted:#5c5a55;--acc:#2b4c9b;--line:#e7e3dc;--card:#fff;--mark:#fff1a8;--sand:#f6f1e8}
+
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 a{color:var(--acc)} a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:3px}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:.6em 1em;z-index:9}.skip:focus{left:1rem;top:1rem}
 .top{max-width:1200px;margin:0 auto;padding:20px}
@@ -28,3 +28,5 @@ footer{max-width:1200px;margin:3em auto 0;padding:1em 20px 3em;border-top:1px so
 .find output{color:var(--muted);min-width:6em}
 mark.hit{background:var(--mark)} mark.hit.cur{background:var(--acc);color:var(--bg)}
 .top{display:flex;align-items:center;gap:12px}.tn{margin-left:auto;overflow-x:auto;white-space:nowrap}.tn a{font:15px system-ui,sans-serif;color:var(--ink);text-decoration:none;padding:.6em .7em;display:inline-block;min-height:44px;line-height:1.6;border-radius:6px}.tn a:hover{background:var(--line)}
+
+.top{border-bottom:1px solid var(--line)}.brand{font-weight:700}

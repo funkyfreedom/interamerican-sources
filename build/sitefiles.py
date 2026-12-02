@@ -1,7 +1,7 @@
 import json,os,datetime
 SITE='/home/claude/africamericas-site'; D=datetime.date.today().isoformat()
 F1=json.load(open('/tmp/finding1.json')); F2=json.load(open('/tmp/finding2.json'))
-main=['/','/findings/','/findings/waiting-for-the-court/','/findings/two-commissions-two-clocks/','/library/','/method/','/contact/']
+main=['/','/africa/','/americas/','/compared/','/accountability/','/findings/','/findings/waiting-for-the-court/','/findings/two-commissions-two-clocks/','/library/','/method/','/contact/']
 docs=sorted(os.listdir(f'{SITE}/doc'))
 u=''.join(f'<url><loc>https://africamericas.org{p}</loc><lastmod>{D}</lastmod></url>' for p in main+[f'/doc/{d}/' for d in docs])
 open(f'{SITE}/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{u}</urlset>\n')
@@ -9,6 +9,12 @@ r=F1['rows']
 open(f'{SITE}/llms.txt','w').write(f"""# Africamericas
 
 > The African and Inter-American human rights systems (Commissions and Courts) compared from their own decisions. Every figure links to the documents it comes from, and every date is checked against a second source. Sources: the African Commission on Human and Peoples' Rights via africanstandards.org, and the Inter-American Commission and Court via CEJIL's SUMMA database (6,113 documents). By Daniel D'Esposito.
+
+## Stories
+- [Africa](https://africamericas.org/africa/): what the African Commission's decisions show, from military rule and expulsions to Darfur and indigenous land, 1990 to 2026
+- [The Americas](https://africamericas.org/americas/): from disappearances and amnesty laws to due process, women, children and social rights
+- [Compared](https://africamericas.org/compared/): which rights each system finds violated, side by side, and how little they cite each other
+- [Accountability](https://africamericas.org/accountability/): states pay compensation and publish judgments but rarely investigate and punish
 
 ## Findings
 - [Waiting for the Court](https://africamericas.org/findings/waiting-for-the-court/): median time from petition to the Inter-American Court rose from {r[0][3]:.1f} years (cases sent {r[0][0]} to {r[0][1]}) to {r[-1][3]:.1f} years ({r[-1][0]} to {r[-1][1]}); {F1['n']} cases verified; the Court noted the delay in 83 judgments since 2019

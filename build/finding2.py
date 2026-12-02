@@ -136,7 +136,7 @@ body = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <
 <h2>All {len(I)} Inter-American cases</h2>
 <p><a href="inter-american-cases.csv">Download as a spreadsheet (CSV)</a></p>
 <div class="tw"><table><thead><tr><th scope="col">Case</th><th scope="col">Petition</th><th scope="col">Merits report</th><th scope="col">Years</th><th scope="col">Evidence</th></tr></thead><tbody>{"".join(irows)}</tbody></table></div>'''
-css = '.ba{fill:#0b6e4f}.bi{fill:var(--am)}.bl{font:700 13px system-ui,sans-serif;fill:var(--ink)}'
+css = '.ba{fill:var(--afc)}.bi{fill:var(--am)}.bl{font:700 13px system-ui,sans-serif;fill:var(--ink)}'
 ld = {"@type": "Article", "headline": T, "description": DS, "url": "https://africamericas.org" + PATH, "datePublished": "2026-12-02",
       "author": {"@type": "Person", "name": "Daniel D'Esposito"}, "isPartOf": {"@id": "https://africamericas.org/#site"}}
 write(PATH, page(PATH, f'{T}: time to a merits decision | Africamericas', DS, body, og_image=PATH + 'og.jpg',

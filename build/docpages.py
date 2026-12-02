@@ -78,10 +78,10 @@ def render(rec,f,kind,others,marks):
 <title>{e(title[:70])} | Africamericas</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="https://africamericas.org/doc/{f['filename'][:-4]}/"><meta name="robots" content="index, follow">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Africamericas"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="https://africamericas.org/doc/{f['filename'][:-4]}/"><meta property="og:image" content="https://africamericas.org/og.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0b6e4f">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="/doc.css"></head><body>
 <a class="skip" href="#text">Skip to the text</a>
-<header class="top"><a href="/" class="brand"><img src="/favicon.svg" width="28" height="28" alt="">Africamericas</a> <nav class="tn" aria-label="Main"><a href="/findings/">Findings</a><a href="/library/">Library</a><a href="/method/">Method</a></nav></header>
+<header class="top"><a href="/" class="brand"><img src="/favicon.svg" width="32" height="32" alt="">Africamericas</a> <nav class="tn" aria-label="Main"><a href="/africa/">Africa</a><a href="/americas/">Americas</a><a href="/compared/">Compared</a><a href="/library/">Library</a></nav></header>
 <div class="wrap">
 <aside class="side" aria-label="Contents">{('<details open class="toc"><summary>Contents</summary><ol>'+navh+'</ol></details>') if navh else ''}
 <div class="meta"><p><b>{e(KIND[kind])}</b></p>{f'<p>{e(country)}</p>' if country else ''}{f'<p>{date}</p>' if date else ''}<p>{e(lang)} · {f.get('_pages','')} pages</p>

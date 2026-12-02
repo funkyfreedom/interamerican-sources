@@ -19,31 +19,44 @@ F=[
 ]
 cards=''.join(f'<a class="card" href="{f["path"]}"><p class="sm">{e(f["tag"])}</p><p class="num">{e(f["num"])}</p><h3>{e(f["title"])}</h3><p>{e(f["text"])}</p></a>' for f in F)
 # ---------- home
-home=f'''<p class="tag" style="margin-top:2em">Read from the record</p>
-<h1>Two human rights systems, compared from their own decisions.</h1>
-<p class="lede">Africa and the Americas each have a Commission and a Court to protect human rights. They hear similar complaints, under different treaties, at very different speeds. This site reads their decisions, one by one, and shows what the record says. Every number links to the documents behind it.</p>
-<p class="eyebrow">What the record shows</p>
-<div class="grid">{cards}</div>
-<p class="more"><a href="/findings/">All findings</a></p>
-
-<p class="eyebrow">The record</p>
-<h2>Two archives, read in full.</h2>
+N=json.load(open('/home/claude/iachr/data/stories_numbers.json'))
+R={r['label']:r for r in N['rights']}
+inv=N['measures']['Investigate, prosecute, punish']; pay=N['measures']['Pay compensation and costs']
+def P(a,b): return f"{100*a/(a+b):.0f}%"
+top=sorted(N['rights'],key=lambda r:-(r['afp']+r['amp']))
+def pb(r): return (f'<div class="pb"><div class="pb-l">{e(r["label"])}</div>'
+   f'<div class="pb-r"><span class="bar af" style="width:{r["afp"]*0.85:.1f}%"></span><b>{r["afp"]:.0f}%</b></div>'
+   f'<div class="pb-r"><span class="bar am" style="width:{r["amp"]*0.85:.1f}%"></span><b>{r["amp"]:.0f}%</b></div></div>')
+show=['Fair trial and judicial protection','Torture and dignity','Life','Equality and non-discrimination','Expression and information','Work, health, education']
+home=f"""<div class="hero">
+<p class="eyebrow" style="margin-top:1.2em">Africa and the Americas, from the record</p>
+<h1>Two continents, two human rights stories.</h1>
+<p class="lede">Africa and the Americas each have a Commission and a Court that hear complaints against states. We read their decisions, {N['n_af_decisions']} from the African Commission and {N['n_ia_j']} Inter-American Court judgments, to see what each continent’s cases are about, how that has changed, and what states do afterwards. Every number links back to the decisions.</p>
+</div>
 <div class="grid2">
-<div class="card"><h3>Inter-American system</h3><p class="num" style="color:var(--am)">6,113</p><p>Files of the Inter-American Commission and Court (one per language version), from <a href="https://summa.cejil.org">SUMMA</a>, CEJIL's database built with HURIDOCS: 506 judgments, 1,329 Court orders, 588 separate opinions, 571 Commission reports and more. Each is a readable page here, with its contents, paragraph links and a search box.</p><p class="more"><a href="/library/">Open the library</a></p></div>
-<div class="card"><h3>African system</h3><p class="num">{na_dec}</p><p>Decisions of the African Commission on communications, part of the 4,194 documents read in full for <a href="https://africanstandards.org">African Standards</a>, with the recommendations the Commission has made to states.</p><p class="more"><a href="https://africanstandards.org">Open African Standards</a></p></div>
+<a class="card af" href="/africa/"><p class="tag af">Africa</p><h2 style="margin:.5em 0 .3em;font-size:1.45rem">The record of repression, and the rights of peoples</h2><p>Military decrees, special tribunals, expelled minorities, Darfur. And a Charter that protects peoples, land and health as well as individuals.</p><p class="more">Read the African story</p></a>
+<a class="card am" href="/americas/"><p class="tag am">Americas</p><h2 style="margin:.5em 0 .3em;font-size:1.45rem">From the disappeared to everyday justice</h2><p>Disappearances, massacres and amnesty laws, then due process, women, children, indigenous land and social rights.</p><p class="more">Read the American story</p></a>
 </div>
 
-<p class="eyebrow">How it is built</p>
-<h2>Nothing estimated, everything linked.</h2>
+<h2>What each system finds states responsible for</h2>
+<p>Share of decisions that find each right violated. <span class="af-t"><b>African Commission</b></span>, {N['na']} decisions. <span class="am-t"><b>Inter-American Court</b></span>, {N['ni']} cases.</p>
+<figure>{''.join(pb(R[k]) for k in show)}<figcaption>Read from the operative part of each African decision and from CEJIL’s coding of each Inter-American case. <a href="/compared/">All rights, side by side</a>.</figcaption></figure>
+
+<h2>What the record shows</h2>
 <div class="grid">
-<div class="card"><h3>Two sources for every date</h3><p>A date counts only when the decision states it and a second source agrees. What we can't confirm, we leave out.</p></div>
-<div class="card"><h3>The sentence, not a summary</h3><p>Each finding shows the exact sentence it rests on, linked to the paragraph in the decision.</p></div>
-<div class="card"><h3>Limits stated</h3><p>Where a source is a selection, or two samples differ, the page says so next to the number.</p></div>
+<a class="card am" href="/accountability/"><p class="sm">Accountability</p><p class="kpi am">{P(*inv)}</p><h3>States pay. They rarely prosecute.</h3><p>Orders to investigate and punish fulfilled, against {P(*pay)} for compensation. None of the {len(N['closed'])} cases closed for full compliance is a disappearance or a massacre.</p></a>
+<a class="card af" href="/compared/"><p class="sm">Compared</p><p class="kpi af">{R['Equality and non-discrimination']['afp']:.0f}% vs {R['Equality and non-discrimination']['amp']:.0f}%</p><h3>Africa’s cases are about exclusion</h3><p>The African Commission finds discrimination five times more often than the Inter-American Court. The Americas find the right to life violated in {R['Life']['amp']:.0f}% of cases.</p></a>
+<a class="card" href="/compared/#conversation"><p class="sm">Dialogue</p><p class="kpi">{N['af_txt_ia']} vs {N['ia_txt_african_comm']}</p><h3>A one-way conversation</h3><p>African decisions that cite the Inter-American system, against Inter-American judgments that cite the African Commission.</p></a>
+<a class="card am" href="/findings/waiting-for-the-court/"><p class="sm">Delay</p><p class="kpi am">16.7 years</p><h3>Waiting for the Court</h3><p>Median wait from petition to the Inter-American Court for cases sent in 2018 to 2022, up from 3.5 years before 2000.</p></a>
+<a class="card" href="/findings/two-commissions-two-clocks/"><p class="sm">Delay</p><p class="kpi">7.9 vs 13.5 years</p><h3>Two Commissions, two clocks</h3><p>From complaint to a decision on the merits, at the African and Inter-American Commissions. Both are slowing down.</p></a>
+<a class="card" href="/library/"><p class="sm">Library</p><p class="kpi">6,113</p><h3>Read the decisions</h3><p>Every Inter-American document in SUMMA as a readable page, with contents, paragraph links and search.</p></a>
 </div>
-<p class="more"><a href="/method/">Read the method</a></p>'''
-desc_home='The African and Inter-American human rights Commissions and Courts compared from their own decisions. Findings on delay and justice, with every number linked to its source.'
+
+<h2>How it is built</h2>
+<p>Every finding comes from the decisions themselves: operative paragraphs, compliance orders, dates checked against a second source. Where a source is a selection, or two samples differ, the page says so. <a href="/method/">Read the method</a>.</p>"""
 ld_home=[{"@type":"Person","@id":"https://africamericas.org/#author","name":"Daniel D'Esposito","sameAs":["https://www.linkedin.com/in/ddesposito"]}]
-write('/',page('/','Africamericas: African and Inter-American human rights compared',desc_home,home,ld=ld_home,current='/'))
+write('/',page('/','Africa and the Americas: two human rights stories compared | Africamericas',
+ 'The African and Inter-American human rights systems compared from their own decisions: what each continent’s cases are about, landmarks, and what states comply with.',home,ld=ld_home,current='/'))
 # ---------- findings index
 fi=f'''<p class="eyebrow">Findings</p><h1>What the record shows.</h1>
 <p class="lede">Each finding is computed from the decisions themselves and checked against a second source. Each page lists every case behind the numbers, with the quoted sentences and a spreadsheet to download.</p>
@@ -67,6 +80,17 @@ me='''<p class="eyebrow">Method</p><h1>How we read the record.</h1>
 <li><b>Nothing filled in.</b> When we can't confirm a value, the case is left out, and the page says how many are left out.</li>
 <li><b>Medians, not averages,</b> so one very long case does not move the result.</li>
 </ul>
+<h2 id="rights">Which rights each system finds violated</h2>
+<ul>
+<li id="africa"><b>African Commission.</b> For every decision on a communication (408 after merging duplicate versions), we read the operative part, the paragraphs after "For these reasons" or "Par ces motifs", and kept only clauses where the Commission finds, holds or declares a violation of numbered articles of the African Charter. Clauses that report a party’s allegation, find no violation, decline to rule, or concern the Maputo Protocol or other treaties are left out. 123 decisions find at least one violation this way. In a random check of 25 decisions against their text, 22 had exactly the right articles; three had one or two wrong, two of them because of scanning errors in the PDF text. The shares on this site can therefore be off by a point or two; the contrasts we report are much larger than that.</li>
+<li id="americas"><b>Inter-American Court.</b> The rights the Court found violated in each case, as coded by CEJIL in SUMMA (299 cases), and CEJIL’s subject descriptors (303 cases).</li>
+<li><b>Matching the two treaties.</b> Life: Charter 4, Convention 4. Torture and dignity: 5 and 5. Personal liberty: 6 and 7. Fair trial and judicial protection: 7 and 8, 25. Equality: 2, 3 and 24. Expression: 9 and 13. Association and assembly: 10, 11 and 15, 16. Movement and expulsion: 12 and 22. Political participation: 13 and 23. Property: 14 and 21. Work, health, education: 15, 16, 17 and 26. Family and children: 18 and 17, 19. Religion: 8 and 12. Only in the Charter: peoples’ rights (19 to 24) and independence of the courts (26). Only in the Convention: name, nationality and legal personality (3, 18, 20) and honour and privacy (11). The general obligation articles (Charter 1, Convention 1 and 2) are not counted.</li>
+<li><b>Periods.</b> African decisions by the year of the decision; Inter-American cases by the year the Commission sent them to the Court.</li>
+</ul>
+<h2 id="landmarks">Landmarks</h2>
+<p>For the Inter-American Court, the number of its judgments that cite each case by name ("Caso X" or "X vs."). For the African Commission, the number of later decisions that cite a decision’s communication number. Both counts include citations of a case for any reason, including procedure.</p>
+<h2 id="compliance">Compliance</h2>
+<p>We read the operative part of every Inter-American Court order on monitoring compliance in SUMMA (Spanish versions), grouped by case. A kind of order counts as complied when an order declares it fully complied with; as pending when it is listed among the measures still open in the latest order. Kinds of order are recognised by their wording (for example "investigar", "juzgar" and "sancionar" for investigation and punishment; "pagar" and "indemnización" for compensation). A case counts as closed when its latest order concludes the case and archives the file. Coverage ends with the latest orders in SUMMA, in 2024.</p>
 <h2>Known limits</h2>
 <ul>
 <li>SUMMA is CEJIL's selection, centred on cases that reached the Inter-American Court. It is not the full output of the Commission.</li>
@@ -76,7 +100,7 @@ me='''<p class="eyebrow">Method</p><h1>How we read the record.</h1>
 </ul>
 <h2>Reuse and corrections</h2>
 <p>The decisions belong to the Commissions and Courts. SUMMA's records are CEJIL's work. Our tables, checks and texts are public domain (CC0); please cite Africamericas and the original decision. If you find an error, <a href="/contact/">tell us</a> and we will correct it and note the change.</p>'''
-write('/method/',page('/method/','Method: how the record is read | Africamericas','The sources, verification rules and known limits behind every number on Africamericas.',me,current='/method/'))
+write('/method/',page('/method/','Method: how the record is read | Africamericas','The sources, verification rules and known limits behind every number on Africamericas: rights found violated, landmarks, compliance and dates.',me,current='/method/'))
 # ---------- contact
 co='''<p class="eyebrow">Contact</p><h1>Tell us.</h1>
 <p class="lede">Found an error, a missing decision, or something in the site that gets in your way? Write here. Messages go to the editor and are not published.</p>

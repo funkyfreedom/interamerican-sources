@@ -132,7 +132,7 @@ main,header,footer{{max-width:1000px}}
 .big{{font:700 clamp(2.4rem,8vw,4rem)/1 system-ui,sans-serif;color:var(--acc);margin:.2em 0}}
 figure{{margin:1.5em 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}}
 svg{{width:100%;height:auto;display:block}} .gl{{stroke:var(--line)}} .ax{{font:12px system-ui,sans-serif;fill:var(--muted)}}
-.pt{{fill:var(--acc);fill-opacity:.5}} .med{{stroke:var(--ink);stroke-width:2.5}} .ml{{font:700 13px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}}
+.pt{{fill:var(--am);fill-opacity:.5}} .med{{stroke:var(--ink);stroke-width:2.5}} .ml{{font:700 13px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}}
 figcaption{{font:14px/1.5 system-ui,sans-serif;color:var(--muted);margin-top:.6em}}
 .tw{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font:15px/1.45 system-ui,sans-serif}}
 th,td{{text-align:left;padding:.55em .6em;border-bottom:1px solid var(--line);vertical-align:top}} th{{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}}
@@ -187,7 +187,7 @@ blockquote{{margin:0;padding:.2em 0 .2em 1em;border-left:4px solid var(--acc);fo
 import sys; sys.path.insert(0,'/home/claude/iachr/build'); from common import page as cpage, write as cwrite
 _body=page.split('<main id="main">',1)[1].split('</main>',1)[0]
 _body=_body.replace('<p class="tag">','<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>\n<p class="tag">',1) if 'crumb' not in _body else _body.replace('<a href="/">Home</a> › Findings','<a href="/">Home</a> › <a href="/findings/">Findings</a>')
-_css='.pt{fill:var(--acc);fill-opacity:.5}.med{stroke:var(--ink);stroke-width:2.5}.ml{font:700 13px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}.quotes{list-style:none;padding:0}.quotes li{margin:1.2em 0}.quotes .sm{margin:.3em 0 0 1.25em}'
+_css='.pt{fill:var(--am);fill-opacity:.5}.med{stroke:var(--ink);stroke-width:2.5}.ml{font:700 13px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}.quotes{list-style:none;padding:0}.quotes li{margin:1.2em 0}.quotes .sm{margin:.3em 0 0 1.25em}'
 open(f'{OUTD}/index.html','w').write(cpage('/findings/waiting-for-the-court/', T+' | Africamericas', DS, _body, og_image='/findings/waiting-for-the-court/og.jpg', og_alt=OGALT, og_type='article', ld=ld['@graph'], css=_css, current='/findings/'))
 json.loads(re.search(r'ld\+json">(.*?)</script>', page, re.S).group(1))
 print('ok', N, len(QD), n_concern, [(a, b, n, round(m, 1)) for a, b, n, m, _, _ in ROWS], round(ratio, 2))

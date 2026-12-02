@@ -1,0 +1,1047 @@
+{
+ "rights": [
+  {
+   "label": "Life",
+   "af": 32,
+   "am": 133,
+   "afp": 26.016260162601625,
+   "amp": 44.48160535117057,
+   "afa": [
+    4
+   ],
+   "ama": [
+    4
+   ]
+  },
+  {
+   "label": "Torture and dignity",
+   "af": 59,
+   "am": 192,
+   "afp": 47.96747967479675,
+   "amp": 64.21404682274247,
+   "afa": [
+    5
+   ],
+   "ama": [
+    5
+   ]
+  },
+  {
+   "label": "Personal liberty",
+   "af": 52,
+   "am": 127,
+   "afp": 42.27642276422764,
+   "amp": 42.474916387959865,
+   "afa": [
+    6
+   ],
+   "ama": [
+    7
+   ]
+  },
+  {
+   "label": "Fair trial and judicial protection",
+   "af": 86,
+   "am": 276,
+   "afp": 69.91869918699187,
+   "amp": 92.3076923076923,
+   "afa": [
+    7
+   ],
+   "ama": [
+    8,
+    25
+   ]
+  },
+  {
+   "label": "Equality and non-discrimination",
+   "af": 48,
+   "am": 24,
+   "afp": 39.02439024390244,
+   "amp": 8.02675585284281,
+   "afa": [
+    2,
+    3
+   ],
+   "ama": [
+    24
+   ]
+  },
+  {
+   "label": "Expression and information",
+   "af": 30,
+   "am": 34,
+   "afp": 24.390243902439025,
+   "amp": 11.37123745819398,
+   "afa": [
+    9
+   ],
+   "ama": [
+    13
+   ]
+  },
+  {
+   "label": "Association and assembly",
+   "af": 21,
+   "am": 16,
+   "afp": 17.073170731707318,
+   "amp": 5.351170568561873,
+   "afa": [
+    10,
+    11
+   ],
+   "ama": [
+    15,
+    16
+   ]
+  },
+  {
+   "label": "Movement, residence, expulsion",
+   "af": 25,
+   "am": 31,
+   "afp": 20.32520325203252,
+   "amp": 10.367892976588628,
+   "afa": [
+    12
+   ],
+   "ama": [
+    22
+   ]
+  },
+  {
+   "label": "Political participation",
+   "af": 15,
+   "am": 24,
+   "afp": 12.195121951219512,
+   "amp": 8.02675585284281,
+   "afa": [
+    13
+   ],
+   "ama": [
+    23
+   ]
+  },
+  {
+   "label": "Property and land",
+   "af": 30,
+   "am": 36,
+   "afp": 24.390243902439025,
+   "amp": 12.040133779264215,
+   "afa": [
+    14
+   ],
+   "ama": [
+    21
+   ]
+  },
+  {
+   "label": "Work, health, education",
+   "af": 32,
+   "am": 16,
+   "afp": 26.016260162601625,
+   "amp": 5.351170568561873,
+   "afa": [
+    15,
+    16,
+    17
+   ],
+   "ama": [
+    26
+   ]
+  },
+  {
+   "label": "Family and children",
+   "af": 26,
+   "am": 61,
+   "afp": 21.13821138211382,
+   "amp": 20.401337792642142,
+   "afa": [
+    18
+   ],
+   "ama": [
+    17,
+    19
+   ]
+  },
+  {
+   "label": "Religion and conscience",
+   "af": 9,
+   "am": 2,
+   "afp": 7.317073170731708,
+   "amp": 0.6688963210702341,
+   "afa": [
+    8
+   ],
+   "ama": [
+    12
+   ]
+  },
+  {
+   "label": "Peoples’ rights (land, resources, development)",
+   "af": 14,
+   "am": 0,
+   "afp": 11.382113821138212,
+   "amp": 0.0,
+   "afa": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "ama": []
+  },
+  {
+   "label": "Independence of the courts",
+   "af": 21,
+   "am": 0,
+   "afp": 17.073170731707318,
+   "amp": 0.0,
+   "afa": [
+    26
+   ],
+   "ama": []
+  },
+  {
+   "label": "Name, nationality, legal personality",
+   "af": 0,
+   "am": 42,
+   "afp": 0.0,
+   "amp": 14.046822742474916,
+   "afa": [],
+   "ama": [
+    3,
+    18,
+    20
+   ]
+  },
+  {
+   "label": "Honour and privacy",
+   "af": 0,
+   "am": 46,
+   "afp": 0.0,
+   "amp": 15.384615384615385,
+   "afa": [],
+   "ama": [
+    11
+   ]
+  }
+ ],
+ "na": 123,
+ "ni": 299,
+ "afc": [
+  [
+   "Nigeria",
+   19
+  ],
+  [
+   "Sudan",
+   16
+  ],
+  [
+   "Democratic Republic of the Congo",
+   13
+  ],
+  [
+   "Burundi",
+   7
+  ],
+  [
+   "Egypt",
+   6
+  ],
+  [
+   "Cameroon",
+   6
+  ],
+  [
+   "Zimbabwe",
+   6
+  ],
+  [
+   "Rwanda",
+   5
+  ],
+  [
+   "Kenya",
+   5
+  ],
+  [
+   "Botswana",
+   4
+  ],
+  [
+   "Uganda",
+   4
+  ],
+  [
+   "Ethiopia",
+   4
+  ],
+  [
+   "Côte d'Ivoire",
+   3
+  ],
+  [
+   "Zambia",
+   2
+  ],
+  [
+   "Angola",
+   2
+  ],
+  [
+   "The Gambia",
+   2
+  ],
+  [
+   "Sierra Leone",
+   2
+  ],
+  [
+   "Mauritania",
+   2
+  ],
+  [
+   "Eritrea",
+   2
+  ],
+  [
+   "Republic of the Congo",
+   2
+  ],
+  [
+   "South Africa",
+   2
+  ],
+  [
+   "South Sudan",
+   2
+  ],
+  [
+   "Eswatini",
+   2
+  ],
+  [
+   "Malawi",
+   1
+  ],
+  [
+   "Ghana",
+   1
+  ],
+  [
+   "Chad",
+   1
+  ],
+  [
+   "Senegal",
+   1
+  ],
+  [
+   "Burkina Faso",
+   1
+  ],
+  [
+   "Guinea",
+   1
+  ],
+  [
+   "Tanzania",
+   1
+  ],
+  [
+   "Benin",
+   1
+  ],
+  [
+   "Gabon",
+   1
+  ],
+  [
+   "Madagascar",
+   1
+  ],
+  [
+   "Namibia",
+   1
+  ]
+ ],
+ "iac": [
+  [
+   "Peru",
+   51
+  ],
+  [
+   "Guatemala",
+   36
+  ],
+  [
+   "Argentina",
+   29
+  ],
+  [
+   "Ecuador",
+   28
+  ],
+  [
+   "Colombia",
+   24
+  ],
+  [
+   "Venezuela",
+   24
+  ],
+  [
+   "Chile",
+   14
+  ],
+  [
+   "Honduras",
+   14
+  ],
+  [
+   "Brazil",
+   11
+  ],
+  [
+   "Mexico",
+   11
+  ],
+  [
+   "Paraguay",
+   10
+  ],
+  [
+   "El Salvador",
+   8
+  ],
+  [
+   "Suriname",
+   6
+  ],
+  [
+   "Nicaragua",
+   6
+  ],
+  [
+   "Bolivia",
+   6
+  ],
+  [
+   "Panama",
+   5
+  ],
+  [
+   "Costa Rica",
+   4
+  ],
+  [
+   "Dominican Republic",
+   4
+  ],
+  [
+   "Barbados",
+   2
+  ],
+  [
+   "Uruguay",
+   2
+  ],
+  [
+   "Trinidad and Tobago",
+   2
+  ],
+  [
+   "Haiti",
+   2
+  ]
+ ],
+ "afcite": [
+  [
+   "2671",
+   132
+  ],
+  [
+   "2751",
+   82
+  ],
+  [
+   "2662",
+   73
+  ],
+  [
+   "2616",
+   67
+  ],
+  [
+   "2668",
+   65
+  ],
+  [
+   "2691",
+   58
+  ],
+  [
+   "2729",
+   56
+  ],
+  [
+   "2735",
+   50
+  ],
+  [
+   "2642",
+   49
+  ],
+  [
+   "2744",
+   47
+  ],
+  [
+   "2793",
+   45
+  ],
+  [
+   "2737",
+   44
+  ],
+  [
+   "2602",
+   44
+  ],
+  [
+   "2736",
+   43
+  ],
+  [
+   "2601",
+   43
+  ],
+  [
+   "2643",
+   40
+  ],
+  [
+   "2666",
+   39
+  ],
+  [
+   "2655",
+   38
+  ],
+  [
+   "2624",
+   37
+  ],
+  [
+   "2617",
+   37
+  ],
+  [
+   "2605",
+   36
+  ],
+  [
+   "2699",
+   34
+  ],
+  [
+   "2730",
+   34
+  ],
+  [
+   "2589",
+   33
+  ],
+  [
+   "2594",
+   32
+  ],
+  [
+   "2637",
+   32
+  ],
+  [
+   "2728",
+   32
+  ],
+  [
+   "2582",
+   31
+  ],
+  [
+   "2727",
+   31
+  ],
+  [
+   "2726",
+   31
+  ],
+  [
+   "2681",
+   30
+  ],
+  [
+   "2745",
+   28
+  ],
+  [
+   "2664",
+   27
+  ],
+  [
+   "2794",
+   27
+  ],
+  [
+   "2590",
+   27
+  ],
+  [
+   "2680",
+   26
+  ],
+  [
+   "2692",
+   26
+  ],
+  [
+   "276",
+   26
+  ],
+  [
+   "2791",
+   26
+  ],
+  [
+   "2733",
+   25
+  ]
+ ],
+ "ia_cite_top": [
+  [
+   "Velásquez Rodríguez",
+   346
+  ],
+  [
+   "Loayza Tamayo",
+   295
+  ],
+  [
+   "Bámaca Velásquez",
+   288
+  ],
+  [
+   "Cantoral Benavides",
+   268
+  ],
+  [
+   "Niños de la Calle (Villagrán Morales y otros)",
+   250
+  ],
+  [
+   "Chaparro Álvarez y Lapo Íñiguez",
+   205
+  ],
+  [
+   "Suárez Rosero",
+   193
+  ],
+  [
+   "Ticona Estrada y otros",
+   185
+  ],
+  [
+   "Neira Alegría y otros",
+   184
+  ],
+  [
+   "Castillo Petruzzi y otros",
+   175
+  ],
+  [
+   "Castillo Paez",
+   161
+  ],
+  [
+   "La Panel Blanca (Paniagua Morales y otros)",
+   155
+  ],
+  [
+   "Masacre de Las Dos Erres",
+   155
+  ],
+  [
+   "Baena Ricardo y otros",
+   154
+  ],
+  [
+   "Myrna Mack Chang",
+   153
+  ],
+  [
+   "Juan Humberto Sánchez",
+   152
+  ],
+  [
+   "Genie Lacayo",
+   151
+  ],
+  [
+   "Cinco Pensionistas",
+   147
+  ],
+  [
+   "Bulacio",
+   146
+  ],
+  [
+   "Barrios Altos",
+   139
+  ],
+  [
+   "Ivcher Bronstein",
+   138
+  ],
+  [
+   "Masacres de Ituango",
+   135
+  ],
+  [
+   "Valle Jaramillo y otros",
+   132
+  ],
+  [
+   "Masacre de Pueblo Bello",
+   131
+  ],
+  [
+   "Cepeda Vargas",
+   128
+  ],
+  [
+   "Las Palmeras",
+   125
+  ],
+  [
+   "Almonacid Arellano y otros",
+   116
+  ],
+  [
+   "Anzualdo Castro",
+   115
+  ],
+  [
+   "Apitz Barbera y otros",
+   115
+  ],
+  [
+   "Masacre de Mapiripan",
+   113
+  ],
+  [
+   "Salvador Chiriboga",
+   110
+  ],
+  [
+   "Hermanas Serrano Cruz",
+   109
+  ],
+  [
+   "Herrera Ulloa",
+   109
+  ],
+  [
+   "19 Comerciantes",
+   107
+  ],
+  [
+   "Ibsen Cárdenas e Ibsen Pena",
+   106
+  ],
+  [
+   "Ximenes Lopes",
+   106
+  ],
+  [
+   "Gelman",
+   105
+  ],
+  [
+   "Durand y Ugarte",
+   103
+  ],
+  [
+   "Godínez Cruz",
+   102
+  ],
+  [
+   "Escher y otros",
+   102
+  ]
+ ],
+ "n_af_decisions": 408,
+ "n_ia_j": 505,
+ "ia_txt_african": 73,
+ "ia_txt_african_comm": 26,
+ "af_txt_ia": 80,
+ "measures": {
+  "Pay compensation and costs": [
+   174,
+   148
+  ],
+  "Publish the judgment": [
+   167,
+   69
+  ],
+  "Restore rights (land, job, record)": [
+   19,
+   58
+  ],
+  "Public apology or act": [
+   46,
+   53
+  ],
+  "Memorial, scholarship, other symbolic": [
+   24,
+   43
+  ],
+  "Training of officials": [
+   42,
+   120
+  ],
+  "Change laws or practices": [
+   24,
+   78
+  ],
+  "Medical and psychological care": [
+   21,
+   104
+  ],
+  "Search for the missing": [
+   8,
+   60
+  ],
+  "Investigate, prosecute, punish": [
+   10,
+   147
+  ]
+ },
+ "closed": [
+  [
+   "Abrill Alosilla and al",
+   "Peru"
+  ],
+  [
+   "Acosta Calderon",
+   "Ecuador"
+  ],
+  [
+   "Albán Cornejo y otros",
+   "Ecuador"
+  ],
+  [
+   "Almeida",
+   "Argentina"
+  ],
+  [
+   "Amrhein y otros",
+   "Costa Rica"
+  ],
+  [
+   "Andrade Salmón",
+   "Bolivia"
+  ],
+  [
+   "Arguelles y otros",
+   "Argentina"
+  ],
+  [
+   "Artavia Murillo y otros y Gómez Murillo y otros",
+   "Costa Rica"
+  ],
+  [
+   "Baena y otros",
+   "Panama"
+  ],
+  [
+   "Boyce y otros",
+   "Barbados"
+  ],
+  [
+   "Canese",
+   "Paraguay"
+  ],
+  [
+   "Cantos",
+   "Argentina"
+  ],
+  [
+   "Castañeda Gutman",
+   "Mexico"
+  ],
+  [
+   "Castillo Petruzzi y otros",
+   "Peru"
+  ],
+  [
+   "Chiriboga",
+   "Ecuador"
+  ],
+  [
+   "Claude Reyes et al",
+   "Chile"
+  ],
+  [
+   "Colindres Schonenberg",
+   "El Salvador"
+  ],
+  [
+   "Cortez Espinoza",
+   "Ecuador"
+  ],
+  [
+   "Dottin et al",
+   "Trinidad and Tobago"
+  ],
+  [
+   "Duque",
+   "Colombia"
+  ],
+  [
+   "Escher y otros",
+   "Brazil"
+  ],
+  [
+   "Familia Pacheco Tineo",
+   "Bolivia"
+  ],
+  [
+   "Flor Freire",
+   "Ecuador"
+  ],
+  [
+   "García Ibarra y otros",
+   "Ecuador"
+  ],
+  [
+   "Genie Lacayo",
+   "Nicaragua"
+  ],
+  [
+   "Gomez Murillo y otros",
+   "Costa Rica"
+  ],
+  [
+   "Guevara Díaz",
+   "Costa Rica"
+  ],
+  [
+   "Gutierrez Soler",
+   "Colombia"
+  ],
+  [
+   "Hernández",
+   "Argentina"
+  ],
+  [
+   "Herrera Ulloa",
+   "Costa Rica"
+  ],
+  [
+   "Kimel",
+   "Argentina"
+  ],
+  [
+   "Liakat Ali Alibux",
+   "Suriname"
+  ],
+  [
+   "Lori Berenson Mejia",
+   "Peru"
+  ],
+  [
+   "Maldonado Ordonez",
+   "Guatemala"
+  ],
+  [
+   "Martínez Coronado",
+   "Guatemala"
+  ],
+  [
+   "Mayagna Awas Tingni",
+   "Nicaragua"
+  ],
+  [
+   "Mejia Idrovo",
+   "Ecuador"
+  ],
+  [
+   "Mendoza y otros",
+   "Argentina"
+  ],
+  [
+   "Mohamed",
+   "Argentina"
+  ],
+  [
+   "Moya Chacon y otro",
+   "Costa Rica"
+  ],
+  [
+   "Mémoli",
+   "Argentina"
+  ],
+  [
+   "Perrone y Preckel",
+   "Argentina"
+  ],
+  [
+   "Quintana Coello y otros",
+   "Ecuador"
+  ],
+  [
+   "Romero Feris",
+   "Argentina"
+  ],
+  [
+   "Ríos Avalos y otro",
+   "Paraguay"
+  ],
+  [
+   "Suárez Peralta",
+   "Ecuador"
+  ],
+  [
+   "Tribunal Constitucional (Camba Campos y otros)",
+   "Ecuador"
+  ],
+  [
+   "Tristán Donoso",
+   "Panama"
+  ],
+  [
+   "Valencia Hinojosa y otra",
+   "Ecuador"
+  ],
+  [
+   "Villaseñor Velarde y otros",
+   "Guatemala"
+  ],
+  [
+   "Ximenes Lopes",
+   "Brazil"
+  ]
+ ],
+ "closed_life": [
+  "Albán Cornejo y otros",
+  "Boyce y otros",
+  "García Ibarra y otros",
+  "Martínez Coronado",
+  "Valencia Hinojosa y otra",
+  "Ximenes Lopes"
+ ],
+ "closed_disappearance": []
+}
