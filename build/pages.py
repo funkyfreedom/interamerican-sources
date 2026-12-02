@@ -61,8 +61,14 @@ write('/',page('/','Africa and the Americas: two human rights stories compared |
 fi=f'''<p class="eyebrow">Findings</p><h1>What the record shows.</h1>
 <p class="lede">Each finding is computed from the decisions themselves and checked against a second source. Each page lists every case behind the numbers, with the quoted sentences and a spreadsheet to download.</p>
 <div class="grid">{cards}</div>
-<h2>Coming next</h2>
-<ul><li>Which rights the two Commissions find violated most often, read from their operative paragraphs.</li><li>Where the cases come from, country by country.</li><li>How often each system cites the other.</li></ul>'''
+<h2>More findings</h2>
+<div class="grid">
+<a class="card" href="/findings/what-the-commissions-find/"><p class="sm">Finding 3 · Both Commissions</p><h3>What the two Commissions find</h3><p>Rights found violated by the African and Inter-American Commissions since 2010, and how often the Court agrees with its Commission.</p></a>
+<a class="card" href="/findings/where-the-cases-come-from/"><p class="sm">Finding 4 · Country by country</p><h3>Where the cases come from</h3><p>Maps and tables for every state, by period and per person.</p></a>
+<a class="card" href="/findings/who-cites-whom/"><p class="sm">Finding 5 · Dialogue</p><h3>Who cites whom</h3><p>The African Commission draws on the Americas, Europe and the UN; the Inter-American Court rarely cites Africa.</p></a>
+</div>
+<h2>Stories</h2>
+<p><a href="/africa/">Africa</a> · <a href="/americas/">The Americas</a> · <a href="/compared/">Compared</a> · <a href="/accountability/">Accountability</a></p>'''
 write('/findings/',page('/findings/','Findings | Africamericas','Findings on the African and Inter-American human rights systems, computed from their decisions and checked against a second source.',fi,current='/findings/'))
 # ---------- method
 me='''<p class="eyebrow">Method</p><h1>How we read the record.</h1>

@@ -31,7 +31,7 @@ export default {
     obj.writeHttpMetadata(h);
     h.set("etag", obj.httpEtag);
     const long = /\.(png|jpg|ico|svg)$/.test(key) && status === 200;
-    h.set("Cache-Control", long ? "public, max-age=2592000" : "public, max-age=300");
+    h.set("Cache-Control", status === 404 ? "no-store" : (long ? "public, max-age=2592000" : "public, max-age=300"));
     return new Response(req.method === "HEAD" ? null : obj.body, { status, headers: h });
   }
 };

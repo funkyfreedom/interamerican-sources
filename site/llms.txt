@@ -12,6 +12,10 @@
 - [Waiting for the Court](https://africamericas.org/findings/waiting-for-the-court/): median time from petition to the Inter-American Court rose from 3.5 years (cases sent 1986 to 1999) to 16.7 years (2018 to 2022); 203 cases verified; the Court noted the delay in 83 judgments since 2019
 - [Two Commissions, two clocks](https://africamericas.org/findings/two-commissions-two-clocks/): from complaint to a decision on the merits, a median 7.9 years at the African Commission (58 decisions) and 13.5 years at the Inter-American Commission (127 cases)
 
+- [What the two Commissions find](https://africamericas.org/findings/what-the-commissions-find/): rights found violated by each Commission since 2010; the Inter-American Court confirmed 84% of its Commission's findings
+- [Where the cases come from](https://africamericas.org/findings/where-the-cases-come-from/): every state, by period and per person, with maps
+- [Who cites whom](https://africamericas.org/findings/who-cites-whom/): the African Commission cites the Inter-American system in 37% of reasoned decisions, and the European Court and UN Human Rights Committee as often; the Inter-American Court cites Europe in half its judgments and Africa in 7%
+
 ## Pages
 - [Home](https://africamericas.org/): what the record shows
 - [Library](https://africamericas.org/library/): 6,113 Inter-American decisions as readable pages, filter by type, country, language and decade
