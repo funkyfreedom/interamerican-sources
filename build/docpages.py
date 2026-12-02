@@ -81,7 +81,7 @@ def render(rec,f,kind,others,marks):
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0b6e4f">
 <link rel="stylesheet" href="/doc.css"></head><body>
 <a class="skip" href="#text">Skip to the text</a>
-<header class="top"><a href="/" class="brand"><img src="/favicon.svg" width="28" height="28" alt="">Africamericas</a></header>
+<header class="top"><a href="/" class="brand"><img src="/favicon.svg" width="28" height="28" alt="">Africamericas</a> <nav class="tn" aria-label="Main"><a href="/findings/">Findings</a><a href="/library/">Library</a><a href="/method/">Method</a></nav></header>
 <div class="wrap">
 <aside class="side" aria-label="Contents">{('<details open class="toc"><summary>Contents</summary><ol>'+navh+'</ol></details>') if navh else ''}
 <div class="meta"><p><b>{e(KIND[kind])}</b></p>{f'<p>{e(country)}</p>' if country else ''}{f'<p>{date}</p>' if date else ''}<p>{e(lang)} · {f.get('_pages','')} pages</p>
@@ -94,7 +94,7 @@ def render(rec,f,kind,others,marks):
 {''.join(paras)}
 </main></div></div>
 <footer><p>Decisions belong to the Inter-American Commission and Court of Human Rights. SUMMA records are credited to CEJIL and HURIDOCS. Made by Daniel D'Esposito, with Claude.</p>
-<p><strong>Accessibility.</strong> I built this site to work with a keyboard, screen readers, phone screens and 200% zoom, with high-contrast text, and I aim for WCAG 2.2 AA. If anything gets in your way, <a href="https://github.com/funkyfreedom/interamerican-sources/issues">tell me</a> and I'll fix it.</p></footer>
+<p><strong>Accessibility.</strong> I built this site to work with a keyboard, screen readers, phone screens and 200% zoom, with high-contrast text, and I aim for WCAG 2.2 AA. If anything gets in your way, <a href="/contact/">tell me</a> and I'll fix it.</p></footer>
 <script src="/doc.js" defer></script></body></html>'''
 if __name__=='__main__':
     import sys

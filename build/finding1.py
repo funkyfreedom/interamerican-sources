@@ -1,3 +1,4 @@
+import sys as _s; _s.path.insert(0,'/home/claude/iachr/build'); from common import qclean
 """Build /findings/waiting-for-the-court/ from /tmp/finding1.json and /tmp/court_delay_quotes.json."""
 import json, html, datetime as dt, csv, os, re
 
@@ -75,8 +76,8 @@ for r in C:
     case_rows.append(
         f'<tr><td><a href="https://summa.cejil.org/en/entity/{r["sid"]}">{e(r["case"])}</a><br><span class="sm">{e(r["country"])}</span></td>'
         f'<td>{fd(r["ver_pet"])}</td><td>{fd(r["ver_sub"])}</td><td class="num">{r["y"]:.1f}</td>'
-        f'<td><details><summary>Show</summary><p><b>Petition:</b> “{e(r["quote_petition"].strip())}”</p>'
-        f'<p><b>Submission:</b> “{e(r["quote_submission"].strip())}”</p>'
+        f'<td><details><summary>Show</summary><p><b>Petition:</b> “{e(qclean(r["quote_petition"]))}”</p>'
+        f'<p><b>Submission:</b> “{e(qclean(r["quote_submission"]))}”</p>'
         f'<p><a href="/doc/{stem}/#petition">Petition sentence in the judgment</a> · <a href="/doc/{stem}/#submission">submission sentence</a> · '
         f'<a href="https://summa.cejil.org/api/files/{r["judgment_file"]}">original PDF</a></p></details></td></tr>')
 
@@ -153,7 +154,7 @@ blockquote{{margin:0;padding:.2em 0 .2em 1em;border-left:4px solid var(--acc);fo
 <figure>{svg}<figcaption>Each dot is a case. Black lines mark the median for each period. Hover a dot to see the case.</figcaption></figure>
 <div class="tw"><table><caption class="sm" style="text-align:left;padding-bottom:.4em">Median wait by the year the case reached the Court</caption><thead><tr><th scope="col">Sent to the Court</th><th scope="col">Cases</th><th scope="col">Median wait</th><th scope="col">Range (years)</th></tr></thead><tbody>{med_rows}</tbody></table></div>
 
-<h2>The Court has said so itself</h2>
+<h2 id="court-words">The Court has said so itself</h2>
 <p>Since {fd(first_q["d"])}, the Inter-American Court has recorded the length of the wait in its own judgments. We found the statement in {len(QD)} judgments, and in {n_concern} of them the Court says it notes the delay with concern. The most recent:</p>
 <ul class="quotes">{''.join(qli(o) for o in reversed(showcase))}</ul>
 <details><summary>All {len(QD)} judgments that record the delay</summary><ul class="quotes">{rest_html}</ul></details>
@@ -183,6 +184,10 @@ blockquote{{margin:0;padding:.2em 0 .2em 1em;border-left:4px solid var(--acc);fo
 <p>Made by Daniel D'Esposito, with Claude. Decisions belong to the African and Inter-American Commissions and Courts. SUMMA records are credited to CEJIL and HURIDOCS. Data and method: <a href="https://github.com/funkyfreedom/interamerican-sources">github.com/funkyfreedom/interamerican-sources</a>.</p>
 <p><strong>Accessibility.</strong> I built this site to work with a keyboard, screen readers, phone screens and 200% zoom, with high-contrast text, and I aim for WCAG 2.2 AA. If anything gets in your way, <a href="https://github.com/funkyfreedom/interamerican-sources/issues">tell me</a> and I'll fix it.</p>
 </footer></body></html>'''
-open(f'{OUTD}/index.html', 'w').write(page)
+import sys; sys.path.insert(0,'/home/claude/iachr/build'); from common import page as cpage, write as cwrite
+_body=page.split('<main id="main">',1)[1].split('</main>',1)[0]
+_body=_body.replace('<p class="tag">','<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>\n<p class="tag">',1) if 'crumb' not in _body else _body.replace('<a href="/">Home</a> › Findings','<a href="/">Home</a> › <a href="/findings/">Findings</a>')
+_css='.pt{fill:var(--acc);fill-opacity:.5}.med{stroke:var(--ink);stroke-width:2.5}.ml{font:700 13px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}.quotes{list-style:none;padding:0}.quotes li{margin:1.2em 0}.quotes .sm{margin:.3em 0 0 1.25em}'
+open(f'{OUTD}/index.html','w').write(cpage('/findings/waiting-for-the-court/', T+' | Africamericas', DS, _body, og_image='/findings/waiting-for-the-court/og.jpg', og_alt=OGALT, og_type='article', ld=ld['@graph'], css=_css, current='/findings/'))
 json.loads(re.search(r'ld\+json">(.*?)</script>', page, re.S).group(1))
 print('ok', N, len(QD), n_concern, [(a, b, n, round(m, 1)) for a, b, n, m, _, _ in ROWS], round(ratio, 2))

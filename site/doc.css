@@ -27,3 +27,4 @@ footer{max-width:1200px;margin:3em auto 0;padding:1em 20px 3em;border-top:1px so
 .find button{font:15px system-ui,sans-serif;min-width:44px;min-height:44px;border:1px solid var(--muted);border-radius:6px;background:var(--card);color:var(--ink);cursor:pointer}
 .find output{color:var(--muted);min-width:6em}
 mark.hit{background:var(--mark)} mark.hit.cur{background:var(--acc);color:var(--bg)}
+.top{display:flex;align-items:center;gap:12px}.tn{margin-left:auto;overflow-x:auto;white-space:nowrap}.tn a{font:15px system-ui,sans-serif;color:var(--ink);text-decoration:none;padding:.6em .7em;display:inline-block;min-height:44px;line-height:1.6;border-radius:6px}.tn a:hover{background:var(--line)}
