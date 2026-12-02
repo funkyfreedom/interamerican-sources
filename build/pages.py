@@ -110,14 +110,18 @@ write('/method/',page('/method/','Method: how the record is read | Africamericas
 # ---------- contact
 co='''<p class="eyebrow">Contact</p><h1>Tell us.</h1>
 <p class="lede">Found an error, a missing decision, or something in the site that gets in your way? Write here. Messages go to the editor and are not published.</p>
-<form id="cf" class="cf" action="/api/contact" method="post">
+<form id="cf" class="cf" novalidate>
 <label for="cn">Name (optional)</label><input id="cn" name="name" autocomplete="name">
 <label for="ce">Email, if you'd like a reply (optional)</label><input id="ce" name="email" type="email" autocomplete="email">
 <label for="cm">Message</label><textarea id="cm" name="message" rows="7" required></textarea>
-<div class="hp" aria-hidden="true"><label for="cw">Leave empty</label><input id="cw" name="website" tabindex="-1" autocomplete="off"></div>
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button type="submit">Send</button><p id="cs" class="sm" role="status"></p></form>'''
-cjs='''<script>document.getElementById('cf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target,s=document.getElementById('cs');s.textContent='Sending…';
-fetch('/api/contact',{method:'POST',body:new FormData(f)}).then(function(r){if(r.ok){f.reset();s.textContent='Thank you. Your message has been received.'}else{s.textContent='Sorry, that did not go through. Please try again later.'}}).catch(function(){s.textContent='Sorry, that did not go through. Please try again later.'})});</script>'''
-ccss='.cf{display:grid;gap:.4em;max-width:560px;font:16px system-ui,sans-serif}.cf label{font-weight:600;margin-top:.6em}.cf input,.cf textarea{font:16px system-ui,sans-serif;padding:.6em;border:1px solid var(--muted);border-radius:6px;background:var(--card);color:var(--ink);min-height:44px}.cf button{margin-top:1em;justify-self:start;font:600 16px system-ui,sans-serif;min-height:44px;padding:.5em 1.4em;border:0;border-radius:8px;background:var(--acc);color:var(--bg);cursor:pointer}.hp{position:absolute;left:-9999px}'
+cjs='''<script>document.getElementById('cf').addEventListener('submit',async function(ev){ev.preventDefault();var f=ev.target,s=document.getElementById('cs');
+if(!f.message.value.trim()){s.textContent='Please write a message.';f.message.focus();return}
+var d=new FormData(f);d.append('access_key','0cb697bf-313d-40d3-b626-92957b841922');d.append('subject','Africamericas: message from the contact form');d.append('from_name','Africamericas');s.textContent='Sending\u2026';
+try{var r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:d});var j=await r.json();
+if(r.ok&&j.success){f.reset();s.textContent='Thank you. Your message has been sent.'}else{s.textContent='Sorry, that did not go through: '+(j.message||'please try again later.')}}
+catch(e){s.textContent='Sorry, that did not go through. Please try again later.'}});</script>'''
+ccss='.cf{display:grid;gap:.4em;max-width:560px;font:16px system-ui,sans-serif}.cf label{font-weight:600;margin-top:.6em}.cf input,.cf textarea{font:16px system-ui,sans-serif;padding:.6em;border:1px solid #8a867f;border-radius:6px;background:#fff;color:var(--ink);min-height:44px}.cf button{margin-top:1em;justify-self:start;font:600 16px system-ui,sans-serif;min-height:44px;padding:.5em 1.4em;border:0;border-radius:8px;background:var(--am);color:#fff;cursor:pointer}.hp{position:absolute;left:-9999px}'
 write('/contact/',page('/contact/','Contact | Africamericas','Report an error, a missing decision or an accessibility problem on Africamericas.',co,css=ccss,scripts=cjs))
 print('ok')
