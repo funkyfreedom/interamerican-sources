@@ -1,5 +1,6 @@
-import json,re,os,datetime,collections,csv
-S='/home/claude/interamerican-sources/summa'
+import json,re,os,datetime,collections,csv,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from paths import S,WORK
 C=json.load(open(f'{S}/records/case.json')); J={x['sharedId']:x for x in json.load(open(f'{S}/records/court_judgment.json'))}
 MES={m:i+1 for i,m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}; MES['setiembre']=9
 MON={m:i+1 for i,m in enumerate('january february march april may june july august september october november december'.split())}
@@ -88,4 +89,9 @@ for r in rows:
         d,sm=r['doc_'+k],r['summa_'+k]
         cnt[k+(':nodoc' if not d else (':match' if d==sm else (':near' if abs((d-sm).days)<=31 else ':differs')))]+=1
 print(len(rows),sorted(cnt.items()))
-json.dump(rows,open('/home/claude/iachr/date_check.json','w'),default=str,ensure_ascii=False)
+# verified petition date: the judgment's date, when SUMMA's record agrees within 3 days
+for r in rows:
+    d,sm=r['doc_petition'],r['summa_petition']
+    r['ver_pet']=d if d and sm and abs((d-sm).days)<=3 else None
+print('petition verified',sum(1 for r in rows if r['ver_pet']))
+json.dump(rows,open(f'{WORK}/date_check.json','w'),default=str,ensure_ascii=False)

@@ -1,18 +1,16 @@
 """Story pages for africamericas.org: home, Africa, Americas, Compared, Accountability.
-Every number is computed here from files in /home/claude/iachr/data and the SUMMA / ACHPR source repos."""
+Every number is computed here from analysis/ and the SUMMA / ACHPR source repos, and every count
+has a CSV beside the page it appears on."""
 import json, csv, re, collections, unicodedata, os, sys, datetime as dt
-sys.path.insert(0, '/home/claude/iachr/build')
-from common import page, write, e
-
-D = '/home/claude/iachr/data'
-S = '/home/claude/interamerican-sources/summa'
-A = '/home/claude/achpr-sources'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import page, write, e, SITE
+from paths import S, A, ANALYSIS as D
+from iadata import IA, IA_LEFT_OUT, ia_has, af_states, EQUALITY
 def norm(s): return unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode().lower().strip()
 def pct(a, b): return 100 * a / b if b else 0
 
 # ---------------------------------------------------------------- data
 AF = [r for r in json.load(open(f'{D}/african_findings.json')) if r['arts']]
-IA = json.load(open(f'{D}/ia_cases_curated.json'))
 MEAS = json.load(open(f'{D}/compliance_measures.json'))
 IACITE = json.load(open(f'{D}/ia_citations.json'))
 idx = [r for r in csv.DictReader(open(f'{A}/index.csv')) if r['type'] == 'Decisions on Communications']
@@ -35,10 +33,10 @@ CAT = [('Life', [4], [4]), ('Torture and dignity', [5], [5]), ('Personal liberty
 NA, NI = len(AF), len(IA)
 RIGHTS = []
 for lab, a, b in CAT:
-    na = sum(1 for r in AF if set(r['arts']) & set(a)); ni = sum(1 for r in IA if set(r['arts']) & set(b))
+    na = sum(1 for r in AF if set(r['arts']) & set(a)); ni = sum(1 for r in IA if ia_has(r, lab, b))
     RIGHTS.append(dict(label=lab, af=na, am=ni, afp=pct(na, NA), amp=pct(ni, NI), afa=a, ama=b))
 
-def states(r): return [s.strip() for s in r['states'].split(';') if s.strip()]
+def states(r): return af_states(r)
 AFC = collections.Counter(s for r in AF for s in states(r))
 IAC = collections.Counter(r['country'] for r in IA)
 
@@ -86,7 +84,7 @@ def heat_ia():
     return cols, rows
 
 # citations inside each system
-AFCITE = collections.Counter(); num = {}
+AFCITE = collections.Counter(); AFCITERS = collections.defaultdict(list); num = {}
 for r in idx:
     for a, b in re.findall(r'\b(\d{1,3})\s*/\s*(\d{2,4})\b', r['title']):
         num.setdefault((int(a), int(b[-2:])), r)
@@ -101,7 +99,7 @@ for r in idx:
     cited = set()
     for k in (found & set(num)) - own:
         cited.add(num[k]['record'])
-    for c in cited: AFCITE[c] += 1
+    for c in cited: AFCITE[c] += 1; AFCITERS[c].append(r)
 N_AF_DECISIONS = len(seen)
 
 # Inter-American judgments: count, links, dates
@@ -112,16 +110,19 @@ def judgments():
         fs.sort(key=lambda f: f['language'] != 'spa'); out[rid] = fs[0]
     return out
 JF = judgments(); N_IA_J = len(JF)
+FILEREC = {f['filename']: f['record'] for fs in files.values() for f in fs}
+def ia_case(key):
+    k = norm(key)
+    return next((c for c in IA if norm(c['title']) == k), None) or next((c for c in IA if norm(c['title']).startswith(k[:14]) or k[:14] in norm(c['title'])), None)
 def merits(key):
-    c = []
-    for j in CJ:
-        if norm(key) in norm(j['title']):
-            tl = [l.get('label', '') for l in j['metadata'].get('tipo') or []]
-            if any('Merits' in t for t in tl) and j['sharedId'] in JF:
-                c.append((recs[j['sharedId']]['date'], j['sharedId']))
-    if not c: return None, None
-    d, rid = sorted(c)[0]
-    return d, '/doc/' + JF[rid]['filename'][:-4] + '/'
+    """Date and page of the first merits judgment of the case, from the judgments the rights were read from."""
+    c = ia_case(key)
+    if not c or not c['judgments']: return None, None
+    got = []
+    for j in c['judgments']:
+        rid = FILEREC.get(j['file'])
+        if rid and rid in JF: got.append((recs[rid]['date'] or '9999', '/doc/' + JF[rid]['filename'][:-4] + '/'))
+    return sorted(got)[0] if got else (None, None)
 
 # cross-citation (computed in the exploration and re-checked here)
 IA_TXT_AFRICAN = 0; IA_TXT_AFRICAN_COMM = 0
@@ -139,6 +140,10 @@ for r in idx:
     t = open(f"{A}/{r['file']}", errors='ignore').read()
     if re.search(r"Inter-?American (Court|Commission)|Cour interam[ée]ricaine|Commission interam[ée]ricaine|Velásquez Rodr[ií]guez|Velasquez Rodriguez", t, re.I): AF_TXT_IA += 1
 
+# one definition of cross-citation for the whole site: the counts of Finding 5 (who-cites-whom)
+FM = json.load(open(f'{D}/findings_more_numbers.json'))
+CITE_AF_IA, CITE_AF_N, CITE_IA_AF, CITE_IA_N, CITE_IA_COMM = FM['afIA'], FM['nA'], FM['iaAF'], FM['nI'], FM['ia_comm']
+
 # compliance
 MT = ['Pay compensation and costs', 'Publish the judgment', 'Restore rights (land, job, record)', 'Public apology or act',
       'Memorial, scholarship, other symbolic', 'Training of officials', 'Change laws or practices',
@@ -155,11 +160,13 @@ CL_LIFE = [t for t, c in CL_MATCH if c and 4 in c['arts']]
 CL_DISAP = [t for t, c in CL_MATCH if c and set(c['desc']) & {'Forced disappearance'}]
 CL_MASS = [t for t, c in CL_MATCH if c and re.search('masacre', norm(t))]
 IA_LIFE_SHARE = pct(sum(1 for c in IA if 4 in c['arts']), NI)
+IA_Y0, IA_Y1 = min(c['sub'] for c in IA if c['sub']), max(c['sub'] for c in IA if c['sub'])
+CL_UNMATCHED = [t for t, c in CL_MATCH if not c]
 
 json.dump(dict(rights=RIGHTS, na=NA, ni=NI, afc=AFC.most_common(), iac=IAC.most_common(), afcite=AFCITE.most_common(40),
                ia_cite_top=sorted(IACITE.items(), key=lambda x: -x[1])[:40], n_af_decisions=N_AF_DECISIONS, n_ia_j=N_IA_J,
                ia_txt_african=IA_TXT_AFRICAN, ia_txt_african_comm=IA_TXT_AFRICAN_COMM, af_txt_ia=AF_TXT_IA,
-               measures={m: [done[m], pend[m]] for m in MT}, closed=CLOSED, closed_life=CL_LIFE, closed_disappearance=CL_DISAP),
+               measures={m: [done[m], pend[m]] for m in MT}, ia_y0=min(c['sub'] for c in IA if c['sub']), ia_y1=max(c['sub'] for c in IA if c['sub']), closed=CLOSED, closed_life=CL_LIFE, closed_disappearance=CL_DISAP),
           open(f'{D}/stories_numbers.json', 'w'), ensure_ascii=False, indent=1)
 
 # ---------------------------------------------------------------- html helpers
@@ -215,7 +222,7 @@ def note_af(r):
     for k, v in AF_LAND_NOTE.items():
         if k.lower() in r['title'].lower(): return v
     return ''
-af_land = ''.join(f'<div class="case"><h3>{link_af(r, re.sub(r"\s*[-–]\s*[\d/ -]+$", "", r["title"])[:140])}</h3><p class="meta">{e(r["states"])}, {r["year"]}. Cited in <b>{c}</b> later decisions of the Commission.</p><p>{e(note_af(r))}</p></div>' for r, c in top_af_cited)
+af_land = ''.join(f'<div class="case"><h3>{link_af(r, re.sub(r"\s*[-–]\s*[\d/ -]+$", "", r["title"])[:140])}</h3><p class="meta">{e(", ".join(states(r)))}, {r["year"]}. Cited in <b>{c}</b> later decisions of the Commission.</p><p>{e(note_af(r))}</p></div>' for r, c in top_af_cited)
 
 AFCASES = [
     (r'International PEN, Constitutional', 'Ken Saro-Wiwa and the Ogoni Nine',
@@ -294,7 +301,7 @@ afbody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> ›
 {af_cases_html}
 
 <h2>The landmarks, by the Commission’s own count</h2>
-<p>Which decisions does the Commission rely on most? We counted, for each decision, how many later decisions cite its communication number. Some are cited for their findings, others for what they say about admissibility.</p>
+<p>Which decisions does the Commission rely on most? We counted, for each decision, how many later decisions cite its communication number. Some are cited for their findings, others for what they say about admissibility. <a href="landmarks.csv">Every citing decision (CSV)</a>.</p>
 {af_land}
 
 <h2>What makes the African Charter different</h2>
@@ -303,7 +310,7 @@ afbody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> ›
 <li><b>Social rights are rights.</b> Health, work and education sit in the same Charter as free speech, and the Commission rules on them directly.</li>
 <li><b>The state must protect the courts.</b> Article 26 obliges states to guarantee the independence of the courts. It is found violated in {R["Independence of the courts"]["af"]} decisions, mostly where decrees removed cases from the courts.</li>
 </ul>
-<p class="sm">How we counted: <a href="/method/#africa">method</a>. Compare with <a href="/americas/">the Americas</a> or see <a href="/compared/">both side by side</a>.</p>'''
+<p class="sm">The decisions behind every number on this page: <a href="/compared/african-decisions-rights.csv">rights found violated, decision by decision (CSV)</a>, with the finding quoted. How we counted: <a href="/method/#africa">method</a>. Compare with <a href="/americas/">the Americas</a> or see <a href="/compared/">both side by side</a>.</p>'''
 write('/africa/', page('/africa/', 'Africa’s human rights story, from its Commission’s decisions | Africamericas',
       f'What {NA} decisions of the African Commission on Human and Peoples’ Rights show: military rule, expulsions, Darfur, indigenous land, and how the cases changed since 1990.',
       afbody, og_image='/og-africa.jpg', og_alt='Africa: the record of repression, and the rights of peoples', current='/africa/', og_type='article'))
@@ -328,7 +335,7 @@ IACASES = [
 ia_cases_html = ''
 for key, t, txt in IACASES:
     d, href = merits(key)
-    c = next((c for c in IA if norm(key)[:12] in norm(c['title'])), None)
+    c = ia_case(key)
     meta = f'{e(c["country"]) if c else ""}. Articles of the American Convention found violated: {art_list(c["arts"])}.' if c else ''
     ia_cases_html += era(d[:4] if d else '', e(t), f'<p>{e(txt)}</p><p class="sm">{meta} {f"<a href={chr(34)}{href}{chr(34)}>Read the judgment</a>" if href else ""}</p>')
 IA_LAND_NOTE = {
@@ -341,8 +348,25 @@ IA_LAND_NOTE = {
     'Suárez Rosero': 'Incommunicado and pre-trial detention in Ecuador.',
     'Ticona Estrada y otros': 'Disappearance under Bolivia’s dictatorship.',
 }
+# Landmarks: recount, for the eight most cited cases, which judgments cite them, so the count on the
+# page comes with its list (americas/landmarks.csv). A judgment cites a case when it names it as
+# "Caso X" or "X vs." (for Niños de la Calle, its party name Villagrán Morales); the case's own judgments are not counted.
+JTXT = {}
+for rid, f in JF.items():
+    pth = f"{S}/texts/court_judgment/{f['filename'][:-4]}.txt"
+    if os.path.exists(pth): JTXT[rid] = re.sub(r'\s+', ' ', norm(open(pth, errors='ignore').read()))
+def citing(name):
+    n = 'ninos de la calle' if name.startswith('Niños') else norm(name.split(' (')[0])
+    own = 'villagran morales' if name.startswith('Niños') else n
+    # "niños de la calle" is also an ordinary phrase (street children): match the case's party name instead
+    rx = re.compile(r'villagran morales' if name.startswith('Niños') else r'caso ' + re.escape(n) + r'|' + re.escape(n) + r' vs')
+    return sorted((recs[rid]['date'], recs[rid]['title'], rid) for rid, t in JTXT.items()
+                  if rx.search(t) and own not in norm(recs[rid]['title']) and n not in norm(recs[rid]['title']))
+LANDMARKS = [(name, citing(name)) for name, _ in sorted(IACITE.items(), key=lambda x: -x[1])[:8]]
+LANDMARKS.sort(key=lambda x: -len(x[1]))
 ia_land = ''
-for name, c in sorted(IACITE.items(), key=lambda x: -x[1])[:8]:
+for name, cites in LANDMARKS:
+    c = len(cites)
     d, href = merits(name.split(' (')[0] if not name.startswith('Niños') else 'Niños de la Calle')
     ia_land += f'<div class="case"><h3>{f"<a href={chr(34)}{href}{chr(34)}>{e(name)}</a>" if href else e(name)}</h3><p class="meta">{d[:4] if d else ""}. Cited in <b>{c}</b> of the Court’s {N_IA_J} judgments.</p><p>{e(IA_LAND_NOTE.get(name, ""))}</p></div>'
 
@@ -352,7 +376,7 @@ ambody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> ›
 <p class="lede">The Inter-American Court began with the crimes of dictatorships and civil wars: people taken by soldiers and never seen again, massacres, torture. Those cases still come, often decades late. But since 2010 its docket has changed: due process, dismissed judges and officials, women, children, indigenous land, and social rights the Court now enforces directly.</p>
 
 <div class="grid">
-<div class="card am"><p class="sm">Cases with rights found violated</p><p class="kpi am">{NI}</p><p>As coded by CEJIL’s SUMMA database, cases sent to the Court 1986 to 2022.</p></div>
+<div class="card am"><p class="sm">Cases with rights found violated</p><p class="kpi am">{NI}</p><p>Read from the operative paragraphs of the Court’s merits judgments, cases sent to the Court {IA_Y0} to {IA_Y1}.</p></div>
 <div class="card am"><p class="sm">Find a violation of the right to life</p><p class="kpi am">{rp("Life","am")}</p><p>Against {rp("Life","af")} at the African Commission.</p></div>
 <div class="card am"><p class="sm">Find fair trial or judicial protection violated</p><p class="kpi am">{rp("Fair trial and judicial protection","am")}</p><p>Almost every case is also about a state that did not investigate or judge.</p></div>
 </div>
@@ -367,15 +391,15 @@ ambody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> ›
 {era("Since 2018", "Everyday justice", f"<p>The largest subjects are detention, the right to appeal, dismissed officials, labour rights and stereotypes. Argentina now sends the most cases, then Ecuador. Most cases: {e(stl2(cols[3][0]))}.</p>")}
 
 <h2>Where the cases come from</h2>
-<figure>{hbars(IAC.most_common(12), "am")}<figcaption>Number of cases with rights found violated, as coded in SUMMA.</figcaption></figure>
+<figure>{hbars(IAC.most_common(12), "am")}<figcaption>Number of cases in which the Court’s merits judgment finds at least one right violated.</figcaption></figure>
 
 <h2>Cases that tell the story</h2>
 {ia_cases_html}
 
 <h2>The landmarks, by the Court’s own count</h2>
-<p>For each case, the number of the Court’s {N_IA_J} judgments that cite it by name.</p>
+<p>For each case, the number of the Court’s {N_IA_J} judgments that cite it by name (“Caso X” or “X vs.”), not counting the case’s own judgments. <a href="landmarks.csv">Every citing judgment (CSV)</a>.</p>
 {ia_land}
-<p class="sm">How we counted: <a href="/method/#americas">method</a>. Compare with <a href="/africa/">Africa</a> or see <a href="/compared/">both side by side</a>.</p>'''
+<p class="sm">The cases behind every number on this page: <a href="/compared/inter-american-cases-rights.csv">rights found violated, case by case (CSV)</a>, with the operative paragraphs quoted. How we counted: <a href="/method/#americas">method</a>. Compare with <a href="/africa/">Africa</a> or see <a href="/compared/">both side by side</a>.</p>'''
 write('/americas/', page('/americas/', 'The Americas’ human rights story, from the Court’s cases | Africamericas',
       f'What {NI} Inter-American Court cases show: disappearances, massacres and amnesty laws, then due process, women, children, indigenous land and social rights.',
       ambody, og_image='/og-americas.jpg', og_alt='The Americas: from the disappeared to everyday justice', current='/americas/', og_type='article'))
@@ -390,7 +414,7 @@ cmpbody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> �
 
 <h2>What each system finds states responsible for</h2>
 <p>Share of decisions finding each right violated. African Commission: {NA} decisions finding a violation. Inter-American Court: {NI} cases.</p>
-<figure>{paired(shared)}<figcaption>Rights are matched between the African Charter and the American Convention (for example, fair trial is Article 7 of the Charter and Articles 8 and 25 of the Convention). The general obligation articles (Charter 1, Convention 1 and 2) are left out. <a href="/method/#rights">Full mapping</a>.</figcaption></figure>
+<figure>{paired(shared)}<figcaption>Rights are matched between the African Charter and the American Convention (for example, fair trial is Article 7 of the Charter and Articles 8 and 25 of the Convention). The general obligation articles (Charter 1, Convention 1 and 2) are left out, except that a finding of discrimination under Article 1.1 of the Convention counts as a finding on equality, as Article 2 of the Charter does. Inter-American findings are read from the operative paragraphs of the Court’s judgments. <a href="/method/#rights">Full mapping</a>. Every decision and case behind these shares: <a href="african-decisions-rights.csv">African Commission (CSV)</a>, <a href="inter-american-cases-rights.csv">Inter-American Court (CSV)</a>.</figcaption></figure>
 
 <h3>Rights only one treaty has</h3>
 <div class="two">
@@ -422,10 +446,11 @@ cmpbody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> �
 
 <h2 id="conversation">A one-way conversation</h2>
 <div class="grid2">
-<div class="card af"><p class="kpi af">{AF_TXT_IA} of {N_AF_DECISIONS}</p><p>African Commission decisions that refer to the Inter-American Commission or Court, or to Velásquez Rodríguez.</p></div>
-<div class="card am"><p class="kpi am">{IA_TXT_AFRICAN_COMM} of {N_IA_J}</p><p>Inter-American Court judgments that refer to the African Commission. {IA_TXT_AFRICAN} mention the African system at all, including the African Charter.</p></div>
+<div class="card af"><p class="kpi af">{CITE_AF_IA} of {CITE_AF_N}</p><p>Reasoned African Commission decisions (over 3,000 words, 2000 to 2026) that refer to the Inter-American Commission or Court, or to Velásquez Rodríguez: {pct(CITE_AF_IA, CITE_AF_N):.0f}%.</p></div>
+<div class="card am"><p class="kpi am">{CITE_IA_AF} of {CITE_IA_N}</p><p>Inter-American Court judgments that refer to the African Commission or the African Court: {pct(CITE_IA_AF, CITE_IA_N):.0f}%. {CITE_IA_COMM} of them name the African Commission.</p></div>
 </div>
 <p>The African Commission borrows from the Americas far more than the reverse. The Inter-American case it cites most is Velásquez Rodríguez, on the duty to investigate. The Inter-American Court has cited Endorois and the Ogoni decision in a handful of indigenous land and environment cases.</p>
+<p class="sm">Same counts and definitions as <a href="/findings/who-cites-whom/">Who cites whom</a>, which lists every Inter-American judgment that cites the African Commission.</p>
 <p class="note">These two samples are built differently. The Inter-American side counts cases that reached the Court; the African side counts decisions of the Commission. Both show which rights each system ends up ruling on, not how often violations happen. <a href="/method/">Method</a>.</p>'''
 write('/compared/', page('/compared/', 'African and Inter-American human rights cases compared | Africamericas',
       'Which rights the African Commission and the Inter-American Court find violated, side by side: life, torture, fair trial, equality, expression, social and peoples’ rights.',
@@ -466,8 +491,40 @@ acbody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> ›
 <h2>And in Africa?</h2>
 <p>The African Commission has no comparable system of public compliance orders, so the same count cannot be made from its decisions. What the decisions do record is states that do not take part at all:</p>
 <ul>{''.join(f'<li>{link_af(afcase(re.escape(p) if not p.startswith("INTER") else p), lab)}: {e(t)}</li>' for p, lab, t in silent)}</ul>
-<p class="sm">See also: <a href="/findings/waiting-for-the-court/">how long victims wait for the Inter-American Court</a>.</p>'''
+<p class="sm">Every case and order behind these numbers: <a href="compliance-by-case.csv">compliance, case by case (CSV)</a>. See also: <a href="/findings/waiting-for-the-court/">how long victims wait for the Inter-American Court</a>.</p>'''
 write('/accountability/', page('/accountability/', 'What states comply with after human rights judgments | Africamericas',
       'States pay compensation and publish judgments, but rarely investigate and punish: compliance with Inter-American Court orders, case by case, and silent states in Africa.',
       acbody, og_image='/og-accountability.jpg', og_alt='States pay. They rarely prosecute.', current='/accountability/', og_type='article'))
+# ---------------------------------------------------------------- case lists behind the numbers
+def write_csv(path, header, rows):
+    os.makedirs(os.path.dirname(SITE + path), exist_ok=True)
+    with open(SITE + path, 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(header); w.writerows(rows)
+def groups_af(arts): return '; '.join(lab for lab, a, b in CAT if set(arts) & set(a))
+def groups_ia(c): return '; '.join(lab for lab, a, b in CAT if ia_has(c, lab, b))
+write_csv('/compared/african-decisions-rights.csv',
+          ['decision', 'states', 'year', 'articles_found_violated', 'rights', 'finding_sentences', 'decision_page'],
+          [[r['title'], '; '.join(states(r)), r['year'], ' '.join(map(str, r['arts'])), groups_af(r['arts']),
+            ' | '.join(r.get('clauses') or []), (byrec.get(r['id']) or {}).get('page_url', '')] for r in sorted(AF, key=lambda r: r['year'])])
+JUDG = {f['filename']: rid for rid, f in JF.items()}
+write_csv('/compared/inter-american-cases-rights.csv',
+          ['case', 'country', 'year_sent_to_court', 'articles_found_violated', 'discrimination_finding', 'rights',
+           'operative_paragraphs', 'judgment_pages', 'cejil_summa_articles', 'status'],
+          [[c['title'], c['country'], c['sub'], ' '.join(map(str, c['arts'])), 'yes' if (c['eq'] or 24 in c['arts']) else 'no', groups_ia(c),
+            ' | '.join(p['text'] for p in c['points']),
+            ' '.join(f"https://africamericas.org/doc/{j['file'][:-4]}/" for j in c['judgments']),
+            ' '.join(str(a) for a in c['cejil'] if 3 <= a <= 26), 'counted'] for c in sorted(IA, key=lambda c: (c['sub'] or 0, c['title']))]
+          + [[r['title'], r['country'], r['sub'], '', '', '', '', ' '.join(f"https://africamericas.org/doc/{j['file'][:-4]}/" for j in r['judgments']),
+              ' '.join(str(a) for a in r['cejil'] if 3 <= a <= 26), 'left out: ' + r['status']] for r in IA_LEFT_OUT])
+CLOSEDSET = {tuple(x) for x in CLOSED}
+comp = collections.defaultdict(dict)
+for t, c, m in MEAS['done']: comp[(t, c)][m] = 'complied'
+for t, c, m in MEAS['pend']: comp[(t, c)].setdefault(m, 'pending at the latest order')
+write_csv('/accountability/compliance-by-case.csv', ['case', 'country', 'kind_of_order', 'status', 'case_closed_for_full_compliance'],
+          [[t, c, m, st, 'yes' if (t, c) in CLOSEDSET else 'no'] for (t, c), ms in sorted(comp.items()) for m, st in sorted(ms.items())]
+          + [[t, c, '', '', 'yes'] for t, c in CLOSED if (t, c) not in comp])
+write_csv('/americas/landmarks.csv', ['landmark_case', 'citing_judgment', 'date', 'page'],
+          [[name, t, d, '/doc/' + JF[rid]['filename'][:-4] + '/'] for name, cites in LANDMARKS for d, t, rid in cites])
+write_csv('/africa/landmarks.csv', ['landmark_decision', 'citing_decision', 'year', 'page'],
+          [[r['title'], x['title'], x['year'], x['page_url']] for r, _ in top_af_cited for x in sorted(AFCITERS[r['record']], key=lambda x: x['year'])])
 print('ok', NA, NI, N_AF_DECISIONS, N_IA_J, AF_TXT_IA, IA_TXT_AFRICAN_COMM, IA_TXT_AFRICAN, len(CLOSED), len(CL_LIFE), CL_DISAP, CL_MASS)

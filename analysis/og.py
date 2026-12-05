@@ -1,7 +1,10 @@
-import json,subprocess
+import json,subprocess,os,sys,tempfile
 from PIL import Image
-N=json.load(open('/home/claude/iachr/data/stories_numbers.json')); R={r['label']:r for r in N['rights']}
-logo=open('/home/claude/africamericas-site/favicon.svg').read()
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'build'))
+from paths import ANALYSIS,SITE
+N=json.load(open(f'{ANALYSIS}/stories_numbers.json')); R={r['label']:r for r in N['rights']}
+logo=open(f'{SITE}/favicon.svg').read()
+TMP=tempfile.mkdtemp()
 def bars(rows):
     h=''
     for lab,a,b in rows:
@@ -19,14 +22,14 @@ h1{{position:absolute;left:70px;top:140px;width:560px;font:750 54px/1.08 system-
 .k{{font:750 120px/1 system-ui;letter-spacing:-.04em}} .kl{{font:22px/1.35 system-ui;color:#5c5a55;margin-top:10px}}
 .stripe{{position:absolute;left:0;top:0;width:1200px;height:10px;background:linear-gradient(90deg,#C0522B 50%,#2B4C9B 50%)}}</style></head><body>
 <div class="stripe"></div><div class="top">{logo}Africamericas</div><h1>{title}</h1><div class="s">{sub}</div><div class="R">{right}</div><div class="d">africamericas.org</div></body></html>'''
-    open('/tmp/ogx.html','w').write(html)
-    subprocess.run(['google-chrome','--headless=new','--no-sandbox','--disable-gpu','--hide-scrollbars','--window-size=1200,630','--screenshot=/tmp/ogx.png','file:///tmp/ogx.html'],capture_output=True)
-    Image.open('/tmp/ogx.png').convert('RGB').save('/home/claude/africamericas-site/'+fn,'JPEG',quality=84,optimize=True,progressive=True)
+    open(f'{TMP}/ogx.html','w').write(html)
+    subprocess.run(['google-chrome','--headless=new','--no-sandbox','--disable-gpu','--hide-scrollbars','--window-size=1200,630',f'--screenshot={TMP}/ogx.png',f'file://{TMP}/ogx.html'],capture_output=True)
+    Image.open(f'{TMP}/ogx.png').convert('RGB').save(f'{SITE}/'+fn,'JPEG',quality=84,optimize=True,progressive=True)
 cmp=bars([(k,R[k]['afp'],R[k]['amp']) for k in ['Fair trial and judicial protection','Life','Equality and non-discrimination','Work, health, education']])
 page('Two continents, two human rights stories.','The African and Inter-American systems compared from their own decisions.',cmp,'og.jpg')
 page('Two continents, side by side.','Which rights each system finds violated: African Commission and Inter-American Court.',cmp,'og-compared.jpg')
 page('Africa: the record of repression, and the rights of peoples.',f'What {N["na"]} decisions of the African Commission show, 1990 to 2026.',f'<div class="k" style="color:#A8441F">{R["Equality and non-discrimination"]["afp"]:.0f}%</div><div class="kl">of African decisions find discrimination, against {R["Equality and non-discrimination"]["amp"]:.0f}% at the Inter-American Court.</div>','og-africa.jpg')
-page('The Americas: from the disappeared to everyday justice.',f'What {N["ni"]} Inter-American Court cases show, 1986 to 2022.',f'<div class="k" style="color:#2B4C9B">{R["Life"]["amp"]:.0f}%</div><div class="kl">of Inter-American cases find a violation of the right to life, against {R["Life"]["afp"]:.0f}% in Africa.</div>','og-americas.jpg')
+page('The Americas: from the disappeared to everyday justice.',f'What {N["ni"]} Inter-American Court cases show, {N["ia_y0"]} to {N["ia_y1"]}.',f'<div class="k" style="color:#2B4C9B">{R["Life"]["amp"]:.0f}%</div><div class="kl">of Inter-American cases find a violation of the right to life, against {R["Life"]["afp"]:.0f}% in Africa.</div>','og-americas.jpg')
 inv=N['measures']['Investigate, prosecute, punish']; pay=N['measures']['Pay compensation and costs']
 page('States pay. They rarely prosecute.','Compliance with Inter-American Court orders, read case by case.',bars([('Pay compensation',100*pay[0]/sum(pay),0),('Investigate and punish',100*inv[0]/sum(inv),0)]).replace('<div class="b"><i style="width:0.0px;background:#2B4C9B"></i><span>0%</span></div>','').replace('#C0522B','#2B4C9B')+'<div class="kl">Share of cases where the order was declared complied.</div>','og-accountability.jpg')
 print('ok')

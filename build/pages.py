@@ -1,10 +1,12 @@
 import json,sys,csv,collections
-sys.path.insert(0,'/home/claude/iachr/build')
+import os
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from common import page,write,e
-F1=json.load(open('/tmp/finding1.json')); F2=json.load(open('/tmp/finding2.json')); Q=json.load(open('/tmp/court_delay_quotes.json'))
+from paths import A as ACHPR, ANALYSIS, CHECKS, WORK
+F1=json.load(open(f'{CHECKS}/finding1_waiting_time.json')); F2=json.load(open(f'{WORK}/finding2.json')); Q=json.load(open(f'{CHECKS}/court_delay_statements.json'))
 r1=F1['rows']; first,last=r1[0],r1[-1]
 n_concern=sum(1 for o in Q if o['concern'])
-A=[r for r in csv.DictReader(open('/home/claude/achpr-sources/index.csv'))]
+A=[r for r in csv.DictReader(open(f'{ACHPR}/index.csv'))]
 na_dec=sum(1 for r in A if r['type']=='Decisions on Communications')
 F=[
  dict(path='/findings/waiting-for-the-court/',tag='Finding 1 · Inter-American system',num=f'{last[3]:.1f} years',
@@ -19,7 +21,9 @@ F=[
 ]
 cards=''.join(f'<a class="card" href="{f["path"]}"><p class="sm">{e(f["tag"])}</p><p class="num">{e(f["num"])}</p><h3>{e(f["title"])}</h3><p>{e(f["text"])}</p></a>' for f in F)
 # ---------- home
-N=json.load(open('/home/claude/iachr/data/stories_numbers.json'))
+N=json.load(open(f'{ANALYSIS}/stories_numbers.json')); FM=json.load(open(f'{ANALYSIS}/findings_more_numbers.json'))
+WORDS={2:'twice',3:'three times',4:'four times',5:'five times',6:'six times'}
+EQ=R_eq=None
 R={r['label']:r for r in N['rights']}
 inv=N['measures']['Investigate, prosecute, punish']; pay=N['measures']['Pay compensation and costs']
 def P(a,b): return f"{100*a/(a+b):.0f}%"
@@ -40,16 +44,23 @@ home=f"""<div class="hero">
 
 <h2>What each system finds states responsible for</h2>
 <p>Share of decisions that find each right violated. <span class="af-t"><b>African Commission</b></span>, {N['na']} decisions. <span class="am-t"><b>Inter-American Court</b></span>, {N['ni']} cases.</p>
-<figure>{''.join(pb(R[k]) for k in show)}<figcaption>Read from the operative part of each African decision and from CEJIL’s coding of each Inter-American case. <a href="/compared/">All rights, side by side</a>.</figcaption></figure>
+<figure>{''.join(pb(R[k]) for k in show)}<figcaption>Read from the operative part of each African Commission decision and of each Inter-American Court merits judgment. <a href="/compared/">All rights, side by side</a>, with every decision and case in a spreadsheet.</figcaption></figure>
 
 <h2>What the record shows</h2>
 <div class="grid">
 <a class="card am" href="/accountability/"><p class="sm">Accountability</p><p class="kpi am">{P(*inv)}</p><h3>States pay. They rarely prosecute.</h3><p>Orders to investigate and punish fulfilled, against {P(*pay)} for compensation. None of the {len(N['closed'])} cases closed for full compliance is a disappearance or a massacre.</p></a>
-<a class="card af" href="/compared/"><p class="sm">Compared</p><p class="kpi af">{R['Equality and non-discrimination']['afp']:.0f}% vs {R['Equality and non-discrimination']['amp']:.0f}%</p><h3>Africa’s cases are about exclusion</h3><p>The African Commission finds discrimination five times more often than the Inter-American Court. The Americas find the right to life violated in {R['Life']['amp']:.0f}% of cases.</p></a>
-<a class="card" href="/compared/#conversation"><p class="sm">Dialogue</p><p class="kpi">{N['af_txt_ia']} vs {N['ia_txt_african_comm']}</p><h3>A one-way conversation</h3><p>African decisions that cite the Inter-American system, against Inter-American judgments that cite the African Commission.</p></a>
-<a class="card am" href="/findings/waiting-for-the-court/"><p class="sm">Delay</p><p class="kpi am">16.7 years</p><h3>Waiting for the Court</h3><p>Median wait from petition to the Inter-American Court for cases sent in 2018 to 2022, up from 3.5 years before 2000.</p></a>
-<a class="card" href="/findings/two-commissions-two-clocks/"><p class="sm">Delay</p><p class="kpi">7.9 vs 13.5 years</p><h3>Two Commissions, two clocks</h3><p>From complaint to a decision on the merits, at the African and Inter-American Commissions. Both are slowing down.</p></a>
+<a class="card af" href="/compared/"><p class="sm">Compared</p><p class="kpi af">{R['Equality and non-discrimination']['afp']:.0f}% vs {R['Equality and non-discrimination']['amp']:.0f}%</p><h3>Africa’s cases are about exclusion</h3><p>The African Commission finds discrimination {('about ' + WORDS[round(R['Equality and non-discrimination']['afp']/R['Equality and non-discrimination']['amp'])] + ' as often as') if round(R['Equality and non-discrimination']['afp']/R['Equality and non-discrimination']['amp']) in WORDS else 'far more often than'} the Inter-American Court. The Americas find the right to life violated in {R['Life']['amp']:.0f}% of cases.</p></a>
+<a class="card" href="/findings/who-cites-whom/"><p class="sm">Dialogue</p><p class="kpi">{100*FM['afIA']/FM['nA']:.0f}% vs {100*FM['iaAF']/FM['nI']:.0f}%</p><h3>A one-way conversation</h3><p>Reasoned African Commission decisions that cite the Inter-American system ({FM['afIA']} of {FM['nA']}), against Inter-American Court judgments that cite the African Commission or Court ({FM['iaAF']} of {FM['nI']}).</p></a>
+<a class="card am" href="/findings/waiting-for-the-court/"><p class="sm">Delay</p><p class="kpi am">{last[3]:.1f} years</p><h3>Waiting for the Court</h3><p>Median wait from petition to the Inter-American Court for cases sent in {last[0]} to {last[1]}, up from {first[3]:.1f} years before 2000.</p></a>
+<a class="card" href="/findings/two-commissions-two-clocks/"><p class="sm">Delay</p><p class="kpi">{F2['ma']:.1f} vs {F2['mi']:.1f} years</p><h3>Two Commissions, two clocks</h3><p>From complaint to a decision on the merits, at the African and Inter-American Commissions. Both are slowing down.</p></a>
 <a class="card" href="/library/"><p class="sm">Library</p><p class="kpi">6,113</p><h3>Read the decisions</h3><p>Every Inter-American document in SUMMA as a readable page, with contents, paragraph links and search.</p></a>
+</div>
+
+<h2>More findings</h2>
+<div class="grid">
+<a class="card" href="/findings/what-the-commissions-find/"><p class="sm">Finding 3 · Both Commissions</p><h3>What the two Commissions find</h3><p>Rights found violated by the African and Inter-American Commissions since 2010, and how often the Court agrees with its Commission.</p></a>
+<a class="card" href="/findings/where-the-cases-come-from/"><p class="sm">Finding 4 · Country by country</p><h3>Where the cases come from</h3><p>Maps and tables for every state, by period and per person.</p></a>
+<a class="card" href="/findings/who-cites-whom/"><p class="sm">Finding 5 · Dialogue</p><h3>Who cites whom</h3><p>The African Commission draws on the Americas, Europe and the UN; the Inter-American Court rarely cites Africa.</p></a>
 </div>
 
 <h2>How it is built</h2>
@@ -71,6 +82,9 @@ fi=f'''<p class="eyebrow">Findings</p><h1>What the record shows.</h1>
 <p><a href="/africa/">Africa</a> · <a href="/americas/">The Americas</a> · <a href="/compared/">Compared</a> · <a href="/accountability/">Accountability</a></p>'''
 write('/findings/',page('/findings/','Findings | Africamericas','Findings on the African and Inter-American human rights systems, computed from their decisions and checked against a second source.',fi,current='/findings/'))
 # ---------- method
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from iadata import IA
+NAGREE=sum(1 for c in IA if {a for a in c['arts']}=={a for a in c['cejil'] if 3<=a<=26})
 me='''<p class="eyebrow">Method</p><h1>How we read the record.</h1>
 <p class="lede">This site makes claims about two legal systems. Lawyers will check them. So the rules are strict, and they are written down here.</p>
 <h2>Sources</h2>
@@ -81,20 +95,23 @@ me='''<p class="eyebrow">Method</p><h1>How we read the record.</h1>
 <h2>Rules</h2>
 <ul>
 <li><b>Primary documents first.</b> A date or a finding comes from the decision itself, quoted word for word.</li>
-<li><b>A second source.</b> A date counts only if a second, independent source agrees within 3 days: SUMMA's records, the Commission's letter sending a case to the Court, or the date of the merits report.</li>
+<li><b>A second source.</b> A date counts only if a second, independent source agrees. Inter-American dates must agree within 3 days with SUMMA's records, the Commission's letter sending a case to the Court, or the date of the merits report. African dates of receipt must agree with the communication number the Secretariat gave the complaint (the same year or the year before), and dates of decision with the Commission's own list of sessions (<a href="/findings/two-commissions-two-clocks/#how">details</a>).</li>
 <li><b>Findings of violation are quoted.</b> A decision counts as a finding of violation only if it contains a sentence where the Commission finds or declares a violation of a named article. Requests by the parties, refusals to find a violation, admissibility reasoning and citations of other cases do not count.</li>
 <li><b>Nothing filled in.</b> When we can't confirm a value, the case is left out, and the page says how many are left out.</li>
+<li><b>Every count has its list.</b> Each page links to a spreadsheet (CSV) of the decisions or cases behind its numbers, with the sentence each one was read from.</li>
 <li><b>Medians, not averages,</b> so one very long case does not move the result.</li>
 </ul>
 <h2 id="rights">Which rights each system finds violated</h2>
 <ul>
 <li id="africa"><b>African Commission.</b> For every decision on a communication (408 after merging duplicate versions), we read the operative part, the paragraphs after "For these reasons" or "Par ces motifs", and kept only clauses where the Commission finds, holds or declares a violation of numbered articles of the African Charter. Clauses that report a party’s allegation, find no violation, decline to rule, or concern the Maputo Protocol or other treaties are left out. 123 decisions find at least one violation this way. In a random check of 25 decisions against their text, 22 had exactly the right articles; three had one or two wrong, two of them because of scanning errors in the PDF text. The shares on this site can therefore be off by a point or two; the contrasts we report are much larger than that.</li>
-<li id="americas"><b>Inter-American Court.</b> The rights the Court found violated in each case, as coded by CEJIL in SUMMA (299 cases), and CEJIL’s subject descriptors (303 cases).</li>
-<li><b>Matching the two treaties.</b> Life: Charter 4, Convention 4. Torture and dignity: 5 and 5. Personal liberty: 6 and 7. Fair trial and judicial protection: 7 and 8, 25. Equality: 2, 3 and 24. Expression: 9 and 13. Association and assembly: 10, 11 and 15, 16. Movement and expulsion: 12 and 22. Political participation: 13 and 23. Property: 14 and 21. Work, health, education: 15, 16, 17 and 26. Family and children: 18 and 17, 19. Religion: 8 and 12. Only in the Charter: peoples’ rights (19 to 24) and independence of the courts (26). Only in the Convention: name, nationality and legal personality (3, 18, 20) and honour and privacy (11). The general obligation articles (Charter 1, Convention 1 and 2) are not counted.</li>
+<li id="americas"><b>Inter-American Court.</b> For each of the 299 cases SUMMA lists with rights found violated, we read the operative paragraphs ("puntos resolutivos") of the Court's judgments on the merits, Spanish version, and kept the points where the Court declares a violation: "violó", "vulneró", "incumplió", "es responsable por la violación", or, where the State acknowledged responsibility, "acepta el reconocimiento ... de la violación". Every article of the American Convention named in such a point counts, including articles cited "en relación con" another, as with the African Charter. Points that find no violation, and articles of other treaties (Belém do Pará, the conventions on torture and on forced disappearance), are left out. {NIA} cases have at least one such point; the others are listed in the spreadsheet with the reason (no merits judgment text, or the Court only took note of the State's acknowledgment, or found no violation). We first used CEJIL's coding in SUMMA; read against the judgments, it agreed on the full set of articles in {NAGREE} of {NIA} cases. In the others it sometimes lists articles the Court did not declare violated (Loayza Tamayo v. Peru, 1997: Article 4) and sometimes misses ones it did (Masacre de El Mozote v. El Salvador, 2012: Article 4). The themes over time still use CEJIL's subject descriptors, which have no equivalent in the judgments.</li>
+<li><b>Matching the two treaties.</b> Life: Charter 4, Convention 4. Torture and dignity: 5 and 5. Personal liberty: 6 and 7. Fair trial and judicial protection: 7 and 8, 25. Equality: 2, 3 and 24. Expression: 9 and 13. Association and assembly: 10, 11 and 15, 16. Movement and expulsion: 12 and 22. Political participation: 13 and 23. Property: 14 and 21. Work, health, education: 15, 16, 17 and 26. Family and children: 18 and 17, 19. Religion: 8 and 12. Only in the Charter: peoples’ rights (19 to 24) and independence of the courts (26). Only in the Convention: name, nationality and legal personality (3, 18, 20) and honour and privacy (11). The general obligation articles (Charter 1, Convention 1 and 2) are not counted, with one exception: Article 1.1 of the Convention obliges states to respect rights "without any discrimination", so a point that declares the State in breach of that duty (for example "incumplió el deber de no discriminar") counts as a finding on equality, as Article 2 of the Charter would.</li>
 <li><b>Periods.</b> African decisions by the year of the decision; Inter-American cases by the year the Commission sent them to the Court.</li>
 </ul>
 <h2 id="landmarks">Landmarks</h2>
-<p>For the Inter-American Court, the number of its judgments that cite each case by name ("Caso X" or "X vs."). For the African Commission, the number of later decisions that cite a decision’s communication number. Both counts include citations of a case for any reason, including procedure.</p>
+<p>For the Inter-American Court, the number of its judgments that cite each case by name ("Caso X" or "X vs."; for the Street Children case, its party name, Villagrán Morales, since "niños de la calle" is also an ordinary phrase), not counting the case's own judgments. For the African Commission, the number of later decisions that cite a decision’s communication number. Both counts include citations of a case for any reason, including procedure. Every citing judgment and decision is in the landmarks spreadsheets on the <a href="/americas/landmarks.csv">Americas</a> and <a href="/africa/landmarks.csv">Africa</a> pages.</p>
+<h2 id="citations">Who cites whom</h2>
+<p>One definition across the site. An African decision cites the Inter-American system when it names the Inter-American Commission or Court, or Velásquez Rodríguez; only reasoned decisions (over 3,000 words, 2000 to 2026) are counted. An Inter-American judgment cites the African system when it names the African Commission or the African Court; mentions of the African Charter alone do not count.</p>
 <h2 id="compliance">Compliance</h2>
 <p>We read the operative part of every Inter-American Court order on monitoring compliance in SUMMA (Spanish versions), grouped by case. A kind of order counts as complied when an order declares it fully complied with; as pending when it is listed among the measures still open in the latest order. Kinds of order are recognised by their wording (for example "investigar", "juzgar" and "sancionar" for investigation and punishment; "pagar" and "indemnización" for compensation). A case counts as closed when its latest order concludes the case and archives the file. Coverage ends with the latest orders in SUMMA, in 2024.</p>
 <h2>Known limits</h2>
@@ -104,8 +121,13 @@ me='''<p class="eyebrow">Method</p><h1>How we read the record.</h1>
 <li>Text extracted from PDFs can lose layout and footnotes. The PDF stays the authoritative version, and every page links to it.</li>
 <li>Reading the documents showed some dates in SUMMA that differ from the decisions. Where the primary documents are clear, we use them and say so.</li>
 </ul>
+<h2 id="changes">Changes</h2>
+<ul>
+<li><b>5 December 2026.</b> Inter-American rights are now read from the operative paragraphs of the Court's judgments instead of CEJIL's coding (see above); the right to life share is {LIFEP}% (it was 44%), equality rises from 8% to {EQP}% with the Article 1.1 rule. The African dates in <a href="/findings/two-commissions-two-clocks/">Two Commissions, two clocks</a> now need a sentence about the complaint itself, a second check against the communication number and the session list, and a single date of receipt; several dates taken from other filings or from a decision to be seized were corrected or dropped, and the decisions left out are now listed. Counts of cross-citation now use one definition everywhere. Malawi is no longer counted as a state in the Mauritania expulsions decision.</li>
+</ul>
 <h2>Reuse and corrections</h2>
 <p>The decisions belong to the Commissions and Courts. SUMMA's records are CEJIL's work. Our tables, checks and texts are public domain (CC0); please cite Africamericas and the original decision. If you find an error, <a href="/contact/">tell us</a> and we will correct it and note the change.</p>'''
+me=me.replace('{NIA}',str(len(IA))).replace('{NAGREE}',str(NAGREE)).replace('{EQP}',f"{R['Equality and non-discrimination']['amp']:.0f}").replace('{LIFEP}',f"{R['Life']['amp']:.0f}")
 write('/method/',page('/method/','Method: how the record is read | Africamericas','The sources, verification rules and known limits behind every number on Africamericas: rights found violated, landmarks, compliance and dates.',me,current='/method/'))
 # ---------- contact
 co='''<p class="eyebrow">Contact</p><h1>Tell us.</h1>

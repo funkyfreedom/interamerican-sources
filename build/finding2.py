@@ -1,15 +1,18 @@
 """Finding 2: time from complaint to each Commission's decision on the merits."""
 import json, csv, datetime as dt, statistics, sys, re
-sys.path.insert(0, '/home/claude/iachr/build')
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import qclean, page, write, e, SITE
+from paths import WORK
 
 D = dt.date.fromisoformat
 PATH = '/findings/two-commissions-two-clocks/'
-A = [o for o in json.load(open('/home/claude/iachr/achpr_times.json'))
-     if o['received'] and o['decided'] and o['violation_quote'] and o['decided'] > o['received']]
-I = [o for o in json.load(open('/home/claude/iachr/merits_check.json'))
+ALL_A = json.load(open(f'{WORK}/achpr_times.json'))
+A = [o for o in ALL_A if o['kept']]
+OUT_A = [o for o in ALL_A if o['violation_quote'] and not o['kept'] and o['reason'] != 'another version of the same decision is used']
+I = [o for o in json.load(open(f'{WORK}/merits_check.json'))
      if o['ver_merits'] and o['ver_pet'] and o['ver_merits'] > o['ver_pet']]
-DC = {r['sid']: r for r in json.load(open('/home/claude/iachr/date_check.json'))}
+DC = {r['sid']: r for r in json.load(open(f'{WORK}/date_check.json'))}
 for o in A:
     o['y'] = (D(o['decided']) - D(o['received'])).days / 365.25
 for o in I:
@@ -85,15 +88,14 @@ for o in sorted(I, key=lambda o: o['ver_merits']):
                  f'<p><b>Merits report:</b> “{e(qclean(o["quote_merits"]))}”</p>'
                  f'<p><a href="/doc/{stem}/">Read the judgment</a></p></details></td></tr>')
 
-with open(f'{SITE}{PATH}african-decisions.csv', 'w', newline='') if False else open('/tmp/_x', 'w') as _:
-    pass
-import os
 os.makedirs(SITE + PATH, exist_ok=True)
 with open(f'{SITE}{PATH}african-decisions.csv', 'w', newline='') as fh:
     w = csv.writer(fh)
-    w.writerow(['decision', 'states', 'received', 'decided', 'years', 'sentence_received', 'sentence_decided', 'sentence_finding', 'source_page', 'text_file'])
-    for o in A:
-        w.writerow([o['title'], o['states'], o['received'], o['decided'], round(o['y'], 1), o['quote_received'], o['quote_decided'], o['violation_quote'], o['page'], o['file']])
+    w.writerow(['decision', 'states', 'communication_numbers', 'received', 'decided', 'years', 'used', 'reason_left_out', 'sentence_received', 'sentence_decided', 'sentence_finding', 'source_page', 'text_file'])
+    for o in sorted(A, key=lambda o: o['decided']) + OUT_A:
+        w.writerow([o['title'], o['states'], ' '.join(f'{a}/{b:02d}' for a, b in o['numbers']), o['received'] or '', o['decided'] or '',
+                    round(o['y'], 1) if o.get('y') else '', 'yes' if o['kept'] else 'no', o['reason'] or '',
+                    o['quote_received'] or '', o['quote_decided'] or '', o['violation_quote'], o['page'], o['file']])
 with open(f'{SITE}{PATH}inter-american-cases.csv', 'w', newline='') as fh:
     w = csv.writer(fh)
     w.writerow(['case', 'petition', 'merits_report', 'years', 'sentence_petition', 'sentence_merits_report', 'judgment_page', 'summa_record'])
@@ -101,6 +103,9 @@ with open(f'{SITE}{PATH}inter-american-cases.csv', 'w', newline='') as fh:
         w.writerow([o['case'], o['ver_pet'], o['ver_merits'], round(o['y'], 1), DC[o['sid']]['quote_petition'], o['quote_merits'],
                     f"https://africamericas.org/doc/{o['merits_file'][:-4]}/", f"https://summa.cejil.org/en/entity/{o['sid']}"])
 
+import collections
+def _reason(r): return re.sub(r'\s*\(.*$', '', r)
+OUT_REASONS = collections.Counter(_reason(o['reason'][0].upper() + o['reason'][1:]) for o in OUT_A).most_common()
 T = 'Two Commissions, two clocks'
 DS = (f'From complaint to a decision on the merits: a median {ma:.1f} years at the African Commission ({len(A)} decisions) '
       f'and {mi:.1f} years at the Inter-American Commission ({len(I)} cases). Both are getting slower.')
@@ -112,7 +117,7 @@ body = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <
 <div class="card"><p class="sm">African Commission</p><p class="num">{ma:.1f} years</p><p>Median from receipt of the complaint to the merits decision. {len(A)} decisions.</p></div>
 <div class="card"><p class="sm">Inter-American Commission</p><p class="num" style="color:var(--am)">{mi:.1f} years</p><p>Median from the petition to the merits report. {len(I)} cases later sent to the Court.</p></div>
 </div>
-<figure>{svg}<figcaption>Median years from complaint to merits decision, grouped by the period in which the decision was adopted. Green: African Commission. Dark: Inter-American Commission. n is the number of decisions behind each bar.</figcaption></figure>
+<figure>{svg}<figcaption>Median years from complaint to merits decision, grouped by the period in which the decision was adopted. Orange: African Commission. Blue: Inter-American Commission. n is the number of decisions behind each bar.</figcaption></figure>
 <div class="tw"><table><thead><tr><th scope="col">Decided</th><th scope="col">African decisions</th><th scope="col">African median</th><th scope="col">Inter-American cases</th><th scope="col">Inter-American median</th></tr></thead><tbody>{tbl}</tbody></table></div>
 
 <h2>What this does and doesn't show</h2>
@@ -122,16 +127,20 @@ body = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <
 <li>The trend inside each system is the stronger result: decisions adopted since 2018 took longer than those adopted before, in both.</li>
 </ul>
 
-<h2>How we know</h2>
+<h2 id="how">How we know</h2>
 <ul>
-<li><b>African Commission.</b> Each date is quoted from the decision: the sentence saying when the Secretariat received the complaint, and the sentence saying when and at which session the decision was adopted. Where only the session is named, we use its last day. A decision counts as a merits decision only when it contains a sentence in which the Commission finds or declares a violation of a named article; that sentence is quoted too.</li>
+<li><b>African Commission.</b> Each date is quoted from the decision: the sentence saying when the Secretariat received the complaint, and the closing line saying at which session the decision was adopted. A sentence about another filing (a brief, a reply, a letter), about a complaint lodged at home, or about the Commission deciding to be seized does not count as receipt. Each date has a second check. The year of receipt must agree with the communication number, which the Secretariat gives a complaint when it registers it (receipt in the same year or the year before). The session named in the closing line must be in the Commission’s own list of sessions, and any date the line states must fall within that session; where the line gives no date, we use the session’s last day. When a decision gives two different dates of receipt, it is left out. A decision counts as a merits decision only when it contains a sentence in which the Commission finds or declares a violation of a named article; that sentence is quoted too.</li>
 <li><b>Inter-American Commission.</b> Both dates are quoted from the Court's judgment, which recounts when the petition was filed and when the Commission adopted its merits report. Each date must also match a second source within 3 days: SUMMA's petition date, and the date of the merits report recorded in SUMMA.</li>
 <li>Decisions or cases we could not date this way are left out, not estimated.</li>
 </ul>
 
 <h2>All {len(A)} African decisions</h2>
-<p><a href="african-decisions.csv">Download as a spreadsheet (CSV)</a></p>
+<p><a href="african-decisions.csv">Download as a spreadsheet (CSV)</a>, with the decisions left out and why.</p>
 <div class="tw"><table><thead><tr><th scope="col">Decision</th><th scope="col">Complaint received</th><th scope="col">Decided</th><th scope="col">Years</th><th scope="col">Evidence</th></tr></thead><tbody>{"".join(arows)}</tbody></table></div>
+
+<h2>African decisions left out</h2>
+<p>{len(OUT_A)} merits decisions could not be dated under these rules. They are listed in the spreadsheet with the reason, and here by reason:</p>
+<ul>{"".join(f"<li>{e(r)}: {n}</li>" for r, n in OUT_REASONS)}</ul>
 
 <h2>All {len(I)} Inter-American cases</h2>
 <p><a href="inter-american-cases.csv">Download as a spreadsheet (CSV)</a></p>
@@ -142,5 +151,6 @@ ld = {"@type": "Article", "headline": T, "description": DS, "url": "https://afri
 write(PATH, page(PATH, f'{T}: time to a merits decision | Africamericas', DS, body, og_image=PATH + 'og.jpg',
                  og_alt=f'Median years from complaint to merits decision: African Commission {ma:.1f}, Inter-American Commission {mi:.1f}',
                  og_type='article', ld=ld, css=css, current='/findings/'))
-json.dump({'ma': ma, 'mi': mi, 'na': len(A), 'ni': len(I), 'pa': pa, 'pi': pi}, open('/tmp/finding2.json', 'w'))
+json.dump({'ma': ma, 'mi': mi, 'na': len(A), 'ni': len(I), 'pa': pa, 'pi': pi}, open(f'{WORK}/finding2.json', 'w'))
+import shutil; from paths import CHECKS; shutil.copy(f'{WORK}/finding2.json', f'{CHECKS}/finding2_two_clocks.json')
 print('ok', len(A), len(I), round(ma, 1), round(mi, 1), pa, pi)

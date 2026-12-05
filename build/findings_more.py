@@ -1,16 +1,18 @@
 """Three findings: rights the two Commissions find violated; where the cases come from; who cites whom."""
 import json, csv, re, collections, math, sys, unicodedata
-sys.path.insert(0, '/home/claude/iachr/build')
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import page, write, e
-D = '/home/claude/iachr/data'
-S = '/home/claude/interamerican-sources/summa'
-A = '/home/claude/achpr-sources'
+from paths import S, A, ANALYSIS as D, PARENT
+from iadata import IA, ia_has, af_states
+GEO = os.environ.get('NE110', os.path.join(PARENT, 'geo', 'ne110.geojson'))          # Natural Earth 1:110m countries
+AFMAP = os.environ.get('AFRICA_MAP', os.path.join(PARENT, 'africanstandards', 'africa.json'))  # from funkyfreedom/africanstandards
 def pct(a, b): return 100 * a / b if b else 0
 def norm(s): return unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode().lower().strip()
 
 AF = [r for r in json.load(open(f'{D}/african_findings.json')) if r['arts']]
 IC = json.load(open(f'{D}/iachr_merits_rights.json'))
-CT = {c['title']: c for c in json.load(open(f'{D}/ia_cases_curated.json'))}
+CT = {c['title']: c for c in IA}   # Court: rights read from the operative paragraphs
 CAT = [('Life', [4], [4]), ('Torture and dignity', [5], [5]), ('Personal liberty', [6], [7]),
        ('Fair trial and judicial protection', [7], [8, 25]), ('Equality and non-discrimination', [2, 3], [24]),
        ('Expression and information', [9], [13]), ('Association and assembly', [10, 11], [15, 16]),
@@ -23,11 +25,12 @@ rows = []
 for lab, a, b in CAT:
     na = sum(1 for r in AF10 if set(r['arts']) & set(a)); ni = sum(1 for r in IC if set(r['arts']) & set(b))
     com = [(c, t) for c, t in both if set(c['arts']) & set(b)]
-    agree = sum(1 for c, t in com if set(t['arts']) & set(b))
-    added = sum(1 for c, t in both if set(t['arts']) & set(b) and not set(c['arts']) & set(b))
+    agree = sum(1 for c, t in com if ia_has(t, lab, b))
+    added = sum(1 for c, t in both if ia_has(t, lab, b) and not set(c['arts']) & set(b))
     rows.append(dict(label=lab, afp=pct(na, len(AF10)), amp=pct(ni, len(IC)), af=na, am=ni, com=len(com), agree=agree, added=added))
-tot = sum(len(set(c['arts'])) for c, t in both); ag = sum(len(set(c['arts']) & set(t['arts'])) for c, t in both)
-added_all = sum(len(set(t['arts']) - set(c['arts'])) for c, t in both)
+def core(a): return {x for x in a if 3 <= x <= 26}
+tot = sum(len(core(c['arts'])) for c, t in both); ag = sum(len(core(c['arts']) & core(t['arts'])) for c, t in both)
+added_all = sum(len(core(t['arts']) - core(c['arts'])) for c, t in both)
 R = {r['label']: r for r in rows}
 yrs = sorted(c['sub'] for c in IC if c['sub'])
 
@@ -45,6 +48,17 @@ for r in agree_rows:
     sh = pct(r['agree'], r['com'])
     agree_html += f'<div class="pb"><div class="pb-l">{e(r["label"])}<br><span class="sm">{r["agree"]} of {r["com"]} cases</span></div><div class="pb-r" style="grid-row:span 2"><span style="display:flex;width:80%;height:16px;border-radius:3px;overflow:hidden;flex:none"><span style="width:{sh:.1f}%;background:var(--amc)"></span><span style="width:{100-sh:.1f}%;background:#d9d4ca"></span></span><b>{sh:.0f}%</b></div></div>'
 
+rated = sorted([r for r in rows if r['com'] >= 6], key=lambda r: r['agree'] / r['com'])
+low = rated[0]; sure = [r for r in rated if r['agree'] / r['com'] >= 0.95]
+SHORT = {'Movement, residence, expulsion': 'movement and expulsion', 'Family and children': 'family and children',
+         'Fair trial and judicial protection': 'fair trial', 'Personal liberty': 'liberty', 'Torture and dignity': 'torture'}
+def low1(t): return SHORT.get(t, t[0].lower() + t[1:])
+def and_list(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+EQ, WK = R["Equality and non-discrimination"], R["Work, health, education"]
+BULLETS = (f'<li><b>{e(low["label"])} is where they part most.</b> The Court confirmed the Commission’s finding in {low["agree"]} of {low["com"]} cases, the lowest rate of any right.</li>'
+           f'<li><b>Discrimination is often found by the Court alone.</b> The Court found discrimination in {EQ["added"]} cases where its Commission had not, and confirmed {EQ["agree"]} of the Commission’s {EQ["com"]} findings.</li>'
+           f'<li><b>Social rights are where the Court leads.</b> The Court found work, health or education rights violated in {WK["added"]} cases where its Commission had not, after it began applying Article 26 directly in 2017.</li>'
+           + (f'<li><b>{e(and_list([low1(r["label"]) for r in sure]).capitalize())} are near certain.</b> When the Commission finds them, the Court agrees in 95% of cases or more.</li>' if sure else ''))
 ld = lambda t: [{"@type": "Article", "headline": t, "author": {"@id": "https://africamericas.org/#author"}, "datePublished": "2026-12-02", "inLanguage": "en"}]
 b1 = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>
 <p class="tag">Finding 3 · Both Commissions</p>
@@ -58,15 +72,13 @@ b1 = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a 
 
 <h2>Rights found violated, Commission by Commission</h2>
 <p>Share of decisions finding each right violated. African Commission: {len(AF10)} decisions since 2010 that find a violation. Inter-American Commission: {len(IC)} merits reports in cases it sent to the Court between {yrs[0]} and {yrs[-1]}.</p>
-<figure>{paired(rows, "African Commission, since 2010", "Inter-American Commission, merits reports", len(AF10), len(IC))}<figcaption>African Commission: rights in the operative part of each decision. Inter-American Commission: rights found violated in its merits report, as coded by CEJIL in SUMMA. The general obligation articles are not counted. <a href="/method/#rights">How rights are matched</a>.</figcaption></figure>
+<figure>{paired(rows, "African Commission, since 2010", "Inter-American Commission, merits reports", len(AF10), len(IC))}<figcaption>African Commission: rights in the operative part of each decision. Inter-American Commission: rights found violated in its merits report, as coded by CEJIL in SUMMA; this coding counts discrimination only where Article 24 is named, so findings of discrimination under Article 1.1 are missed and the Inter-American share for equality may be low. The general obligation articles are not counted. <a href="/method/#rights">How rights are matched</a>.</figcaption></figure>
 
 <h2>Does the Court agree with its Commission?</h2>
-<p>In {len(both)} cases we have both the Inter-American Commission’s findings and the Court’s. Of the {tot} article findings the Commission made, the Court confirmed <b>{ag}</b> ({pct(ag, tot):.0f}%), and found {added_all} violations the Commission had not.</p>
+<p>In {len(both)} cases we have both the Inter-American Commission’s findings (CEJIL’s coding of the merits report) and the Court’s (read from the operative paragraphs of its judgment). Of the {tot} article findings the Commission made, the Court confirmed <b>{ag}</b> ({pct(ag, tot):.0f}%), and found {added_all} violations the Commission had not.</p>
 <figure>{agree_html}<figcaption>For each right the Commission found violated, the share of cases in which the Court also found it. Rights the Commission found in fewer than six of these cases are left out.</figcaption></figure>
 <ul>
-<li><b>Discrimination is where they part.</b> The Court confirmed the Commission’s finding of discrimination in {R["Equality and non-discrimination"]["agree"]} of {R["Equality and non-discrimination"]["com"]} cases, the lowest rate of any right.</li>
-<li><b>Social rights are where the Court leads.</b> The Court found work, health or education rights violated in {R["Work, health, education"]["added"]} cases where its Commission had not, after it began applying Article 26 directly in 2017.</li>
-<li><b>Expulsion, family and liberty are near certain.</b> When the Commission finds them, the Court almost always agrees.</li>
+{BULLETS}
 </ul>
 <p class="note">The samples cover different years and different filters. The Inter-American figures cover only cases that reached the Court, because most merits reports are confidential until then. The African figures cover every published decision that finds a violation. Read them as what each Commission ends up deciding, not as how often violations occur.</p>'''
 write('/findings/what-the-commissions-find/', page('/findings/what-the-commissions-find/', 'What the African and Inter-American Commissions find violated | Africamericas',
@@ -74,7 +86,7 @@ write('/findings/what-the-commissions-find/', page('/findings/what-the-commissio
       b1, og_type='article', ld=ld('What the two Commissions find'), current='/findings/'))
 
 # ---------------------------------------------------------------- countries
-ne = json.load(open('/home/claude/geo/ne110.geojson'))['features']
+ne = json.load(open(GEO))['features']
 NE = {}
 for f in ne:
     p = f['properties']; NE[p['ISO_A2_EH']] = p
@@ -107,7 +119,7 @@ for c in IC: ia[c['country']]['merits_report'] += 1
 IANAME = {'Dominican Republic': 'DO', 'Trinidad and Tobago': 'TT', 'Barbados': 'BB', 'Haiti': 'HT', 'Suriname': 'SR'}
 for k, p in NE.items():
     for nm in (p['NAME'], p['ADMIN']): IANAME.setdefault(nm, k)
-afmap = json.load(open('/home/claude/africanstandards/africa.json'))
+afmap = json.load(open(AFMAP))
 
 def scale(v, mx, rgb):
     if not v: return '#ece8e1'
@@ -260,5 +272,5 @@ write('/findings/who-cites-whom/', page('/findings/who-cites-whom/', 'Who cites 
       'How often the African Commission cites the Inter-American system, and the Inter-American Court cites Africa and Europe, by period, with every Court judgment that cites the African Commission.',
       b3, og_type='article', ld=ld('Who cites whom'), current='/findings/'))
 json.dump(dict(rights=rows, agree=[tot, ag, added_all], af10=len(AF10), ic=len(IC), au_never=au_never, af_per=af_per, ia_per=ia_per,
-               afIA=afIA, nA=nA, iaAF=iaAF, iaEU=iaEU, nI=nI), open(f'{D}/findings_more_numbers.json', 'w'), ensure_ascii=False, indent=1)
+               afIA=afIA, nA=nA, iaAF=iaAF, iaEU=iaEU, nI=nI, ia_comm=len(iacomm)), open(f'{D}/findings_more_numbers.json', 'w'), ensure_ascii=False, indent=1)
 print('ok', len(AF10), len(IC), tot, ag, added_all, af_per, ia_per, au_never, afIA, nA, iaAF, iaEU, nI)
