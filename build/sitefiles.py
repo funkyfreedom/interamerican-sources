@@ -24,7 +24,7 @@ open(f'{SITE}/llms.txt','w').write(f"""# Africamericas
 
 - [What the two Commissions find](https://africamericas.org/findings/what-the-commissions-find/): rights found violated by each Commission since 2010; the Inter-American Court confirmed {100*FM['agree'][1]/FM['agree'][0]:.0f}% of its Commission's findings
 - [Where the cases come from](https://africamericas.org/findings/where-the-cases-come-from/): every state, by period and per person, with maps
-- [Who cites whom](https://africamericas.org/findings/who-cites-whom/): the African Commission cites the Inter-American system in 37% of reasoned decisions, and the European Court and UN Human Rights Committee as often; the Inter-American Court cites Europe in half its judgments and Africa in 7%
+- [Who cites whom](https://africamericas.org/findings/who-cites-whom/): the African Commission cites the Inter-American system in 46% of reasoned decisions, and the European Court and UN Human Rights Committee more often; the Inter-American Court cites Europe in half its judgments and Africa in 7%
 
 ## Pages
 - [Home](https://africamericas.org/): what the record shows

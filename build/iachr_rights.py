@@ -118,6 +118,17 @@ for c in IC:
                      arts=sorted(found), equality=equal, reports=used, points=quotes,
                      status='ok' if found else ('no merits report text' if not used else 'no conclusion declaring a violation')))
 
+# Readings corrected by hand (audit of 6 December 2026). Each entry quotes the sentence it rests on and
+# says why the reader above got it wrong. The hand reading replaces the reader's for that case.
+HAND = {h['title']: h for h in json.load(open(f'{ANALYSIS}/iachr_findings_hand.json'))}
+for r in rows:
+    h = HAND.pop(r['title'], None)
+    if h:
+        r['arts'] = sorted(h['arts']); r['equality'] = h['equality']; r['hand'] = True
+        r['points'] = [dict(arts=sorted(h['arts']), text=h['sentence'], hand=h['replaces'])] + r['points']
+        r['status'] = 'ok' if h['arts'] else 'no conclusion declaring a violation'
+assert not HAND, ('hand entries with no case', list(HAND))
+
 ok = [r for r in rows if r['arts']]
 core = lambda s: {a for a in s if 3 <= a <= 26}
 print('reports', len(rows), 'read', len(ok), collections.Counter(r['status'] for r in rows))

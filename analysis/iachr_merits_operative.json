@@ -10,8 +10,13 @@
 24,
 25
 ],
-"arts": [],
-"equality": false,
+"arts": [
+8,
+21,
+24,
+25
+],
+"equality": true,
 "reports": [
 {
 "title": "Pueblos Indigenas Kuna de Madungandi y Embera de Bayano. Merits Report Nº 125/12",
@@ -20,8 +25,20 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+8,
+21,
+24,
+25
+],
+"text": "5. El Estado de Panamá violó el artículo 24 de la Convención Americana, en conexión con el artículo 1.1 de la Convención, por el incumplimiento de su obligación de garantizar y respetar los derechos sin discriminación por origen étnico y de brindar protección igualitaria ante la ley, en perjuicio de los pueblos indígenas Kuna de Madungandí y Emberá del Bayano y sus miembros. VII. RECOMENDACIONES 307. Con fundamento …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Díaz Loreto y otros",
@@ -403,14 +420,10 @@
 ],
 "arts": [
 1,
-5,
 7,
-8,
-10,
-24,
-25
+8
 ],
-"equality": true,
+"equality": false,
 "reports": [
 {
 "title": "Arguelles y otros. Merits Report Nº 135/11",
@@ -420,6 +433,15 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+7,
+8
+],
+"text": "La Comisión encuentra que no hubo violación del derecho a la integridad personal (artículo 5), derecho a ser compensando por error judicial (artículo 10), derecho a igual protección ante la ley (artículo 24) y el derecho de acceso a la justicia (artículo 25 de la Convención). VI. RECOMENDACIONES 139. En base a las consideraciones que anteceden en el presente informe y las conclusiones a las que se ha arribado, la …",
+"hand": "Counted findings the Commission says it did not make."
+},
 {
 "arts": [
 1,
@@ -433,7 +455,8 @@
 "text": "138. La Comisión Inter-Americana de Derechos Humanos, basada en las consideraciones de hecho y de derecho presentadas más arriba, concluye que en el presente caso Argentina es responsable por la violación al derecho a la libertad personal (artículo 7 de la Convención Americana) y el derecho a un juicio justo (artículo 8) en conjunción con la obligación de respetar y garantizar los derechos establecidos en la Convención, contenido en el artículo 1.1 y los artículos I, XXV y XXVI de la Declaración Americana con respecto a hechos acaecidos con anterioridad a la ratificación de la Convención Americana por Argentina, relacionados con privación de libertad y debido proceso, en detrimento de las 21 víctimas nombradas en el párrafo 1 de esta decisión. La Comisión encuentra que no hubo violación del derecho a la integridad personal (artículo 5), derecho a ser compensando por error judicial (artíc"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Baraona Bray",
@@ -606,7 +629,13 @@
 23,
 25
 ],
-"arts": [],
+"arts": [
+8,
+13,
+21,
+23,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -616,8 +645,21 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+8,
+13,
+21,
+23,
+25
+],
+"text": "4. El Estado de Argentina violó los artículos 21, 13 y 23 de la Convención Americana, en conexión con los artículos 1.1 y 2 de la Convención, en perjuicio de las comunidades indígenas que forman parte de la Asociación Lhaka Honhat, al haber llevado a cabo obras públicas y otorgado concesiones para la exploración de hidrocarburos en el territorio ancestral, sin satisfacer los requisitos establecidos en el derecho …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Federación Nacional de Trabajadores Marítimos y Portuarios / FEMAPOR",
@@ -670,7 +712,12 @@
 21,
 25
 ],
-"arts": [],
+"arts": [
+5,
+8,
+21,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -680,8 +727,20 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+8,
+21,
+25
+],
+"text": "1. El Estado de Brasil violó el derecho a la propiedad consagrado en el artículo XXIII de la Declaración Americana, y en artículo 21 de la Convención Americana, así como el derecho a la integridad personal consagrado en el artículo 5 de la Convención Americana, en relación con los artículos 1.1 y 2 de la misma, en perjuicio del pueblo indígena Xucuru y sus miembros. 2. El Estado de Brasil violó los derechos a las …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Manuela y otros",
@@ -854,8 +913,14 @@
 23,
 24
 ],
-"arts": [],
-"equality": false,
+"arts": [
+8,
+9,
+13,
+23,
+24
+],
+"equality": true,
 "reports": [
 {
 "title": "Norin Catriman y otros. Merits Report Nº 176/10",
@@ -864,8 +929,21 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+8,
+9,
+13,
+23,
+24
+],
+"text": "2. El Estado de Chile violó el derecho a la igualdad ante la ley y no discriminación, establecido en el artículo 24 de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de Segundo Aniceto Norín Catrimán, Pascual Huentequeo Pichún Paillalao, Florencio Jaime Marileo Saravia, José Huenchunao Mariñán, Juan Patricio Marileo Saravia, Juan Ciriaco Millacheo Lican, Patricia Roxana …",
+"hand": "Footnotes sit between the heading and point 1."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Pacheco Teruel y otros",
@@ -1018,7 +1096,8 @@
 1,
 2,
 8,
-9
+9,
+25
 ],
 "equality": false,
 "reports": [
@@ -1035,12 +1114,24 @@
 1,
 2,
 8,
+9,
+25
+],
+"text": "e Argentina violó el derecho de Oscar Alberto Mohamed al respeto del principio de legalidad, a un debido proceso y a las garantías consagrados en los artículos 9, 8.2.h y c. y 25.1 de la Convención Americana en relación con el artículo 1.1 del mismo instrumento. La Comisión concluye asimismo, que el Estado argentino violó el artículo 2 de la Convención Americana. VII. RECOMENDACIONES En tal sentido, la Comisión …",
+"hand": "Articles corrected against the conclusions."
+},
+{
+"arts": [
+1,
+2,
+8,
 9
 ],
 "text": "110. En virtud de las consideraciones de hecho y derecho expuestas a lo largo del presente informe, la Comisión Interamericana, durante su 140 Período Ordinario de Sesiones, concluye que el Estado de Argentina violó el derecho de Oscar Alberto Mohamed al respeto del principio de legalidad, a un debido proceso y a las garantías consagrados en los artículos 9, 8.2.h y c. y 25.1 de la Convención Americana en relación con el artículo 1.1 del mismo instrumento. La Comisión concluye asimismo, que el Estado argentino violó el artículo 2 de la Convención Americana."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Vásquez Durand y otros",
@@ -1259,7 +1350,11 @@
 7,
 8
 ],
-"arts": [],
+"arts": [
+5,
+7,
+8
+],
 "equality": false,
 "reports": [
 {
@@ -1269,8 +1364,19 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+7,
+8
+],
+"text": "1. La violación del derecho a recurrir el fallo establecido en el artículo 8.2 h) de la Convención Americana, en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Manfred Amrhein, Ronald Fernández, Carlos Osborne, Carlos González, Arturo Fallas, Rafael Rojas Madrigal, Carlos Eduardo Yepez Cruz, Luis Archbold Jay, Enrique Floyd Archbold Jay, Fernando …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Espinoza Gonzáles",
@@ -1437,7 +1543,11 @@
 21,
 25
 ],
-"arts": [],
+"arts": [
+8,
+21,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -1447,8 +1557,19 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+8,
+21,
+25
+],
+"text": "1. El Estado de Honduras violó el derecho a la propiedad consagrado en el artículo 21 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 de la misma, en perjuicio de la Comunidad Garífuna de Triunfo de la Cruz y sus miembros, por no haberles provisto acceso efectivo a un título de propiedad colectiva sobre su territorio ancestral; así como por haberse abstenido de delimitarlo, …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Benites Cabrera y otros",
@@ -1710,7 +1831,10 @@
 ],
 "arts": [
 1,
-5
+5,
+8,
+25,
+26
 ],
 "equality": false,
 "reports": [
@@ -1725,12 +1849,24 @@
 {
 "arts": [
 1,
+5,
+8,
+25,
+26
+],
+"text": "172. La Comisión concluye que el Estado de Venezuela es responsable por la violación de los derechos a la integridad personal, a la salud, a las garantías judiciales y a la protección judicial de la Convención 148 Corte IDH. Caso Juan Humberto Sánchez vs. Honduras. Excepción Preliminar, Fondo, Reparaciones y Costas. Sentencia de 7 de junio de 2003. Serie C No. 99, párr. 101; Caso de la Masacre de las Dos Erres vs. …",
+"hand": "Rights named in words, not by article number (fair trial, judicial protection, health)."
+},
+{
+"arts": [
+1,
 5
 ],
 "text": "172. La Comisión concluye que el Estado de Venezuela es responsable por la violación de los derechos a la integridad personal, a la salud, a las garantías judiciales y a la protección judicial de la Convención Americana, en relación con las obligaciones establecidas en el artículo 1.1 del mismo instrumento, así como por la violación del artículo 7 de la Convención de Belém do Pará en perjuicio de Balbina Francisca Rodríguez Pacheco. También es responsable por la violación del artículo 5.1 en perjuicio de sus familiares por los impactos generados en su integridad personal por la falta de investigación."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Montesinos Mejía",
@@ -1846,7 +1982,11 @@
 21,
 25
 ],
-"arts": [],
+"arts": [
+3,
+21,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -1856,8 +1996,19 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+3,
+21,
+25
+],
+"text": "1. El Estado de Surinam violó el derecho a la personalidad jurídica de los Pueblos de Kaliña y Lokono consagrado en el artículo 3 de la Convención Americana, en relación con los artículos 1.1 y 2 del mismo instrumento, al no reconocer su personalidad jurídica. 2. El Estado de Surinam violó el derecho a la propiedad establecido en el artículo 21 de la Convención Americana, en relación con los artículos 1.1 y 2 de la …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Villaseñor Velarde y otros",
@@ -2224,7 +2375,6 @@
 1,
 4,
 5,
-7,
 8,
 11,
 24,
@@ -2240,6 +2390,19 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+4,
+5,
+8,
+11,
+24,
+25
+],
+"text": "s Velásquez Paiz, así como los artículos 8.1 y 25 de la Convención Americana en relación con la obligación que le impone al Estado el artículo 1.1. y el artículo 7 de Belém do Pará. II. TRÁMITE ANTE LA CIDH 6. El 4 de octubre de 2010, la CIDH emitió el informe de admisibilidad No. 110/10. La Comisión transmitió el informe a los peticionarios y al Estado mediante comunicación de fecha 15 de octubre de 2010 y fijó a …",
+"hand": "Article 7 of Belém do Pará read as Article 7 (liberty)."
+},
 {
 "arts": [
 1,
@@ -2262,7 +2425,8 @@
 "text": "178. Finalmente, la CIDH concluye que el Estado violó el derecho a la integridad personal consagrado en el artículo 5.1 de la Convención Americana en conexión con la obligación que le impone Anexo 13. Informe No. 2242-2005 Grupo 11 de16 de agosto de 2005. Informe de Marta Yolanda Samayoa López, Técnico en Investigaciones Criminalísticas I, dirigido a la Sección Dactiloscopía del Ministerio Público. Anexo a la petición inicial de fecha 10 de diciembre de 2007. Anexo 37. Andrea Diez. Informe sobre las condiciones y condicionantes de género presentes en la sociedad guatemalteca y en cultura judicial y estatal. El caso de Claudina Velásquez Paiz. Octubre 2009. Anexo a la petición inicial de fecha 10 de diciembre de 2007. al Estado el artículo 1.1 de dicho tratado, en perjuicio de Jorge Rolando Velásquez Durán, Elsa Claudina Paiz Vidal de Velásquez y Pablo Andrés Velásquez Paiz, así como el d"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Bendezú Tuncar",
@@ -2463,6 +2627,9 @@
 "arts": [
 1,
 8,
+9,
+20,
+22,
 25
 ],
 "equality": false,
@@ -2478,6 +2645,18 @@
 {
 "arts": [
 1,
+8,
+9,
+20,
+22,
+25
+],
+"text": "dispuestos en los artículos 8.1, 8.2 b), c), d) y h), 9, 20, 22.1, 22.5, 22.6 y 25.1 de la Convención, en relación con el artículo 1.1 del mismo instrumento en perjuicio de las personas que se indican en cada sección del presente informe de fondo. 143. En virtud de las anteriores conclusiones, 102 El inciso 1ro del artículo 25 de la Convención Americana indica: “Toda persona tiene derecho a un recurso sencillo y …",
+"hand": "Reading stopped at the lettered sub-points."
+},
+{
+"arts": [
+1,
 8
 ],
 "text": "142. La Comisión concluye que el Estado es responsable por la violación de los derechos a las garantías judiciales, al principio de presunción de inocencia, al principio de legalidad, los derechos de los niños y niñas, a la nacionalidad, a la libertad de circulación y residencia y a la protección judicial, dispuestos en los artículos 8.1, 8.2 b), c), d) y h), 9, 20, 22.1, 22.5, 22.6 y 25.1 de la Convención, en relación con el artículo 1.1 del mismo instrumento en perjuicio de las personas que se indican en cada sección del presente informe de fondo."
@@ -2489,7 +2668,8 @@
 "text": "(listed by CEJIL and named in an article list of the conclusions; the paragraph is split in the PDF text)"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Jenkins",
@@ -2502,8 +2682,13 @@
 24,
 25
 ],
-"arts": [],
-"equality": false,
+"arts": [
+7,
+8,
+24,
+25
+],
+"equality": true,
 "reports": [
 {
 "title": "Jenkins. Merits Report Nº 53/16",
@@ -2512,8 +2697,20 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+7,
+8,
+24,
+25
+],
+"text": "1. Es responsable por la violación de los derechos a la libertad personal y a las garantías judiciales, a la igualdad ante la ley y a la protección judicial consagrados en los artículos 7.1, 7.3, 7.5, 7.6, 8.1, 8.2, 24 y 25.1 de la Convención Americana, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Gabriel Oscar Jenkins, respecto de la detención preventiva a la que estuvo sujeto, el …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Flor Freire",
@@ -2580,7 +2777,6 @@
 3,
 4,
 5,
-6,
 7,
 8,
 11,
@@ -2609,6 +2805,27 @@
 3,
 4,
 5,
+7,
+8,
+11,
+13,
+16,
+17,
+19,
+22,
+23,
+25
+],
+"text": "Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo tratado, así como el artículo 7 de la Convención de Belém do Pará y los artículos 1, 6, y 8 de la Convención Interamericana para Prevenir y Sancionar la Tortura, en perjuicio de la víctima Wendy Santizo Méndez y de sus familiares. H. Sobre el derecho de acceso a información: artículo 13 de la Convención en relación con los artículos …",
+"hand": "Article 6 of the Torture Convention read as Article 6 (slavery) of the American Convention."
+},
+{
+"arts": [
+1,
+2,
+3,
+4,
+5,
 6,
 7,
 8,
@@ -2624,7 +2841,8 @@
 "text": "518. A la luz de estas conclusiones, la Comisión declara que el Estado de Guatemala ha violado, en el presente caso: • Los artículos 3, 4, 5 y 7 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 del mismo tratado, en perjuicio de las víctimas que permanecen desaparecidas: José Miguel Gudiel Álvarez, Orencio Sosa Calderón, Oscar Eduardo Barillas Barrientos, José Porfirio Hernández Bonilla, Octavio René Guzmán Castañeda, Álvaro Zacarías Calvo Pérez, Víctor Manuel Calderón Díaz, Amancio Samuel Villatoro, Manuel Ismael Salanic Chiguil, Carlos Guillermo Ramírez Gálvez, Sergio Saúl Linares Morales, Luz Haydeé Méndez Calderón, Juan Pablo Armira López, María Quirina Armira López, Lesbia Lucrecia García Escobar, Otto René Estrada Illescas, Julio Alberto Estrada Illescas, Rubén Amílcar Farfán, Sergio Leonel Alvarado Arévalo, Joaquín Rodas Andrade, Alfonso Alvarado "
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Hermanos Landaeta Mejias",
@@ -3891,7 +4109,6 @@
 5,
 8,
 11,
-13,
 19,
 24,
 25,
@@ -3914,6 +4131,21 @@
 5,
 8,
 11,
+19,
+24,
+25,
+26
+],
+"text": "e la Convención Americana, en relación con las obligaciones de respeto y garantía establecidas en el artículo 1.1 del mismo instrumento, así como por violación del artículo 13 del “Protocolo de San Salvador”, en perjuicio de Paola del Rosario Guzmán Albarracín. Asimismo, la Comisión concluye que el Estado es responsable por la violación de los artículos 5, 8.1 y 25.1 de la Convención Americana sobre Derechos …",
+"hand": "Article 13 of the San Salvador Protocol (education) read as Article 13 (expression)."
+},
+{
+"arts": [
+1,
+4,
+5,
+8,
+11,
 13,
 19,
 24,
@@ -3923,7 +4155,8 @@
 "text": "186. Con base en las determinaciones de hecho y de derecho, la Comisión concluye que el Estado de Ecuador es responsable por la violación de los derechos establecidos en los artículos 4.1, 5.1, 11, 19, 24 y 26 de la Convención Americana, en relación con las obligaciones de respeto y garantía establecidas en el artículo 1.1 del mismo instrumento, así como por violación del artículo 13 del “Protocolo de San Salvador”, en perjuicio de Paola del Rosario Guzmán Albarracín. Asimismo, la Comisión concluye que el Estado es responsable por la violación de los artículos 5, 8.1 y 25.1 de la Convención Americana sobre Derechos Humanos, en perjuicio de los familiares de Paola. Asimismo, la Comisión concluye que el Estado es responsable por la violación del artículo 7 de la Convención de Belém do Pará."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Moya Solís, Norka",
@@ -4866,7 +5099,13 @@
 9,
 25
 ],
-"arts": [],
+"arts": [
+5,
+7,
+8,
+9,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -4876,8 +5115,21 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+7,
+8,
+9,
+25
+],
+"text": "la Comisión Interamericana concluye que el Estado de Perú es responsable por la violación de los derechos a la integridad personal, libertad personal, garantías judiciales, legalidad y no retroactividad, y 211 Informe Final de la CVR, 2003, TERCERA PARTE: LAS SECUELAS DE LA VIOLENCIA, Capítulo 1: Las secuelas psicosociales, 1.2.1.5. Falta de protección y cuidado, pág. 194, disponible en …",
+"hand": "A footnote splits the sentence."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Trabajadores de la Hacienda Brasil Verde",
@@ -5209,7 +5461,11 @@
 8,
 25
 ],
-"arts": [],
+"arts": [
+5,
+8,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -5219,8 +5475,19 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+8,
+25
+],
+"text": "1. Derecho de justicia, establecido en el artículo XVIII de la Declaración Americana; derecho a las garantías judiciales, a la protección judicial y a la integridad personal, en conjunción con la obligación general de garantizar los derechos humanos, así como el deber de adecuar la legislación interna (artículos 8.1, 25.1, 5.1, 1.1 y 2 de la Convención Americana); y deber de investigar establecida en el artículo 8 …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Oliverra Fuentes",
@@ -5273,7 +5540,11 @@
 8,
 25
 ],
-"arts": [],
+"arts": [
+5,
+8,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -5283,8 +5554,19 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+8,
+25
+],
+"text": "146. La Comisión, con base en las consideraciones de hecho y de derecho arriba presentadas, concluye que la República de Perú es responsable por incumplir con las obligaciones de prevenir y garantizar: 1. el derecho a integridad personal conforme al artículo 5.1 y 5.2 de la Convención Americana en relación al artículo 1.1 del mismo instrumento y al artículo 8 de la Convención Interamericana para Prevenir y Sancionar …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Terrones Silva y otros",
@@ -5349,7 +5631,9 @@
 1,
 2,
 4,
-8
+8,
+9,
+25
 ],
 "equality": false,
 "reports": [
@@ -5366,12 +5650,25 @@
 1,
 2,
 4,
+8,
+9,
+25
+],
+"text": "103. La Comisión concluye que el Estado guatemalteco es responsable por la violación de los derechos establecidos en los artículos 4.1, 4.2, 8.1, 8.2 c), e), 9 y 25.1 de la Convención Americana en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento en perjuicio de Manuel Martínez Coronado. VIII. RECOMENDACIONES 104. Con fundamento en las anteriores conclusiones, LA COMISIÓN …",
+"hand": "Reading stopped at \"8.2 c), e)\"."
+},
+{
+"arts": [
+1,
+2,
+4,
 8
 ],
 "text": "103. La Comisión concluye que el Estado guatemalteco es responsable por la violación de los derechos establecidos en los artículos 4.1, 4.2, 8.1, 8.2 c), e), 9 y 25.1 de la Convención Americana en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento en perjuicio de Manuel Martínez Coronado."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Grijalva Bueno",
@@ -5385,7 +5682,9 @@
 ],
 "arts": [
 1,
-8
+8,
+13,
+25
 ],
 "equality": false,
 "reports": [
@@ -5400,12 +5699,23 @@
 {
 "arts": [
 1,
+8,
+13,
+25
+],
+"text": "105. Con base en las determinaciones de hecho y de derecho, la Comisión Interamericana de Derechos Humanos concluye que el Estado de Ecuador es responsable por la violación a las garantías judiciales, libertad de expresión, y protección judicial, establecidos en los artículos 8.1, 8.2 b), c), f), 13.1 y 25.1 y 25.2 c) de la Convención Americana, en relación con las obligaciones establecidas en el artículo 1.1 del …",
+"hand": "Articles corrected against the conclusions."
+},
+{
+"arts": [
+1,
 8
 ],
 "text": "105. Con base en las determinaciones de hecho y de derecho, la Comisión Interamericana de Derechos Humanos concluye que el Estado de Ecuador es responsable por la violación a las garantías judiciales, libertad de expresión, y protección judicial, establecidos en los artículos 8.1, 8.2 b), c), f), 13.1 y 25.1 y 25.2 c) de la Convención Americana, en relación con las obligaciones establecidas en el artículo 1.1 del mismo instrumento, en perjuicio de Vicente Aníbal Grijalva Bueno."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Integrantes y militantes de la Unión Patriotica",
@@ -5487,7 +5797,13 @@
 22,
 25
 ],
-"arts": [],
+"arts": [
+5,
+8,
+19,
+22,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -5497,8 +5813,21 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+8,
+19,
+22,
+25
+],
+"text": "2. El Estado de Bolivia es responsable por la violación de los derechos a las garantías judiciales, a solicitar asilo y a la garantía de no devolución, consagrados en los artículos 8, 22.7 y 22.8 de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento, en perjuicio de Rumaldo Juan Pacheco Osco, Fredesvinda Tineo Godos, las niñas Frida Edith y Juana Guadalupe, y el niño Juan Ricardo, los …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Cruz Sánchez y otros (Chavín de Huántar)",
@@ -5714,7 +6043,13 @@
 22,
 25
 ],
-"arts": [],
+"arts": [
+7,
+8,
+21,
+22,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -5724,8 +6059,21 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+7,
+8,
+21,
+22,
+25
+],
+"text": "3. El Estado de Bolivia violó el artículo 7.5 de la Convención Americana en relación con los artículos 1.1, 21, 22.2 y 22.3 del mismo instrumento en los procesos penales caratulados Gader y Luminarias Chinas. 4. El Estado de Bolivia violó el derecho a ser juzgado en un plazo razonable consagrado en el artículo 8.1 de la Convención Americana en relación con el artículo 1.1 del mismo instrumento en los procesos …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Ruiz Fuentes",
@@ -5832,7 +6180,8 @@
 "arts": [
 1,
 7,
-8
+8,
+25
 ],
 "equality": false,
 "reports": [
@@ -5848,12 +6197,23 @@
 "arts": [
 1,
 7,
+8,
+25
+],
+"text": "217. La Comisión concluye que el Estado peruano es responsable por la violación de los derechos a la libertad personal, garantías judiciales y protección judicial, consagrados en los artículos 7.1, 7.3, 7.5, 7.6, 8.1, 8.2, 8.2 b), c), e), 8.4, y 25.1 de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento en perjuicio de Jorge Rosadio Villavicencio. VII. RECOMENDACIONES 218. En virtud de …",
+"hand": "Articles corrected against the conclusions."
+},
+{
+"arts": [
+1,
+7,
 8
 ],
 "text": "217. La Comisión concluye que el Estado peruano es responsable por la violación de los derechos a la libertad personal, garantías judiciales y protección judicial, consagrados en los artículos 7.1, 7.3, 7.5, 7.6, 8.1, 8.2, 8.2 b), c), e), 8.4, y 25.1 de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento en perjuicio de Jorge Rosadio Villavicencio."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Garzón Guzman",
@@ -6117,7 +6477,10 @@
 21,
 25
 ],
-"arts": [],
+"arts": [
+21,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -6127,8 +6490,18 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+21,
+25
+],
+"text": "1. El Estado de Honduras violó el derecho a la propiedad consagrado en el artículo 21 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 de la misma, en perjuicio de la Comunidad Garífuna de Punta Piedra y sus miembros. 2. El Estado de Honduras violó el derecho a la protección judicial consagrado en el artículo 25 de la Convención Americana sobre Derechos Humanos, en relación …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Gutiérrez Hernández y otros",
@@ -6228,7 +6601,9 @@
 2,
 4,
 5,
-7
+7,
+8,
+25
 ],
 "equality": false,
 "reports": [
@@ -6246,12 +6621,26 @@
 2,
 4,
 5,
+7,
+8,
+25
+],
+"text": "110. En virtud de las anteriores conclusiones, la Comisión concluye que el Estado es responsable por la violación de los artículos 4.1 (derecho a la vida); 5.1 y 5.4 (derecho a la integridad personal); 7.1, 7.2, 7.3. 7.5 y 7.6 (derecho a la libertad personal); 8.1 y 8.2 (garantías judiciales); y 25.1 (protección judicial) de la Convención Americana sobre Derechos Humanos (en adelante “la Convención Americana” o “la …",
+"hand": "Articles corrected against the conclusions."
+},
+{
+"arts": [
+1,
+2,
+4,
+5,
 7
 ],
 "text": "110. En virtud de las anteriores conclusiones, la Comisión concluye que el Estado es responsable por la violación de los artículos 4.1 (derecho a la vida); 5.1 y 5.4 (derecho a la integridad personal); 7.1, 7.2, 7.3. 7.5 y 7.6 (derecho a la libertad personal); 8.1 y 8.2 (garantías judiciales); y 25.1 (protección judicial) de la Convención Americana sobre Derechos Humanos (en adelante “la Convención Americana” o “la Convención”), en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio de las personas indicadas en el presente informe."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Casierra Quiñonez y otros",
@@ -6306,7 +6695,11 @@
 8,
 25
 ],
-"arts": [],
+"arts": [
+5,
+8,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -6316,8 +6709,19 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+5,
+8,
+25
+],
+"text": "3.6. Conclusión La Comisión concluye, que el Estado de México es responsable por la violación de los derechos a la protección judicial y a las garantías judiciales establecidos en los artículos 8.1 y 25, de la Convención Americana, en relación con la obligación establecida en el artículo 1.1 del mismo instrumento, en perjuicio de los familiares de Digna Ochoa y Plácido. El derecho a la integridad personal de la …",
+"hand": "No numbered conclusions; findings read from the reasoning (sections 3.6 and the next)."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Olivares Muñoz y otros / Cárcel de Villa Hermosa",
@@ -6664,11 +7068,9 @@
 5,
 7,
 8,
-20,
-24,
 25
 ],
-"equality": true,
+"equality": false,
 "reports": [
 {
 "title": "García Cruz y Sánchez Silvestre. Merits Report Nº 138/11",
@@ -6685,6 +7087,18 @@
 5,
 7,
 8,
+25
+],
+"text": "Código de Procedimientos Penales para el Distrito Federal, publicado en el Diario Oficial de la Federación el 29 de Agosto de 1931. Artículo 249. 287 Constitución política de los Estados Unidos Mexicanos, artículo 20. 288 Corte I.D.H., Caso Barreto Leiva Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 17 de noviembre de 2009. Serie C No. 206. Párr. 61. 72 judicial (artículos 8 y 25), todo lo anterior en …",
+"hand": "Article 20 is a footnote to the Mexican Constitution; Article 24 is not found."
+},
+{
+"arts": [
+1,
+2,
+5,
+7,
+8,
 20,
 24,
 25
@@ -6692,7 +7106,8 @@
 "text": "247. A la luz de los hechos y de las pruebas analizadas, la Comisión concluye que el Estado mexicano es responsable por la violación de varios derechos contenidos en la Convención Americana: la libertad personal (artículo 7), la integridad personal (artículo 5), las garantías judiciales y la protección Código Federal de Procedimientos Penales, publicado en el Diario Oficial de la Federación el 30 de agosto de 1934. Artículo 287. El Código de Procedimientos Penales para el Distrito Federal, publicado en el Diario Oficial de la Federación el 29 de Agosto de 1931. Artículo 249. Constitución política de los Estados Unidos Mexicanos, artículo 20. Corte I.D.H., Caso Barreto Leiva Vs. Venezuela. Fondo, Reparaciones y Costas. Sentencia de 17 de noviembre de judicial (artículos 8 y 25), todo lo anterior en relación al deber general de respetar los derechos (artículo 1.1) de la Convención American"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Brewer Carías",
@@ -7117,7 +7532,9 @@
 2,
 5,
 7,
-8
+8,
+24,
+25
 ],
 "equality": true,
 "reports": [
@@ -7135,12 +7552,26 @@
 2,
 5,
 7,
+8,
+24,
+25
+],
+"text": "90. La Comisión concluye que el Estado argentino es responsable por la violación de los derechos a la integridad personal, libertad personal, garantías judiciales, igualdad ante la ley y protección judicial establecidos en los artículos 5.6, 7.3, 8.1, 8.2 letras c, d, e, h y f, 24 y 25 de la Convención Americana, en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en …",
+"hand": "Adds an equality finding."
+},
+{
+"arts": [
+1,
+2,
+5,
+7,
 8
 ],
 "text": "90. La Comisión concluye que el Estado argentino es responsable por la violación de los derechos a la integridad personal, libertad personal, garantías judiciales, igualdad ante la ley y protección judicial establecidos en los artículos 5.6, 7.3, 8.1, 8.2 letras c, d, e, h y f, 24 y 25 de la Convención Americana, en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Guillermo Antonio Álvarez. En virtud de las anteriores conclusiones,"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Tarazona Arrieta et al ",
@@ -7393,7 +7824,16 @@
 19,
 25
 ],
-"arts": [],
+"arts": [
+3,
+4,
+5,
+7,
+8,
+17,
+19,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -7403,8 +7843,24 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+3,
+4,
+5,
+7,
+8,
+17,
+19,
+25
+],
+"text": "2. los derechos del niño conforme al artículo 19 de la Convención Americana en relación con el artículo 1.1 del mencionado instrumento, en perjuicio de niños y niñas: Yessenia, Miriam y Edith Osnayo Hilario, Wilmer Hilario Carhuapoma, Alex Jorge Hilario y, los hermanos Raúl y Héctor Hilario Gillén; 3. el derecho a la familia consagrado en el artículo 17 de la Convención Americana en relación con el artículo 1.1 del …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Colindres Schonenberg",
@@ -7419,7 +7875,10 @@
 "arts": [
 1,
 2,
-8
+8,
+9,
+23,
+25
 ],
 "equality": false,
 "reports": [
@@ -7435,12 +7894,25 @@
 "arts": [
 1,
 2,
+8,
+9,
+23,
+25
+],
+"text": "91. La Comisión concluye que el Estado es responsable por la violación de los derechos a las garantías judiciales, al principio de legalidad, a los derechos políticos y a la protección judicial, consagrados en los artículos 8.1, 8.2 b), c) y h), 9, 23. 1 c), 25.1 de la Convención, en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio del señor Eduardo Benjamin …",
+"hand": "Articles corrected against the conclusions."
+},
+{
+"arts": [
+1,
+2,
 8
 ],
 "text": "91. La Comisión concluye que el Estado es responsable por la violación de los derechos a las garantías judiciales, al principio de legalidad, a los derechos políticos y a la protección judicial, consagrados en los artículos 8.1, 8.2 b), c) y h), 9, 23. 1 c), 25.1 de la Convención, en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio del señor Eduardo Benjamin Colindres."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Mendoza y otros",
@@ -7588,7 +8060,14 @@
 11,
 25
 ],
-"arts": [],
+"arts": [
+4,
+5,
+7,
+8,
+11,
+25
+],
 "equality": false,
 "reports": [
 {
@@ -7598,8 +8077,22 @@
 "language": "spa"
 }
 ],
-"points": [],
-"status": "no conclusion declaring a violation"
+"points": [
+{
+"arts": [
+4,
+5,
+7,
+8,
+11,
+25
+],
+"text": "b) la violación a los derechos a la vida, integridad personal, libertad personal y honra y dignidad consagrados en los artículos 4, 5, 7 y 11 de la Convención Americana en relación con el artículo 1.1 del mismo instrumento en perjuicio del señor Elio Gelves Carrillo; c) la violación a los derechos a la vida, integridad personal y libertad personal consagrados en los artículos 4, 5, y 7 de la Convención Americana en …",
+"hand": "Dropped by the reader as \"no conclusion declaring a violation\"; the conclusions find violations."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Guevara Díaz",
@@ -7777,8 +8270,12 @@
 ],
 "arts": [
 1,
+4,
 5,
-23
+8,
+16,
+23,
+25
 ],
 "equality": false,
 "reports": [
@@ -7790,6 +8287,19 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+4,
+5,
+8,
+16,
+23,
+25
+],
+"text": "i) los derechos a la vida, libertad de asociación y derechos políticos, establecidos en los artículos 4, 16 y 23 de la Convención Americana, en relación con el artículo 1.1 del mismo instrumento internacional, en perjuicio de Carlos Escaleras Mejía; y ii) los derechos a la integridad personal, garantías judiciales y protección judicial, establecidos en los artículos 5, 8 y 25 de la Convención Americana, en relación …",
+"hand": "The site read paragraphs 209 and 214 (reasoning) instead of the conclusions in paragraph 215."
+},
 {
 "arts": [
 1,
@@ -7805,7 +8315,8 @@
 "text": "214. En virtud de lo anterior, la Comisión considera que la angustia que han vivido los familiares de las víctimas en la búsqueda de justicia por la desaparición forzada de sus seres queridos, la falta de una protección efectiva y el profundo sufrimiento y cambio radical en sus vidas, han afectado gravemente su integridad personal. En consecuencia, la Comisión concluye que el Estado violó el derecho a la integridad psíquica y moral consagrado en el artículo 5.1 de la Convención Americana en relación con el deber de respeto establecido en el artículo 1.1 de la misma en perjuicio de los familiares de Carlos Escaleras Mejía, estos son, su esposa Martha Alvarenga Reyes, sus hijos Douglas Arnaldo y Emerson Alexander Escaleras, y sus hermanos René Alberto y Eldyn Escaleras Mejía."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Spoltore Victorio",
@@ -8578,6 +9089,8 @@
 4,
 5,
 8,
+9,
+11,
 25
 ],
 "equality": false,
@@ -8597,12 +9110,27 @@
 4,
 5,
 8,
+9,
+11,
+25
+],
+"text": "dad personal, a las garantías judiciales, al principio de legalidad y a la protección judicial establecidos en los artículos 4.1, 4.2, 5.1, 5.2, 8.1, 8.2 g), h), 8.3, 9, 11 y 25.1 de la Convención Americana en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Tirso Román Valenzuela Ávila. La Comisión también concluyó que el Estado de Guatemala es responsable …",
+"hand": "Articles corrected against the conclusions."
+},
+{
+"arts": [
+1,
+2,
+4,
+5,
+8,
 25
 ],
 "text": "176. La Comisión concluye que el Estado de Guatemala es responsable por la violación de los derechos a la vida, a la integridad personal, a las garantías judiciales, al principio de legalidad y a la protección judicial establecidos en los artículos 4.1, 4.2, 5.1, 5.2, 8.1, 8.2 g), h), 8.3, 9, 11 y 25.1 de la Convención Americana en relación con las obligaciones establecidas en los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Tirso Román Valenzuela Ávila. La Comisión también concluye que el Estado de Guatemala es responsable por la violación de los derechos a la integridad personal, garantías judiciales y protección judicial establecidos en los artículos 5.1, 8.1 y 25.1 de la Convención Americana en relación con las obligaciones establecidas en el artículo 1.1 del mismo instrumento, en perjuicio de los familiares de Tirso Román Valenzuela Ávila. Finalmente, la Concluye que el "
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Corporación CAJAR",

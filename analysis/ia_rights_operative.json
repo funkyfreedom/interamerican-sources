@@ -1920,7 +1920,8 @@
 "arts": [
 1,
 4,
-8
+8,
+25
 ],
 "equality": false,
 "judgments": [
@@ -1930,6 +1931,16 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+4,
+8,
+25
+],
+"text": "5. El Estado ha incumplido el artículo 2 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1, 4.1, 4.2 y 25.1 de la misma, en los términos de los párrafos 68 a 75 de esta Sentencia. 6. El Estado …",
+"hand": "Point worded \"ha incumplido\", missed; by the site's rule Article 25 counts."
+},
 {
 "arts": [
 1,
@@ -1946,7 +1957,8 @@
 "text": "6. El Estado violó, en perjuicio del señor Tyrone DaCosta Cadogan, los derechos reconocidos en el artículo 8.1, 8.2.c y 8.2.f de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 4.1 de la misma, en los términos de los párrafos 79 a 90 de esta Sentencia."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Manfred Amhrein y otros\n",
@@ -4270,7 +4282,8 @@
 "arts": [
 1,
 4,
-5
+5,
+25
 ],
 "equality": false,
 "judgments": [
@@ -4280,6 +4293,16 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+4,
+5,
+25
+],
+"text": "2. El Estado no ha dado cumplimiento al artículo 2 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1, 4.1, 4.2 y 25.1 de la misma, en los términos de los párrafos 65 a 80 de esta Sentencia. 3. El Estado violó, en perjuicio …",
+"hand": "Point worded \"no ha dado cumplimiento\", missed; by the site's own rule Article 25 counts."
+},
 {
 "arts": [
 1,
@@ -4302,7 +4325,8 @@
 "text": "4. El Estado violó, en perjuicio de los señores Lennox Ricardo Boyce, Jeffrey Joseph, Frederick Benjamin Atkins y Michael McDonald Huggins, los derechos reconocidos en el artículo 5.1 y 5.2 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de la misma, en los términos de los párrafos 103 a 116 de esta Sentencia."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Zambrano Vélez y otros",
@@ -6130,11 +6154,24 @@
 4,
 7
 ],
-"arts": [],
+"arts": [
+1,
+7
+],
 "equality": false,
 "judgments": [],
-"points": [],
-"status": "no merits judgment text"
+"points": [
+{
+"arts": [
+1,
+7
+],
+"text": "1. Declara que Suriname ha violado en perjuicio de Asok Gangaram Panday los deberes de respeto y de garantía del derecho a la libertad personal reconocido en el artículo 7.2 de la Convención, en conexión con el artículo 1.1 de la …",
+"hand": "The 1994 merits judgment is in SUMMA (file 5651) but not linked to the case record."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Nuñez Naranjo y otros",
@@ -6892,10 +6929,7 @@
 8,
 25
 ],
-"arts": [
-8,
-25
-],
+"arts": [],
 "equality": false,
 "judgments": [
 {
@@ -6905,6 +6939,11 @@
 ],
 "points": [
 {
+"arts": [],
+"text": "2. En razón del limitado soporte fáctico con que cuenta la Corte, no quedó demostrado que el Estado violó en el presente caso los derechos a las Garantías Judiciales y a la Protección Judicial consagrados en los artículos 8 y 25 de la Convención Americana sobre Derechos Humanos, por las razones expuestas en los párrafos 74 al …",
+"hand": "No violation found; drop the case from the 292."
+},
+{
 "arts": [
 8,
 25
@@ -6912,7 +6951,8 @@
 "text": "2. En razón del limitado soporte fáctico con que cuenta la Corte, no quedó demostrado que el Estado violó en el presente caso los derechos a las Garantías Judiciales y a la Protección Judicial consagrados en los artículos 8 y 25 de la Convención Americana sobre Derechos Humanos, por las razones expuestas en los párrafos 74 al 81 de la presente Sentencia. Y DECIDE, Por unanimidad,"
 }
 ],
-"status": "ok"
+"status": "no point declaring a violation",
+"hand": true
 },
 {
 "title": "Ibsen Cárdenas e Ibsen Pena",
@@ -8804,7 +8844,6 @@
 "arts": [
 1,
 2,
-3,
 7,
 8,
 25
@@ -8817,6 +8856,17 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+2,
+7,
+8,
+25
+],
+"text": "2. declarar que el Estado peruano violó, en perjuicio del señor Gustavo Adolfo Cesti Hurtado, el artículo 7.1, 2 y 3 de la Convención Americana sobre Derechos Humanos, en los términos señalados en los párrafos 140 a 143 de la …",
+"hand": "\"7.1, 2 y 3\" means Article 7, paragraphs 1 to 3. Article 3 (legal personality) is not found."
+},
 {
 "arts": [
 7,
@@ -8846,7 +8896,8 @@
 "text": "6. declarar que el Estado peruano violó, en perjuicio del señor Gustavo Adolfo Cesti Hurtado, los artículos 1.1 y 2 de la Convención Americana sobre Derechos Humanos, en los términos señalados en los párrafos 166 a 170 de la presente sentencia;"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Nadege Dorzema y otros",
@@ -9100,7 +9151,6 @@
 5,
 8,
 11,
-12,
 17,
 19,
 22,
@@ -9115,6 +9165,21 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+5,
+8,
+11,
+17,
+19,
+22,
+24,
+25
+],
+"text": "11. El Estado no incurrió en responsabilidad por la alegada vulneración del principio de no discriminación por motivo de religión, protegido en el artículo 1.1 de la Convención Americana sobre Derechos Humanos, así como tampoco incurrió en responsabilidad por la alegada vulneración del derecho a la libertad de religión, reconocido en el artículo 12.1 de la Convención Americana sobre Derechos Humanos, en los términos …",
+"hand": "\"120\" is a footnote number glued to \"17.1\". The Court found no violation of religion (point 11)."
+},
 {
 "arts": [
 1,
@@ -9176,7 +9241,8 @@
 "text": "10. El Estado es responsable por la violación del derecho a la integridad personal reconocido en el artículo 5.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de la misma, en perjuicio de los familiares de V.R.P., identificados como V.P.C., N.R.P., H.J.R.P. y V.A.R.P., en los términos de los párrafos 327 a 334 de la presente Sentencia."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Omeara Carrascal y otros",
@@ -9752,6 +9818,7 @@
 3,
 4,
 8,
+19,
 21,
 25
 ],
@@ -9763,6 +9830,20 @@
 }
 ],
 "points": [
+{
+"arts": [
+1,
+2,
+3,
+4,
+8,
+19,
+21,
+25
+],
+"text": "3. el Estado violó el Derecho a la Vida consagrado en el artículo 4.1 de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1. y 19 de la misma, en los términos de los párrafos 150 a 178 de la …",
+"hand": "\"1.1.\" with a trailing dot stopped the reader; by the site's rule Article 19 counts."
+},
 {
 "arts": [
 1,
@@ -9794,7 +9875,8 @@
 "text": "5. el Estado violó el Derecho a la Personalidad Jurídica consagrado en el artículo 3 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1. de la misma, en perjuicio NN Galarza, Rosana López, Eduardo Cáceres, Eulalio Cáceres, Esteban González Aponte, NN González Aponte, Niño Yegros, Jenny Toledo, Guido Ruiz Díaz, NN González, Luis Torres Chávez, Diego Andrés Ayala, Francisca Britez, Silvia Adela Chávez, Derlis Armando Torres, Juan Ramón González, Arnaldo Galarza y Fátima Galarza, en los términos de los párrafos 186 a 194 de la presente Sentencia."
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Masacre de la Aldea de Los Josefinos",
@@ -10951,7 +11033,9 @@
 5,
 8,
 13,
-19
+19,
+23,
+25
 ],
 "equality": false,
 "judgments": [
@@ -10968,12 +11052,27 @@
 5,
 8,
 13,
+19,
+23,
+25
+],
+"text": "f) 8.1 (Garantías Judiciales) y 25 (Protección Judicial), … … g) 23.1 a), b) y c) (Derechos Políticos), en perjuicio del señor Carpio Nicolle. 83. El Tribunal, de acuerdo …",
+"hand": "Point 1 also lists f) 25 and g) 23."
+},
+{
+"arts": [
+1,
+4,
+5,
+8,
+13,
 19
 ],
 "text": "1. El Estado violó los derechos consagrados en los siguientes artículos de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 (Obligación de Respetar los Derechos) de la misma: a) 4.1 (Derecho a la Vida), en perjuicio de los señores Jorge Carpio Nicolle, Juan Vicente Villacorta Fajardo, Alejandro Ávila Guzmán y Rigoberto Rivas González; b) 5.1 (Derecho a la Integridad Personal), en perjuicio de los señores Sydney Shaw Díaz, Martha Arrivillaga de Carpio, Mario Arturo López Arrivillaga, Sydney Shaw Arrivillaga, Ricardo San Pedro Suárez, Jorge Carpio Arrivillaga, Rodrigo Carpio Arrivillaga, Karen Fischer, Rodrigo Carpio Fischer, Daniela Carpio Fischer, Silvia Arrivillaga de Villacorta, Álvaro Martín Villacorta Arrivillaga, Silvia Piedad Villacorta Arrivillaga, Juan Carlos Villacorta 90 Arrivillaga, María Isabel Villacorta Arrivillaga, José Arturo Villacorta Arri"
 }
 ],
-"status": "ok"
+"status": "ok",
+"hand": true
 },
 {
 "title": "Radilla Pacheco",
@@ -15503,11 +15602,46 @@
 22,
 24
 ],
-"arts": [],
-"equality": false,
+"arts": [
+1,
+2,
+3,
+7,
+8,
+11,
+17,
+18,
+19,
+20,
+22,
+24,
+25
+],
+"equality": true,
 "judgments": [],
-"points": [],
-"status": "no merits judgment text"
+"points": [
+{
+"arts": [
+1,
+2,
+3,
+7,
+8,
+11,
+17,
+18,
+19,
+20,
+22,
+24,
+25
+],
+"text": "3. El Estado violó los derechos al reconocimiento de la personalidad jurídica, la nacionalidad y el nombre, consagrados en los artículos 3, 20 y 18 de la Convención Americana sobre Derechos Humanos, así como por el conjunto de dichas violaciones el derecho a la identidad, en relación con la obligación de respetar los derechos sin discriminación, establecida en el artículo 1.1 de la Convención, en perjuicio de …",
+"hand": "The 2014 judgment is in SUMMA (file 99247) but not linked. Points 3 to 10 declare violations, most \"sin discriminación\"; point 10 names Article 24."
+}
+],
+"status": "ok",
+"hand": true
 },
 {
 "title": "Maritza Urrutia",

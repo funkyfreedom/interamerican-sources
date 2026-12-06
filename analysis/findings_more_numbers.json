@@ -3,131 +3,131 @@
   {
    "label": "Life",
    "afp": 25.28735632183908,
-   "amp": 46.391752577319586,
+   "amp": 44.07582938388626,
    "af": 22,
-   "am": 90,
-   "com": 60,
-   "agree": 54,
+   "am": 93,
+   "com": 63,
+   "agree": 57,
    "added": 2
   },
   {
    "label": "Torture and dignity",
    "afp": 49.42528735632184,
-   "amp": 63.402061855670105,
+   "amp": 62.08530805687204,
    "af": 43,
-   "am": 123,
-   "com": 81,
-   "agree": 74,
+   "am": 131,
+   "com": 90,
+   "agree": 80,
    "added": 4
   },
   {
    "label": "Personal liberty",
    "afp": 40.229885057471265,
-   "amp": 37.11340206185567,
+   "amp": 36.492890995260666,
    "af": 35,
-   "am": 72,
-   "com": 47,
-   "agree": 44,
-   "added": 4
+   "am": 77,
+   "com": 53,
+   "agree": 51,
+   "added": 5
   },
   {
    "label": "Fair trial and judicial protection",
    "afp": 68.96551724137932,
-   "amp": 96.90721649484536,
+   "amp": 98.5781990521327,
    "af": 60,
-   "am": 188,
-   "com": 122,
-   "agree": 118,
-   "added": 1
+   "am": 208,
+   "com": 141,
+   "agree": 136,
+   "added": 0
   },
   {
    "label": "Equality and non-discrimination",
    "afp": 36.7816091954023,
-   "amp": 21.649484536082475,
+   "amp": 20.379146919431278,
    "af": 32,
-   "am": 42,
-   "com": 25,
-   "agree": 19,
+   "am": 43,
+   "com": 27,
+   "agree": 21,
    "added": 6
   },
   {
    "label": "Expression and information",
    "afp": 20.689655172413794,
-   "amp": 15.463917525773196,
+   "amp": 15.165876777251185,
    "af": 18,
-   "am": 30,
-   "com": 13,
-   "agree": 10,
-   "added": 2
+   "am": 32,
+   "com": 14,
+   "agree": 11,
+   "added": 3
   },
   {
    "label": "Association and assembly",
    "afp": 14.942528735632184,
-   "amp": 7.731958762886598,
+   "amp": 7.5829383886255926,
    "af": 13,
-   "am": 15,
-   "com": 7,
-   "agree": 5,
-   "added": 2
+   "am": 16,
+   "com": 8,
+   "agree": 6,
+   "added": 1
   },
   {
    "label": "Movement, residence, expulsion",
    "afp": 13.793103448275861,
-   "amp": 10.309278350515465,
+   "amp": 10.90047393364929,
    "af": 12,
-   "am": 20,
-   "com": 11,
-   "agree": 11,
+   "am": 23,
+   "com": 14,
+   "agree": 14,
    "added": 3
   },
   {
    "label": "Political participation",
    "afp": 16.091954022988507,
-   "amp": 12.88659793814433,
+   "amp": 13.270142180094787,
    "af": 14,
-   "am": 25,
-   "com": 16,
-   "agree": 10,
+   "am": 28,
+   "com": 19,
+   "agree": 13,
    "added": 4
   },
   {
    "label": "Property and land",
    "afp": 21.839080459770116,
-   "amp": 9.278350515463918,
+   "amp": 11.848341232227488,
    "af": 19,
-   "am": 18,
-   "com": 12,
-   "agree": 9,
-   "added": 1
+   "am": 25,
+   "com": 20,
+   "agree": 16,
+   "added": 2
   },
   {
    "label": "Work, health, education",
    "afp": 27.586206896551722,
-   "amp": 8.762886597938145,
+   "amp": 8.530805687203792,
    "af": 24,
-   "am": 17,
+   "am": 18,
    "com": 6,
    "agree": 5,
-   "added": 10
+   "added": 11
   },
   {
    "label": "Family and children",
    "afp": 24.137931034482758,
-   "amp": 20.103092783505154,
+   "amp": 19.43127962085308,
    "af": 21,
-   "am": 39,
-   "com": 26,
-   "agree": 26,
-   "added": 2
+   "am": 41,
+   "com": 29,
+   "agree": 29,
+   "added": 3
   }
  ],
  "agree": [
-  607,
-  517,
-  62
+  695,
+  596,
+  64
  ],
  "af10": 87,
- "ic": 194,
+ "ic": 211,
  "au_never": [
   "Guinea-Bissau"
  ],

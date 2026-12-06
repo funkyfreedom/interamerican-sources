@@ -16,6 +16,12 @@ _ICOP = json.load(open(f'{D}/iachr_merits_operative.json'))
 IC = [dict(r, arts=[a for a in r['arts'] if 3 <= a <= 26], eq=r['equality']) for r in _ICOP if r['arts']]
 IC_LEFT_OUT = [r for r in _ICOP if not r['arts']]
 CT = {c['title']: c for c in IA}   # Court: rights read from the operative paragraphs
+
+def _often(r):
+    """How many times as often, in words, rounded to the nearest whole ratio (audit of 6 December 2026)."""
+    k = round(r['afp'] / r['amp']) if r['amp'] else 0
+    return {2: 'about twice as often', 3: 'about three times as often', 4: 'about four times as often'}.get(k, 'more often')
+
 CAT = [('Life', [4], [4]), ('Torture and dignity', [5], [5]), ('Personal liberty', [6], [7]),
        ('Fair trial and judicial protection', [7], [8, 25]), ('Equality and non-discrimination', [2, 3], [24]),
        ('Expression and information', [9], [13]), ('Association and assembly', [10, 11], [15, 16]),
@@ -66,7 +72,7 @@ ld = lambda t: [{"@type": "Article", "headline": t, "author": {"@id": "https://a
 b1 = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>
 <p class="tag">Finding 3 · Both Commissions</p>
 <h1>What the two Commissions find</h1>
-<p class="lede">Since 2010 the African Commission and the Inter-American Commission have ruled on the same core rights: fair trial, torture, liberty, life. Beyond that, their findings diverge. The African Commission finds discrimination more often ({R["Equality and non-discrimination"]["afp"]:.0f}% against {R["Equality and non-discrimination"]["amp"]:.0f}%), and violations of social rights ({R["Work, health, education"]["afp"]:.0f}% against {R["Work, health, education"]["amp"]:.0f}%) and of property ({R["Property and land"]["afp"]:.0f}% against {R["Property and land"]["amp"]:.0f}%) two to three times as often. The Inter-American Commission finds a denial of justice in nearly every case.</p>
+<p class="lede">Since 2010 the African Commission and the Inter-American Commission have ruled on the same core rights: fair trial, torture, liberty, life. Beyond that, their findings diverge. The African Commission finds discrimination {_often(R["Equality and non-discrimination"])} ({R["Equality and non-discrimination"]["afp"]:.0f}% against {R["Equality and non-discrimination"]["amp"]:.0f}%), property violations {_often(R["Property and land"])} ({R["Property and land"]["afp"]:.0f}% against {R["Property and land"]["amp"]:.0f}%) and violations of social rights {_often(R["Work, health, education"])} ({R["Work, health, education"]["afp"]:.0f}% against {R["Work, health, education"]["amp"]:.0f}%). The Inter-American Commission finds a denial of justice in nearly every case.</p>
 <div class="grid">
 <div class="card af"><p class="sm">Discrimination found</p><p class="kpi af">{R["Equality and non-discrimination"]["afp"]:.0f}% vs {R["Equality and non-discrimination"]["amp"]:.0f}%</p><p>African Commission against Inter-American Commission.</p></div>
 <div class="card af"><p class="sm">Work, health or education</p><p class="kpi af">{R["Work, health, education"]["afp"]:.0f}% vs {R["Work, health, education"]["amp"]:.0f}%</p><p>Social rights are part of the African Charter from the start.</p></div>
