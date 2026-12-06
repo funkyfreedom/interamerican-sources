@@ -9,7 +9,8 @@ decision counts when its operative part contains a clause in which the Commissio
 a violation of a numbered article of the African Charter. Clauses that find no violation, that only
 recommend or urge, that report a party's allegation, or that concern other treaties do not count.
 When the Commission's site holds several versions of the same decision (same communication
-numbers), the version with the most articles is kept.
+numbers), the version with the most articles is kept. Findings the reader misses are added from
+analysis/african_findings_hand.json, each read by hand with the sentence it rests on.
 Writes analysis/african_findings.json."""
 import csv, json, re, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -68,5 +69,14 @@ for r in idx:
         if len(rec['arts']) > len(old['arts']): out[out.index(old)] = rec; seen[key] = rec
         continue
     seen[key] = rec; out.append(rec)
+# Findings read by hand where the operative part is worded or scanned in a way the reader above misses
+# (audit of 6 December 2026). Each entry quotes the sentence it rests on.
+HAND = {h['id']: h for h in json.load(open(f'{ANALYSIS}/african_findings_hand.json'))}
+for o in out:
+    h = HAND.pop(o['id'], None)
+    if h:
+        assert not o['arts'], ('hand entry no longer needed', o['id'], o['arts'])
+        o['arts'] = sorted(h['arts']); o['clauses'] = [h['clause']]; o['hand'] = True
+assert not HAND, ('hand entries with no decision', list(HAND))
 json.dump(out, open(f'{ANALYSIS}/african_findings.json', 'w'), ensure_ascii=False)
 print('decisions', len(out), 'with a finding of violation', sum(1 for o in out if o['arts']))

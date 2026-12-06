@@ -2,9 +2,9 @@
  "rights": [
   {
    "label": "Life",
-   "af": 33,
+   "af": 39,
    "am": 129,
-   "afp": 26.612903225806452,
+   "afp": 25.657894736842106,
    "amp": 44.178082191780824,
    "afa": [
     4
@@ -15,9 +15,9 @@
   },
   {
    "label": "Torture and dignity",
-   "af": 61,
+   "af": 71,
    "am": 184,
-   "afp": 49.193548387096776,
+   "afp": 46.71052631578947,
    "amp": 63.013698630136986,
    "afa": [
     5
@@ -28,9 +28,9 @@
   },
   {
    "label": "Personal liberty",
-   "af": 54,
+   "af": 66,
    "am": 127,
-   "afp": 43.54838709677419,
+   "afp": 43.421052631578945,
    "amp": 43.49315068493151,
    "afa": [
     6
@@ -41,9 +41,9 @@
   },
   {
    "label": "Fair trial and judicial protection",
-   "af": 87,
+   "af": 107,
    "am": 275,
-   "afp": 70.16129032258064,
+   "afp": 70.39473684210526,
    "amp": 94.17808219178082,
    "afa": [
     7
@@ -55,9 +55,9 @@
   },
   {
    "label": "Equality and non-discrimination",
-   "af": 48,
+   "af": 55,
    "am": 40,
-   "afp": 38.70967741935484,
+   "afp": 36.18421052631579,
    "amp": 13.698630136986301,
    "afa": [
     2,
@@ -69,9 +69,9 @@
   },
   {
    "label": "Expression and information",
-   "af": 31,
+   "af": 35,
    "am": 34,
-   "afp": 25.0,
+   "afp": 23.026315789473685,
    "amp": 11.643835616438356,
    "afa": [
     9
@@ -82,9 +82,9 @@
   },
   {
    "label": "Association and assembly",
-   "af": 22,
+   "af": 26,
    "am": 15,
-   "afp": 17.741935483870968,
+   "afp": 17.105263157894736,
    "amp": 5.136986301369863,
    "afa": [
     10,
@@ -99,7 +99,7 @@
    "label": "Movement, residence, expulsion",
    "af": 26,
    "am": 30,
-   "afp": 20.967741935483872,
+   "afp": 17.105263157894736,
    "amp": 10.273972602739725,
    "afa": [
     12
@@ -110,9 +110,9 @@
   },
   {
    "label": "Political participation",
-   "af": 15,
+   "af": 19,
    "am": 24,
-   "afp": 12.096774193548388,
+   "afp": 12.5,
    "amp": 8.219178082191782,
    "afa": [
     13
@@ -123,9 +123,9 @@
   },
   {
    "label": "Property and land",
-   "af": 32,
+   "af": 36,
    "am": 39,
-   "afp": 25.806451612903224,
+   "afp": 23.68421052631579,
    "amp": 13.356164383561644,
    "afa": [
     14
@@ -136,9 +136,9 @@
   },
   {
    "label": "Work, health, education",
-   "af": 33,
+   "af": 37,
    "am": 16,
-   "afp": 26.612903225806452,
+   "afp": 24.342105263157894,
    "amp": 5.47945205479452,
    "afa": [
     15,
@@ -151,9 +151,9 @@
   },
   {
    "label": "Family and children",
-   "af": 27,
+   "af": 31,
    "am": 60,
-   "afp": 21.774193548387096,
+   "afp": 20.394736842105264,
    "amp": 20.54794520547945,
    "afa": [
     18
@@ -167,7 +167,7 @@
    "label": "Religion and conscience",
    "af": 9,
    "am": 3,
-   "afp": 7.258064516129032,
+   "afp": 5.921052631578948,
    "amp": 1.0273972602739727,
    "afa": [
     8
@@ -178,9 +178,9 @@
   },
   {
    "label": "Peoples’ rights (land, resources, development)",
-   "af": 13,
+   "af": 16,
    "am": 0,
-   "afp": 10.483870967741936,
+   "afp": 10.526315789473685,
    "amp": 0.0,
    "afa": [
     19,
@@ -194,9 +194,9 @@
   },
   {
    "label": "Independence of the courts",
-   "af": 21,
+   "af": 27,
    "am": 0,
-   "afp": 16.93548387096774,
+   "afp": 17.763157894736842,
    "amp": 0.0,
    "afa": [
     26
@@ -228,35 +228,39 @@
    ]
   }
  ],
- "na": 124,
+ "na": 152,
  "ni": 292,
  "afc": [
   [
    "Nigeria",
-   19
+   20
+  ],
+  [
+   "Democratic Republic of the Congo",
+   18
   ],
   [
    "Sudan",
    16
   ],
   [
-   "Democratic Republic of the Congo",
-   14
+   "Cameroon",
+   13
   ],
   [
    "Burundi",
-   7
+   8
+  ],
+  [
+   "Zimbabwe",
+   8
   ],
   [
    "Egypt",
    6
   ],
   [
-   "Cameroon",
-   6
-  ],
-  [
-   "Zimbabwe",
+   "Kenya",
    6
   ],
   [
@@ -264,7 +268,11 @@
    5
   ],
   [
-   "Kenya",
+   "Uganda",
+   5
+  ],
+  [
+   "Ethiopia",
    5
   ],
   [
@@ -272,11 +280,11 @@
    4
   ],
   [
-   "Uganda",
+   "Mauritania",
    4
   ],
   [
-   "Ethiopia",
+   "Eritrea",
    4
   ],
   [
@@ -284,11 +292,15 @@
    3
   ],
   [
-   "Mauritania",
+   "Zambia",
    3
   ],
   [
-   "Zambia",
+   "Eswatini",
+   3
+  ],
+  [
+   "Ghana",
    2
   ],
   [
@@ -304,10 +316,6 @@
    2
   ],
   [
-   "Eritrea",
-   2
-  ],
-  [
    "Republic of the Congo",
    2
   ],
@@ -316,15 +324,7 @@
    2
   ],
   [
-   "Eswatini",
-   2
-  ],
-  [
    "Malawi",
-   1
-  ],
-  [
-   "Ghana",
    1
   ],
   [
@@ -364,7 +364,23 @@
    1
   ],
   [
+   "Lesotho",
+   1
+  ],
+  [
+   "Mauritius",
+   1
+  ],
+  [
    "South Africa",
+   1
+  ],
+  [
+   "Comoros",
+   1
+  ],
+  [
+   "Algeria",
    1
   ]
  ],
