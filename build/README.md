@@ -24,7 +24,8 @@ Put the repositories side by side (paths are set in `paths.py`, and each can be 
 7. `findings_more.py`: Findings 3, 4 and 5 (needs the two map files).
 8. `stories.py`: Africa, Americas, Compared and Accountability, and the CSVs behind them (rights by decision and by case, compliance by case, landmarks).
 9. `pages.py`, `sitefiles.py`, then `../analysis/og.py`: home, findings index, method, contact, sitemap, llms.txt and share images.
-10. `checks.py`: regression checks. It pins facts read from the documents (for example, Loayza Tamayo: Articles 5, 7, 8 and 25) and checks that pages agree with each other and that every linked CSV exists. Do not publish if it fails.
+10. `../analysis/compliance_v2.py`, then `accountability_v2.py <site repository>`: reads compliance measure by measure and rewrites the Accountability page, its CSVs, the home card, the Method section and the share image. It replaces the compliance figures that `stories.py` and `og.py` write, so it must run after them. It stops if a hand-checked case (Radilla Pacheco, El Mozote, Castillo Páez...) comes out wrong.
+11. `checks.py`: regression checks. It pins facts read from the documents (for example, Loayza Tamayo: Articles 5, 7, 8 and 25) and checks that pages agree with each other and that every linked CSV exists. Do not publish if it fails.
 
 Then commit and push the site repository; Cloudflare publishes it.
 
