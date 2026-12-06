@@ -70,13 +70,14 @@ for r in idx:
         continue
     seen[key] = rec; out.append(rec)
 # Findings read by hand where the operative part is worded or scanned in a way the reader above misses
-# (audit of 6 December 2026). Each entry quotes the sentence it rests on.
+# (audit of 6 December 2026). Each entry quotes the sentence it rests on. Entries marked "replaces" correct a
+# finding the reader got wrong, and say why.
 HAND = {h['id']: h for h in json.load(open(f'{ANALYSIS}/african_findings_hand.json'))}
 for o in out:
     h = HAND.pop(o['id'], None)
     if h:
-        assert not o['arts'], ('hand entry no longer needed', o['id'], o['arts'])
-        o['arts'] = sorted(h['arts']); o['clauses'] = [h['clause']]; o['hand'] = True
+        assert h.get('replaces') or not o['arts'], ('hand entry no longer needed', o['id'], o['arts'])
+        o['arts'] = sorted(h['arts']); o['clauses'] = [h['clause']] if h['arts'] else []; o['hand'] = True
 assert not HAND, ('hand entries with no decision', list(HAND))
 json.dump(out, open(f'{ANALYSIS}/african_findings.json', 'w'), ensure_ascii=False)
 print('decisions', len(out), 'with a finding of violation', sum(1 for o in out if o['arts']))

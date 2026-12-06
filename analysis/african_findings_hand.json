@@ -331,5 +331,134 @@
   ],
   "clause": "that the Republic of Uganda has violated articles 1, 4, 5, 7 (1), 16 (1) and (2) of the African Charter",
   "read": "6 December 2026"
+ },
+ {
+  "id": "2643",
+  "communication": "159/96",
+  "arts": [
+   2,
+   7,
+   12,
+   14,
+   18
+  ],
+  "clause": "Declares that the deportation of the victims constitute a violation of article 2, 7 paragraph 1(a), 12 paragraphs 4 and 5 as well as Articles 14 and 18 of the African Charter",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The reader had taken Articles 15 and 17 from the reasoning and missed Article 12."
+ },
+ {
+  "id": "2655",
+  "communication": "137/94, 139/94, 154/96, 161/97",
+  "arts": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   16,
+   26
+  ],
+  "clause": "violation of Articles 5 and 16; Article 6; Article 7.1.d; Article 1; Article 4 and 7 (1) (a), (b) (c) and (d); Articles 9(2), 10(1) and 11, 26, 16",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The reader had read \"Decree No. 14\" as Article 14."
+ },
+ {
+  "id": "2667",
+  "communication": "206/97",
+  "arts": [
+   6,
+   7,
+   26
+  ],
+  "clause": "Holds a violation of [Articles] 6 and 7 (1)(a) and (c) and 26 occurred in this case",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The reader had taken the articles from the complainant’s claim (5, 6, 7, 24)."
+ },
+ {
+  "id": "2735",
+  "communication": "292/04",
+  "arts": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   12,
+   14,
+   15
+  ],
+  "clause": "finds the Respondent State in violation of Articles 1, 2, 5, 6, 7(1)(a), 12(4), 12(5), 14 and 15 of the African Charter, but holds that there wasn’t enough evidence to establish a violation of Article 3",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The reader had counted Article 3, which the Commission did not find violated."
+ },
+ {
+  "id": "2739",
+  "communication": "262/02",
+  "arts": [
+   2,
+   14
+  ],
+  "clause": "Observes that the Republic of Côte d’Ivoire is in violation of the provisions of Articles 2 and 14 of the African Charter",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The reader had read \"Article 26 of the Law 98-750 of 23rd December\" as Articles 23 and 26 of the Charter."
+ },
+ {
+  "id": "3706",
+  "communication": "",
+  "arts": [
+   1,
+   9,
+   12,
+   13
+  ],
+  "clause": "declare que l'Etat defendeur a viole les articles 1, 9, 12(1) et 13(1) de la Charte",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The scan splits \"12\" and \"13\" into \"1 2\" and \"1 3\"; the reader had recorded Articles 2, 3 and 4."
+ },
+ {
+  "id": "3787",
+  "communication": "",
+  "arts": [
+   7,
+   16
+  ],
+  "clause": "thereby violating Article 7(1)(d) of the Charter; the Commission finds a violation of Article 16 of the Charter by the Respondent State",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The operative part is unreadable in the scan; articles taken from the reasoning. The reader had only Article 16."
+ },
+ {
+  "id": "3805",
+  "communication": "",
+  "arts": [
+   1,
+   5,
+   7,
+   12,
+   13,
+   15
+  ],
+  "clause": "The Respondent State has violated the rights of the Complainant under Articles 1, 5, 7 (1) (a) (d), 12 (1) (2), 13 (1) (2) and 15 of the African Charter",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "The scan prints Article 1 as \"I\"."
+ },
+ {
+  "id": "3970",
+  "communication": "",
+  "arts": [],
+  "clause": "finds that the Respondent State is not in breach of its obligations [under Articles] 7(1) and 26 of the African Charter",
+  "read": "6 December 2026",
+  "replaces": true,
+  "why": "No violation found. The reader had taken Article 7 from the complainants’ submissions."
  }
 ]
