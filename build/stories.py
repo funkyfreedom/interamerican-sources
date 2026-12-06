@@ -433,7 +433,7 @@ cmpbody = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> â€
 <h2>What is different</h2>
 <ul>
 <li><b>Life.</b> {rp("Life","am")} of Inter-American cases find the right to life violated, against {rp("Life","af")} in Africa. Disappearances and massacres define the American docket.</li>
-<li><b>Equality.</b> {rp("Equality and non-discrimination","af")} of African decisions find discrimination, against {rp("Equality and non-discrimination","am")} at the Inter-American Court. Ethnic, political and national exclusion runs through the African cases, from Mauritania to the Nubians of Kenya.</li>
+<li><b>Equality.</b> {rp("Equality and non-discrimination","af")} of African decisions that find a violation find discrimination, against {rp("Equality and non-discrimination","am")} at the Inter-American Court. Ethnic, political and national exclusion runs through the African cases, from Mauritania to the Nubians of Kenya.</li>
 <li><b>Political freedoms.</b> Expression ({rp("Expression and information","af")} against {rp("Expression and information","am")}) and association ({rp("Association and assembly","af")} against {rp("Association and assembly","am")}) are found more than twice as often in Africa, where many cases concern journalists, opposition parties and elections.</li>
 <li><b>Social rights.</b> Work, health and education: {rp("Work, health, education","af")} against {rp("Work, health, education","am")}. The Inter-American Court only began enforcing them directly in 2017.</li>
 </ul>

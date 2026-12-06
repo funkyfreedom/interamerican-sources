@@ -27,6 +27,7 @@ Put the repositories side by side (paths are set in `paths.py`, and each can be 
 10. `../analysis/compliance_v2.py`, then `accountability_v2.py <site repository>`: reads compliance measure by measure and rewrites the Accountability page, its CSVs, the home card, the Method section and the share image. It replaces the compliance figures that `stories.py` and `og.py` write, so it must run after them. It stops if a hand-checked case (Radilla Pacheco, El Mozote, Castillo Páez...) comes out wrong.
 11. `checks.py`: regression checks. It pins facts read from the documents (for example, Loayza Tamayo: Articles 5, 7, 8 and 25) and checks that pages agree with each other and that every linked CSV exists. Do not publish if it fails.
 
+12. `../analysis/citations_v2.py`, then `who_cites_whom_v2.py <site repository>`: recounts who cites whom from the texts (all language versions, the judgment itself, separate opinions apart), writes `analysis/who_cites_whom.csv` with the passage behind every hit, and rebuilds the Who cites whom page with its figures on the home card, Compared, llms.txt and the Method change list.
 Then commit and push the site repository; Cloudflare publishes it.
 
 ## Other scripts

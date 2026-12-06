@@ -221,10 +221,14 @@ write('/findings/where-the-cases-come-from/', page('/findings/where-the-cases-co
       b2, og_type='article', ld=ld('Where the cases come from'), current='/findings/'))
 
 # ---------------------------------------------------------------- citations
+# Data from analysis/citations_v2.py: every decision and judgment named, the passage kept in who_cites_whom.csv.
 CB = json.load(open(f'{D}/citations_by_system.json'))
-AR = [a for a in CB['A'] if a['words'] > 3000]; IR = CB['I']
+AR = [a for a in CB['A'] if a['words'] > 3000 and a['year'] >= 2000]; IR = CB['I']
 CITES = json.load(open(f'{D}/ia_cites_african.json'))
-iacomm = [r for r in CITES if r[3]]
+inmain = [r for r in CITES if not r[6]]            # cited in the judgment itself
+iacomm = [r for r in inmain if r[3]]               # ... and naming the African Commission
+iacourt_only = [r for r in inmain if not r[3]]     # ... naming only the African Court
+iaop = [r for r in CITES if r[6]]                  # cited only in a judge's separate opinion
 def per(y, cuts):
     for a, b in cuts:
         if a <= y <= b: return (a, b)
@@ -244,16 +248,19 @@ keys = ['European Court', 'UN Human Rights Committee']
 af_g = grid(AR, ['Inter-American system'] + keys, ['var(--amc)', '#7a756c', '#b5afa4'])
 ia_g = grid(IR, ['African system'] + keys, ['var(--afc)', '#7a756c', '#b5afa4'])
 nA = len(AR); nI = len(IR)
-afIA = sum(a['hits']['Inter-American system'] for a in AR); afEU = sum(a['hits']['European Court'] for a in AR)
+afIA = sum(a['hits']['Inter-American system'] for a in AR); afEU = sum(a['hits']['European Court'] for a in AR); afUN = sum(a['hits']['UN Human Rights Committee'] for a in AR)
 iaAF = sum(a['hits']['African system'] for a in IR); iaEU = sum(a['hits']['European Court'] for a in IR)
-JF = {}
-for f in csv.DictReader(open(f'{S}/files.csv')):
-    if f['kind'] == 'court_judgment' and (f['record'] not in JF or f['language'] == 'spa'): JF[f['record']] = f
-lst = ''.join(f'<li><a href="{h}">{e(re.split(r"\.\s*Judgment|Judgment", t)[0].strip())}</a> ({e(c)}, {d[:4]}){": cites " + e(", ".join(x)) if x else ""}</li>' for d, t, c, _, x, h in iacomm)
-b3 = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>
+short = lambda t: re.split(r"\.\s*(?:IACourt\s+)?[Jj]udg[e]?ment|[Jj]udg[e]?ment", t)[0].strip()
+lst = ''.join(f'<li><a href="{h}">{e(short(t))}</a> ({e(c)}, {d[:4]}){": cites " + e(", ".join(x)) if x else ""}</li>' for d, t, c, _, x, h, _o in iacomm)
+lst_court = ', '.join(f'<a href="{h}">{e(short(t))}</a> ({d[:4]})' for d, t, c, _, x, h, _o in iacourt_only)
+lst_op = ', '.join(f'<a href="{h}">{e(short(t))}</a> ({d[:4]})' for d, t, c, _, x, h, _o in iaop)
+import shutil
+os.makedirs(f'{SITE}/findings/who-cites-whom', exist_ok=True)
+shutil.copy(f'{D}/who_cites_whom.csv', f'{SITE}/findings/who-cites-whom/who-cites-whom.csv')
+b3 = f"""<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>
 <p class="tag">Finding 5 · Dialogue</p>
 <h1>Who cites whom</h1>
-<p class="lede">The African Commission draws on all its peers: the UN Human Rights Committee, the European Court and the Inter-American system each appear in more than a third of its reasoned decisions. The Inter-American Court draws on Europe and the UN, and rarely on Africa: it cites the European Court of Human Rights in {pct(iaEU, nI):.0f}% of its judgments and the African Commission or Court in {pct(iaAF, nI):.0f}%.</p>
+<p class="lede">The African Commission draws on all its peers. The European Court appears in {pct(afEU, nA):.0f}% of its reasoned decisions, the UN Human Rights Committee in {pct(afUN, nA):.0f}% and the Inter-American system in {pct(afIA, nA):.0f}%. The Inter-American Court draws on Europe and the UN, and rarely on Africa: it cites the European Court of Human Rights in {pct(iaEU, nI):.0f}% of its judgments and the African Commission or Court in {pct(iaAF, nI):.0f}%.</p>
 <div class="grid">
 <div class="card af"><p class="sm">African decisions citing the Inter-American system</p><p class="kpi af">{afIA} of {nA}</p><p>Reasoned decisions (over 3,000 words), 2000 to 2026.</p></div>
 <div class="card am"><p class="sm">Inter-American judgments citing the African system</p><p class="kpi am">{iaAF} of {nI}</p><p>{len(iacomm)} of them cite the African Commission by name.</p></div>
@@ -265,17 +272,20 @@ b3 = f'''<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a 
 <figure>{af_g}<figcaption>A decision counts if it names the body or, for the Inter-American system, Velásquez Rodríguez. Decisions under 3,000 words, mostly short rulings from the 1990s, are left out.</figcaption></figure>
 
 <h2>Whom the Inter-American Court cites</h2>
-<figure>{ia_g}<figcaption>All {nI} judgments in SUMMA, by year of judgment. The African system means the African Commission or the African Court on Human and Peoples’ Rights.</figcaption></figure>
+<figure>{ia_g}<figcaption>All {nI} judgments in SUMMA, by year of judgment. The African system means the African Commission or the African Court on Human and Peoples’ Rights. Only the judgment itself is counted, in every language version SUMMA holds.</figcaption></figure>
 
 <h2>When the Court does cite Africa</h2>
-<p>The {len(iacomm)} judgments that cite the African Commission, and the African decisions we could identify in them. They cluster on indigenous land (Endorois, Ogoni), mass expulsions and nationality (Mauritania, the Nubians of Kenya), slavery, and freedom of expression.</p>
+<p>The {len(iacomm)} judgments that cite the African Commission, and the African decisions we could identify in them. They cluster on indigenous land (Endorois, Ogoni), mass expulsions and nationality (Mauritania, the Nubians of Kenya), amnesty laws, slavery, fair trial and freedom of expression.</p>
 <ul>{lst}</ul>
-<p class="note">Counts look for names in the text, so they include citations in footnotes and of general standards, and miss citations by case number alone. They measure attention, not agreement.</p>'''
+<p>{len(iacourt_only)} more cite the African Court and not the Commission: {lst_court}.</p>
+<p>In {len(iaop)} other judgments the African system appears only in a judge’s separate opinion, and they are left out of the count: {lst_op}.</p>
+<p><a href="/findings/who-cites-whom/who-cites-whom.csv">Download every decision and judgment, with the passage found (CSV)</a>.</p>
+<p class="note">Counts look for names in the text, in English, French, Spanish and Portuguese. They include citations in footnotes and of general standards, and miss citations by case number alone or in badly scanned text, so each figure is a minimum. They measure attention, not agreement. Recounted on 6 December 2026: the first count missed short citation forms and some language versions.</p>"""
 write('/findings/who-cites-whom/', page('/findings/who-cites-whom/', 'Who cites whom: the African and Inter-American systems | Africamericas',
       'How often the African Commission cites the Inter-American system, and the Inter-American Court cites Africa and Europe, by period, with every Court judgment that cites the African Commission.',
       b3, og_type='article', ld=ld('Who cites whom'), current='/findings/'))
 json.dump(dict(rights=rows, agree=[tot, ag, added_all], af10=len(AF10), ic=len(IC), au_never=au_never, af_per=af_per, ia_per=ia_per,
-               afIA=afIA, nA=nA, iaAF=iaAF, iaEU=iaEU, nI=nI, ia_comm=len(iacomm)), open(f'{D}/findings_more_numbers.json', 'w'), ensure_ascii=False, indent=1)
+               afIA=afIA, nA=nA, iaAF=iaAF, iaEU=iaEU, nI=nI, ia_comm=len(iacomm), ia_opinion_only=len(iaop)), open(f'{D}/findings_more_numbers.json', 'w'), ensure_ascii=False, indent=1)
 import csv as _csv
 with open(f'{SITE}/findings/what-the-commissions-find/inter-american-commission-reports.csv', 'w', newline='') as fh:
     w = _csv.writer(fh)
