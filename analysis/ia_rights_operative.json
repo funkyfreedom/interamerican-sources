@@ -178,7 +178,6 @@
 1,
 4,
 5,
-6,
 7,
 8,
 25
@@ -208,8 +207,6 @@
 },
 {
 "arts": [
-1,
-6,
 8,
 25
 ],
@@ -1592,6 +1589,7 @@
 ],
 "arts": [
 1,
+3,
 4,
 5,
 7,
@@ -1609,6 +1607,7 @@
 {
 "arts": [
 1,
+3,
 4,
 5,
 7
@@ -1648,6 +1647,7 @@
 1,
 5,
 8,
+13,
 21,
 23,
 25
@@ -1663,6 +1663,7 @@
 {
 "arts": [
 1,
+13,
 21,
 23
 ],
@@ -3355,6 +3356,7 @@
 7,
 8,
 17,
+19,
 22,
 23,
 25
@@ -3390,6 +3392,7 @@
 "arts": [
 1,
 17,
+19,
 22
 ],
 "text": "6. El Estado es responsable de las violaciones al derecho de circulación y residencia, a la protección a la familia, y a los derechos del niño consagrados a los artículos 22, 17, y 19 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de este instrumento, en perjuicio de Eliseo, Estermerio y María Rosaura, todos de apellidos Chitay Rodríguez, en los términos de los párrafos 138 a 171 de la presente Sentencia."
@@ -4813,7 +4816,8 @@
 {
 "arts": [
 1,
-5
+5,
+7
 ],
 "text": "6. El Estado es responsable por el incumplimiento de su obligación de garantizar los derechos consagrados en los artículos 5.1, 5.2, y 7.1 de la Convención Americana, en relación con el artículo 1.1 de la misma y con los artículos 1, 6 y 8 de la Convención Interamericana para Prevenir y Sancionar la Tortura, por la ausencia de una investigación efectiva sobre la presunta detención y tortura cometidas en perjuicio de Igor Santizo Méndez, conforme a lo establecido en el párrafo 282 de esta Sentencia."
 },
@@ -5511,6 +5515,7 @@
 ],
 "arts": [
 1,
+3,
 4,
 5,
 7,
@@ -5528,6 +5533,7 @@
 {
 "arts": [
 1,
+3,
 4,
 5,
 7
@@ -7921,6 +7927,7 @@
 ],
 "arts": [
 1,
+3,
 4,
 5,
 7,
@@ -7946,6 +7953,7 @@
 {
 "arts": [
 1,
+3,
 4,
 5,
 7
@@ -8464,6 +8472,7 @@
 4,
 5,
 6,
+7,
 8,
 11,
 12,
@@ -8486,6 +8495,7 @@
 3,
 4,
 5,
+7,
 19
 ],
 "text": "1. El Estado es responsable por la violación de los derechos reconocidos en los artículos 3, 4.1, 5.1, 5.2, y 7.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de la misma, y por el incumplimiento de las obligaciones establecidas en el artículo I.a) de la Convención Interamericana sobre Desaparición Forzada de Personas, en perjuicio de Ramona Lajuj, Manuel Chen Sánchez, Aurelia Alvarado Ivoy, Cornelio Osorio Lajúj, Demetria Osorio Tahuico, Fermin Tum Chén, Francisco Chen Osorio, Francísco Sánchez Sic, Héctor López Osorio, Jerónimo Osorio Chen, Luciano Osorio Chen, Pablo Osorio Tahuico, Pedro Chén Rojas, Pedro López Osorio, Pedro Osorio Chén, Sebastiana Osorio Tahuico y Soterio Pérez Tum y, adicionalmente a dichos artículos, por la violación del derecho establecido en el artículo 19 de la Convención Americana, en relación con el artículo 1.1 de la mism"
@@ -8747,6 +8757,7 @@
 {
 "arts": [
 1,
+4,
 5,
 7,
 19
@@ -9805,6 +9816,7 @@
 3,
 4,
 5,
+7,
 8,
 17,
 19,
@@ -9824,7 +9836,8 @@
 1,
 3,
 4,
-5
+5,
+7
 ],
 "text": "2. El Estado es responsable por la violación de los artículos 3, 4.1, 5.1, 5.2, y 7.1 de la Convención Americana sobre Derechos Humanos, en relación con el artículo 1.1 de dicho instrumento y el artículo I.a) de la Convención Interamericana sobre Desaparición Forzada de Personas, en perjuicio de los señores José Álvaro López Mejía, Fabio González, Florenci Quej Bin, Rosendo García Sermeño, Félix Lux, Félix Salvatierra Morales, Andrea Castellanos Ceballos, Braulia Sarceño Cardona, Edelmira Girón Galbez y Paula Morales, en los términos de los párrafos 68 a 75 de la presente Sentencia."
 },
@@ -9834,6 +9847,7 @@
 3,
 4,
 5,
+7,
 19
 ],
 "text": "3. El Estado es responsable por el Estado la violación de los artículos 3, 4.1, 5.1, 5.2, y 7.1 de la Convención Americana sobre Derechos Humanos, así como el artículo 19 de la misma, en relación con el artículo 1.1 de dicho instrumento, el artículo I.a) de la Convención Interamericana sobre Desaparición Forzada de Personas, en perjuicio de Norma Morales Alonzo, Victoriano Salvatierra 57 Morales, Antonio Santos Serech y Joselino García Sermeño, en los términos de los párrafos 68 a 75 y 88 a 93 de la presente Sentencia."
@@ -11572,6 +11586,7 @@
 2,
 8,
 11,
+23,
 25
 ],
 "equality": false,
@@ -11587,7 +11602,8 @@
 1,
 2,
 8,
-11
+11,
+23
 ],
 "text": "4. El Estado es responsable por la violación a las garantías judiciales, a la protección de la honra y de la dignidad y a los derechos políticos, consagrados en los artículos 8.1, 8.2.b), 8.2.c), 11.1, y 23.1.c) de la Convención Americana sobre Derechos Humanos, en relación con los artículos 1.1 y 2 del mismo instrumento, en perjuicio de Jorge Luis Cuya Lavy, Jean Aubert Díaz Alvarado, Marta Silvana Rodríguez Ricse y Walter Antonio Valenzuela Cerna, en los términos de los párrafos 123 a 134, 138 a 140, 148 a 151, 156 a 158, y 161 a 164 de la presente Sentencia."
 },
@@ -12749,6 +12765,7 @@
 3,
 4,
 8,
+19,
 21,
 25
 ],
@@ -14143,7 +14160,8 @@
 8,
 11,
 24,
-25
+25,
+26
 ],
 "equality": true,
 "judgments": [
@@ -14164,7 +14182,8 @@
 "arts": [
 1,
 7,
-11
+11,
+26
 ],
 "text": "2. El Estado es responsable por la violación de los derechos a la libertad personal, a la vida privada, y al trabajo contenidos en los artículos 7.1, 11.2, y 26 de la Convención Americana sobre Derechos Humanos, en relación con las obligaciones de respeto y garantía, establecidas en el artículo 1.1 del mismo instrumento, en perjuicio de Sandra Pavez Pavez, en los términos de los párrafos 57 a 146 de la presente Sentencia."
 },
@@ -16954,7 +16973,8 @@
 {
 "arts": [
 1,
-4
+4,
+5
 ],
 "text": "1. Admitir el reconocimiento de responsabilidad internacional efectuado por el Estado por la violación de los derechos consagrados en los artículos 4.1 (Derecho a la Vida), y 5.1, 5.2 y 5.4 (Derecho a la Integridad Personal) de la Convención Americana, en relación con el artículo 1.1 de la misma, en perjuicio de las 37 personas señaladas en el párrafo 60.26 de la presente Sentencia, en los términos del párrafo 52 de la misma."
 },

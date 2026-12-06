@@ -1,5 +1,7 @@
-import json,glob,os,re,html,unicodedata,collections
-S='/home/claude/interamerican-sources/summa'; OUT='/home/claude/africamericas/public/doc'
+import json,glob,os,re,html,unicodedata,collections,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from paths import S,SITE,CHECKS
+OUT=f'{SITE}/doc'
 KIND={'case':'Case','cidh_admissibility':'Commission admissibility report','cidh_merits':'Commission merits report','cidh_adm_merits':'Commission admissibility and merits report','cidh_resolution':'Commission resolution','cidh_submission_letter':'Commission letter of submission to the Court','court_judgment':'Court judgment','court_order':'Court order','court_president_order':"Order of the Court's President",'separate_opinion':'Separate opinion','provisional_measure':'Provisional measure','judge_commissioner':'Judge or commissioner','hearing':'Hearing'}
 LANG={'spa':'Español','eng':'English','por':'Português','fra':'Français'}
 e=html.escape
@@ -99,9 +101,9 @@ def render(rec,f,kind,others,marks):
 <script src="/doc.js" defer></script></body></html>'''
 if __name__=='__main__':
     import sys
-    st=json.load(open('/home/claude/iachr/ext_status.json'))
+    st={f['filename']: {'pages': int(f['pages'] or 0)} for f in __import__('csv').DictReader(open(f'{S}/files.csv'))}   # page counts recorded at extraction
     marks=collections.defaultdict(list)
-    for r in json.load(open('/tmp/finding1.json'))['cases']:
+    for r in json.load(open(f'{CHECKS}/finding1_waiting_time.json'))['cases']:
         marks[r['judgment_file']]+= [('petition',r['quote_petition']),('submission',r['quote_submission'])]
     n=0;tot=0;navd=0
     for p in glob.glob(f'{S}/records/*.json'):

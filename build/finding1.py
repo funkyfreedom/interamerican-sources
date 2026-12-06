@@ -1,11 +1,11 @@
-import sys as _s; _s.path.insert(0,'/home/claude/iachr/build'); from common import qclean
-"""Build /findings/waiting-for-the-court/ from /tmp/finding1.json and /tmp/court_delay_quotes.json."""
+import sys as _s, os as _os; _s.path.insert(0,_os.path.dirname(_os.path.abspath(__file__))); from common import qclean
+from paths import SITE, CHECKS
+"""Build /findings/waiting-for-the-court/ from summa/checks/finding1_waiting_time.json and summa/checks/court_delay_statements.json."""
 import json, html, datetime as dt, csv, os, re
 
-SITE = '/home/claude/africamericas/public'
 OUTD = f'{SITE}/findings/waiting-for-the-court'
-F = json.load(open('/tmp/finding1.json'))
-QD = json.load(open('/tmp/court_delay_quotes.json'))
+F = json.load(open(f'{CHECKS}/finding1_waiting_time.json'))
+QD = json.load(open(f'{CHECKS}/court_delay_statements.json'))
 C = sorted(F['cases'], key=lambda r: r['ver_sub'])
 D = dt.date.fromisoformat
 e = html.escape
@@ -184,7 +184,7 @@ blockquote{{margin:0;padding:.2em 0 .2em 1em;border-left:4px solid var(--acc);fo
 <p>Made by Daniel D'Esposito, with Claude. Decisions belong to the African and Inter-American Commissions and Courts. SUMMA records are credited to CEJIL and HURIDOCS. Data and method: <a href="https://github.com/funkyfreedom/interamerican-sources">github.com/funkyfreedom/interamerican-sources</a>.</p>
 <p><strong>Accessibility.</strong> I built this site to work with a keyboard, screen readers, phone screens and 200% zoom, with high-contrast text, and I aim for WCAG 2.2 AA. If anything gets in your way, <a href="https://github.com/funkyfreedom/interamerican-sources/issues">tell me</a> and I'll fix it.</p>
 </footer></body></html>'''
-import sys; sys.path.insert(0,'/home/claude/iachr/build'); from common import page as cpage, write as cwrite
+from common import page as cpage, write as cwrite
 _body=page.split('<main id="main">',1)[1].split('</main>',1)[0]
 _body=_body.replace('<p class="tag">','<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/findings/">Findings</a></nav>\n<p class="tag">',1) if 'crumb' not in _body else _body.replace('<a href="/">Home</a> › Findings','<a href="/">Home</a> › <a href="/findings/">Findings</a>')
 _css='.pt{fill:var(--am);fill-opacity:.5}.med{stroke:var(--ink);stroke-width:2.5}.ml{font:700 13px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}.quotes{list-style:none;padding:0}.quotes li{margin:1.2em 0}.quotes .sm{margin:.3em 0 0 1.25em}'

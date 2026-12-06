@@ -1,5 +1,8 @@
-import json,csv,re,collections,os
-S='interamerican-sources/summa'
+"""Classifies the operative points of the Court's orders on monitoring compliance into kinds of order
+and writes analysis/compliance_measures.json (used by build/stories.py for the Accountability page)."""
+import json,csv,re,collections,os,sys
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'build'))
+from paths import S,ANALYSIS
 recs={x['sharedId']:x for x in csv.DictReader(open(f'{S}/index.csv'))}
 files=collections.defaultdict(list)
 for f in csv.DictReader(open(f'{S}/files.csv')): files[(f['kind'],f['record'])].append(f)
@@ -46,4 +49,4 @@ D=collections.Counter(ty for (k,ty) in done); P=collections.Counter(ty for (k,ty
 print(f"{'measure':42s} complied(cases) still pending(cases) share complied")
 for a,_ in MT:
     d,p=D[a],P[a]; print(f"{a:42s} {d:5d} {p:5d}   {100*d/(d+p) if d+p else 0:5.0f}%")
-json.dump({'closed':sorted(map(list,closed)),'done':[list(k)+[t] for (k,t) in done],'pend':[list(k)+[t] for (k,t) in pend]},open('/tmp/measures.json','w'),ensure_ascii=False)
+json.dump({'closed':sorted(map(list,closed)),'done':sorted(list(k)+[t] for (k,t) in done),'pend':sorted(list(k)+[t] for (k,t) in pend)},open(f'{ANALYSIS}/compliance_measures.json','w'),ensure_ascii=False)

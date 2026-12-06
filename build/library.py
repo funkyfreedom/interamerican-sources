@@ -1,9 +1,10 @@
 import json,glob,re,datetime as dt,sys,collections
-sys.path.insert(0,'/home/claude/iachr/build')
+import os
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from common import page,write,e,SITE
 from docpages import KIND
-S='/home/claude/interamerican-sources/summa'
-st=json.load(open('/home/claude/iachr/ext_status.json'))
+from paths import S
+st={f['filename']: {'pages': int(f['pages'] or 0)} for f in __import__('csv').DictReader(open(f'{S}/files.csv'))}   # page counts recorded at extraction
 L=[]
 for p in glob.glob(f'{S}/records/*.json'):
     k=p.split('/')[-1][:-5]
@@ -15,8 +16,7 @@ for p in glob.glob(f'{S}/records/*.json'):
             t=re.sub(r'\.pdf$','',f.get('originalname') or x['title'],flags=re.I)
             L.append([f['filename'][:-4],t,k,'; '.join(c),yr,f.get('language') or '',st.get(f['filename'],{}).get('pages',0)])
 L.sort(key=lambda r:(-(r[4] or 0),r[1]))
-json.dump({'kinds':KIND,'docs':L},open(f'{SITE}/library/index.json','w') if False else open('/tmp/lib.json','w'),ensure_ascii=False,separators=(',',':'))
-import os; os.makedirs(f'{SITE}/library',exist_ok=True)
+os.makedirs(f'{SITE}/library',exist_ok=True)
 json.dump({'kinds':KIND,'docs':L},open(f'{SITE}/library/docs.json','w'),ensure_ascii=False,separators=(',',':'))
 kc=collections.Counter(r[2] for r in L); cc=collections.Counter(c for r in L for c in r[3].split('; ') if c)
 yrs=[r[4] for r in L if r[4]]

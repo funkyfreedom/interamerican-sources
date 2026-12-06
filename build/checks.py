@@ -38,6 +38,20 @@ kept = [o for o in T if o['kept']]
 check(all(o['received'] < o['decided'] for o in kept), 'every kept African decision is decided after it is received')
 check(len({tuple(map(tuple, o['numbers'])) for o in kept}) == len(kept), 'one row per communication')
 
+# ---- African findings (af_findings.py)
+AFF = {r['title']: r for r in json.load(open(f'{ANALYSIS}/african_findings.json'))}
+mau = next(r for t, r in AFF.items() if t.startswith('Malawi Africa Association'))
+check({2, 4, 5, 6, 7, 26} <= set(mau['arts']), 'Mauritania expulsions (2000): Articles 2, 4, 5, 6, 7 and 26 among those found violated')
+check(not next(r for t, r in AFF.items() if '758/21' in t)['arts'], 'Ambe 758/21: inadmissible, no finding (the requests list is not a finding)')
+check({1, 2, 3, 4, 8, 14, 16, 17, 21, 22, 24} <= set(next(r for t, r in AFF.items() if '588/15' in t)['arts']), 'Batwa 588/15 (2022): finding read across a line break')
+check(not next(r for t, r in AFF.items() if 'PROJUST' in t)['arts'], 'PROJUST v DRC: inadmissible, no finding')
+
+# ---- Inter-American Commission (iachr_rights.py)
+ICO = {r['title']: r for r in json.load(open(f'{ANALYSIS}/iachr_merits_operative.json'))}
+check(4 in ICO['Masacre de El Mozote']['arts'], 'El Mozote merits report 177/10: Article 4 in the conclusions')
+check({a for a in ICO['Muelle Flores']['arts'] if a > 2} == {8, 21, 25}, 'Muelle Flores report 3/17: Articles 8, 21 and 25')
+check(ICO['AMIA']['equality'], 'AMIA report 187/20: equality (Article 24) found')
+
 # ---- consistency across pages
 def text(path):
     h = open(f'{SITE}{path}index.html').read()
