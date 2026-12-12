@@ -49,4 +49,4 @@ SUMMA is CEJIL's selection of cases, mostly those that reached the Inter-America
 
 ## Rights
 
-The decisions belong to the Inter-American Commission and Court of Human Rights. The SUMMA records, summaries and coding are CEJIL's work and are credited to CEJIL and HURIDOCS. The files written for this project (checks, index, this README) are released under CC0.
+The decisions belong to the Inter-American Commission and Court of Human Rights. The SUMMA records, summaries and coding are CEJIL's work and are credited to CEJIL and HURIDOCS. The files written for this project (checks, index, build code, this README) are free to read and quote with credit. Please ask before reusing them as a whole: https://africamericas.org/method/#using-this-site. Before 12 December 2026 they were released under CC0; copies taken then keep those terms.
