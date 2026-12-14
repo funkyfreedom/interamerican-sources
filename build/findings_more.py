@@ -256,6 +256,22 @@ ia_g = grid(IR, ['African system'] + keys, ['var(--afc)', '#7a756c', '#b5afa4'])
 nA = len(AR); nI = len(IR)
 afIA = sum(a['hits']['Inter-American system'] for a in AR); afEU = sum(a['hits']['European Court'] for a in AR); afUN = sum(a['hits']['UN Human Rights Committee'] for a in AR)
 iaAF = sum(a['hits']['African system'] for a in IR); iaEU = sum(a['hits']['European Court'] for a in IR)
+iaUN = sum(a['hits']['UN Human Rights Committee'] for a in IR)
+# One table for the whole finding: who cites (rows) and whom (columns), over all years. The periods follow below.
+def wc_cell(v, n):
+    sh = pct(v, n)
+    return (f'<td style="background:rgba(168,68,31,{sh / 100 * .55:.2f})"><b style="display:block;font-size:1.5rem;line-height:1.15;color:var(--ink)">{sh:.0f}%</b>'
+            f'<span style="font-size:13px;color:var(--ink)">{v} of {n}</span></td>')
+WC_OWN = '<td style="color:var(--muted);font-size:13px;background:#f6f5f1">its own system</td>'
+wc_table = f"""<h2>Who cites whom, at a glance</h2>
+<p>Read across a row to see whom a body draws on. Each cell is the share of that body’s decisions that name the other, over all years.</p>
+<table class="heat wcw" aria-label="Share of decisions that cite each body. Rows cite, columns are cited.">
+<thead><tr><th scope="col">Who cites</th><th scope="col">African system</th><th scope="col">Inter-American system</th><th scope="col">European Court</th><th scope="col">UN Human Rights Committee</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="#african-commission">African Commission</a><br><span class="sm">{nA} reasoned decisions, 2000 to 2026</span></th>{WC_OWN}{wc_cell(afIA, nA)}{wc_cell(afEU, nA)}{wc_cell(afUN, nA)}</tr>
+<tr><th scope="row"><a href="#inter-american-court">Inter-American Court</a><br><span class="sm">{nI} judgments</span></th>{wc_cell(iaAF, nI)}{WC_OWN}{wc_cell(iaEU, nI)}{wc_cell(iaUN, nI)}</tr>
+</tbody></table>
+<p class="sm">A darker cell means a body is cited more often. <a href="#court-cites-africa">See the {iaAF} Inter-American judgments that cite the African system</a>.</p>"""
 short = lambda t: re.split(r"\.\s*(?:IACourt\s+)?[Jj]udg[e]?ment|[Jj]udg[e]?ment", t)[0].strip()
 lst = ''.join(f'<li><a href="{h}">{e(short(t))}</a> ({e(c)}, {d[:4]}){": cites " + e(", ".join(x)) if x else ""}</li>' for d, t, c, _, x, h, _o in iacomm)
 lst_court = ', '.join(f'<a href="{h}">{e(short(t))}</a> ({d[:4]})' for d, t, c, _, x, h, _o in iacourt_only)
@@ -267,21 +283,17 @@ b3 = f"""<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a 
 <p class="tag">Finding 5 · Dialogue</p>
 <h1>Who cites whom</h1>
 <p class="lede">The African Commission draws on all its peers. The European Court appears in {pct(afEU, nA):.0f}% of its reasoned decisions, the UN Human Rights Committee in {pct(afUN, nA):.0f}% and the Inter-American system in {pct(afIA, nA):.0f}%. The Inter-American Court draws on Europe and the UN, and rarely on Africa: it cites the European Court of Human Rights in {pct(iaEU, nI):.0f}% of its judgments and the African Commission or Court in {pct(iaAF, nI):.0f}%.</p>
-<div class="grid">
-<div class="card af"><p class="sm">African decisions citing the Inter-American system</p><p class="kpi af">{afIA} of {nA}</p><p>Reasoned decisions (over 3,000 words), 2000 to 2026.</p></div>
-<div class="card am"><p class="sm">Inter-American judgments citing the African system</p><p class="kpi am">{iaAF} of {nI}</p><p>{len(iacomm)} of them cite the African Commission by name.</p></div>
-<div class="card"><p class="sm">Inter-American judgments citing the European Court</p><p class="kpi">{iaEU} of {nI}</p><p>Europe is the Court’s main foreign reference.</p></div>
-</div>
+{wc_table}
 
-<h2>Whom the African Commission cites</h2>
+<h2 id="african-commission">Whom the African Commission cites</h2>
 <p>Share of its reasoned decisions that refer to each body, by period.</p>
 <figure>{af_g}<figcaption>A decision counts if it names the body or, for the Inter-American system, Velásquez Rodríguez. Decisions under 3,000 words, mostly short rulings from the 1990s, are left out.</figcaption></figure>
 
-<h2>Whom the Inter-American Court cites</h2>
+<h2 id="inter-american-court">Whom the Inter-American Court cites</h2>
 <figure>{ia_g}<figcaption>All {nI} judgments in SUMMA, by year of judgment. The African system means the African Commission or the African Court on Human and Peoples’ Rights. Only the judgment itself is counted, in every language version SUMMA holds.</figcaption></figure>
 
-<h2>When the Court does cite Africa</h2>
-<p>The {len(iacomm)} judgments that cite the African Commission, and the African decisions we could identify in them. They cluster on indigenous land (Endorois, Ogoni), mass expulsions and nationality (Mauritania, the Nubians of Kenya), amnesty laws, slavery, fair trial and freedom of expression.</p>
+<h2 id="court-cites-africa">When the Court does cite Africa</h2>
+<p>{iaAF} judgments cite the African system in the judgment itself. Here are the {len(iacomm)} that cite the African Commission by name, and the African decisions we could identify in them. They cluster on indigenous land (Endorois, Ogoni), mass expulsions and nationality (Mauritania, the Nubians of Kenya), amnesty laws, slavery, fair trial and freedom of expression.</p>
 <ul>{lst}</ul>
 <p>{len(iacourt_only)} more cite the African Court and not the Commission: {lst_court}.</p>
 <p>In {len(iaop)} other judgments the African system appears only in a judge’s separate opinion, and they are left out of the count: {lst_op}.</p>
