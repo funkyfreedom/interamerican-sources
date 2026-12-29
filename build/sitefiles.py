@@ -5,7 +5,8 @@ D=datetime.date.today().isoformat()
 F1=json.load(open(f'{CHECKS}/finding1_waiting_time.json')); F2=json.load(open(f'{WORK}/finding2.json')); FM=json.load(open(f'{ANALYSIS}/findings_more_numbers.json'))
 main=['/','/africa/','/americas/','/compared/','/accountability/','/findings/','/findings/waiting-for-the-court/','/findings/two-commissions-two-clocks/','/findings/what-the-commissions-find/','/findings/where-the-cases-come-from/','/findings/who-cites-whom/','/library/','/method/','/contact/']
 docs=sorted(os.listdir(f'{SITE}/doc'))
-u=''.join(f'<url><loc>https://africamericas.org{p}</loc><lastmod>{D}</lastmod></url>' for p in main+[f'/doc/{d}/' for d in docs])
+# No lastmod on purpose: we do not record when each page really changed, and one date for all pages tells Google every page is fresh when it is not.
+u=''.join(f'<url><loc>https://africamericas.org{p}</loc></url>' for p in main+[f'/doc/{d}/' for d in docs])
 open(f'{SITE}/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{u}</urlset>\n')
 r=F1['rows']
 open(f'{SITE}/llms.txt','w').write(f"""# Africamericas
